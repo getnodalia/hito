@@ -7,7 +7,7 @@ use std::collections::{HashMap, HashSet};
 use std::path::PathBuf;
 
 use hito_client::{Client, ClientError, Realtime, RealtimeEvent, Secure};
-use hito_core::Role;
+use hito_core::{Attachment, Recurrence, Repeat, Role};
 use hito_core::{
     CommentId, IntegrationId, MilestoneId, Priority, ProjectId, Status, TaskId, TokenId, UserId,
     WorkspaceId,
@@ -22,7 +22,7 @@ use nodalia_theme::for_egui::{self, Appearance};
 use nodalia_theme::{Accent, Mode};
 
 use crate::dialogs::Dialog;
-use crate::i18n::{self, tr};
+use crate::i18n::{self, tr, trf};
 use crate::model::{Connection, Effect, Model, Opened, Page, Tab};
 use crate::net::{self, Net, Reply, TaskFields};
 use crate::settings::{self, SavedSession, Settings, Theme, WindowControls};
@@ -92,6 +92,18 @@ pub struct Editor {
     pub blocked_by: Vec<TaskId>,
     /// The task chosen in the "add a blocker" list.
     pub blocker_pick: Option<TaskId>,
+    /// How often the task comes back; `None` when it does not.
+    pub repeat: Option<Repeat>,
+    /// Steps between two occurrences, as typed.
+    pub repeat_interval: String,
+    /// The last day a new occurrence may fall on (`YYYY-MM-DD`); empty repeats for ever.
+    pub repeat_until: String,
+    /// Files attached to the task.
+    pub attachments: Vec<Attachment>,
+    /// Attached files taken off the task: deleted from the server once the task is saved.
+    pub removed_files: Vec<i64>,
+    /// Files being encrypted and uploaded now.
+    pub uploading: u32,
     pub dirty: bool,
     pub saving: bool,
 }
@@ -117,6 +129,19 @@ impl Editor {
             estimate: c.estimate.map(|e| e.to_string()).unwrap_or_default(),
             blocked_by: c.blocked_by,
             blocker_pick: None,
+            repeat: c.recurrence.map(|r| r.every),
+            repeat_interval: c
+                .recurrence
+                .map_or_else(|| "1".to_string(), |r| r.interval.to_string()),
+            repeat_until: c
+                .recurrence
+                .and_then(|r| r.until)
+                .and_then(dates::date_of_day)
+                .map(|d| d.format("%Y-%m-%d").to_string())
+                .unwrap_or_default(),
+            attachments: c.attachments,
+            removed_files: Vec::new(),
+            uploading: 0,
             dirty: false,
             saving: false,
         }
@@ -133,6 +158,7 @@ impl Editor {
         };
         let start_at =
             dates::parse_start(&self.start).ok_or(tr("Write the date as YYYY-MM-DD."))?;
+        let recurrence = self.recurrence()?;
         Ok(TaskContent {
             title: self.title.trim().to_string(),
             description: self.description.clone(),
@@ -141,7 +167,14 @@ impl Editor {
             estimate,
             start_at,
             blocked_by: self.blocked_by.clone(),
+            recurrence,
+            attachments: self.attachments.clone(),
         })
+    }
+
+    /// How the task repeats, or what is wrong with the fields that say so.
+    pub fn recurrence(&self) -> Result<Option<Recurrence>, &'static str> {
+        recurrence_of(self.repeat, &self.repeat_interval, &self.repeat_until)
     }
 
     /// The fields to save, or what is wrong with them.
@@ -155,6 +188,34 @@ impl Editor {
             due_at,
         })
     }
+}
+
+/// How a task repeats from what was chosen and typed, or what is wrong with it.
+pub fn recurrence_of(
+    every: Option<Repeat>,
+    interval: &str,
+    until: &str,
+) -> Result<Option<Recurrence>, &'static str> {
+    let Some(every) = every else {
+        return Ok(None);
+    };
+    let interval = match interval.trim().parse::<u32>() {
+        Ok(n) if (1..=hito_core::recur::INTERVAL_MAX).contains(&n) => n,
+        _ => return Err(tr("Write how often it repeats as a number from 1 to 99.")),
+    };
+    let until = match until.trim() {
+        "" => None,
+        text => {
+            let date = chrono::NaiveDate::parse_from_str(text, "%Y-%m-%d")
+                .map_err(|_| tr("Write the date as YYYY-MM-DD."))?;
+            Some(i64::from(chrono::Datelike::num_days_from_ce(&date)) - 719_163)
+        }
+    };
+    Ok(Some(Recurrence {
+        every,
+        interval,
+        until,
+    }))
 }
 
 /// Labels typed as one line, separated by commas.
@@ -229,6 +290,10 @@ pub enum Action {
     },
     PostComment,
     DeleteComment(CommentId),
+    /// Pick files, encrypt them and attach them to the open task.
+    AttachFiles,
+    /// Download, decrypt and save an attached file.
+    SaveAttachment(Attachment),
     CreateProject {
         name: String,
         description: String,
@@ -791,11 +856,23 @@ impl Main {
                 let id = task.id;
                 let effects = self.model.upsert_task(task);
                 self.run_effects(net, effects, now, false);
+                let mut removed = Vec::new();
                 if let Some(editor) = &mut self.editor {
                     if editor.id == id && editor.saving {
                         editor.saving = false;
                         editor.dirty = false;
+                        removed = std::mem::take(&mut editor.removed_files);
                     }
+                }
+                if !removed.is_empty() {
+                    // The task no longer points at these files: they can go.
+                    let client = self.client.clone();
+                    net.run(async move {
+                        for file in removed {
+                            let _ = client.delete_file(file).await;
+                        }
+                        Reply::Done(Ok(()))
+                    });
                 }
                 self.refresh_editor();
             }
@@ -837,6 +914,71 @@ impl Main {
                 }
             }
             Reply::Done(result) => result?,
+            Reply::Recurred(result) => {
+                let (task, opened) = result?;
+                let (title, due) = (
+                    opened
+                        .tasks
+                        .iter()
+                        .find(|(id, _)| *id == task.id)
+                        .map(|(_, c)| c.title.clone())
+                        .unwrap_or_default(),
+                    task.due_at,
+                );
+                self.model.absorb(opened);
+                let effects = self.model.upsert_task(task);
+                self.run_effects(net, effects, now, false);
+                self.notices.push(match due {
+                    Some(at) => trf("Next: “{}”, due {}.", &[&title, &dates::short(at)]),
+                    None => trf("Next: “{}” is on the board.", &[&title]),
+                });
+            }
+            Reply::Attached(task, result) => {
+                let attached = match result {
+                    Ok(a) => a,
+                    Err(e) => {
+                        if let Some(editor) = self.editor.as_mut().filter(|e| e.id == task) {
+                            editor.uploading = editor.uploading.saturating_sub(1);
+                        }
+                        return Err(e);
+                    }
+                };
+                match self.editor.as_mut().filter(|e| e.id == task) {
+                    Some(editor) => {
+                        editor.uploading = editor.uploading.saturating_sub(1);
+                        for a in attached {
+                            if editor.attachments.len()
+                                < hito_core::limits::ATTACHMENTS_PER_TASK_MAX
+                            {
+                                editor.attachments.push(a);
+                            } else {
+                                // Over the limit: the upload is not wanted.
+                                let client = self.client.clone();
+                                net.run(
+                                    async move { Reply::Done(client.delete_file(a.file).await) },
+                                );
+                            }
+                        }
+                        editor.dirty = true;
+                    }
+                    None => {
+                        // The task was closed before the upload finished: nothing refers to
+                        // these files, so they are not kept.
+                        let client = self.client.clone();
+                        net.run(async move {
+                            for a in attached {
+                                let _ = client.delete_file(a.file).await;
+                            }
+                            Reply::Done(Ok(()))
+                        });
+                    }
+                }
+            }
+            Reply::AttachmentSaved(name, result) => {
+                if result? {
+                    self.notices.push(trf("Saved {}.", &[&name]));
+                }
+            }
             Reply::Stale(project) => {
                 if let Some(editor) = &mut self.editor {
                     editor.saving = false;
@@ -1104,14 +1246,27 @@ impl Main {
                 let Some(task) = self.model.task(editor.id).cloned() else {
                     return;
                 };
+                // Completing a task that repeats makes its next occurrence.
+                let renewal = (editor.status == Status::Done
+                    && task.status != Status::Done
+                    && content.recurrence.is_some())
+                .then(|| net::Renewal {
+                    content: content.clone(),
+                    due_at: fields.due_at,
+                    fields: net::TaskFields {
+                        status: Status::Todo,
+                        ..fields.clone()
+                    },
+                });
                 editor.saving = true;
                 let secure = self.secure.clone();
                 let project = task.project_id;
-                net.run(async move {
-                    match net::save_task(&secure, &task, content, fields).await {
+                net.run_many(async move {
+                    let saved = match net::save_task(&secure, &task, content, fields).await {
                         Err(e) if e.code() == Some(ErrorCode::Conflict) => Reply::Stale(project),
                         result => Reply::TaskSaved(result),
-                    }
+                    };
+                    net::with_renewal(&secure, project, saved, renewal).await
                 });
             }
             Action::MoveTask { id, status } => self.move_task(net, id, status),
@@ -1125,8 +1280,44 @@ impl Main {
                     self.task = None;
                     self.editor = None;
                 }
+                let files: Vec<i64> = self
+                    .model
+                    .task_text
+                    .get(&id)
+                    .map(|c| c.attachments.iter().map(|a| a.file).collect())
+                    .unwrap_or_default();
                 let client = self.client.clone();
-                net.run(async move { Reply::Done(client.delete_task(id).await) });
+                net.run(async move {
+                    let deleted = client.delete_task(id).await;
+                    if deleted.is_ok() {
+                        for file in files {
+                            let _ = client.delete_file(file).await;
+                        }
+                    }
+                    Reply::Done(deleted)
+                });
+            }
+            Action::AttachFiles => {
+                let Some(editor) = &mut self.editor else {
+                    return;
+                };
+                let room = hito_core::limits::ATTACHMENTS_PER_TASK_MAX
+                    .saturating_sub(editor.attachments.len());
+                if !editor.readable || room == 0 {
+                    return;
+                }
+                editor.uploading += 1;
+                let (task, project) = (editor.id, editor.project);
+                let secure = self.secure.clone();
+                net.run(async move {
+                    net::attach_files(&secure, project, task, room, tr("Attach files")).await
+                });
+            }
+            Action::SaveAttachment(attachment) => {
+                let secure = self.secure.clone();
+                net.run(
+                    async move { net::save_attachment(&secure, attachment, tr("Save file")).await },
+                );
             }
             Action::QuickAdd(project, status) => {
                 let Some(text) = self.quick_add.get_mut(&(project, status)) else {
@@ -1441,12 +1632,30 @@ impl Main {
             before: None,
         };
         let project = task.project_id;
-        net.run(async move {
-            match client.move_task(id, &request).await {
+        // Completing a task that repeats makes its next occurrence.
+        let renewal = (status == Status::Done)
+            .then(|| self.model.task_text.get(&id))
+            .flatten()
+            .filter(|c| c.recurrence.is_some())
+            .map(|c| net::Renewal {
+                content: c.clone(),
+                due_at: task.due_at,
+                fields: net::TaskFields {
+                    status: Status::Todo,
+                    priority: task.priority,
+                    assignee: task.assignee_id,
+                    milestone: task.milestone_id,
+                    due_at: task.due_at,
+                },
+            });
+        let secure = self.secure.clone();
+        net.run_many(async move {
+            let moved = match client.move_task(id, &request).await {
                 Ok(task) => Reply::TaskSaved(Ok((task, Opened::default()))),
                 Err(e) if e.code() == Some(ErrorCode::NotFound) => Reply::Stale(project),
                 Err(e) => Reply::TaskSaved(Err(e)),
-            }
+            };
+            net::with_renewal(&secure, project, moved, renewal).await
         });
     }
 }
@@ -1522,5 +1731,39 @@ mod tests {
                 }
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod recurrence_tests {
+    use super::*;
+
+    #[test]
+    fn a_repetition_is_read_from_what_was_typed() {
+        assert_eq!(recurrence_of(None, "zzz", "zzz"), Ok(None));
+        let weekly = recurrence_of(Some(Repeat::Weekly), " 2 ", "2026-12-31")
+            .unwrap()
+            .unwrap();
+        assert_eq!((weekly.every, weekly.interval), (Repeat::Weekly, 2));
+        assert_eq!(
+            weekly.until,
+            Some(hito_core::recur::days_from_civil(2026, 12, 31))
+        );
+        let for_ever = recurrence_of(Some(Repeat::Daily), "1", "")
+            .unwrap()
+            .unwrap();
+        assert_eq!(for_ever.until, None, "no end date repeats for ever");
+    }
+
+    #[test]
+    fn nonsense_is_refused_with_a_message() {
+        for bad in ["", "0", "100", "-1", "two", "1.5"] {
+            assert!(
+                recurrence_of(Some(Repeat::Daily), bad, "").is_err(),
+                "{bad}"
+            );
+        }
+        assert!(recurrence_of(Some(Repeat::Daily), "1", "tomorrow").is_err());
+        assert!(recurrence_of(Some(Repeat::Daily), "1", "2026-02-30").is_err());
     }
 }

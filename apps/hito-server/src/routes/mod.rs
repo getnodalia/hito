@@ -4,6 +4,7 @@
 pub mod accounts;
 pub mod comments;
 pub mod e2e;
+pub mod files;
 pub mod milestones;
 pub mod projects;
 pub mod tasks;
@@ -13,6 +14,7 @@ pub mod workspaces;
 
 use std::net::{IpAddr, SocketAddr};
 
+use axum::extract::DefaultBodyLimit;
 use axum::http::HeaderMap;
 use axum::routing::{delete, get, patch, post, put};
 use axum::Router;
@@ -85,6 +87,11 @@ pub fn router() -> Router<AppState> {
             get(comments::list).post(comments::create),
         )
         .route("/comments/{id}", delete(comments::remove))
+        .route(
+            "/projects/{id}/files",
+            post(files::upload).layer(DefaultBodyLimit::max(files::HARD_MAX_BYTES)),
+        )
+        .route("/files/{id}", get(files::download).delete(files::remove))
         .route("/projects/{id}/mls", get(e2e::state))
         .route("/projects/{id}/mls/group", post(e2e::create_group))
         .route("/projects/{id}/mls/commit", post(e2e::commit))
@@ -211,7 +218,8 @@ pub mod sealed_max {
     pub const TASK: usize = b64((limits::TASK_TITLE_MAX
         + limits::DESCRIPTION_MAX
         + limits::LABELS_PER_TASK * limits::LABEL_MAX
-        + limits::CHECKLIST_MAX * (limits::CHECKLIST_ITEM_MAX + 32))
+        + limits::CHECKLIST_MAX * (limits::CHECKLIST_ITEM_MAX + 32)
+        + limits::ATTACHMENTS_PER_TASK_MAX * (limits::ATTACHMENT_NAME_MAX + 160))
         * 4
         + 1024);
     pub const MILESTONE: usize =

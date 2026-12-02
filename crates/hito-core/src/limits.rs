@@ -22,6 +22,14 @@ pub const CHECKLIST_MAX: usize = 100;
 pub const ESTIMATE_MAX: u32 = 1_000;
 /// Tasks one task can wait for.
 pub const BLOCKED_BY_MAX: usize = 20;
+/// Files one task can carry.
+pub const ATTACHMENTS_PER_TASK_MAX: usize = 20;
+/// Longest file name kept with an attachment, in characters.
+pub const ATTACHMENT_NAME_MAX: usize = 128;
+/// Files one project may hold on the server. Past it, delete some first.
+pub const FILES_PER_PROJECT_MAX: u32 = 2_000;
+/// The largest file the server ever accepts, whatever its configuration says.
+pub const FILE_MAX_BYTES: u64 = 512 * 1024 * 1024;
 pub const TOKEN_NAME_MAX: usize = 64;
 pub const URL_MAX: usize = 512;
 /// A webhook signing key the receiver chose (Ágora hands out 64 hexadecimal characters).

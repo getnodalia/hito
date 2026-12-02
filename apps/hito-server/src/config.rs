@@ -82,6 +82,9 @@ pub struct Limits {
     pub connections_per_user: usize,
     /// Largest HTTP request body, in bytes.
     pub max_body_bytes: usize,
+    /// Largest encrypted file attached to a task, in bytes. The server never accepts more than
+    /// `hito_core::limits::FILE_MAX_BYTES` whatever this says.
+    pub max_file_bytes: usize,
 }
 
 impl Default for Limits {
@@ -92,6 +95,7 @@ impl Default for Limits {
             reads_per_minute: 1_200,
             connections_per_user: 16,
             max_body_bytes: 1024 * 1024,
+            max_file_bytes: 50 * 1024 * 1024,
         }
     }
 }

@@ -9,7 +9,8 @@ What a team writes in Hito is encrypted on the writer's device and decrypted on 
 devices. The server stores and relays only ciphertext and cannot read it, and neither can whoever
 gets a copy of its database or backups.
 
-**Encrypted**: task titles, descriptions, labels and checklists; comments; milestone names and
+**Encrypted**: task titles, descriptions, labels and checklists; whether a task repeats and how;
+the name, type, size and key of each attached file and the file itself; comments; milestone names and
 descriptions; project descriptions.
 
 **Not encrypted** (the server needs it to sort, count, filter and notify): project names, task
@@ -41,6 +42,16 @@ place on the board, milestone dates, who is in which workspace and project, and 
 - **On the device.** The device's MLS state and keys live in its device file
   (`device-*.json` in the config folder, mode `0600`, written atomically). Without "Stay signed
   in", the device lives in memory only. Log out deletes the file.
+
+### Attached files
+
+A device encrypts each file with XChaCha20-Poly1305 under a fresh random 256-bit key and uploads
+`nonce ‖ ciphertext ‖ tag` to its project. The key, the name, the type and the size travel inside
+the task's sealed content, so only devices that can open the task can open its files, and a file
+cannot be swapped for another without the tag failing. The server sees that a file exists in a
+project and how large its ciphertext is. It refuses to serve a file to anyone who cannot read the
+project. It does not know which task a file belongs to or what the file is. Taking a file off a
+task deletes it from the server once the task is saved; deleting the task deletes its files.
 
 ### Integrations see no task text
 

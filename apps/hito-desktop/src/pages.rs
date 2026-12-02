@@ -798,6 +798,15 @@ fn card(
                     muted(ui, look, &format!("{done}/{}", c.checklist.len()));
                 }
             }
+            if let Some(c) = content {
+                if c.recurrence.is_some() {
+                    icon(ui, "repeat", 12.0, color(p.text_secondary));
+                }
+                if !c.attachments.is_empty() {
+                    icon(ui, "attach", 12.0, color(p.text_secondary));
+                    muted(ui, look, &c.attachments.len().to_string());
+                }
+            }
             if task.comment_count > 0 {
                 icon(ui, "comment", 12.0, color(p.text_secondary));
                 muted(ui, look, &task.comment_count.to_string());

@@ -31,6 +31,7 @@ mod model;
 mod net;
 mod pages;
 mod palette;
+mod recurring;
 mod settings;
 mod signin;
 mod templates;
