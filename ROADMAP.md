@@ -44,6 +44,13 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
   which is kept in the task's sealed content; the server stores ciphertext per project, with size
   and count limits (`max_file_bytes`, default 50 MB; 20 files per task, 2,000 per project).
 
+## Done: 0.5.0
+
+- A calmer, denser interface: the overview has tiles with a bold figure and an icon, project cards
+  with the percentage and a bar that shows on any card, board cards that no longer double the height
+  of every row of chips, and a task panel that lists its properties as name-and-control rows in one
+  card.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.

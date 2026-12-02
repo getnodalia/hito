@@ -20,7 +20,8 @@ use crate::view::empty_state;
 use crate::widgets::{avatar, chip, icon, icon_button, priority_ink, progress_bar, status_colors};
 
 pub fn show(ui: &mut Ui, main: &mut Main, look: &Look, _now: f64, actions: &mut Vec<Action>) {
-    let full = ui.max_rect().shrink2(vec2(20.0, 16.0));
+    let mut full = ui.max_rect().shrink2(vec2(20.0, 16.0));
+    full.max.x -= 14.0;
     ui.scope_builder(UiBuilder::new().max_rect(full), |ui| {
         if main.model.current_workspace().is_none() {
             no_workspace(ui, look, actions);
@@ -230,27 +231,28 @@ fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
             for project in &projects {
                 let progress = model.progress(project);
                 let response = cr::island(look)
-                    .fill(color(p.surface_window))
-                    .inner_margin(Margin::symmetric(14, 10))
+                    .fill(color(p.surface_sunken))
+                    .stroke(Stroke::new(1.0, color(p.border_subtle)))
+                    .inner_margin(Margin::symmetric(14, 12))
                     .show(ui, |ui| {
                         ui.set_width(ui.available_width());
                         ui.horizontal(|ui| {
-                            icon(ui, "folder", 16.0, color(p.accent_text));
-                            ui.label(
-                                RichText::new(&project.name)
-                                    .strong()
-                                    .color(color(p.text_primary)),
-                            );
-                            crate::widgets::trailing(ui, |ui| {
-                                if project.overdue > 0 {
-                                    let (fg, bg) = (p.status_danger_fg, p.status_danger_bg);
-                                    chip(
-                                        ui,
-                                        &trf("{} overdue", &[&project.overdue.to_string()]),
-                                        color(fg),
-                                        color(bg),
-                                    );
-                                }
+                            ui.spacing_mut().item_spacing.x = 8.0;
+                            egui::Frame::NONE
+                                .fill(color(p.accent_subtle))
+                                .corner_radius(CornerRadius::same(8))
+                                .inner_margin(Margin::same(6))
+                                .show(ui, |ui| {
+                                    icon(ui, "folder", 16.0, color(p.accent_text));
+                                });
+                            ui.vertical(|ui| {
+                                ui.spacing_mut().item_spacing.y = 0.0;
+                                ui.label(
+                                    RichText::new(&project.name)
+                                        .strong()
+                                        .size(font_size::LARGE)
+                                        .color(color(p.text_primary)),
+                                );
                                 muted(
                                     ui,
                                     look,
@@ -260,8 +262,26 @@ fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
                                     ),
                                 );
                             });
+                            crate::widgets::trailing(ui, |ui| {
+                                ui.label(
+                                    RichText::new(format!("{} %", progress.percent()))
+                                        .strong()
+                                        .size(font_size::LARGE)
+                                        .color(color(p.text_primary)),
+                                );
+                                if project.overdue > 0 {
+                                    let (fg, bg) = (p.status_danger_fg, p.status_danger_bg);
+                                    chip(
+                                        ui,
+                                        &trf("{} overdue", &[&project.overdue.to_string()]),
+                                        color(fg),
+                                        color(bg),
+                                    );
+                                }
+                            });
                         });
-                        progress_bar(ui, look, progress, 0.0, true);
+                        ui.add_space(4.0);
+                        crate::widgets::bar(ui, look, progress);
                     })
                     .response
                     .interact(Sense::click());
@@ -293,16 +313,25 @@ fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
 fn tile(ui: &mut Ui, look: &Look, glyph: &str, value: &str, label: &str, width: f32) {
     let p = &look.palette;
     cr::island(look)
-        .fill(color(p.surface_window))
-        .inner_margin(Margin::symmetric(14, 10))
+        .fill(color(p.surface_sunken))
+        .stroke(Stroke::new(1.0, color(p.border_subtle)))
+        .inner_margin(Margin::symmetric(14, 12))
         .show(ui, |ui| {
-            ui.set_width(width - 28.0);
+            ui.set_width(width - 30.0);
             ui.vertical(|ui| {
+                ui.spacing_mut().item_spacing.y = 8.0;
                 ui.horizontal(|ui| {
-                    icon(ui, glyph, 16.0, color(p.accent_text));
+                    ui.spacing_mut().item_spacing.x = 10.0;
+                    egui::Frame::NONE
+                        .fill(color(p.accent_subtle))
+                        .corner_radius(CornerRadius::same(10))
+                        .inner_margin(Margin::same(7))
+                        .show(ui, |ui| {
+                            icon(ui, glyph, 18.0, color(p.accent_text));
+                        });
                     ui.label(
                         RichText::new(value)
-                            .size(font_size::TITLE)
+                            .size(font_size::HEADLINE)
                             .strong()
                             .color(color(p.text_primary)),
                     );
@@ -756,6 +785,9 @@ fn card(
         .inner_margin(Margin::same(10));
     let inner = frame.show(ui, |ui| {
         ui.set_width(ui.available_width());
+        // NDL's tall controls would double the height of every row of chips.
+        ui.spacing_mut().interact_size.y = 20.0;
+        ui.spacing_mut().item_spacing = vec2(6.0, 4.0);
         if dragging {
             ui.set_opacity(0.4);
         }

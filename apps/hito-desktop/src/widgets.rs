@@ -44,3 +44,23 @@ pub fn priority_ink(look: &Look, priority: Priority) -> Color32 {
         Priority::Low => color(p.text_tertiary),
     }
 }
+
+/// A full-width progress bar, 8 px tall, on the track colour so it shows on any card.
+pub fn bar(ui: &mut egui::Ui, look: &Look, progress: Progress) {
+    let p = &look.palette;
+    let (rect, _) =
+        ui.allocate_exact_size(egui::vec2(ui.available_width(), 8.0), egui::Sense::hover());
+    let painter = ui.painter();
+    painter.rect_filled(rect, egui::CornerRadius::same(4), color(p.control_track));
+    let fraction = progress.fraction();
+    if fraction.is_finite() && fraction > 0.0 {
+        let mut done = rect;
+        done.set_width((rect.width() * fraction.clamp(0.0, 1.0)).max(8.0));
+        let fill = if progress.complete() {
+            color(p.status_success_fg)
+        } else {
+            color(p.accent_default)
+        };
+        painter.rect_filled(done, egui::CornerRadius::same(4), fill);
+    }
+}
