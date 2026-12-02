@@ -107,38 +107,48 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
                 ui.add(
                     egui::TextEdit::multiline(&mut editor.title)
                         .frame(egui::Frame::NONE)
-                        .font(egui::FontId::proportional(font_size::LARGE))
+                        .font(egui::FontId::proportional(font_size::TITLE))
                         .desired_rows(1)
                         .desired_width(ui.available_width()),
                 );
             });
 
-        ui.columns(2, |cols| {
-            label(&mut cols[0], look, tr("Status"));
-            pick(&mut cols[0], "task-status", &mut editor.status, &statuses());
-            label(&mut cols[1], look, tr("Priority"));
-            pick(
-                &mut cols[1],
-                "task-priority",
-                &mut editor.priority,
-                &priorities(),
-            );
-        });
-        label(ui, look, tr("Assignee"));
-        pick(ui, "task-assignee", &mut editor.assignee, &assignee_options);
-        label(ui, look, tr("Milestone"));
-        pick(
-            ui,
-            "task-milestone",
-            &mut editor.milestone,
-            &milestone_options,
-        );
-        ui.columns(2, |cols| {
-            label(&mut cols[0], look, tr("Start date"));
-            field(&mut cols[0], look, &mut editor.start, "YYYY-MM-DD", false);
-            label(&mut cols[1], look, tr("Due date"));
-            field(&mut cols[1], look, &mut editor.due, "YYYY-MM-DD", false);
-        });
+        ui.add_space(8.0);
+        egui::Frame::NONE
+            .fill(color(p.surface_sunken))
+            .stroke(egui::Stroke::new(1.0, color(p.border_subtle)))
+            .corner_radius(egui::CornerRadius::same(12))
+            .inner_margin(egui::Margin::symmetric(12, 8))
+            .show(ui, |ui| {
+                ui.set_width(ui.available_width());
+                ui.spacing_mut().item_spacing.y = 6.0;
+                prop(ui, look, tr("Status"), |ui| {
+                    pick(ui, "task-status", &mut editor.status, &statuses());
+                });
+                prop(ui, look, tr("Priority"), |ui| {
+                    pick(ui, "task-priority", &mut editor.priority, &priorities());
+                });
+                prop(ui, look, tr("Assignee"), |ui| {
+                    pick(ui, "task-assignee", &mut editor.assignee, &assignee_options);
+                });
+                prop(ui, look, tr("Milestone"), |ui| {
+                    pick(
+                        ui,
+                        "task-milestone",
+                        &mut editor.milestone,
+                        &milestone_options,
+                    );
+                });
+                prop(ui, look, tr("Start date"), |ui| {
+                    field(ui, look, &mut editor.start, "YYYY-MM-DD", false);
+                });
+                prop(ui, look, tr("Due date"), |ui| {
+                    field(ui, look, &mut editor.due, "YYYY-MM-DD", false);
+                });
+                prop(ui, look, tr("Estimate (points)"), |ui| {
+                    field(ui, look, &mut editor.estimate, "0", false);
+                });
+            });
         if dates::parse_date(&editor.due).is_none() || dates::parse_start(&editor.start).is_none() {
             ui.label(
                 RichText::new(tr("Write the date as YYYY-MM-DD."))
@@ -146,8 +156,6 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
                     .color(color(p.status_danger_fg)),
             );
         }
-        label(ui, look, tr("Estimate (points)"));
-        field(ui, look, &mut editor.estimate, "0", false);
         if !editor.estimate.trim().is_empty() && editor.estimate.trim().parse::<u32>().is_err() {
             ui.label(
                 RichText::new(tr("Write the estimate as a whole number."))
@@ -524,4 +532,20 @@ fn blockers(
             }
         }
     }
+}
+
+/// One property of the task: its name on the left, its control filling the rest of the row.
+fn prop(ui: &mut Ui, look: &Look, name: &str, control: impl FnOnce(&mut Ui)) {
+    ui.horizontal(|ui| {
+        ui.spacing_mut().interact_size.y = 30.0;
+        let (rect, _) = ui.allocate_exact_size(egui::vec2(104.0, 30.0), egui::Sense::hover());
+        ui.painter().text(
+            egui::pos2(rect.left(), rect.center().y),
+            egui::Align2::LEFT_CENTER,
+            name,
+            egui::FontId::proportional(font_size::SMALL),
+            color(look.palette.text_secondary),
+        );
+        control(ui);
+    });
 }
