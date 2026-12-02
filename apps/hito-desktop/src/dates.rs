@@ -1,7 +1,9 @@
 //! Dates as people type and read them: `YYYY-MM-DD` in the computer's time zone. A due date means
 //! the end of that day, so a task due today is not overdue until tonight.
 
-use chrono::{Local, NaiveDate, TimeZone};
+use chrono::{Datelike, Local, NaiveDate, TimeZone, Timelike};
+
+use crate::i18n::tr;
 
 /// The day a timestamp (milliseconds) falls on here, as `YYYY-MM-DD`.
 pub fn date_text(at: i64) -> String {
@@ -12,12 +14,30 @@ pub fn date_text(at: i64) -> String {
         .unwrap_or_default()
 }
 
+/// The short name of a month (1 to 12) in the interface language.
+pub fn month_short(month: u32) -> &'static str {
+    match month {
+        1 => tr("Jan"),
+        2 => tr("Feb"),
+        3 => tr("Mar"),
+        4 => tr("Apr"),
+        5 => tr("May"),
+        6 => tr("Jun"),
+        7 => tr("Jul"),
+        8 => tr("Aug"),
+        9 => tr("Sep"),
+        10 => tr("Oct"),
+        11 => tr("Nov"),
+        _ => tr("Dec"),
+    }
+}
+
 /// A short readable day ("18 Nov 2026").
 pub fn short(at: i64) -> String {
     Local
         .timestamp_millis_opt(at)
         .single()
-        .map(|d| d.format("%-d %b %Y").to_string())
+        .map(|d| format!("{} {} {}", d.day(), month_short(d.month()), d.year()))
         .unwrap_or_default()
 }
 
@@ -26,8 +46,22 @@ pub fn when(at: i64) -> String {
     Local
         .timestamp_millis_opt(at)
         .single()
-        .map(|d| d.format("%-d %b %Y, %H:%M").to_string())
+        .map(|d| {
+            format!(
+                "{} {} {}, {:02}:{:02}",
+                d.day(),
+                month_short(d.month()),
+                d.year(),
+                d.hour(),
+                d.minute()
+            )
+        })
         .unwrap_or_default()
+}
+
+/// The calendar date of a day number (days since 1970-01-01).
+pub fn date_of_day(day: i64) -> Option<NaiveDate> {
+    NaiveDate::from_num_days_from_ce_opt(i32::try_from(day.checked_add(719_163)?).ok()?)
 }
 
 /// A typed date: `Some(None)` for an empty field (no date), `Some(Some(ms))` for the end of that
@@ -41,6 +75,24 @@ pub fn parse_date(text: &str) -> Option<Option<i64>> {
     let end = day.and_hms_opt(23, 59, 59)?;
     let local = Local.from_local_datetime(&end).earliest()?;
     Some(Some(local.timestamp_millis()))
+}
+
+/// A typed start date: like [`parse_date`], but the start of that day, so a task that starts
+/// today already covers today on the timeline.
+pub fn parse_start(text: &str) -> Option<Option<i64>> {
+    let text = text.trim();
+    if text.is_empty() {
+        return Some(None);
+    }
+    let day = NaiveDate::parse_from_str(text, "%Y-%m-%d").ok()?;
+    let start = day.and_hms_opt(0, 0, 0)?;
+    let local = Local.from_local_datetime(&start).earliest()?;
+    Some(Some(local.timestamp_millis()))
+}
+
+/// The computer's offset from UTC right now, in milliseconds, for day arithmetic.
+pub fn utc_offset_ms() -> i64 {
+    i64::from(Local::now().offset().local_minus_utc()) * 1000
 }
 
 /// Now, in milliseconds.
@@ -61,6 +113,19 @@ pub fn days_until(at: i64) -> i64 {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_start_date_is_the_beginning_of_its_day() {
+        assert_eq!(parse_start(""), Some(None));
+        assert_eq!(parse_start("soon"), None);
+        let (Some(Some(start)), Some(Some(end))) =
+            (parse_start("2026-11-18"), parse_date("2026-11-18"))
+        else {
+            panic!("a valid date");
+        };
+        assert_eq!(date_text(start), "2026-11-18");
+        assert!(start < end && end - start < 86_400_000);
+    }
 
     #[test]
     fn typed_dates_round_trip() {

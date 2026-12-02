@@ -7,6 +7,7 @@
 pub mod format;
 pub mod ids;
 pub mod limits;
+pub mod plan;
 pub mod progress;
 pub mod roles;
 pub mod task;

@@ -243,6 +243,15 @@ pub struct TaskContent {
     pub labels: Vec<String>,
     #[serde(default)]
     pub checklist: Vec<ChecklistItem>,
+    /// Effort in points. Sealed with the rest, so the server never sees it.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub estimate: Option<u32>,
+    /// The day work starts, for the timeline (milliseconds, start of that day).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub start_at: Option<Timestamp>,
+    /// Tasks of the same project this one waits for.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub blocked_by: Vec<TaskId>,
 }
 
 /// What a milestone's [`Sealed`] content opens to.

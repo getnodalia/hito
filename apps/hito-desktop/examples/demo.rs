@@ -88,6 +88,10 @@ struct NewTask<'a> {
     labels: &'a [&'a str],
     checklist: &'a [(&'a str, bool)],
     description: &'a str,
+    estimate: Option<u32>,
+    start_in_days: Option<i64>,
+    /// Earlier tasks of the same project (by position) this one waits for.
+    blocked_by: &'a [usize],
 }
 
 impl Default for NewTask<'_> {
@@ -102,6 +106,9 @@ impl Default for NewTask<'_> {
             labels: &[],
             checklist: &[],
             description: "",
+            estimate: None,
+            start_in_days: None,
+            blocked_by: &[],
         }
     }
 }
@@ -161,6 +168,13 @@ async fn project(
                     text: text.to_string(),
                     done: *done,
                 })
+                .collect(),
+            estimate: t.estimate,
+            start_at: t.start_in_days.map(|d| now() + d * DAY),
+            blocked_by: t
+                .blocked_by
+                .iter()
+                .filter_map(|i| task_ids.get(*i).copied())
                 .collect(),
         };
         let sealed = owner.secure.seal_task(project.id, &content).await?;
@@ -225,8 +239,8 @@ async fn main() -> Result<()> {
         "Everything between the beta and the public release.",
         &[("Beta ready", -3), ("Release candidate", 9), ("Public launch", 23)],
         &[
-            NewTask { title: "Freeze the feature list", status: Done, milestone: Some(0), assignee: Some(ana.id), ..Default::default() },
-            NewTask { title: "Beta with ten companies", status: Done, milestone: Some(0), assignee: Some(luis.id), ..Default::default() },
+            NewTask { title: "Freeze the feature list", status: Done, milestone: Some(0), assignee: Some(ana.id), estimate: Some(2), start_in_days: Some(-24), due_in_days: Some(-18), ..Default::default() },
+            NewTask { title: "Beta with ten companies", status: Done, milestone: Some(0), assignee: Some(luis.id), estimate: Some(8), start_in_days: Some(-18), due_in_days: Some(-4), blocked_by: &[0], ..Default::default() },
             NewTask {
                 title: "Write the release notes",
                 status: InProgress,
@@ -234,15 +248,18 @@ async fn main() -> Result<()> {
                 milestone: Some(1),
                 assignee: Some(marta.id),
                 due_in_days: Some(4),
+                start_in_days: Some(-3),
+                estimate: Some(3),
                 labels: &["docs"],
                 checklist: &[("New features", true), ("Fixes", true), ("Screenshots", false), ("Translations", false)],
                 description: "One page, in plain words. Lead with what people can do now that they could not before.",
+                ..Default::default()
             },
-            NewTask { title: "Fix the reminders on Windows", status: InReview, priority: Urgent, milestone: Some(1), assignee: Some(luis.id), due_in_days: Some(1), labels: &["bug", "windows"], ..Default::default() },
-            NewTask { title: "Record the demo video", status: InProgress, milestone: Some(2), assignee: Some(ana.id), due_in_days: Some(12), labels: &["marketing"], ..Default::default() },
-            NewTask { title: "Translate the website", milestone: Some(2), assignee: Some(marta.id), due_in_days: Some(18), labels: &["web"], ..Default::default() },
-            NewTask { title: "Press kit", milestone: Some(2), priority: Low, due_in_days: Some(20), labels: &["marketing"], ..Default::default() },
-            NewTask { title: "Load test the server", status: Todo, priority: High, milestone: Some(1), assignee: Some(luis.id), due_in_days: Some(-1), labels: &["server"], ..Default::default() },
+            NewTask { title: "Fix the reminders on Windows", status: InReview, priority: Urgent, milestone: Some(1), assignee: Some(luis.id), start_in_days: Some(-6), due_in_days: Some(1), estimate: Some(5), labels: &["bug", "windows"], ..Default::default() },
+            NewTask { title: "Record the demo video", status: InProgress, milestone: Some(2), assignee: Some(ana.id), start_in_days: Some(3), due_in_days: Some(12), estimate: Some(5), labels: &["marketing"], blocked_by: &[2], ..Default::default() },
+            NewTask { title: "Translate the website", milestone: Some(2), assignee: Some(marta.id), start_in_days: Some(6), due_in_days: Some(18), estimate: Some(8), labels: &["web"], blocked_by: &[2], ..Default::default() },
+            NewTask { title: "Press kit", milestone: Some(2), priority: Low, start_in_days: Some(12), due_in_days: Some(20), estimate: Some(3), labels: &["marketing"], blocked_by: &[4], ..Default::default() },
+            NewTask { title: "Load test the server", status: Todo, priority: High, milestone: Some(1), assignee: Some(luis.id), start_in_days: Some(-8), due_in_days: Some(-1), estimate: Some(5), labels: &["server"], blocked_by: &[3], ..Default::default() },
         ],
     )
     .await?;
