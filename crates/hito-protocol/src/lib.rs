@@ -252,6 +252,41 @@ pub struct TaskContent {
     /// Tasks of the same project this one waits for.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub blocked_by: Vec<TaskId>,
+    /// How often the task comes back. Sealed, so the server never learns that a task repeats.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub recurrence: Option<hito_core::Recurrence>,
+    /// Files attached to the task: where their ciphertext is and the keys that open it.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub attachments: Vec<hito_core::Attachment>,
+}
+
+impl TaskContent {
+    /// The content of the next occurrence of a recurring task: the same task, not started, with
+    /// its checklist unticked. Waiting-for links and attachments belonged to this occurrence, so
+    /// they stay with it.
+    pub fn renewed(&self) -> TaskContent {
+        TaskContent {
+            checklist: self
+                .checklist
+                .iter()
+                .map(|i| ChecklistItem {
+                    text: i.text.clone(),
+                    done: false,
+                })
+                .collect(),
+            blocked_by: Vec::new(),
+            attachments: Vec::new(),
+            ..self.clone()
+        }
+    }
+}
+
+/// What the server answers to an upload of an encrypted file.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct UploadedFile {
+    pub id: i64,
+    /// The size of the ciphertext the server holds, in bytes.
+    pub size: u64,
 }
 
 /// What a milestone's [`Sealed`] content opens to.
@@ -870,6 +905,47 @@ mod tests {
         assert_eq!(
             serde_json::to_string(&e).unwrap(),
             r#"{"code":"rate_limited","message":"slow down"}"#
+        );
+    }
+
+    #[test]
+    fn task_content_sealed_before_recurrence_and_files_still_opens() {
+        let old = r#"{"title":"Antes","description":"","labels":[],"checklist":[]}"#;
+        let c: TaskContent = serde_json::from_str(old).unwrap();
+        assert_eq!(c.recurrence, None);
+        assert!(c.attachments.is_empty());
+        // And a task without them is sealed exactly as it was before they existed.
+        let json = serde_json::to_string(&c).unwrap();
+        assert!(!json.contains("recurrence") && !json.contains("attachments"));
+    }
+
+    #[test]
+    fn the_next_occurrence_starts_clean() {
+        let content = TaskContent {
+            title: "Informe".into(),
+            checklist: vec![ChecklistItem {
+                text: "datos".into(),
+                done: true,
+            }],
+            blocked_by: vec![TaskId(9)],
+            recurrence: Some(hito_core::Recurrence::new(hito_core::Repeat::Weekly, 1)),
+            attachments: vec![hito_core::Attachment {
+                file: 4,
+                name: "a.txt".into(),
+                size: 1,
+                mime: String::new(),
+                key: "A".repeat(44),
+            }],
+            ..TaskContent::default()
+        };
+        let next = content.renewed();
+        assert_eq!(next.title, "Informe");
+        assert_eq!(next.recurrence, content.recurrence);
+        assert!(!next.checklist[0].done);
+        assert!(next.blocked_by.is_empty());
+        assert!(
+            next.attachments.is_empty(),
+            "the files stay with the finished one"
         );
     }
 }

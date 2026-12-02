@@ -35,11 +35,20 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
   with a forecast, workload per person and where tasks stand.
 - A command palette (Ctrl+K) for commands, projects and tasks.
 
+## Done: 0.4.0
+
+- Recurring tasks: every day, weekday, week, month or year, with an interval and an optional end.
+  Completing a task that repeats makes the next occurrence on the completing device (never before
+  today, checklist unticked), and the repetition is sealed with the task text.
+- File attachments: each file is encrypted on the device with its own XChaCha20-Poly1305 key,
+  which is kept in the task's sealed content; the server stores ciphertext per project, with size
+  and count limits (`max_file_bytes`, default 50 MB; 20 files per task, 2,000 per project).
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.
-- File attachments, encrypted like the rest, with size limits.
-- Recurring tasks and time tracking.
+- Time tracking.
+- Previews for image attachments.
 - Notifications on macOS and Windows; an in-app updater.
 - Account settings: change password, sign out other sessions from the app, delete the account.
 - Workspace administration in the app: roles, removing people.

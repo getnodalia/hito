@@ -92,6 +92,10 @@ struct NewTask<'a> {
     start_in_days: Option<i64>,
     /// Earlier tasks of the same project (by position) this one waits for.
     blocked_by: &'a [usize],
+    /// How often it comes back.
+    repeat: Option<hito_core::Repeat>,
+    /// Files to attach: a name and the text inside.
+    files: &'a [(&'a str, &'a str)],
 }
 
 impl Default for NewTask<'_> {
@@ -108,6 +112,8 @@ impl Default for NewTask<'_> {
             description: "",
             estimate: None,
             start_in_days: None,
+            repeat: None,
+            files: &[],
             blocked_by: &[],
         }
     }
@@ -176,7 +182,23 @@ async fn project(
                 .iter()
                 .filter_map(|i| task_ids.get(*i).copied())
                 .collect(),
+            recurrence: t.repeat.map(|every| hito_core::Recurrence::new(every, 1)),
+            attachments: Vec::new(),
         };
+        let mut content = content;
+        for (name, text) in t.files {
+            let mime = if name.ends_with(".txt") {
+                "text/plain"
+            } else {
+                ""
+            };
+            content.attachments.push(
+                owner
+                    .secure
+                    .attach(project.id, name, mime, text.as_bytes())
+                    .await?,
+            );
+        }
         let sealed = owner.secure.seal_task(project.id, &content).await?;
         let task = client
             .create_task(
@@ -258,6 +280,8 @@ async fn main() -> Result<()> {
             NewTask { title: "Fix the reminders on Windows", status: InReview, priority: Urgent, milestone: Some(1), assignee: Some(luis.id), start_in_days: Some(-6), due_in_days: Some(1), estimate: Some(5), labels: &["bug", "windows"], ..Default::default() },
             NewTask { title: "Record the demo video", status: InProgress, milestone: Some(2), assignee: Some(ana.id), start_in_days: Some(3), due_in_days: Some(12), estimate: Some(5), labels: &["marketing"], blocked_by: &[2], ..Default::default() },
             NewTask { title: "Translate the website", milestone: Some(2), assignee: Some(marta.id), start_in_days: Some(6), due_in_days: Some(18), estimate: Some(8), labels: &["web"], blocked_by: &[2], ..Default::default() },
+            NewTask { title: "Send the weekly status report", milestone: Some(2), assignee: Some(ana.id), due_in_days: Some(4), estimate: Some(1), labels: &["team"], repeat: Some(hito_core::Repeat::Weekly), checklist: &[("Collect the numbers", false), ("Write the summary", false)], ..Default::default() },
+            NewTask { title: "Review the licence audit", status: InProgress, milestone: Some(1), assignee: Some(luis.id), due_in_days: Some(5), estimate: Some(3), labels: &["legal"], files: &[("licence-audit.txt", "Licence audit, November: every dependency checked against the allow-list."), ("notes.txt", "Questions for the lawyer.")], ..Default::default() },
             NewTask { title: "Press kit", milestone: Some(2), priority: Low, start_in_days: Some(12), due_in_days: Some(20), estimate: Some(3), labels: &["marketing"], blocked_by: &[4], ..Default::default() },
             NewTask { title: "Load test the server", status: Todo, priority: High, milestone: Some(1), assignee: Some(luis.id), start_in_days: Some(-8), due_in_days: Some(-1), estimate: Some(5), labels: &["server"], blocked_by: &[3], ..Default::default() },
         ],

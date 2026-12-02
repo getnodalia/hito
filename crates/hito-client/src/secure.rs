@@ -83,6 +83,8 @@ pub fn checked_task(content: &TaskContent) -> Result<TaskContent> {
             .map_err(invalid)?,
         start_at: content.start_at,
         blocked_by: validate::blocked_by(&content.blocked_by).map_err(invalid)?,
+        recurrence: content.recurrence.map(|r| r.clamped()),
+        attachments: hito_core::attachment::checked(&content.attachments).map_err(invalid)?,
     })
 }
 
@@ -589,6 +591,33 @@ impl Secure {
             .await
     }
 
+    /// Encrypt a file on this device and upload it to a project. The returned [`Attachment`]
+    /// holds the key: put it in the task's content, and only people who can open the task can
+    /// open the file. The server never holds a key.
+    pub async fn attach(
+        &self,
+        project: ProjectId,
+        name: &str,
+        mime: &str,
+        bytes: &[u8],
+    ) -> Result<hito_core::Attachment> {
+        let (data, key) = crate::files::seal(bytes)?;
+        let uploaded = self.client.upload_file(project, data).await?;
+        Ok(hito_core::Attachment {
+            file: uploaded.id,
+            name: hito_core::attachment::safe_file_name(name),
+            size: u64::try_from(bytes.len()).unwrap_or(u64::MAX),
+            mime: mime.chars().take(127).collect(),
+            key,
+        })
+    }
+
+    /// Download an attached file and decrypt it.
+    pub async fn open_attachment(&self, attachment: &hito_core::Attachment) -> Result<Vec<u8>> {
+        let data = self.client.download_file(attachment.file).await?;
+        crate::files::open(&data, &attachment.key)
+    }
+
     pub async fn seal_milestone(
         &self,
         project: ProjectId,
@@ -724,6 +753,32 @@ mod tests {
         })
         .unwrap_err();
         assert_eq!(too_big.code(), Some(ErrorCode::Invalid));
+        let repeating = checked_task(&TaskContent {
+            title: "Pagar".into(),
+            recurrence: Some(hito_core::Recurrence::new(hito_core::Repeat::Monthly, 500)),
+            ..TaskContent::default()
+        })
+        .unwrap();
+        assert_eq!(
+            repeating.recurrence.map(|r| r.interval),
+            Some(hito_core::recur::INTERVAL_MAX),
+            "an interval out of range is brought into range"
+        );
+        let too_many = checked_task(&TaskContent {
+            title: "Plan".into(),
+            attachments: (1..=hito_core::limits::ATTACHMENTS_PER_TASK_MAX as i64 + 1)
+                .map(|file| hito_core::Attachment {
+                    file,
+                    name: "a".into(),
+                    size: 1,
+                    mime: String::new(),
+                    key: "A".repeat(44),
+                })
+                .collect(),
+            ..TaskContent::default()
+        })
+        .unwrap_err();
+        assert_eq!(too_many.code(), Some(ErrorCode::Invalid));
         let empty = checked_task(&TaskContent::default()).unwrap_err();
         assert_eq!(empty.code(), Some(ErrorCode::Invalid));
     }

@@ -373,3 +373,28 @@ async fn the_mls_log_moves_one_epoch_at_a_time() {
     assert_eq!(entries[0].kind, hito_protocol::MlsKind::Keys);
     assert_eq!(w.s.mls_last_seq(w.p).await.unwrap(), c);
 }
+
+#[tokio::test]
+async fn files_belong_to_their_project_and_go_with_it() {
+    let w = world().await;
+    let id = w.s.insert_file(w.p, w.ana, b"ciphertext", 5).await.unwrap();
+    assert_eq!(w.s.file_project(id).await.unwrap(), Some(w.p));
+    assert_eq!(
+        w.s.file_data(id).await.unwrap().as_deref(),
+        Some(&b"ciphertext"[..])
+    );
+    let other = w.s.insert_file(w.p, w.ana, b"two", 6).await.unwrap();
+    assert!(w.s.delete_file(other).await.unwrap());
+    assert!(!w.s.delete_file(other).await.unwrap());
+    assert_eq!(w.s.file_data(other).await.unwrap(), None);
+    sqlx::query("DELETE FROM projects WHERE id = ?")
+        .bind(w.p.0)
+        .execute(&w.s.pool)
+        .await
+        .unwrap();
+    assert_eq!(
+        w.s.file_data(id).await.unwrap(),
+        None,
+        "deleting the project deletes its files"
+    );
+}

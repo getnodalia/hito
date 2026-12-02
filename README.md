@@ -91,6 +91,14 @@ tasks as you.
     <td><sub><b>Home</b>: start a project from a template or open a recent one.</sub></td>
     <td><sub><b>In Spanish</b>: every screen is translated.</sub></td>
   </tr>
+  <tr>
+    <td><img src="docs/screenshots/recurring.png" alt="A task that repeats every week: the Repeat field, its interval and its end date"></td>
+    <td><img src="docs/screenshots/attachments.png" alt="A task with two attached files, each with a save and a remove button"></td>
+  </tr>
+  <tr>
+    <td><sub><b>Recurring tasks</b>: completing one makes the next, on the day the repeat says.</sub></td>
+    <td><sub><b>Attachments</b>: files are encrypted on your computer before they leave it.</sub></td>
+  </tr>
 </table>
 
 ## Features
@@ -113,6 +121,11 @@ tasks as you.
   project's progress. Filter any of them by assignee, priority, label, overdue or blocked.
 - **Command palette** (Ctrl+K): run a command, jump to a project or open a task by typing a few
   words of its title.
+- **Recurring tasks**: a task can repeat every day, weekday, week, month or year (every 2 weeks,
+  until a date). Completing it makes the next one, not before today, with its checklist unticked.
+  The repetition is sealed with the task, so the server never learns that a task repeats.
+- **Attachments**: attach files to a task. Each file is encrypted on your device with a key of its
+  own, which travels inside the task's encrypted content, so the server stores bytes it cannot read.
 - **Comments** on each task, encrypted like the rest.
 - **Real time** over an authenticated WebSocket: what a teammate changes shows at once.
 - **Integrations**: personal API tokens (`hito_pat_…`) for scripts and other apps, and webhooks
@@ -123,7 +136,7 @@ tasks as you.
   English, the global menu over D-Bus on Linux, NDL window controls on Linux and native ones on
   macOS and Windows.
 
-Not yet: file attachments, recurring tasks, time tracking, notifications on
+Not yet: time tracking, notifications on
 macOS and Windows, a web client, mobile apps. See [ROADMAP.md](ROADMAP.md).
 
 ## Download

@@ -8,7 +8,9 @@ use std::sync::mpsc;
 
 use hito_client::secure::Change;
 use hito_client::{Client, ClientError, Realtime, RealtimeEvent, Secure};
-use hito_core::{MilestoneId, Priority, ProjectId, Status, TaskId, UserId, WorkspaceId};
+use hito_core::{
+    Attachment, MilestoneId, Priority, ProjectId, Status, TaskId, UserId, WorkspaceId,
+};
 use hito_protocol::{
     Activity, ApiToken, Comment, CreateMilestoneRequest, CreateTaskRequest, CreatedToken,
     CreatedWebhook, Invite, Member, Milestone, MilestoneContent, Project, ServerEvent, ServerInfo,
@@ -58,6 +60,12 @@ pub enum Reply {
     WebhookCreated(Result<CreatedWebhook>),
     /// A request whose only interesting outcome is an error (deletions, guests).
     Done(Result<()>),
+    /// The next occurrence of a recurring task that was just completed.
+    Recurred(Result<(Task, Opened)>),
+    /// Files this person picked were encrypted and uploaded for a task.
+    Attached(TaskId, Result<Vec<Attachment>>),
+    /// An attachment was decrypted and saved (`false`: the person cancelled), by file name.
+    AttachmentSaved(String, Result<bool>),
     /// A save refused because someone changed the task first: reload it.
     Stale(ProjectId),
     #[cfg(target_os = "linux")]
@@ -120,6 +128,21 @@ impl Net {
                 let _ = tx.send(Reply::NotificationUnavailable);
                 ctx.request_repaint();
             }
+        });
+    }
+
+    /// Like [`Net::run`], for a request that answers with several replies in order.
+    pub fn run_many<F>(&self, request: F)
+    where
+        F: Future<Output = Vec<Reply>> + Send + 'static,
+    {
+        let tx = self.tx.clone();
+        let ctx = self.ctx.clone();
+        self.runtime.spawn(async move {
+            for reply in request.await {
+                let _ = tx.send(reply);
+            }
+            ctx.request_repaint();
         });
     }
 
@@ -363,6 +386,137 @@ pub async fn create_task(
     let mut opened = Opened::default();
     opened.tasks.push((task.id, content));
     Ok((task, opened))
+}
+
+/// What it takes to make the next occurrence of a recurring task that was just completed.
+#[derive(Clone, Debug)]
+pub struct Renewal {
+    pub content: TaskContent,
+    pub due_at: Option<i64>,
+    pub fields: TaskFields,
+}
+
+/// Make the next occurrence, when the task repeats and its repetition has not ended.
+pub async fn renew(secure: &Secure, project: ProjectId, renewal: Renewal) -> Option<Reply> {
+    let (content, due_at) = crate::recurring::next_occurrence(
+        &renewal.content,
+        renewal.due_at,
+        crate::recurring::today(),
+    )?;
+    let fields = TaskFields {
+        status: Status::Todo,
+        due_at,
+        ..renewal.fields
+    };
+    Some(Reply::Recurred(
+        create_task(secure, project, content, fields).await,
+    ))
+}
+
+/// The replies for a task that was saved or moved: its own, then (when it was completed and
+/// repeats) the next occurrence's.
+pub async fn with_renewal(
+    secure: &Secure,
+    project: ProjectId,
+    saved: Reply,
+    renewal: Option<Renewal>,
+) -> Vec<Reply> {
+    let ok = matches!(saved, Reply::TaskSaved(Ok(_)));
+    let mut out = vec![saved];
+    if let (true, Some(renewal)) = (ok, renewal) {
+        out.extend(renew(secure, project, renewal).await);
+    }
+    out
+}
+
+/// Ask which files to attach, then encrypt each on this device and upload it. At most `room`
+/// are taken, and a file the server could not hold is refused before it is read.
+pub async fn attach_files(
+    secure: &Secure,
+    project: ProjectId,
+    task: TaskId,
+    room: usize,
+    title: &str,
+) -> Reply {
+    let picked = rfd::AsyncFileDialog::new()
+        .set_title(title)
+        .pick_files()
+        .await
+        .unwrap_or_default();
+    let mut attached = Vec::new();
+    for file in picked.into_iter().take(room) {
+        let local = |e: std::io::Error| ClientError::Local(e.to_string());
+        let size = match tokio::fs::metadata(file.path()).await {
+            Ok(m) => m.len(),
+            Err(e) => return Reply::Attached(task, Err(local(e))),
+        };
+        if size > hito_core::limits::FILE_MAX_BYTES {
+            return Reply::Attached(
+                task,
+                Err(ClientError::Local(format!(
+                    "{} is over {} MB",
+                    file.file_name(),
+                    hito_core::limits::FILE_MAX_BYTES / (1024 * 1024)
+                ))),
+            );
+        }
+        let bytes = match tokio::fs::read(file.path()).await {
+            Ok(b) => b,
+            Err(e) => return Reply::Attached(task, Err(local(e))),
+        };
+        let name = file.file_name();
+        match secure
+            .attach(project, &name, mime_type(&name), &bytes)
+            .await
+        {
+            Ok(a) => attached.push(a),
+            Err(e) => return Reply::Attached(task, Err(e)),
+        }
+    }
+    Reply::Attached(task, Ok(attached))
+}
+
+/// Ask where to save an attachment, then download, decrypt and write it. It is written beside
+/// the target first, so a failure never leaves half a file under the name the person chose.
+pub async fn save_attachment(secure: &Secure, attachment: Attachment, title: &str) -> Reply {
+    let name = attachment.name.clone();
+    let Some(target) = rfd::AsyncFileDialog::new()
+        .set_title(title)
+        .set_file_name(&name)
+        .save_file()
+        .await
+    else {
+        return Reply::AttachmentSaved(name, Ok(false));
+    };
+    let local = |e: std::io::Error| ClientError::Local(e.to_string());
+    let result = async {
+        let data = secure.open_attachment(&attachment).await?;
+        let target = target.path();
+        let mut partial = target.as_os_str().to_owned();
+        partial.push(".part");
+        let partial = std::path::PathBuf::from(partial);
+        tokio::fs::write(&partial, &data).await.map_err(local)?;
+        tokio::fs::rename(&partial, target).await.map_err(local)?;
+        Ok(true)
+    }
+    .await;
+    Reply::AttachmentSaved(name, result)
+}
+
+/// A media type from a file's extension, for the few kinds a client might show differently.
+fn mime_type(name: &str) -> &'static str {
+    let ext = name.rsplit_once('.').map(|(_, e)| e.to_ascii_lowercase());
+    match ext.as_deref() {
+        Some("png") => "image/png",
+        Some("jpg" | "jpeg") => "image/jpeg",
+        Some("gif") => "image/gif",
+        Some("webp") => "image/webp",
+        Some("pdf") => "application/pdf",
+        Some("txt" | "md") => "text/plain",
+        Some("zip") => "application/zip",
+        Some("csv") => "text/csv",
+        _ => "",
+    }
 }
 
 pub async fn save_task(

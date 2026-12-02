@@ -82,7 +82,9 @@ hito.example.org {
 ```
 
 WebSockets pass through `reverse_proxy` without extra settings. With nginx, forward
-`Upgrade`/`Connection` headers on `/api/v1/ws` and set `X-Forwarded-For`.
+`Upgrade`/`Connection` headers on `/api/v1/ws` and set `X-Forwarded-For`. To let people attach
+files to tasks, the proxy must also accept bodies as big as `max_file_bytes` (50 MB by default):
+in nginx, `client_max_body_size 60m;`. Caddy has no such limit by default.
 
 ## Run as a service
 

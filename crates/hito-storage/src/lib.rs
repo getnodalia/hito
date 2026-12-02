@@ -14,6 +14,7 @@
 pub mod activity;
 pub mod backup;
 pub mod comments;
+pub mod files;
 pub mod milestones;
 pub mod mls;
 pub mod projects;

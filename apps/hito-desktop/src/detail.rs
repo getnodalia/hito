@@ -5,7 +5,7 @@ use egui::{RichText, Ui};
 use hito_core::roles::can_delete_comment;
 use std::collections::HashMap;
 
-use hito_core::TaskId;
+use hito_core::{Repeat, TaskId};
 use hito_protocol::ChecklistItem;
 use nodalia_theme::creator::{self as cr, Look};
 use nodalia_theme::font_size;
@@ -155,6 +155,7 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
                     .color(color(p.status_danger_fg)),
             );
         }
+        repeat_controls(ui, look, editor);
         let own_id = editor.id;
         blockers(
             ui,
@@ -212,6 +213,8 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         }
     });
 
+    attachments(ui, look, editor, editable, actions);
+
     let changed = editor.title != before.title
         || editor.description != before.description
         || editor.labels != before.labels
@@ -223,7 +226,11 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         || editor.due != before.due
         || editor.start != before.start
         || editor.estimate != before.estimate
-        || editor.blocked_by != before.blocked_by;
+        || editor.blocked_by != before.blocked_by
+        || editor.repeat != before.repeat
+        || editor.repeat_interval != before.repeat_interval
+        || editor.repeat_until != before.repeat_until
+        || editor.attachments != before.attachments;
     if changed {
         editor.dirty = true;
     }
@@ -250,6 +257,123 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         if ui.input(|i| i.modifiers.command && i.key_pressed(egui::Key::S)) {
             actions.push(Action::SaveTask);
         }
+    }
+}
+
+/// How often the task comes back: a picker, and for most choices how many steps apart and until
+/// when. Completing the task makes the next one.
+fn repeat_controls(ui: &mut Ui, look: &Look, editor: &mut crate::app::Editor) {
+    let p = &look.palette;
+    let options: Vec<(Option<Repeat>, String)> = vec![
+        (None, tr("Does not repeat").to_string()),
+        (Some(Repeat::Daily), tr("Every day").to_string()),
+        (Some(Repeat::Weekdays), tr("Every weekday").to_string()),
+        (Some(Repeat::Weekly), tr("Every week").to_string()),
+        (Some(Repeat::Monthly), tr("Every month").to_string()),
+        (Some(Repeat::Yearly), tr("Every year").to_string()),
+    ];
+    label(ui, look, tr("Repeat"));
+    pick(ui, "task-repeat", &mut editor.repeat, &options);
+    let Some(every) = editor.repeat else {
+        return;
+    };
+    ui.columns(2, |cols| {
+        if every != Repeat::Weekdays {
+            let unit = match every {
+                Repeat::Daily => tr("days"),
+                Repeat::Weekly => tr("weeks"),
+                Repeat::Monthly => tr("months"),
+                _ => tr("years"),
+            };
+            label(&mut cols[0], look, &trf("Every (in {})", &[unit]));
+            field(&mut cols[0], look, &mut editor.repeat_interval, "1", false);
+        }
+        label(&mut cols[1], look, tr("Repeat until"));
+        field(
+            &mut cols[1],
+            look,
+            &mut editor.repeat_until,
+            "YYYY-MM-DD",
+            false,
+        );
+    });
+    if let Err(problem) = editor.recurrence() {
+        ui.label(
+            RichText::new(problem)
+                .size(font_size::SMALL)
+                .color(color(p.status_danger_fg)),
+        );
+    } else {
+        ui.label(
+            RichText::new(tr("Completing the task makes the next one."))
+                .size(font_size::SMALL)
+                .color(color(p.text_secondary)),
+        );
+    }
+}
+
+/// The files attached to the task: save one, take one off, or attach more. Files are encrypted
+/// on this device; the server holds only ciphertext.
+fn attachments(
+    ui: &mut Ui,
+    look: &Look,
+    editor: &mut crate::app::Editor,
+    editable: bool,
+    actions: &mut Vec<Action>,
+) {
+    let p = &look.palette;
+    ui.add_space(8.0);
+    label(
+        ui,
+        look,
+        &trf("Attachments ({})", &[&editor.attachments.len().to_string()]),
+    );
+    let mut remove = None;
+    for (i, a) in editor.attachments.iter().enumerate() {
+        ui.horizontal(|ui| {
+            icon(ui, "file", 16.0, color(p.text_secondary));
+            let name = ui.add(
+                egui::Label::new(RichText::new(&a.name).color(color(p.text_primary))).truncate(),
+            );
+            name.on_hover_text(hito_core::attachment::human_size(a.size));
+            crate::widgets::trailing(ui, |ui| {
+                if editable && icon_button(ui, look, "close", tr("Remove"), false).clicked() {
+                    remove = Some(i);
+                }
+                if icon_button(ui, look, "save", tr("Save file"), false).clicked() {
+                    actions.push(Action::SaveAttachment(a.clone()));
+                }
+                ui.label(
+                    RichText::new(hito_core::attachment::human_size(a.size))
+                        .size(font_size::SMALL)
+                        .color(color(p.text_secondary)),
+                );
+            });
+        });
+    }
+    if let Some(i) = remove {
+        let gone = editor.attachments.remove(i);
+        editor.removed_files.push(gone.file);
+    }
+    if editable {
+        ui.horizontal(|ui| {
+            let room = editor.attachments.len() < hito_core::limits::ATTACHMENTS_PER_TASK_MAX;
+            let busy = editor.uploading > 0;
+            if cr::secondary_button(ui, look, tr("Attach files"), room && !busy).clicked()
+                && room
+                && !busy
+            {
+                actions.push(Action::AttachFiles);
+            }
+            if busy {
+                ui.add(egui::Spinner::new().size(16.0));
+                ui.label(
+                    RichText::new(tr("Encrypting and uploading…"))
+                        .size(font_size::SMALL)
+                        .color(color(p.text_secondary)),
+                );
+            }
+        });
     }
 }
 

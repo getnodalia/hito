@@ -16,7 +16,7 @@ device with one of the project's keys ([security.md](security.md)). Opened, it i
 
 | Sealed field | Opens to |
 |---|---|
-| a task's `content` | `TaskContent`: `{title, description, labels, checklist: [{text, done}], estimate?, start_at?, blocked_by?: [task id]}` (the estimate, the start date and the blockers are sealed with the text, so the server never sees them) |
+| a task's `content` | `TaskContent`: `{title, description, labels, checklist: [{text, done}], estimate?, start_at?, blocked_by?: [task id], recurrence?: {every, interval, until?}, attachments?: [{file, name, size, mime, key}]}` (the estimate, the start date, the blockers, the repetition and the attachments are sealed with the text, so the server never sees them; `every` is `daily`, `weekdays`, `weekly`, `monthly` or `yearly`, and `until` is a day number since 1970-01-01) |
 | a milestone's `content` | `MilestoneContent`: `{name, description}` |
 | a comment's `body` | the comment's text |
 | a project's `description` | the description |
@@ -51,6 +51,8 @@ Everything else (statuses, priorities, dates, ids, ranks) is plain JSON.
 | `GET /projects/{id}/tasks`, `POST …` | Tasks; create one (`{content, status?, priority?, assignee_id?, milestone_id?, due_at?}`) |
 | `GET /tasks/{id}`, `PUT …`, `DELETE …` | One task; replace every field (`{content, status, priority, assignee_id, milestone_id, due_at, revision}`, `409` if someone saved first); delete |
 | `POST /tasks/{id}/move` | `{status, after?, before?}`: move a card to a column and between two others |
+| `POST /projects/{id}/files` | An encrypted file as the raw body (`application/octet-stream`, at least 40 bytes, at most the server's `max_file_bytes`) → `{id, size}`. Anyone who can edit the project; `409` past 2,000 files |
+| `GET /files/{id}`, `DELETE …` | The ciphertext (anyone who can read the project); delete it (anyone who can edit the project) |
 | `GET /tasks/{id}/comments`, `POST …` | Comments, oldest first; add one (`{body}`) |
 | `DELETE /comments/{id}` | Delete a comment (its author, or an admin) |
 | `GET /workspaces/{id}/webhooks`, `POST …` | Webhooks; create one (`{name, url, project_id?, events, secret?}` → its secret, shown once; pass `secret`, 16 to 128 printable ASCII characters, when the receiver hands out its own key, as Ágora does). Admins |
