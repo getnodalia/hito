@@ -21,12 +21,25 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
   server on its own (tarball with `install.sh`, `.deb`, `.rpm`). Merging a version bump with its
   notes releases it.
 
+## Done: 0.3.0
+
+- Task planning: a start date, an estimate in points and the tasks one task is blocked by, sealed
+  with the rest of the task text, so the server learns none of them. A blocked task is marked on
+  the board and in the list, and a dependency that would close a cycle is refused.
+- Filters on the board, the list and the timeline (assignee, priority, label, overdue, blocked),
+  and a list grouped by status, assignee, priority or milestone and sorted by title, priority, due
+  date or estimate, with the points of each group.
+- A timeline: a Gantt chart of tasks and milestones with days, weeks and months, dependency arrows
+  (red when the dates conflict) and a line for today.
+- Insights: open, overdue, blocked and remaining points, a 30-day burndown, tasks done per week
+  with a forecast, workload per person and where tasks stand.
+- A command palette (Ctrl+K) for commands, projects and tasks.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.
-- A Gantt timeline of tasks and milestones.
 - File attachments, encrypted like the rest, with size limits.
-- Recurring tasks, task dependencies, time estimates.
+- Recurring tasks and time tracking.
 - Notifications on macOS and Windows; an in-app updater.
 - Account settings: change password, sign out other sessions from the app, delete the account.
 - Workspace administration in the app: roles, removing people.

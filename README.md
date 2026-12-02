@@ -76,6 +76,14 @@ tasks as you.
     <td><sub><b>Light theme</b>, chosen in Preferences, like the language.</sub></td>
   </tr>
   <tr>
+    <td><img src="docs/screenshots/timeline.png" alt="The timeline: tasks and milestones on a calendar, with dependency arrows"></td>
+    <td><img src="docs/screenshots/insights.png" alt="Insights: a burndown, weekly velocity, workload per person and where tasks stand"></td>
+  </tr>
+  <tr>
+    <td><sub><b>Timeline</b>: tasks and milestones on a calendar, with arrows from what blocks to what waits; an arrow turns red when the dates cannot work.</sub></td>
+    <td><sub><b>Insights</b>: burndown, weekly velocity with a forecast, workload per person and where tasks stand.</sub></td>
+  </tr>
+  <tr>
     <td><img src="docs/screenshots/home.png" alt="The Home page of the File view: project templates and recent projects"></td>
     <td><img src="docs/screenshots/board-es.png" alt="The board in Spanish"></td>
   </tr>
@@ -96,10 +104,15 @@ tasks as you.
   (product launch, client project, two-week sprint, event).
 - **Milestones** with a date and their progress; reaching one is recorded in the activity log.
 - **Tasks** with a status (to do, in progress, in review, done), a priority, an assignee, a
-  milestone, a due date, labels, a description and a checklist. Drag a card between columns or
-  tick it off in the list.
-- **Views**: board, list grouped by status, milestones, activity, **My tasks** across every
-  project, and an **Overview** with open and overdue tasks and each project's progress.
+  milestone, a start and a due date, an estimate in points, labels, a description, a checklist and
+  the tasks they are **blocked by**. Drag a card between columns or tick it off in the list.
+- **Views**: board, list (grouped by status, assignee, priority or milestone, sorted by what you
+  choose, with the points of each group), milestones, a **timeline** (Gantt) with dependency
+  arrows, **insights** (burndown, velocity and a forecast, workload per person), activity,
+  **My tasks** across every project, and an **Overview** with open and overdue tasks and each
+  project's progress. Filter any of them by assignee, priority, label, overdue or blocked.
+- **Command palette** (Ctrl+K): run a command, jump to a project or open a task by typing a few
+  words of its title.
 - **Comments** on each task, encrypted like the rest.
 - **Real time** over an authenticated WebSocket: what a teammate changes shows at once.
 - **Integrations**: personal API tokens (`hito_pat_…`) for scripts and other apps, and webhooks
@@ -110,7 +123,7 @@ tasks as you.
   English, the global menu over D-Bus on Linux, NDL window controls on Linux and native ones on
   macOS and Windows.
 
-Not yet: file attachments, recurring tasks, time tracking, a Gantt timeline, notifications on
+Not yet: file attachments, recurring tasks, time tracking, notifications on
 macOS and Windows, a web client, mobile apps. See [ROADMAP.md](ROADMAP.md).
 
 ## Download

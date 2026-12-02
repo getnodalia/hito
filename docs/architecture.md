@@ -4,7 +4,7 @@ Hito is a Cargo workspace. Dependencies point one way: the apps depend on the cr
 crates below never depend on a user interface.
 
 ```text
-hito-core        ids, roles and permissions, statuses, priorities, progress, limits, validation
+hito-core        ids, roles and permissions, statuses, priorities, progress, planning (blockers, schedules, burndown), limits, validation
    ↑
 hito-protocol    the wire contract: JSON types for HTTP and the WebSocket (API v1)
    ↑            ↑
@@ -59,7 +59,9 @@ ids and epochs from the MLS headers and keeps the log; it holds no key.
   milestones and comments land once, a project's progress follows its tasks, and the text each
   device opened is kept beside the sealed copy.
 - `view.rs` (shell, sidebar, toasts), `pages.rs` (overview, my tasks, board, list, milestones,
-  activity), `detail.rs` (the task panel), `dialogs.rs` (new project and task, Preferences, shortcuts, About), `backstage.rs` (the Home
+  activity), `timeline.rs` (the Gantt chart), `insights.rs` (burndown, velocity, workload),
+  `filters.rs` (the filter bar, grouping and sorting), `palette.rs` (the command palette),
+  `detail.rs` (the task panel), `dialogs.rs` (new project and task, Preferences, shortcuts, About), `backstage.rs` (the Home
   page) and `signin.rs` draw with egui and `nodalia_theme`
   and return `Action`s that `app.rs` carries out after the frame.
 - `linux_menu.rs` exports the menu to the desktop's global menu over D-Bus; `menu.rs` holds the

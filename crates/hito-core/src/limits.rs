@@ -18,6 +18,10 @@ pub const LABEL_MAX: usize = 32;
 pub const LABELS_PER_TASK: usize = 12;
 pub const CHECKLIST_ITEM_MAX: usize = 200;
 pub const CHECKLIST_MAX: usize = 100;
+/// Largest estimate (story points or hours) one task can carry.
+pub const ESTIMATE_MAX: u32 = 1_000;
+/// Tasks one task can wait for.
+pub const BLOCKED_BY_MAX: usize = 20;
 pub const TOKEN_NAME_MAX: usize = 64;
 pub const URL_MAX: usize = 512;
 /// A webhook signing key the receiver chose (Ágora hands out 64 hexadecimal characters).

@@ -84,6 +84,14 @@ pub struct Editor {
     pub assignee: Option<UserId>,
     pub milestone: Option<MilestoneId>,
     pub due: String,
+    /// The day work starts (`YYYY-MM-DD`), for the timeline.
+    pub start: String,
+    /// Effort in points, as typed.
+    pub estimate: String,
+    /// The tasks this one waits for.
+    pub blocked_by: Vec<TaskId>,
+    /// The task chosen in the "add a blocker" list.
+    pub blocker_pick: Option<TaskId>,
     pub dirty: bool,
     pub saving: bool,
 }
@@ -105,18 +113,35 @@ impl Editor {
             assignee: task.assignee_id,
             milestone: task.milestone_id,
             due: task.due_at.map(dates::date_text).unwrap_or_default(),
+            start: c.start_at.map(dates::date_text).unwrap_or_default(),
+            estimate: c.estimate.map(|e| e.to_string()).unwrap_or_default(),
+            blocked_by: c.blocked_by,
+            blocker_pick: None,
             dirty: false,
             saving: false,
         }
     }
 
-    pub fn content(&self) -> TaskContent {
-        TaskContent {
+    /// The text to seal, or what is wrong with the planning fields.
+    pub fn content(&self) -> Result<TaskContent, &'static str> {
+        let estimate = match self.estimate.trim() {
+            "" => None,
+            n => Some(
+                n.parse::<u32>()
+                    .map_err(|_| tr("Write the estimate as a whole number."))?,
+            ),
+        };
+        let start_at =
+            dates::parse_start(&self.start).ok_or(tr("Write the date as YYYY-MM-DD."))?;
+        Ok(TaskContent {
             title: self.title.trim().to_string(),
             description: self.description.clone(),
             labels: split_labels(&self.labels),
             checklist: self.checklist.clone(),
-        }
+            estimate,
+            start_at,
+            blocked_by: self.blocked_by.clone(),
+        })
     }
 
     /// The fields to save, or what is wrong with them.
@@ -160,6 +185,8 @@ pub struct Main {
     pub quick_add: HashMap<(ProjectId, Status), String>,
     pub search: String,
     pub focus_search: bool,
+    /// Narrowing and ordering of the open project's tasks.
+    pub filters: crate::filters::Filters,
     pub dialog: Option<Dialog>,
     pub backstage: Option<Backstage>,
     /// The card being dragged on the board.
@@ -276,7 +303,13 @@ impl Action {
             "board" => Action::ShowTab(Tab::Board),
             "list" => Action::ShowTab(Tab::List),
             "milestones" => Action::ShowTab(Tab::Milestones),
+            "timeline" => Action::ShowTab(Tab::Timeline),
+            "insights" => Action::ShowTab(Tab::Insights),
             "activity" => Action::ShowTab(Tab::Activity),
+            "palette" => Action::Dialog(Dialog::Palette {
+                query: String::new(),
+                selected: 0,
+            }),
             "refresh" => Action::Refresh,
             "integrations" => Action::OpenIntegrations,
             "logout" => Action::Logout,
@@ -503,6 +536,7 @@ impl App {
             quick_add: HashMap::new(),
             search: String::new(),
             focus_search: false,
+            filters: crate::filters::Filters::default(),
             dialog: None,
             backstage: None,
             drag: None,
@@ -964,6 +998,7 @@ impl Main {
         if self.page != page {
             self.task = None;
             self.editor = None;
+            self.filters.clear();
         }
         self.page = page;
         self.backstage = None;
@@ -1055,7 +1090,13 @@ impl Main {
                         return;
                     }
                 };
-                let content = editor.content();
+                let content = match editor.content() {
+                    Ok(c) => c,
+                    Err(e) => {
+                        self.notices.push(e.to_string());
+                        return;
+                    }
+                };
                 if let Err(e) = hito_client::secure::checked_task(&content) {
                     self.notices.push(crate::i18n::explain(&e));
                     return;

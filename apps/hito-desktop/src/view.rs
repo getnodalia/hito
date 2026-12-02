@@ -71,17 +71,31 @@ fn shortcuts(ctx: &egui::Context, main: &mut Main, actions: &mut Vec<Action>) {
     if main.dialog.is_some() {
         return;
     }
-    let (search, prefs, new_task, refresh, escape, tabs) = ctx.input_mut(|i| {
+    let (palette, search, prefs, new_task, refresh, escape, tabs) = ctx.input_mut(|i| {
         (
             i.consume_key(Modifiers::COMMAND, Key::K),
+            i.consume_key(Modifiers::COMMAND, Key::F),
             i.consume_key(Modifiers::COMMAND, Key::Comma),
             i.consume_key(Modifiers::COMMAND, Key::N),
             i.consume_key(Modifiers::NONE, Key::F5),
             i.key_pressed(Key::Escape),
-            [Key::Num1, Key::Num2, Key::Num3, Key::Num4]
-                .map(|k| i.consume_key(Modifiers::COMMAND, k)),
+            [
+                Key::Num1,
+                Key::Num2,
+                Key::Num3,
+                Key::Num4,
+                Key::Num5,
+                Key::Num6,
+            ]
+            .map(|k| i.consume_key(Modifiers::COMMAND, k)),
         )
     });
+    if palette {
+        actions.push(Action::Dialog(Dialog::Palette {
+            query: String::new(),
+            selected: 0,
+        }));
+    }
     if search {
         main.focus_search = true;
     }
@@ -97,7 +111,14 @@ fn shortcuts(ctx: &egui::Context, main: &mut Main, actions: &mut Vec<Action>) {
     if escape && main.task.is_some() {
         actions.push(Action::CloseTask);
     }
-    let order = [Tab::Board, Tab::List, Tab::Milestones, Tab::Activity];
+    let order = [
+        Tab::Board,
+        Tab::List,
+        Tab::Milestones,
+        Tab::Timeline,
+        Tab::Insights,
+        Tab::Activity,
+    ];
     for (pressed, tab) in tabs.into_iter().zip(order) {
         if pressed {
             actions.push(Action::ShowTab(tab));
@@ -129,6 +150,12 @@ fn top_bar(
             }
             if ui.button(tr("API tokens and webhooks")).clicked() {
                 actions.push(Action::OpenIntegrations);
+            }
+            if ui.button(tr("Command palette")).clicked() {
+                actions.push(Action::Dialog(Dialog::Palette {
+                    query: String::new(),
+                    selected: 0,
+                }));
             }
             ui.separator();
             if ui.button(tr("Preferences")).clicked() {

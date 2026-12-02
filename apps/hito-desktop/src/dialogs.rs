@@ -84,6 +84,10 @@ pub enum Dialog {
     Preferences,
     Shortcuts,
     About,
+    Palette {
+        query: String,
+        selected: usize,
+    },
 }
 
 impl Dialog {
@@ -152,12 +156,14 @@ impl Dialog {
             Dialog::Preferences => tr("Preferences"),
             Dialog::Shortcuts => tr("Keyboard shortcuts"),
             Dialog::About => tr("About Hito"),
+            Dialog::Palette { .. } => tr("Command palette"),
         }
     }
 
     fn width(&self) -> f32 {
         match self {
             Dialog::NewProject { .. } | Dialog::Integrations(_) => 520.0,
+            Dialog::Palette { .. } => 560.0,
             _ => 400.0,
         }
     }
@@ -575,6 +581,9 @@ fn body(
         Dialog::Preferences => preferences(ui, settings, look, actions),
         Dialog::Shortcuts => shortcuts(ui, look),
         Dialog::About => about(ui, look),
+        Dialog::Palette { query, selected } => {
+            crate::palette::show(ui, main, look, query, selected, actions, close)
+        }
         Dialog::Integrations(d) => integrations(ui, main, look, d, actions),
         Dialog::ConfirmDeleteTask { id } => {
             note(
@@ -1084,11 +1093,14 @@ fn shortcuts(ui: &mut Ui, look: &Look) {
     };
     let rows = [
         (tr("New task"), format!("{command}+N")),
-        (tr("Filter tasks"), format!("{command}+K")),
+        (tr("Command palette"), format!("{command}+K")),
+        (tr("Filter tasks"), format!("{command}+F")),
         (tr("Board"), format!("{command}+1")),
         (tr("List"), format!("{command}+2")),
         (tr("Milestones"), format!("{command}+3")),
-        (tr("Activity"), format!("{command}+4")),
+        (tr("Timeline"), format!("{command}+4")),
+        (tr("Insights"), format!("{command}+5")),
+        (tr("Activity"), format!("{command}+6")),
         (tr("Save the open task"), format!("{command}+S")),
         (tr("Close the task or this view"), "Esc".to_string()),
         (tr("Refresh"), "F5".to_string()),

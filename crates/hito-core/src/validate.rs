@@ -144,6 +144,34 @@ pub fn labels(values: &[String]) -> Result<Vec<String>, ValidationError> {
     Ok(out)
 }
 
+/// An estimate in points: at most [`ESTIMATE_MAX`].
+pub fn estimate(value: u32) -> Result<u32, ValidationError> {
+    if value > ESTIMATE_MAX {
+        return Err(ValidationError::TooLong {
+            field: "estimate",
+            max: ESTIMATE_MAX as usize,
+        });
+    }
+    Ok(value)
+}
+
+/// The tasks one task waits for: no duplicates, at most [`BLOCKED_BY_MAX`].
+pub fn blocked_by(values: &[crate::TaskId]) -> Result<Vec<crate::TaskId>, ValidationError> {
+    let mut out: Vec<crate::TaskId> = Vec::with_capacity(values.len().min(BLOCKED_BY_MAX));
+    for v in values {
+        if !out.contains(v) {
+            out.push(*v);
+        }
+    }
+    if out.len() > BLOCKED_BY_MAX {
+        return Err(ValidationError::TooLong {
+            field: "blocked_by",
+            max: BLOCKED_BY_MAX,
+        });
+    }
+    Ok(out)
+}
+
 pub fn checklist_item(value: &str) -> Result<String, ValidationError> {
     line("checklist", value, CHECKLIST_ITEM_MAX)
 }

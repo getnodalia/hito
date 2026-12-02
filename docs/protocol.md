@@ -16,7 +16,7 @@ device with one of the project's keys ([security.md](security.md)). Opened, it i
 
 | Sealed field | Opens to |
 |---|---|
-| a task's `content` | `TaskContent`: `{title, description, labels, checklist: [{text, done}]}` |
+| a task's `content` | `TaskContent`: `{title, description, labels, checklist: [{text, done}], estimate?, start_at?, blocked_by?: [task id]}` (the estimate, the start date and the blockers are sealed with the text, so the server never sees them) |
 | a milestone's `content` | `MilestoneContent`: `{name, description}` |
 | a comment's `body` | the comment's text |
 | a project's `description` | the description |

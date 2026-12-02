@@ -82,6 +82,9 @@ pub fn sealed_title() -> &'static str {
 
 /// Whether a task matches the filter typed in the top bar (title or a label, any case).
 pub fn matches(main: &Main, task: &Task) -> bool {
+    if !main.filters.passes(main, task) {
+        return false;
+    }
     let query = main.search.trim().to_lowercase();
     if query.is_empty() {
         return true;
@@ -432,6 +435,7 @@ fn task_row(
             avatar(ui, look, user.0, name, 22.0, None);
         }
         due_chip(ui, look, task);
+        plan_chips(ui, main, look, task);
         let (fg, bg) = status_colors(look, task.status);
         chip(ui, status_name(task.status), fg, bg);
         if let Some(project) = project {
@@ -440,6 +444,27 @@ fn task_row(
     });
     if response.clicked() && !check.clicked() {
         actions.push(Action::OpenTask(task.id));
+    }
+}
+
+/// A task's estimate and, while it waits for something, a "Blocked" chip.
+fn plan_chips(ui: &mut Ui, main: &Main, look: &Look, task: &Task) {
+    let p = &look.palette;
+    if main.model.is_blocked(task.id) {
+        chip(
+            ui,
+            tr("Blocked"),
+            color(p.status_warning_fg),
+            color(p.status_warning_bg),
+        );
+    }
+    if let Some(points) = main.model.task_text.get(&task.id).and_then(|c| c.estimate) {
+        chip(
+            ui,
+            &trf("{} pt", &[&points.to_string()]),
+            color(p.text_secondary),
+            color(p.control_bg_hover),
+        );
     }
 }
 
@@ -537,6 +562,8 @@ fn project(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions: &m
             (Tab::Board, tr("Board")),
             (Tab::List, tr("List")),
             (Tab::Milestones, tr("Milestones")),
+            (Tab::Timeline, tr("Timeline")),
+            (Tab::Insights, tr("Insights")),
             (Tab::Activity, tr("Activity")),
         ] {
             if cr::tab(ui, look, label, main.tab == tab).clicked() {
@@ -545,15 +572,20 @@ fn project(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions: &m
         }
     });
     ui.add_space(8.0);
-    let Some(board) = main.model.board(id) else {
+    if main.model.board(id).is_none() {
         ui.spinner();
         return;
-    };
-    let _ = board;
+    }
+    if matches!(main.tab, Tab::Board | Tab::List | Tab::Timeline) {
+        crate::filters::bar(ui, main, look, id, main.tab == Tab::List);
+        ui.add_space(8.0);
+    }
     match main.tab {
         Tab::Board => board_view(ui, main, look, id, actions),
         Tab::List => list_view(ui, main, look, id, actions),
         Tab::Milestones => milestones_view(ui, main, look, id, actions),
+        Tab::Timeline => crate::timeline::show(ui, main, look, id, actions),
+        Tab::Insights => crate::insights::show(ui, main, look, id, actions),
         Tab::Activity => activity_view(ui, main, look, id, actions),
     }
 }
@@ -758,6 +790,7 @@ fn card(
                 );
             }
             due_chip(ui, look, task);
+            plan_chips(ui, main, look, task);
             if let Some(c) = content {
                 if !c.checklist.is_empty() {
                     let done = c.checklist.iter().filter(|i| i.done).count();
@@ -799,37 +832,113 @@ fn card(
 // --- List ------------------------------------------------------------------------------------------
 
 fn list_view(ui: &mut Ui, main: &Main, look: &Look, id: ProjectId, actions: &mut Vec<Action>) {
+    use crate::filters::{points, sort_tasks, Group};
+    let Some(board) = main.model.board(id) else {
+        return;
+    };
+    // Every task that passes, in board order (column by column), then grouped.
+    let mut all: Vec<&Task> = Vec::new();
+    for status in Status::ALL {
+        all.extend(
+            main.model
+                .column(id, status)
+                .into_iter()
+                .filter(|t| matches(main, t)),
+        );
+    }
+    let mut groups: Vec<(String, Vec<&Task>)> = Vec::new();
+    match main.filters.group {
+        Group::Status => {
+            for status in Status::ALL {
+                let rows: Vec<&Task> = all.iter().copied().filter(|t| t.status == status).collect();
+                groups.push((status_name(status).to_string(), rows));
+            }
+        }
+        Group::Priority => {
+            for priority in Priority::ALL.iter().rev() {
+                let rows: Vec<&Task> = all
+                    .iter()
+                    .copied()
+                    .filter(|t| t.priority == *priority)
+                    .collect();
+                groups.push((priority_name(*priority).to_string(), rows));
+            }
+        }
+        Group::Assignee => {
+            let mut people: Vec<Option<hito_core::UserId>> = Vec::new();
+            for t in &all {
+                if !people.contains(&t.assignee_id) {
+                    people.push(t.assignee_id);
+                }
+            }
+            people.sort_by_key(|u| u.map(|u| main.model.name_of(u).unwrap_or("?").to_lowercase()));
+            // Unassigned last.
+            people.sort_by_key(|u| u.is_none());
+            for person in people {
+                let name = person.map_or_else(
+                    || tr("Unassigned").to_string(),
+                    |u| main.model.name_of(u).unwrap_or("?").to_string(),
+                );
+                let rows: Vec<&Task> = all
+                    .iter()
+                    .copied()
+                    .filter(|t| t.assignee_id == person)
+                    .collect();
+                groups.push((name, rows));
+            }
+        }
+        Group::Milestone => {
+            for m in &board.milestones {
+                let name = main
+                    .model
+                    .milestone_name(m.id)
+                    .unwrap_or(sealed_title())
+                    .to_string();
+                let rows: Vec<&Task> = all
+                    .iter()
+                    .copied()
+                    .filter(|t| t.milestone_id == Some(m.id))
+                    .collect();
+                groups.push((name, rows));
+            }
+            let rows: Vec<&Task> = all
+                .iter()
+                .copied()
+                .filter(|t| t.milestone_id.is_none())
+                .collect();
+            groups.push((tr("No milestone").to_string(), rows));
+        }
+    }
     egui::ScrollArea::vertical()
         .auto_shrink([false, false])
         .show(ui, |ui| {
             let mut any = false;
-            for status in Status::ALL {
-                let tasks: Vec<&Task> = main
-                    .model
-                    .column(id, status)
-                    .into_iter()
-                    .filter(|t| matches(main, t))
-                    .collect();
-                if tasks.is_empty() {
+            for (name, mut rows) in groups {
+                if rows.is_empty() {
                     continue;
                 }
                 any = true;
-                subheading(
-                    ui,
-                    look,
-                    &format!("{} · {}", status_name(status), tasks.len()),
-                );
-                for task in tasks {
+                sort_tasks(main, &mut rows, main.filters.sort);
+                let pts = points(main, rows.iter().copied());
+                let mut heading = format!("{name} · {}", rows.len());
+                if pts > 0 {
+                    heading.push_str(&format!(" · {}", trf("{} pt", &[&pts.to_string()])));
+                }
+                subheading(ui, look, &heading);
+                for task in rows {
                     task_row(ui, main, look, task, None, actions);
                 }
             }
             if !any {
-                empty_state(ui, look, "list", tr("No tasks here yet."));
+                let text = if main.filters.active() || !main.search.trim().is_empty() {
+                    tr("No task matches these filters.")
+                } else {
+                    tr("No tasks here yet.")
+                };
+                empty_state(ui, look, "list", text);
             }
         });
 }
-
-// --- Milestones ------------------------------------------------------------------------------------
 
 fn milestones_view(
     ui: &mut Ui,

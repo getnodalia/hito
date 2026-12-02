@@ -3,6 +3,9 @@
 
 use egui::{RichText, Ui};
 use hito_core::roles::can_delete_comment;
+use std::collections::HashMap;
+
+use hito_core::TaskId;
 use hito_protocol::ChecklistItem;
 use nodalia_theme::creator::{self as cr, Look};
 use nodalia_theme::font_size;
@@ -71,9 +74,14 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         return;
     };
     let milestone_options = milestones(main, project);
+    let (blocker_options, titles, cycle_graph) = blocker_choices(main, project);
     let Some(editor) = main.editor.as_mut() else {
         return;
     };
+    let blocker_options: Vec<(TaskId, String)> = blocker_options
+        .into_iter()
+        .filter(|(t, _)| *t != editor.id && !editor.blocked_by.contains(t))
+        .collect();
     if !editor.readable {
         ui.horizontal(|ui| {
             icon(ui, "lock", 18.0, color(p.text_secondary));
@@ -125,15 +133,39 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
             &mut editor.milestone,
             &milestone_options,
         );
-        label(ui, look, tr("Due date"));
-        field(ui, look, &mut editor.due, "YYYY-MM-DD", false);
-        if dates::parse_date(&editor.due).is_none() {
+        ui.columns(2, |cols| {
+            label(&mut cols[0], look, tr("Start date"));
+            field(&mut cols[0], look, &mut editor.start, "YYYY-MM-DD", false);
+            label(&mut cols[1], look, tr("Due date"));
+            field(&mut cols[1], look, &mut editor.due, "YYYY-MM-DD", false);
+        });
+        if dates::parse_date(&editor.due).is_none() || dates::parse_start(&editor.start).is_none() {
             ui.label(
                 RichText::new(tr("Write the date as YYYY-MM-DD."))
                     .size(font_size::SMALL)
                     .color(color(p.status_danger_fg)),
             );
         }
+        label(ui, look, tr("Estimate (points)"));
+        field(ui, look, &mut editor.estimate, "0", false);
+        if !editor.estimate.trim().is_empty() && editor.estimate.trim().parse::<u32>().is_err() {
+            ui.label(
+                RichText::new(tr("Write the estimate as a whole number."))
+                    .size(font_size::SMALL)
+                    .color(color(p.status_danger_fg)),
+            );
+        }
+        let own_id = editor.id;
+        blockers(
+            ui,
+            look,
+            &blocker_options,
+            &titles,
+            &mut editor.blocked_by,
+            &mut editor.blocker_pick,
+            own_id,
+            &cycle_graph,
+        );
         label(ui, look, tr("Labels"));
         field(ui, look, &mut editor.labels, tr("design, backend"), false);
         label(ui, look, tr("Description"));
@@ -188,7 +220,10 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         || editor.priority != before.priority
         || editor.assignee != before.assignee
         || editor.milestone != before.milestone
-        || editor.due != before.due;
+        || editor.due != before.due
+        || editor.start != before.start
+        || editor.estimate != before.estimate
+        || editor.blocked_by != before.blocked_by;
     if changed {
         editor.dirty = true;
     }
@@ -283,4 +318,86 @@ fn comments(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>
             actions.push(Action::PostComment);
         }
     });
+}
+
+/// What a task can wait for: the project's other tasks by title, the title of every task a
+/// blocker may refer to, and who waits for whom (to refuse a loop).
+#[allow(clippy::type_complexity)]
+fn blocker_choices(
+    main: &Main,
+    project: hito_core::ProjectId,
+) -> (
+    Vec<(TaskId, String)>,
+    HashMap<TaskId, String>,
+    HashMap<TaskId, Vec<TaskId>>,
+) {
+    let mut options = Vec::new();
+    let mut titles = HashMap::new();
+    let mut graph = HashMap::new();
+    if let Some(board) = main.model.board(project) {
+        for t in &board.tasks {
+            let Some(c) = main.model.task_text.get(&t.id) else {
+                continue;
+            };
+            options.push((t.id, c.title.clone()));
+            titles.insert(t.id, c.title.clone());
+            graph.insert(t.id, c.blocked_by.clone());
+        }
+    }
+    (options, titles, graph)
+}
+
+/// The "Blocked by" list: the tasks this one waits for, and a picker to add another one.
+#[allow(clippy::too_many_arguments)]
+fn blockers(
+    ui: &mut Ui,
+    look: &Look,
+    options: &[(TaskId, String)],
+    titles: &HashMap<TaskId, String>,
+    blocked_by: &mut Vec<TaskId>,
+    pick_value: &mut Option<TaskId>,
+    own: TaskId,
+    graph: &HashMap<TaskId, Vec<TaskId>>,
+) {
+    let p = &look.palette;
+    label(ui, look, tr("Blocked by"));
+    let mut remove = None;
+    for (i, id) in blocked_by.iter().enumerate() {
+        ui.horizontal(|ui| {
+            icon(ui, "lock", 14.0, color(p.status_warning_fg));
+            let name = titles.get(id).map(String::as_str).unwrap_or(sealed_title());
+            ui.add(egui::Label::new(RichText::new(name).color(color(p.text_primary))).truncate());
+            crate::widgets::trailing(ui, |ui| {
+                if icon_button(ui, look, "close", tr("Remove"), false).clicked() {
+                    remove = Some(i);
+                }
+            });
+        });
+    }
+    if let Some(i) = remove {
+        blocked_by.remove(i);
+    }
+    // A task that already waits for this one would close a loop: not offered.
+    let choices: Vec<(Option<TaskId>, String)> =
+        std::iter::once((None, tr("Add a blocker").to_string()))
+            .chain(
+                options
+                    .iter()
+                    .filter(|(t, _)| {
+                        !hito_core::plan::would_cycle(own, *t, |x| {
+                            graph.get(&x).cloned().unwrap_or_default()
+                        })
+                    })
+                    .map(|(t, n)| (Some(*t), n.clone())),
+            )
+            .collect();
+    if blocked_by.len() < hito_core::limits::BLOCKED_BY_MAX
+        && pick(ui, "task-blocker", pick_value, &choices)
+    {
+        if let Some(t) = pick_value.take() {
+            if !blocked_by.contains(&t) {
+                blocked_by.push(t);
+            }
+        }
+    }
 }

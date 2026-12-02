@@ -51,6 +51,8 @@ pub enum Tab {
     Board,
     List,
     Milestones,
+    Timeline,
+    Insights,
     Activity,
 }
 
@@ -294,6 +296,20 @@ impl Model {
             .flat_map(|b| b.tasks.iter())
             .chain(self.my_tasks.iter().map(|r| &r.task))
             .find(|t| t.id == id)
+    }
+
+    /// The tasks `id` waits for, when this device could open it.
+    pub fn blockers_of(&self, id: TaskId) -> Vec<TaskId> {
+        self.task_text
+            .get(&id)
+            .map(|c| c.blocked_by.clone())
+            .unwrap_or_default()
+    }
+
+    /// Whether `id` waits for a task that is not done yet.
+    pub fn is_blocked(&self, id: TaskId) -> bool {
+        let blockers = self.blockers_of(id);
+        hito_core::plan::is_blocked(&blockers, |b| self.task(b).map(|t| t.status))
     }
 
     /// A task's title, when this device could open it.

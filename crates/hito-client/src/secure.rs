@@ -76,6 +76,13 @@ pub fn checked_task(content: &TaskContent) -> Result<TaskContent> {
         description: validate::description(&content.description).map_err(invalid)?,
         labels: validate::labels(&content.labels).map_err(invalid)?,
         checklist,
+        estimate: content
+            .estimate
+            .map(validate::estimate)
+            .transpose()
+            .map_err(invalid)?,
+        start_at: content.start_at,
+        blocked_by: validate::blocked_by(&content.blocked_by).map_err(invalid)?,
     })
 }
 
@@ -701,6 +708,22 @@ mod tests {
         .unwrap();
         assert_eq!(ok.title, "Revisar el presupuesto");
         assert_eq!(ok.labels, vec!["UX".to_owned()]);
+        let planned = checked_task(&TaskContent {
+            title: "Plan".into(),
+            estimate: Some(5),
+            blocked_by: vec![hito_core::TaskId(4), hito_core::TaskId(4)],
+            ..TaskContent::default()
+        })
+        .unwrap();
+        assert_eq!(planned.estimate, Some(5));
+        assert_eq!(planned.blocked_by, vec![hito_core::TaskId(4)]);
+        let too_big = checked_task(&TaskContent {
+            title: "Plan".into(),
+            estimate: Some(hito_core::limits::ESTIMATE_MAX + 1),
+            ..TaskContent::default()
+        })
+        .unwrap_err();
+        assert_eq!(too_big.code(), Some(ErrorCode::Invalid));
         let empty = checked_task(&TaskContent::default()).unwrap_err();
         assert_eq!(empty.code(), Some(ErrorCode::Invalid));
     }
