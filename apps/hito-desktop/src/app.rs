@@ -1906,7 +1906,7 @@ mod tests {
         for (_, items) in crate::menu::tree() {
             for (label, id) in items {
                 if label != "-" {
-                    assert!(Action::from_menu(&id).is_some(), "{id} has no action");
+                    assert!(Action::from_menu(id).is_some(), "{id} has no action");
                 }
             }
         }
