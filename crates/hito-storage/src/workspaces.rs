@@ -54,6 +54,109 @@ impl Store {
         Ok(WorkspaceId(id))
     }
 
+    /// Delete a workspace with everything in it: projects, tasks, comments, files, invitations,
+    /// webhooks and encrypted logs all go through the foreign keys' `ON DELETE CASCADE`.
+    /// Returns whether a workspace existed.
+    pub async fn delete_workspace(&self, id: WorkspaceId) -> Result<bool> {
+        let done = sqlx::query("DELETE FROM workspaces WHERE id = ?")
+            .bind(id.0)
+            .execute(&self.pool)
+            .await?;
+        Ok(done.rows_affected() > 0)
+    }
+
+    /// Rename a workspace. Returns whether it exists.
+    pub async fn rename_workspace(&self, id: WorkspaceId, name: &str) -> Result<bool> {
+        let done = sqlx::query("UPDATE workspaces SET name = ? WHERE id = ?")
+            .bind(name)
+            .bind(id.0)
+            .execute(&self.pool)
+            .await?;
+        Ok(done.rows_affected() > 0)
+    }
+
+    /// Change a member's role. Returns whether they are a member. A guest made a member stops
+    /// being a guest of single projects; a member made a guest starts with none.
+    pub async fn set_member_role(
+        &self,
+        workspace: WorkspaceId,
+        user: UserId,
+        role: Role,
+    ) -> Result<bool> {
+        let mut tx = self.pool.begin().await?;
+        let done = sqlx::query(
+            "UPDATE workspace_members SET role = ? WHERE workspace_id = ? AND user_id = ?",
+        )
+        .bind(role.as_str())
+        .bind(workspace.0)
+        .bind(user.0)
+        .execute(&mut *tx)
+        .await?;
+        if role != Role::Guest {
+            sqlx::query(
+                "DELETE FROM project_guests WHERE user_id = ?
+                 AND project_id IN (SELECT id FROM projects WHERE workspace_id = ?)",
+            )
+            .bind(user.0)
+            .bind(workspace.0)
+            .execute(&mut *tx)
+            .await?;
+        }
+        tx.commit().await?;
+        Ok(done.rows_affected() > 0)
+    }
+
+    /// How many owners a workspace has.
+    pub async fn owner_count(&self, workspace: WorkspaceId) -> Result<i64> {
+        Ok(sqlx::query_scalar(
+            "SELECT COUNT(*) FROM workspace_members WHERE workspace_id = ? AND role = 'owner'",
+        )
+        .bind(workspace.0)
+        .fetch_one(&self.pool)
+        .await?)
+    }
+
+    /// Take someone out of a workspace and out of the tasks assigned to them there. Their
+    /// devices leave each project's encryption group the next time a member catches it up.
+    /// Returns whether they were a member.
+    pub async fn remove_member(&self, workspace: WorkspaceId, user: UserId) -> Result<bool> {
+        let mut tx = self.pool.begin().await?;
+        sqlx::query(
+            "DELETE FROM project_guests WHERE user_id = ?
+             AND project_id IN (SELECT id FROM projects WHERE workspace_id = ?)",
+        )
+        .bind(user.0)
+        .bind(workspace.0)
+        .execute(&mut *tx)
+        .await?;
+        sqlx::query(
+            "UPDATE tasks SET assignee_id = NULL WHERE assignee_id = ?
+             AND project_id IN (SELECT id FROM projects WHERE workspace_id = ?)",
+        )
+        .bind(user.0)
+        .bind(workspace.0)
+        .execute(&mut *tx)
+        .await?;
+        let done =
+            sqlx::query("DELETE FROM workspace_members WHERE workspace_id = ? AND user_id = ?")
+                .bind(workspace.0)
+                .bind(user.0)
+                .execute(&mut *tx)
+                .await?;
+        tx.commit().await?;
+        Ok(done.rows_affected() > 0)
+    }
+
+    /// The ids of the projects of a workspace.
+    pub async fn project_ids_of(&self, workspace: WorkspaceId) -> Result<Vec<i64>> {
+        Ok(
+            sqlx::query_scalar("SELECT id FROM projects WHERE workspace_id = ?")
+                .bind(workspace.0)
+                .fetch_all(&self.pool)
+                .await?,
+        )
+    }
+
     pub async fn workspaces_of(&self, user: UserId) -> Result<Vec<Workspace>> {
         let rows = sqlx::query(
             "SELECT w.id, w.name, w.created_at, m.role FROM workspaces w

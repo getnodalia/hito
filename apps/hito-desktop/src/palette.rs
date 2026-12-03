@@ -116,6 +116,12 @@ fn items(main: &Main, query: &str) -> Vec<Item> {
         "",
         Action::OpenIntegrations,
     ));
+    commands.push(command(
+        tr("Workspace settings"),
+        "",
+        Action::OpenWorkspaceSettings,
+    ));
+    commands.push(command(tr("Account"), "", Action::OpenAccount));
     commands.push(command(tr("Refresh"), "F5", Action::Refresh));
     commands.push(command(
         tr("Preferences"),

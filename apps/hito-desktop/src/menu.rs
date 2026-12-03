@@ -12,6 +12,7 @@ pub fn tree() -> Vec<(&'static str, Vec<Entry>)> {
             vec![
                 (tr("About Hito"), "about"),
                 ("-", ""),
+                (tr("Account"), "account"),
                 (tr("Preferences"), "preferences"),
                 (tr("Keyboard shortcuts"), "shortcuts"),
                 (tr("Check for updates…"), "updates"),
@@ -28,6 +29,7 @@ pub fn tree() -> Vec<(&'static str, Vec<Entry>)> {
                 (tr("New task"), "new-task"),
                 (tr("New project"), "new-project"),
                 ("-", ""),
+                (tr("Workspace settings"), "workspace-settings"),
                 (tr("API tokens and webhooks"), "integrations"),
             ],
         ),

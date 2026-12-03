@@ -326,6 +326,36 @@ pub enum Action {
         uses: u32,
     },
     OpenIntegrations,
+    OpenWorkspaceSettings,
+    OpenAccount,
+    RenameWorkspace {
+        id: WorkspaceId,
+        name: String,
+    },
+    SetMemberRole {
+        ws: WorkspaceId,
+        user: UserId,
+        role: Role,
+    },
+    RemoveMember {
+        ws: WorkspaceId,
+        user: UserId,
+    },
+    LeaveWorkspace(WorkspaceId),
+    DeleteWorkspace {
+        ws: WorkspaceId,
+        name: String,
+    },
+    SaveProfile(String),
+    ChangePassword {
+        current: String,
+        new: String,
+    },
+    RevokeOtherSessions(String),
+    DeleteAccount {
+        password: String,
+        username: String,
+    },
     CreateToken(String),
     RevokeToken(TokenId),
     CreateWebhook {
@@ -377,6 +407,8 @@ impl Action {
             }),
             "refresh" => Action::Refresh,
             "integrations" => Action::OpenIntegrations,
+            "workspace-settings" => Action::OpenWorkspaceSettings,
+            "account" => Action::OpenAccount,
             "logout" => Action::Logout,
             "quit" => Action::Quit,
             _ => return None,
@@ -666,6 +698,24 @@ impl App {
                 }
             },
             Reply::LoggedOut => {}
+            Reply::AccountDeleted(result) => match result {
+                Ok(()) => {
+                    if let Screen::Main(main) = &mut self.screen {
+                        if let Some(rt) = main.realtime.take() {
+                            rt.close();
+                        }
+                        if let Some(path) = settings::device_path(
+                            self.dir.as_deref(),
+                            main.client.base().as_str(),
+                            main.model.me.id,
+                        ) {
+                            Secure::wipe(&path);
+                        }
+                    }
+                    self.sign_out(Some(tr("Your account was deleted.")));
+                }
+                Err(e) => self.toast(crate::i18n::explain(&e), now),
+            },
             other => {
                 let notify = self.settings.notifications;
                 let Screen::Main(main) = &mut self.screen else {
@@ -914,6 +964,73 @@ impl Main {
                 }
             }
             Reply::Done(result) => result?,
+            Reply::WorkspaceRenamed(result) => {
+                // Asking for a password again answers "unauthenticated" when it is wrong, which
+                // must never sign this person out: these replies report instead of returning.
+                match result {
+                    Ok(ws) => {
+                        let mut list = self.model.workspaces.clone();
+                        if let Some(slot) = list.iter_mut().find(|w| w.id == ws.id) {
+                            *slot = ws;
+                        }
+                        self.model.set_workspaces(list);
+                        if let Some(Dialog::Workspace(form)) = &mut self.dialog {
+                            form.seeded = false;
+                        }
+                        self.notices.push(tr("Workspace renamed.").to_string());
+                    }
+                    Err(e) => self.notices.push(crate::i18n::explain(&e)),
+                }
+            }
+            Reply::MembersChanged(ws, result) => match result {
+                Ok(()) => self.load_members(net, ws),
+                Err(e) => {
+                    self.notices.push(crate::i18n::explain(&e));
+                    self.load_members(net, ws);
+                }
+            },
+            Reply::WorkspaceGone(result) => match result {
+                Ok(()) => {
+                    self.dialog = None;
+                    let client = self.client.clone();
+                    net.run(async move { Reply::Workspaces(client.workspaces().await) });
+                }
+                Err(e) => self.notices.push(crate::i18n::explain(&e)),
+            },
+            Reply::ProfileSaved(result) => match result {
+                Ok(user) => {
+                    self.model.me = user;
+                    let ids: Vec<_> = self.model.workspaces.iter().map(|w| w.id).collect();
+                    for ws in ids {
+                        self.load_members(net, ws);
+                    }
+                    self.notices.push(tr("Name saved.").to_string());
+                }
+                Err(e) => self.notices.push(crate::i18n::explain(&e)),
+            },
+            Reply::PasswordChanged(result) => match result {
+                Ok(()) => {
+                    if let Some(Dialog::Account(form)) = &mut self.dialog {
+                        form.current.clear();
+                        form.new_password.clear();
+                    }
+                    self.notices
+                        .push(tr("Password changed. Other devices were signed out.").to_string());
+                }
+                Err(e) => self.notices.push(crate::i18n::explain(&e)),
+            },
+            Reply::SessionsRevoked(result) => match result {
+                Ok(()) => {
+                    if let Some(Dialog::Account(form)) = &mut self.dialog {
+                        form.sessions_password.clear();
+                    }
+                    self.notices
+                        .push(tr("Signed out of your other devices.").to_string());
+                }
+                Err(e) => self.notices.push(crate::i18n::explain(&e)),
+            },
+            // Handled by the app, which owns the sign-in screen.
+            Reply::AccountDeleted(_) => {}
             Reply::Recurred(result) => {
                 let (task, opened) = result?;
                 let (title, due) = (
@@ -1516,6 +1633,68 @@ impl Main {
                 {
                     net.run(async move { Reply::Webhooks(client.webhooks(ws).await) });
                 }
+            }
+            Action::OpenWorkspaceSettings => {
+                if self.model.workspace.is_some() {
+                    self.dialog = Some(Dialog::workspace());
+                }
+            }
+            Action::OpenAccount => {
+                self.dialog = Some(Dialog::account(&self.model.me.display_name));
+            }
+            Action::RenameWorkspace { id, name } => {
+                let client = self.client.clone();
+                net.run(async move {
+                    Reply::WorkspaceRenamed(client.rename_workspace(id, &name).await)
+                });
+            }
+            Action::SetMemberRole { ws, user, role } => {
+                let client = self.client.clone();
+                net.run(async move {
+                    Reply::MembersChanged(
+                        ws,
+                        client.set_member_role(ws, user, role).await.map(|_| ()),
+                    )
+                });
+            }
+            Action::RemoveMember { ws, user } => {
+                let client = self.client.clone();
+                net.run(
+                    async move { Reply::MembersChanged(ws, client.remove_member(ws, user).await) },
+                );
+            }
+            Action::LeaveWorkspace(ws) => {
+                let client = self.client.clone();
+                let me = self.model.me.id;
+                net.run(async move { Reply::WorkspaceGone(client.remove_member(ws, me).await) });
+            }
+            Action::DeleteWorkspace { ws, name } => {
+                let client = self.client.clone();
+                net.run(
+                    async move { Reply::WorkspaceGone(client.delete_workspace(ws, &name).await) },
+                );
+            }
+            Action::SaveProfile(name) => {
+                let client = self.client.clone();
+                net.run(async move { Reply::ProfileSaved(client.update_profile(&name).await) });
+            }
+            Action::ChangePassword { current, new } => {
+                let client = self.client.clone();
+                net.run(async move {
+                    Reply::PasswordChanged(client.change_password(&current, &new).await)
+                });
+            }
+            Action::RevokeOtherSessions(password) => {
+                let client = self.client.clone();
+                net.run(async move {
+                    Reply::SessionsRevoked(client.revoke_other_sessions(&password).await)
+                });
+            }
+            Action::DeleteAccount { password, username } => {
+                let client = self.client.clone();
+                net.run(async move {
+                    Reply::AccountDeleted(client.delete_account(&password, &username).await)
+                });
             }
             Action::CreateToken(name) => {
                 let client = self.client.clone();

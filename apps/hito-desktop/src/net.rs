@@ -54,6 +54,16 @@ pub enum Reply {
     MilestoneSaved(Result<(Milestone, Opened)>),
     CommentPosted(Result<(Comment, Opened)>),
     Invite(Result<Invite>),
+    /// A workspace was renamed by this person.
+    WorkspaceRenamed(Result<Workspace>),
+    /// A role changed or a member was removed: the members are loaded again.
+    MembersChanged(WorkspaceId, Result<()>),
+    /// This person left a workspace, or deleted it.
+    WorkspaceGone(Result<()>),
+    ProfileSaved(Result<User>),
+    PasswordChanged(Result<()>),
+    SessionsRevoked(Result<()>),
+    AccountDeleted(Result<()>),
     Tokens(Result<Vec<ApiToken>>),
     TokenCreated(Result<CreatedToken>),
     Webhooks(Result<Vec<Webhook>>),

@@ -127,6 +127,35 @@ pub struct RevokeOtherSessionsRequest {
     pub password: String,
 }
 
+/// `PATCH /workspaces/{id}`: rename a workspace (owners and admins).
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct UpdateWorkspaceRequest {
+    pub name: String,
+}
+
+/// `PUT /workspaces/{id}/members/{user}`: change someone's role.
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct SetMemberRoleRequest {
+    pub role: Role,
+}
+
+/// Change the password of the signed-in account. The old one is asked again; every other
+/// session is signed out.
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct ChangePasswordRequest {
+    pub password: String,
+    pub new_password: String,
+}
+
+/// `POST /me/delete`: delete the caller's account. Comments stay, shown as from a deleted
+/// account; everything else about the person goes.
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct DeleteAccountRequest {
+    pub password: String,
+    /// The account's username, typed as the confirmation.
+    pub username: String,
+}
+
 /// A new session. The token is shown once; the server keeps only its hash.
 #[derive(Clone, Debug, Serialize, Deserialize)]
 pub struct SessionResponse {
@@ -842,6 +871,15 @@ pub enum ServerEvent {
     /// A project's encrypted log has a new entry: devices joined or left, or keys arrived.
     MlsChanged {
         project_id: ProjectId,
+    },
+    /// A workspace was renamed, or someone's role changed or someone left or was removed:
+    /// refetch it, its members and its projects.
+    WorkspaceChanged {
+        workspace_id: WorkspaceId,
+    },
+    /// The caller was removed from a workspace, or it was deleted.
+    WorkspaceRemoved {
+        workspace_id: WorkspaceId,
     },
     /// Someone joined a workspace the caller belongs to.
     MemberJoined {

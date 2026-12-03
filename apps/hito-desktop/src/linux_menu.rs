@@ -412,8 +412,8 @@ mod tests {
             ctx: egui::Context::default(),
         };
         let first = shared.lock().unwrap().root[0];
-        object.chosen(first + 3, "clicked");
-        object.chosen(first + 3, "hovered");
+        object.chosen(first + 4, "clicked");
+        object.chosen(first + 4, "hovered");
         object.chosen(first + 2, "clicked");
         object.chosen(first, "clicked");
         let menu = GlobalMenuProbe(shared);
