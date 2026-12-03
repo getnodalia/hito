@@ -143,7 +143,9 @@ pub fn show(
         LABEL_W + days as f32 * ppd,
         HEADER_H + lines.len() as f32 * ROW_H + 8.0,
     );
-    let mut scroll = egui::ScrollArea::both().auto_shrink([false, false]);
+    let mut scroll = egui::ScrollArea::both()
+        .id_salt(("timeline", project.0))
+        .auto_shrink([false, false]);
     let seen_id = ui.make_persistent_id(("timeline-seen", project.0));
     let first_time = ui.ctx().data_mut(|d| d.get_temp::<bool>(seen_id)).is_none();
     if first_time || jump {

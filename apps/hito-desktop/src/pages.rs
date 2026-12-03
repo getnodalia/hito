@@ -160,6 +160,7 @@ fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
         .filter(|p| !p.archived)
         .collect();
     egui::ScrollArea::vertical()
+        .id_salt("page-overview")
         .auto_shrink([false, false])
         .show(ui, |ui| {
             heading(ui, look, &trf("Hello, {}", &[&model.me.display_name]));
@@ -395,6 +396,7 @@ fn my_tasks(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
         tr("No date"),
     ];
     egui::ScrollArea::vertical()
+        .id_salt("page-my-tasks")
         .auto_shrink([false, false])
         .show(ui, |ui| {
             for (i, title) in titles.iter().enumerate() {
@@ -632,6 +634,7 @@ fn board_view(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions:
     let mut drop_target: Option<Status> = None;
 
     egui::ScrollArea::horizontal()
+        .id_salt(("board", id.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             ui.horizontal_top(|ui| {
@@ -749,7 +752,7 @@ fn column(
         ui.add_space(6.0);
     }
     egui::ScrollArea::vertical()
-        .id_salt(("column", status.as_str()))
+        .id_salt(("column", id.0, status.as_str()))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             for task in &tasks {
@@ -951,6 +954,7 @@ fn list_view(ui: &mut Ui, main: &Main, look: &Look, id: ProjectId, actions: &mut
         }
     }
     egui::ScrollArea::vertical()
+        .id_salt(("list", id.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             let mut any = false;
@@ -1008,6 +1012,7 @@ fn milestones_view(
     }
     let now = dates::now_ms();
     egui::ScrollArea::vertical()
+        .id_salt(("milestones", id.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             for m in &board.milestones {
@@ -1119,6 +1124,7 @@ fn activity_view(ui: &mut Ui, main: &Main, look: &Look, id: ProjectId, actions: 
         return;
     }
     egui::ScrollArea::vertical()
+        .id_salt(("activity", id.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             for a in &board.activity {
