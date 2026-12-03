@@ -466,6 +466,17 @@ impl Model {
                 }
                 return vec![Effect::RefreshMembers(workspace_id)];
             }
+            ServerEvent::WorkspaceChanged { workspace_id } => {
+                return vec![
+                    Effect::RefreshWorkspaces,
+                    Effect::RefreshMembers(workspace_id),
+                ];
+            }
+            ServerEvent::WorkspaceRemoved { workspace_id } => {
+                self.members.remove(&workspace_id);
+                self.projects.remove(&workspace_id);
+                return vec![Effect::RefreshWorkspaces];
+            }
             ServerEvent::Presence { user_id, online } => {
                 if online {
                     self.online.insert(user_id);

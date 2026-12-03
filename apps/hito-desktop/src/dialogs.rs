@@ -10,6 +10,7 @@ use nodalia_theme::creator::{self as cr, layout, Look};
 use nodalia_theme::font_size;
 use nodalia_theme::for_egui::color;
 
+use crate::administration::{AccountForm, WorkspaceForm};
 use crate::app::{Action, Main};
 use crate::chrome;
 use crate::dates;
@@ -75,6 +76,8 @@ pub enum Dialog {
         archived: bool,
     },
     Integrations(Integrations),
+    Workspace(WorkspaceForm),
+    Account(AccountForm),
     ConfirmDeleteTask {
         id: TaskId,
     },
@@ -136,6 +139,14 @@ impl Dialog {
         }
     }
 
+    pub fn workspace() -> Dialog {
+        Dialog::Workspace(WorkspaceForm::default())
+    }
+
+    pub fn account(display_name: &str) -> Dialog {
+        Dialog::Account(AccountForm::new(display_name))
+    }
+
     pub fn integrations() -> Dialog {
         Dialog::Integrations(Integrations::default())
     }
@@ -151,6 +162,8 @@ impl Dialog {
             Dialog::Milestone { .. } => tr("Edit milestone"),
             Dialog::ProjectSettings { .. } => tr("Project settings"),
             Dialog::Integrations(_) => tr("API tokens and webhooks"),
+            Dialog::Workspace(_) => tr("Workspace settings"),
+            Dialog::Account(_) => tr("Account"),
             Dialog::ConfirmDeleteTask { .. } => tr("Delete this task?"),
             Dialog::ConfirmDeleteMilestone { .. } => tr("Delete this milestone?"),
             Dialog::Preferences => tr("Preferences"),
@@ -162,7 +175,10 @@ impl Dialog {
 
     fn width(&self) -> f32 {
         match self {
-            Dialog::NewProject { .. } | Dialog::Integrations(_) => 520.0,
+            Dialog::NewProject { .. }
+            | Dialog::Integrations(_)
+            | Dialog::Workspace(_)
+            | Dialog::Account(_) => 520.0,
             Dialog::Palette { .. } => 560.0,
             _ => 400.0,
         }
@@ -585,6 +601,27 @@ fn body(
             crate::palette::show(ui, main, look, query, selected, actions, close)
         }
         Dialog::Integrations(d) => integrations(ui, main, look, d, actions),
+        // These two scroll: a margin keeps borders and right-aligned controls off the clip edge.
+        Dialog::Workspace(form) => {
+            egui::Frame::NONE
+                .inner_margin(egui::Margin {
+                    right: 8,
+                    ..egui::Margin::ZERO
+                })
+                .show(ui, |ui| {
+                    crate::administration::workspace(ui, main, look, form, actions, close)
+                });
+        }
+        Dialog::Account(form) => {
+            egui::Frame::NONE
+                .inner_margin(egui::Margin {
+                    right: 8,
+                    ..egui::Margin::ZERO
+                })
+                .show(ui, |ui| {
+                    crate::administration::account(ui, main, look, form, actions)
+                });
+        }
         Dialog::ConfirmDeleteTask { id } => {
             note(
                 ui,

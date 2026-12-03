@@ -38,7 +38,9 @@ pub fn router() -> Router<AppState> {
             "/auth/sessions/revoke-others",
             post(accounts::revoke_other_sessions),
         )
+        .route("/auth/password", post(accounts::change_password))
         .route("/me", get(accounts::me).patch(accounts::update_me))
+        .route("/me/delete", post(accounts::delete_me))
         .route("/me/tasks", get(tasks::mine))
         .route("/me/tokens", get(tokens::list).post(tokens::create))
         .route("/me/tokens/{id}", delete(tokens::revoke))
@@ -49,8 +51,17 @@ pub fn router() -> Router<AppState> {
             get(workspaces::list).post(workspaces::create),
         )
         .route("/workspaces/join", post(workspaces::join))
-        .route("/workspaces/{id}", get(workspaces::get_one))
+        .route(
+            "/workspaces/{id}",
+            get(workspaces::get_one)
+                .patch(workspaces::rename)
+                .delete(workspaces::delete),
+        )
         .route("/workspaces/{id}/members", get(workspaces::members))
+        .route(
+            "/workspaces/{id}/members/{user}",
+            put(workspaces::set_role).delete(workspaces::remove_member),
+        )
         .route("/workspaces/{id}/invites", post(workspaces::create_invite))
         .route(
             "/workspaces/{id}/projects",

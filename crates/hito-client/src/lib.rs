@@ -238,6 +238,76 @@ impl Client {
         self.post("/auth/sessions/revoke-others", &req).await
     }
 
+    /// Change the password; every other session is signed out.
+    pub async fn change_password(&self, password: &str, new_password: &str) -> Result<()> {
+        self.post(
+            "/auth/password",
+            &hito_protocol::ChangePasswordRequest {
+                password: password.to_owned(),
+                new_password: new_password.to_owned(),
+            },
+        )
+        .await
+    }
+
+    /// Delete the caller's account. The username is typed again as the confirmation.
+    pub async fn delete_account(&self, password: &str, username: &str) -> Result<()> {
+        self.send::<_, ()>(
+            Method::POST,
+            self.url("/me/delete")?,
+            Some(&hito_protocol::DeleteAccountRequest {
+                password: password.to_owned(),
+                username: username.to_owned(),
+            }),
+        )
+        .await
+    }
+
+    /// Rename a workspace (owners and admins).
+    pub async fn rename_workspace(&self, id: WorkspaceId, name: &str) -> Result<Workspace> {
+        self.send(
+            Method::PATCH,
+            self.url(&format!("/workspaces/{id}"))?,
+            Some(&hito_protocol::UpdateWorkspaceRequest {
+                name: name.to_owned(),
+            }),
+        )
+        .await
+    }
+
+    /// Change someone's role in a workspace.
+    pub async fn set_member_role(
+        &self,
+        ws: WorkspaceId,
+        user: UserId,
+        role: hito_core::Role,
+    ) -> Result<()> {
+        self.send::<_, ()>(
+            Method::PUT,
+            self.url(&format!("/workspaces/{ws}/members/{user}"))?,
+            Some(&hito_protocol::SetMemberRoleRequest { role }),
+        )
+        .await
+    }
+
+    /// Remove a member, or leave the workspace when `user` is the caller.
+    pub async fn remove_member(&self, ws: WorkspaceId, user: UserId) -> Result<()> {
+        self.send::<(), _>(
+            Method::DELETE,
+            self.url(&format!("/workspaces/{ws}/members/{user}"))?,
+            None,
+        )
+        .await
+    }
+
+    /// Delete a workspace and everything in it. Only its owner may, and `name` must be the
+    /// workspace's exact name: the server refuses a mistyped confirmation.
+    pub async fn delete_workspace(&self, id: WorkspaceId, name: &str) -> Result<()> {
+        let mut url = self.url(&format!("/workspaces/{id}"))?;
+        url.query_pairs_mut().append_pair("confirm", name);
+        self.send::<(), _>(Method::DELETE, url, None).await
+    }
+
     pub async fn me(&self) -> Result<User> {
         self.get("/me").await
     }

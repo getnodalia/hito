@@ -80,6 +80,28 @@ pub const fn can_manage_project(role: Role, created_it: bool) -> bool {
     role.is_admin() || (created_it && !matches!(role, Role::Guest))
 }
 
+/// Whether `actor` may give `target` (currently `from`) the role `to`. Owners manage everyone,
+/// including making another person an owner; admins manage only members and guests. Nobody
+/// changes their own role: that would let the last owner lock the workspace.
+pub const fn can_set_role(actor: Role, from: Role, to: Role) -> bool {
+    match actor {
+        Role::Owner => true,
+        Role::Admin => {
+            matches!(from, Role::Member | Role::Guest) && matches!(to, Role::Member | Role::Guest)
+        }
+        Role::Member | Role::Guest => false,
+    }
+}
+
+/// Whether `actor` may remove `target` from the workspace.
+pub const fn can_remove_member(actor: Role, target: Role) -> bool {
+    match actor {
+        Role::Owner => true,
+        Role::Admin => matches!(target, Role::Member | Role::Guest),
+        Role::Member | Role::Guest => false,
+    }
+}
+
 /// Whether they may comment on a task of a project they can read.
 pub const fn can_comment(role: Role, guest_added: bool, archived: bool) -> bool {
     !archived && can_read_project(role, guest_added)
@@ -94,6 +116,20 @@ pub fn can_delete_comment(me: crate::UserId, author: crate::UserId, role: Role) 
 mod tests {
     use super::*;
     use crate::UserId;
+
+    #[test]
+    fn only_owners_touch_admins_and_owners() {
+        assert!(can_set_role(Role::Owner, Role::Member, Role::Owner));
+        assert!(can_set_role(Role::Owner, Role::Admin, Role::Member));
+        assert!(can_set_role(Role::Admin, Role::Guest, Role::Member));
+        assert!(!can_set_role(Role::Admin, Role::Member, Role::Admin));
+        assert!(!can_set_role(Role::Admin, Role::Admin, Role::Member));
+        assert!(!can_set_role(Role::Admin, Role::Owner, Role::Member));
+        assert!(!can_set_role(Role::Member, Role::Guest, Role::Member));
+        assert!(can_remove_member(Role::Admin, Role::Guest));
+        assert!(!can_remove_member(Role::Admin, Role::Admin));
+        assert!(!can_remove_member(Role::Member, Role::Guest));
+    }
 
     #[test]
     fn guests_only_see_projects_they_were_added_to() {

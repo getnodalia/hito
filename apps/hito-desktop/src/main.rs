@@ -14,6 +14,7 @@
     clippy::unreachable
 )]
 
+mod administration;
 mod app;
 mod backstage;
 mod chrome;

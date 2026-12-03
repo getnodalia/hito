@@ -32,13 +32,16 @@ Everything else (statuses, priorities, dates, ids, ranks) is plain JSON.
 | `POST /auth/login` | `{username, password}` → `{token, expires_at, user}` |
 | `POST /auth/logout` | Ends this session and closes its sockets |
 | `POST /auth/sessions/revoke-others` | `{password}`: end every other session of the account |
+| `POST /auth/password` | `{password, new_password}`: change the password; every other session ends. A wrong current password answers `401` |
+| `POST /me/delete` | `{password, username}`: delete the account. The row stays, anonymised as `deleted-<id>` so comments keep an author; sessions, tokens, devices and memberships go. Refused while the caller is the only owner of a workspace |
 | `GET /me`, `PATCH /me` | The signed-in user; change the display name |
 | `GET /me/tasks` | Every open task assigned to the caller, across projects |
 | `GET /me/tokens`, `POST /me/tokens` | API tokens; create one (`{name}` → the token, shown once). Sessions only |
 | `DELETE /me/tokens/{id}` | Revoke a token |
 | `GET /workspaces`, `POST /workspaces` | The caller's workspaces; create one (`{name}`) |
 | `POST /workspaces/join` | `{code}`: redeem an invitation |
-| `GET /workspaces/{id}` | One workspace |
+| `GET /workspaces/{id}`, `PATCH …`, `DELETE …` | One workspace; rename it (`{name}`, admins); delete it (`?confirm=<its name>`, the owner only) |
+| `PUT /workspaces/{id}/members/{user}`, `DELETE …` | `{role}`: change a member's role (owners manage admins and owners, admins only members and guests, nobody their own); remove a member, or leave when it is the caller (the last owner cannot) |
 | `GET /workspaces/{id}/members` | Members, with their role and whether they are online |
 | `POST /workspaces/{id}/invites` | `{max_uses?, expires_in_hours?, role?}` → the code, shown once (admins) |
 | `GET /workspaces/{id}/projects`, `POST …` | The projects the caller can see, with progress; create one (`{name}`) |
