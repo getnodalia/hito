@@ -1865,7 +1865,7 @@ impl eframe::App for App {
         if let Some(menu) = &self.menu {
             let signed_in = matches!(self.screen, Screen::Main(_));
             for id in menu.take() {
-                match Action::from_menu(id) {
+                match Action::from_menu(&id) {
                     Some(Action::Quit) => actions.push(Action::Quit),
                     Some(Action::CheckForUpdates) => actions.push(Action::CheckForUpdates),
                     Some(a) if signed_in => actions.push(a),
@@ -1906,7 +1906,7 @@ mod tests {
         for (_, items) in crate::menu::tree() {
             for (label, id) in items {
                 if label != "-" {
-                    assert!(Action::from_menu(id).is_some(), "{id} has no action");
+                    assert!(Action::from_menu(&id).is_some(), "{id} has no action");
                 }
             }
         }
