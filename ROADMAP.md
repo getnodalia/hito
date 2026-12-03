@@ -57,6 +57,10 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
   opening My tasks or another project no longer starts halfway down because of where the previous
   page was left.
 
+## Done: 0.5.2
+
+- Lists and side bars stop at their ends: a trackpad no longer stretches them past the top or bottom.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.
