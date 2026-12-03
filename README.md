@@ -99,15 +99,25 @@ tasks as you.
     <td><sub><b>Recurring tasks</b>: completing one makes the next, on the day the repeat says.</sub></td>
     <td><sub><b>Attachments</b>: files are encrypted on your computer before they leave it.</sub></td>
   </tr>
+  <tr>
+    <td><img src="docs/screenshots/workspace-settings.png" alt="Workspace settings: the name, each person with their role and a Remove button that asks twice, and the Leave and Delete options"></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><sub><b>Workspace settings</b>: rename it, change roles, remove people; dangerous steps ask twice.</sub></td>
+    <td></td>
+  </tr>
 </table>
 
 ## Features
 
 - **Accounts**: registration (open, by invitation or closed), sign-in, sign-out, sessions that
-  expire, "stay signed in" on the desktop.
+  expire, "stay signed in" on the desktop. In the app you can change your name and password, sign
+  out your other devices and delete the account.
 - **Workspaces** for a company or a team: invitations with codes that expire, roles (owner,
   admin, member, guest). Guests see only the projects they are added to. Workspaces are isolated
-  from each other.
+  from each other. Owners and admins rename the workspace, change roles and remove people from the
+  app; anyone can leave, and the owner can delete it by typing its name.
 - **Projects** with a description, archived projects are read-only, and templates to start from
   (product launch, client project, two-week sprint, event).
 - **Milestones** with a date and their progress; reaching one is recorded in the activity log.

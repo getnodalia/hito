@@ -61,14 +61,22 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
 
 - Lists and side bars stop at their ends: a trackpad no longer stretches them past the top or bottom.
 
+## Done: 0.6.0
+
+- Workspace administration in the app: rename the workspace, change people's roles, remove them
+  (a second click confirms), leave it, or delete it by typing its name. The server enforces who may
+  touch whom: owners manage admins and owners, admins only members and guests, and the last owner
+  cannot leave. Everyone connected is told, and removing someone makes the project keys rotate so
+  they can no longer read what comes next.
+- Account settings in the app: display name, change the password (it signs the other devices out),
+  sign out other devices, and delete the account.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.
 - Time tracking.
 - Previews for image attachments.
 - Notifications on macOS and Windows; an in-app updater.
-- Account settings: change password, sign out other sessions from the app, delete the account.
-- Workspace administration in the app: roles, removing people.
 
 ## Later
 

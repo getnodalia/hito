@@ -229,3 +229,104 @@ pub async fn update_me(
         ..auth.user
     }))
 }
+
+/// Check the account password again, rate limited, before something that is hard to undo.
+async fn reauthenticate(state: &AppState, auth: &Auth, password: String) -> AppResult<()> {
+    if !state.limiter.allow(
+        &format!("reauth:{}", auth.user.id),
+        state.config.limits.auth_per_minute,
+    ) {
+        return Err(AppError::rate_limited());
+    }
+    let wrong = || {
+        AppError::new(
+            StatusCode::UNAUTHORIZED,
+            ErrorCode::Unauthenticated,
+            "authentication failed",
+        )
+    };
+    if password.chars().count() > hito_core::limits::PASSWORD_MAX {
+        return Err(wrong());
+    }
+    let (_, hash) = state
+        .store
+        .user_credentials(&auth.user.username)
+        .await?
+        .ok_or_else(wrong)?;
+    if auth::verify_password(password, hash).await {
+        Ok(())
+    } else {
+        Err(wrong())
+    }
+}
+
+/// `POST /auth/password`: change the password. Every other session is signed out.
+pub async fn change_password(
+    State(state): State<AppState>,
+    auth: Auth,
+    Json(req): Json<hito_protocol::ChangePasswordRequest>,
+) -> AppResult<StatusCode> {
+    validate::password(&req.new_password)?;
+    reauthenticate(&state, &auth, req.password).await?;
+    let hash = auth::hash_password(req.new_password).await?;
+    let ids = state
+        .store
+        .change_password(auth.user.id, &hash, auth.session()?)
+        .await?;
+    for id in &ids {
+        state.hub.close_session(*id);
+    }
+    tracing::info!(user = %auth.user.id, "password changed");
+    Ok(StatusCode::NO_CONTENT)
+}
+
+/// `POST /me/delete`: delete the caller's account after the password and the username are typed
+/// again. A person who is the only owner of a workspace must hand it over or delete it first,
+/// since nobody else could run it.
+pub async fn delete_me(
+    State(state): State<AppState>,
+    auth: Auth,
+    Json(req): Json<hito_protocol::DeleteAccountRequest>,
+) -> AppResult<StatusCode> {
+    reauthenticate(&state, &auth, req.password).await?;
+    if req.username.trim() != auth.user.username {
+        return Err(AppError::invalid(
+            "type your username exactly to confirm deleting the account",
+        ));
+    }
+    let workspaces = state.store.workspaces_of(auth.user.id).await?;
+    for w in workspaces
+        .iter()
+        .filter(|w| w.role == hito_core::Role::Owner)
+    {
+        if state.store.owner_count(w.id).await? <= 1 {
+            return Err(AppError::forbidden(
+                "you own a workspace: make someone else an owner, or delete the workspace, first",
+            ));
+        }
+    }
+    let mut audience = Vec::new();
+    for w in &workspaces {
+        audience.extend(state.store.workspace_member_ids(w.id).await?);
+    }
+    let sessions = state.store.delete_account(auth.user.id).await?;
+    for id in sessions {
+        state.hub.close_session(id);
+    }
+    for w in &workspaces {
+        state.hub.send(
+            &audience,
+            &hito_protocol::ServerEvent::WorkspaceChanged { workspace_id: w.id },
+        );
+        for project in state.store.project_ids_of(w.id).await? {
+            state.hub.send(
+                &audience,
+                &hito_protocol::ServerEvent::MlsChanged {
+                    project_id: hito_core::ProjectId(project),
+                },
+            );
+        }
+    }
+    tracing::info!(user = %auth.user.id, "account deleted");
+    Ok(StatusCode::NO_CONTENT)
+}

@@ -148,6 +148,9 @@ fn top_bar(
             if ui.button(tr("Home")).clicked() {
                 actions.push(Action::Backstage(Some(Backstage::Home)));
             }
+            if ui.button(tr("Workspace settings")).clicked() {
+                actions.push(Action::OpenWorkspaceSettings);
+            }
             if ui.button(tr("API tokens and webhooks")).clicked() {
                 actions.push(Action::OpenIntegrations);
             }
@@ -158,6 +161,9 @@ fn top_bar(
                 }));
             }
             ui.separator();
+            if ui.button(tr("Account")).clicked() {
+                actions.push(Action::OpenAccount);
+            }
             if ui.button(tr("Preferences")).clicked() {
                 actions.push(Action::Dialog(Dialog::Preferences));
             }

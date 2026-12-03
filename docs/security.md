@@ -34,7 +34,10 @@ place on the board, milestone dates, who is in which workspace and project, and 
   group, from a member's device that is online. Until then the app shows the project's tasks as
   locked ("waiting for keys") and nothing can be read or changed there.
 - **Leaving.** When someone leaves a project, or a guest is removed from it, the device that
-  removes them starts a new key. Nothing written afterwards opens with the keys they had.
+  removes them starts a new key. Nothing written afterwards opens with the keys they had. The
+  same holds when an owner or admin removes someone from the workspace, or someone is demoted to
+  guest: the server tells every connected device that the keys changed, and the next device to
+  notice rotates them. Deleting an account removes its devices the same way.
 - **The server keeps the order.** Each project has a log of MLS commits with a sequence number. A
   commit is accepted only at the current epoch, which moves the group to the next one atomically.
 - Nothing in Hito is a cryptographic algorithm of its own. `crates/hito-e2e` only decides when to
