@@ -51,6 +51,12 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
   of every row of chips, and a task panel that lists its properties as name-and-control rows in one
   card.
 
+## Done: 0.5.1
+
+- Scrolling fix: every page, project view and the sidebar keep their own scroll position, so
+  opening My tasks or another project no longer starts halfway down because of where the previous
+  page was left.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.

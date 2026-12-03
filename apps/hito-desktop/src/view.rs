@@ -270,6 +270,7 @@ fn sidebar(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>)
         }
         ui.add_space(4.0);
         egui::ScrollArea::vertical()
+            .id_salt("sidebar-projects")
             .auto_shrink([false, false])
             .show(ui, |ui| {
                 let projects = main.model.current_projects();

@@ -74,6 +74,7 @@ pub fn show(
 
     let width = ui.available_width();
     egui::ScrollArea::vertical()
+        .id_salt(("insights", project.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
             // Figures.
