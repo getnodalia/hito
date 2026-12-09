@@ -5,6 +5,7 @@ pub mod accounts;
 pub mod comments;
 pub mod e2e;
 pub mod files;
+pub mod mfa;
 pub mod milestones;
 pub mod projects;
 pub mod tasks;
@@ -39,6 +40,11 @@ pub fn router() -> Router<AppState> {
             post(accounts::revoke_other_sessions),
         )
         .route("/auth/password", post(accounts::change_password))
+        .route("/auth/mfa", get(mfa::status))
+        .route("/auth/mfa/setup", post(mfa::setup))
+        .route("/auth/mfa/enable", post(mfa::enable))
+        .route("/auth/mfa/disable", post(mfa::disable))
+        .route("/auth/mfa/recovery-codes", post(mfa::recovery_codes))
         .route("/me", get(accounts::me).patch(accounts::update_me))
         .route("/me/delete", post(accounts::delete_me))
         .route("/me/tasks", get(tasks::mine))

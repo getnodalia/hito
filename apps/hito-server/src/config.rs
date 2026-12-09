@@ -32,6 +32,9 @@ pub struct Config {
     /// can reach. Turn it on when the receiver (Ágora, a CI hook) lives on the same network.
     /// Link-local addresses, which hold cloud metadata services, are refused either way.
     pub allow_private_webhooks: bool,
+    /// Where the key that seals two-step verification secrets lives. Defaults to a file beside
+    /// the database (`hito.db.mfa-key`), created on first start. Back it up with the database.
+    pub mfa_key_file: Option<std::path::PathBuf>,
     /// The address people reach this server at (`https://hito.example.com`), for links in
     /// webhook deliveries. Optional.
     pub public_url: Option<String>,
@@ -116,6 +119,7 @@ impl Default for Config {
             trust_proxy: false,
             allow_insecure_public_bind: false,
             allow_private_webhooks: false,
+            mfa_key_file: None,
             public_url: None,
             limits: Limits::default(),
             updates: Updates::default(),
@@ -201,6 +205,9 @@ impl Config {
         }
         if let Some(v) = get("HITO_TRUST_PROXY") {
             self.trust_proxy = matches!(v.as_str(), "1" | "true" | "yes");
+        }
+        if let Some(v) = get("HITO_MFA_KEY_FILE") {
+            self.mfa_key_file = Some(v.into());
         }
         if let Some(v) = get("HITO_ALLOW_PRIVATE_WEBHOOKS") {
             self.allow_private_webhooks = matches!(v.as_str(), "1" | "true" | "yes");

@@ -352,6 +352,13 @@ pub enum Action {
         new: String,
     },
     RevokeOtherSessions(String),
+    MfaSetup(String),
+    MfaEnable(String),
+    MfaDisable {
+        password: String,
+        code: String,
+    },
+    MfaNewCodes(String),
     DeleteAccount {
         password: String,
         username: String,
@@ -559,6 +566,12 @@ impl App {
         form.error = None;
         let username = form.username.trim().to_lowercase();
         let password = form.password.clone();
+        let code = form.code.trim().to_string();
+        let (totp, recovery_code) = match (form.mfa, form.use_recovery) {
+            (false, _) => (None, None),
+            (true, false) => (Some(code), None),
+            (true, true) => (None, Some(code)),
+        };
         // A device kept on disk only when the session is: otherwise it lives as long as the window.
         let dir = self.settings.remember.then(|| self.dir.clone()).flatten();
         let secured = move |client: Client, session: SessionResponse| async move {
@@ -583,7 +596,13 @@ impl App {
             });
         } else {
             self.net.run(async move {
-                let result = match client.login(&username, &password).await {
+                let request = hito_protocol::LoginRequest {
+                    username,
+                    password,
+                    totp,
+                    recovery_code,
+                };
+                let result = match client.login_with(&request).await {
                     Ok((client, session)) => secured(client, session).await,
                     Err(e) => Err(e),
                 };
@@ -681,8 +700,18 @@ impl App {
                 Err(e) => {
                     if let Screen::SignIn(form) = &mut self.screen {
                         form.busy = false;
-                        form.error = Some(crate::i18n::explain(&e));
-                        form.password.clear();
+                        if e.code() == Some(hito_protocol::ErrorCode::MfaRequired) {
+                            // The password was right: keep it and ask for the second factor.
+                            form.error = form.mfa.then(|| {
+                                tr("That code is not valid. Check the time on this computer and try again.")
+                                    .to_string()
+                            });
+                            form.mfa = true;
+                            form.code.clear();
+                        } else {
+                            form.error = Some(crate::i18n::explain(&e));
+                            form.password.clear();
+                        }
                     }
                 }
             },
@@ -1029,6 +1058,26 @@ impl Main {
                 }
                 Err(e) => self.notices.push(crate::i18n::explain(&e)),
             },
+            Reply::MfaStatus(result) => {
+                if let Some(Dialog::Account(form)) = &mut self.dialog {
+                    form.two_step.loaded(result);
+                }
+            }
+            Reply::MfaSetup(result) => {
+                if let Some(Dialog::Account(form)) = &mut self.dialog {
+                    form.two_step.setup(result);
+                }
+            }
+            Reply::MfaCodes(result) => {
+                if let Some(Dialog::Account(form)) = &mut self.dialog {
+                    form.two_step.codes(result);
+                }
+            }
+            Reply::MfaDisabled(result) => {
+                if let Some(Dialog::Account(form)) = &mut self.dialog {
+                    form.two_step.disabled(result);
+                }
+            }
             // Handled by the app, which owns the sign-in screen.
             Reply::AccountDeleted(_) => {}
             Reply::Recurred(result) => {
@@ -1641,6 +1690,26 @@ impl Main {
             }
             Action::OpenAccount => {
                 self.dialog = Some(Dialog::account(&self.model.me.display_name));
+                let client = self.client.clone();
+                net.run(async move { Reply::MfaStatus(client.mfa_status().await) });
+            }
+            Action::MfaSetup(password) => {
+                let client = self.client.clone();
+                net.run(async move { Reply::MfaSetup(client.mfa_setup(&password).await) });
+            }
+            Action::MfaEnable(code) => {
+                let client = self.client.clone();
+                net.run(async move { Reply::MfaCodes(client.mfa_enable(&code).await) });
+            }
+            Action::MfaDisable { password, code } => {
+                let client = self.client.clone();
+                net.run(
+                    async move { Reply::MfaDisabled(client.mfa_disable(&password, &code).await) },
+                );
+            }
+            Action::MfaNewCodes(code) => {
+                let client = self.client.clone();
+                net.run(async move { Reply::MfaCodes(client.mfa_new_recovery_codes(&code).await) });
             }
             Action::RenameWorkspace { id, name } => {
                 let client = self.client.clone();

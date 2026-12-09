@@ -15,6 +15,7 @@ pub mod activity;
 pub mod backup;
 pub mod comments;
 pub mod files;
+pub mod mfa;
 pub mod milestones;
 pub mod mls;
 pub mod projects;
@@ -50,6 +51,8 @@ pub enum StoreError {
     Limit,
     #[error("the project's encryption epoch moved on")]
     StaleEpoch,
+    #[error("invalid MFA storage input")]
+    InvalidMfa,
     #[error("database error: {0}")]
     Database(#[from] sqlx::Error),
     #[error("migration error: {0}")]

@@ -39,6 +39,10 @@ pub enum Reply {
     SignedIn(Result<(Client, SessionResponse, Secure)>),
     Restored(Result<(Client, User, Secure)>),
     LoggedOut,
+    MfaStatus(Result<hito_protocol::MfaStatus>),
+    MfaSetup(Result<hito_protocol::MfaSetup>),
+    MfaCodes(Result<hito_protocol::MfaRecoveryCodes>),
+    MfaDisabled(Result<()>),
     Workspaces(Result<Vec<Workspace>>),
     /// A workspace was created or joined: select it.
     WorkspaceOpened(Result<Workspace>),

@@ -61,6 +61,10 @@ Webhooks may not reach private addresses (this computer, `10.x`, `192.168.x`) un
 `allow_private_webhooks` is on; link-local addresses such as the cloud metadata address are always
 refused. Leave it off when every receiver is on the public internet.
 
+Two-step verification keeps its sealing key in `<database>.mfa-key` (or `mfa_key_file`). Back it up
+with the database and restore both together; a database restored without its key cannot sign in
+accounts that turned two-step verification on.
+
 ## Initialize a new server
 
 An empty installation needs a one-use token before the first account can register. On the server,

@@ -39,6 +39,7 @@ pub struct AccountForm {
     pub deleting: bool,
     pub delete_password: String,
     pub delete_username: String,
+    pub two_step: crate::two_step::TwoStep,
 }
 
 impl AccountForm {
@@ -73,7 +74,7 @@ fn role_picker(ui: &mut Ui, user: UserId, value: &mut Role, options: &[(Role, St
     *value != before
 }
 
-fn heading(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn heading(ui: &mut Ui, look: &Look, text: &str) {
     ui.add_space(14.0);
     ui.label(
         RichText::new(text)
@@ -83,7 +84,7 @@ fn heading(ui: &mut Ui, look: &Look, text: &str) {
     );
 }
 
-fn note(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn note(ui: &mut Ui, look: &Look, text: &str) {
     ui.label(
         RichText::new(text)
             .size(font_size::SMALL)
@@ -91,7 +92,7 @@ fn note(ui: &mut Ui, look: &Look, text: &str) {
     );
 }
 
-fn warning(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn warning(ui: &mut Ui, look: &Look, text: &str) {
     ui.label(
         RichText::new(text)
             .size(font_size::SMALL)
@@ -99,7 +100,7 @@ fn warning(ui: &mut Ui, look: &Look, text: &str) {
     );
 }
 
-fn password_field(ui: &mut Ui, look: &Look, text: &mut String) -> egui::Response {
+pub(crate) fn password_field(ui: &mut Ui, look: &Look, text: &mut String) -> egui::Response {
     cr::field_frame(look)
         .inner_margin(egui::Margin::symmetric(8, 0))
         .show(ui, |ui| {
@@ -391,6 +392,8 @@ pub fn account(
         }
     });
     note(ui, look, tr("Changing it signs every other device out."));
+
+    crate::two_step::show(ui, look, &mut form.two_step, actions);
 
     heading(ui, look, tr("Other devices"));
     note(
