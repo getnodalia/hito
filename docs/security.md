@@ -124,6 +124,23 @@ this computer.
 - The desktop app never interprets HTML. Responses carry `X-Content-Type-Options: nosniff` and
   `Cache-Control: no-store`.
 
+## Webhook destinations
+
+A webhook address is chosen by a workspace admin, so the server checks where it points
+(`net_guard.rs`). Addresses that are never a legitimate receiver are always refused: unspecified,
+link-local (which holds cloud metadata services such as `169.254.169.254`), multicast and
+broadcast. Addresses on private networks (loopback, `10.x`, `172.16.x`, `192.168.x`, carrier-grade
+NAT, IPv6 unique-local) are refused unless the operator sets `allow_private_webhooks = true`, for a
+setup where the receiver (Ágora, a CI hook) runs on the same network. IPv4 addresses written inside
+IPv6 are judged as the IPv4 they carry. The check runs when the webhook is created and again at
+every delivery: the name is resolved, every address it gives must be allowed, and the request
+connects to those checked addresses, so a name that later answers differently cannot move it
+(DNS rebinding). Redirects are not followed.
+
+**Upgrading from 0.6.x:** a webhook to a private address (Hito to an Ágora on the same host or LAN)
+stops being delivered until `allow_private_webhooks = true` is set in `hito.toml` (or
+`HITO_ALLOW_PRIVATE_WEBHOOKS=1`). The server logs `webhook not delivered` with the reason.
+
 ## Abuse limits
 
 Per minute: sign-in and registration attempts per address (10), writes per account (120), reads
@@ -145,7 +162,8 @@ codes, webhook secrets, keys or task text (which it does not have). Keep product
 ## Known limits
 
 - No two-factor sign-in, password reset by email or account deletion yet.
-- A workspace admin can point a webhook at any `http://` or `https://` address, including one on
-  the server's own network. Only admins can create webhooks; treat that role accordingly.
+- Webhook destinations are checked (see "Webhook destinations"). With `allow_private_webhooks`
+  on, an admin can still point a webhook at services on the server's own network; only admins can
+  create webhooks, so treat that role accordingly.
 - Rate limits are kept in memory per server process.
 - A server administrator sees metadata and could try to add a device: see above.

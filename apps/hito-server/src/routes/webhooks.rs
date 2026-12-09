@@ -12,6 +12,7 @@ use hito_storage::StoreError;
 use super::{check_write, project_access, workspace_role};
 use crate::auth::{self, now_ms, Auth};
 use crate::error::{AppError, AppResult};
+use crate::net_guard;
 use crate::state::AppState;
 
 async fn check_admin(state: &AppState, workspace: WorkspaceId, auth: &Auth) -> AppResult<()> {
@@ -56,6 +57,12 @@ pub async fn create(
     check_write(&state, auth.user.id)?;
     let name = validate::token_name(&req.name)?;
     let url = validate::server_url(&req.url)?;
+    // Refuse addresses the server must not call. A name that does not resolve yet is accepted
+    // (the receiver may start later); delivery checks again whatever it resolves to.
+    match net_guard::resolve(&url, state.config.allow_private_webhooks).await {
+        Ok(_) | Err(net_guard::Refused::Unresolvable) => {}
+        Err(refused) => return Err(AppError::invalid(refused.to_string())),
+    }
     if let Some(p) = req.project_id {
         let access = project_access(&state, p, auth.user.id).await?;
         if access.project.workspace_id != ws {

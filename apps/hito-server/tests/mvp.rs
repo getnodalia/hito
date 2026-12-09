@@ -434,7 +434,16 @@ async fn webhooks_carry_signed_metadata_and_no_text() {
         let _ = axum::serve(listener, receiver).await;
     });
 
-    let server = Server::start("sqlite::memory:").await;
+    // The receiver is on this computer, which webhooks may reach only when the operator allows it.
+    let server = Server::start_with(
+        hito_server::Config {
+            database: "sqlite::memory:".into(),
+            allow_private_webhooks: true,
+            ..hito_server::Config::default()
+        },
+        0,
+    )
+    .await;
     let (ana, luis, ws) = ana_and_luis(&server).await;
     // Only admins connect services.
     let refused = luis
@@ -582,5 +591,66 @@ async fn content_is_checked_on_the_device_before_it_is_sealed() {
         ana.post_comment(task.id, bogus).await.unwrap_err().code(),
         Some(ErrorCode::Invalid)
     );
+    server.stop().await;
+}
+
+#[tokio::test]
+async fn webhooks_cannot_target_the_servers_own_network() {
+    let server = Server::start("sqlite::memory:").await;
+    let (ana, _luis, ws) = ana_and_luis(&server).await;
+    for url in [
+        "http://127.0.0.1:7878/hook",
+        "http://localhost/hook",
+        "http://[::1]/hook",
+        "http://192.168.1.10/hook",
+        "http://10.0.0.5:8080/hook",
+        "http://169.254.169.254/latest/meta-data",
+        "http://[::ffff:127.0.0.1]/hook",
+    ] {
+        let refused = ana
+            .create_webhook(
+                ws.id,
+                &CreateWebhookRequest {
+                    name: "Probe".into(),
+                    url: url.into(),
+                    project_id: None,
+                    events: Vec::new(),
+                    secret: None,
+                },
+            )
+            .await
+            .unwrap_err();
+        assert_eq!(refused.code(), Some(ErrorCode::Invalid), "{url}");
+    }
+    assert!(ana.webhooks(ws.id).await.unwrap().is_empty());
+    server.stop().await;
+}
+
+#[tokio::test]
+async fn metadata_addresses_stay_refused_even_when_private_ones_are_allowed() {
+    let server = Server::start_with(
+        hito_server::Config {
+            database: "sqlite::memory:".into(),
+            allow_private_webhooks: true,
+            ..hito_server::Config::default()
+        },
+        0,
+    )
+    .await;
+    let (ana, _luis, ws) = ana_and_luis(&server).await;
+    let refused = ana
+        .create_webhook(
+            ws.id,
+            &CreateWebhookRequest {
+                name: "Probe".into(),
+                url: "http://169.254.169.254/latest/meta-data".into(),
+                project_id: None,
+                events: Vec::new(),
+                secret: None,
+            },
+        )
+        .await
+        .unwrap_err();
+    assert_eq!(refused.code(), Some(ErrorCode::Invalid));
     server.stop().await;
 }
