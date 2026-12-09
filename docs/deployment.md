@@ -54,7 +54,12 @@ bind = "127.0.0.1:7879"
 database = "sqlite:///var/lib/hito/hito.db"
 registration = "invite_only"   # subsequent accounts require invitations
 trust_proxy = true             # the proxy below terminates TLS
+allow_private_webhooks = true  # only if a webhook receiver (Ágora) is on this network
 ```
+
+Webhooks may not reach private addresses (this computer, `10.x`, `192.168.x`) unless
+`allow_private_webhooks` is on; link-local addresses such as the cloud metadata address are always
+refused. Leave it off when every receiver is on the public internet.
 
 ## Initialize a new server
 

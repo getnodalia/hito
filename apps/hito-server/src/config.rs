@@ -27,6 +27,11 @@ pub struct Config {
     /// Allow listening on a non-loopback address without a TLS proxy in front. Passwords and
     /// tokens would cross the network in clear text: only for an isolated lab network.
     pub allow_insecure_public_bind: bool,
+    /// Let webhooks reach addresses on private networks (this computer, 10.x, 192.168.x, ...).
+    /// Off by default: a workspace admin could otherwise make the server call services only it
+    /// can reach. Turn it on when the receiver (Ágora, a CI hook) lives on the same network.
+    /// Link-local addresses, which hold cloud metadata services, are refused either way.
+    pub allow_private_webhooks: bool,
     /// The address people reach this server at (`https://hito.example.com`), for links in
     /// webhook deliveries. Optional.
     pub public_url: Option<String>,
@@ -110,6 +115,7 @@ impl Default for Config {
             session_days: 30,
             trust_proxy: false,
             allow_insecure_public_bind: false,
+            allow_private_webhooks: false,
             public_url: None,
             limits: Limits::default(),
             updates: Updates::default(),
@@ -195,6 +201,9 @@ impl Config {
         }
         if let Some(v) = get("HITO_TRUST_PROXY") {
             self.trust_proxy = matches!(v.as_str(), "1" | "true" | "yes");
+        }
+        if let Some(v) = get("HITO_ALLOW_PRIVATE_WEBHOOKS") {
+            self.allow_private_webhooks = matches!(v.as_str(), "1" | "true" | "yes");
         }
         Ok(())
     }

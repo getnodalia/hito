@@ -15,6 +15,7 @@ use hmac::{Hmac, Mac};
 use sha2::Sha256;
 
 use crate::auth::now_ms;
+use crate::net_guard;
 use crate::state::AppState;
 
 /// How long a receiver has to answer.
@@ -101,14 +102,36 @@ pub fn deliver(
         let Ok(body) = serde_json::to_vec(&payload) else {
             return;
         };
-        let Ok(client) = reqwest::Client::builder()
-            .timeout(TIMEOUT)
-            .redirect(reqwest::redirect::Policy::none())
-            .build()
-        else {
-            return;
-        };
         for hook in hooks {
+            // Resolve and check at delivery time, and connect to what was checked, so a name
+            // that changes its answer cannot redirect the request (see `net_guard`).
+            let target = match net_guard::resolve(
+                &hook.webhook.url,
+                state.config.allow_private_webhooks,
+            )
+            .await
+            {
+                Ok(target) => target,
+                Err(refused) => {
+                    tracing::warn!(webhook = %hook.webhook.id, reason = %refused, "webhook not delivered");
+                    if let Err(e) = state
+                        .store
+                        .webhook_delivered(hook.webhook.id, false, now_ms())
+                        .await
+                    {
+                        tracing::warn!(error = %e, "could not record a webhook delivery");
+                    }
+                    continue;
+                }
+            };
+            let Ok(client) = reqwest::Client::builder()
+                .timeout(TIMEOUT)
+                .redirect(reqwest::redirect::Policy::none())
+                .resolve_to_addrs(&target.host, &target.addrs)
+                .build()
+            else {
+                continue;
+            };
             let ok = client
                 .post(&hook.webhook.url)
                 .header(reqwest::header::CONTENT_TYPE, "application/json")

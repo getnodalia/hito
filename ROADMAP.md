@@ -1,6 +1,6 @@
 # Roadmap
 
-Where Hito is and what comes next. Only what is under "Done" exists; everything else is a plan.
+Where Hito is and what comes next. Only what is under "Done" exists; everything else is a plan. How Hito compares with the products it measures itself against, capability by capability and graded 0 to 6, is in [docs/parity.md](docs/parity.md).
 
 ## Done: first release (0.1.0)
 

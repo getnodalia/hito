@@ -9,6 +9,7 @@ pub mod config;
 pub mod error;
 pub mod hub;
 pub mod limiter;
+pub mod net_guard;
 pub mod routes;
 pub mod state;
 pub mod webhooks;
