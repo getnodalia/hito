@@ -1,7 +1,7 @@
 # Hito parity matrix
 
-Status: revision 1, 2026-12-09. Audit of Hito 0.6.1 at commit `3c67d00`, plus the changes in the
-pull request that adds this file. Maintained in the same pull request as any capability change.
+Status: revision 2, 2026-12-09. Audit of Hito 0.6.1 at commit `3c67d00`, plus the changes in the
+pull requests that added this file and two-step verification. Maintained in the same pull request as any capability change.
 
 Levels, never percentages:
 
@@ -84,7 +84,7 @@ separate security mode, never a hidden one; it has not been designed.
 | Passwords: Argon2id, constant-time unknown-user path | any | 4 | `auth.rs`, `tests/accounts.rs` | | |
 | Sessions: hashed tokens, expiry, revoke others, close sockets on logout | any | 3 | `tests/accounts.rs` | No per-device list in the app | |
 | Rate limits, body limits | any | 3 | `limiter.rs`, `tests/accounts.rs` | In process memory only | |
-| Two-step verification (TOTP, recovery codes), passkeys | any | 0 | none (Ágora has TOTP; Hito does not) | | Port Ágora's TOTP service (P1, authentication) |
+| Two-step verification (TOTP, recovery codes), passkeys | any | 3 for TOTP, 0 for passkeys | TOTP ported from Ágora: secret sealed with a key file, recovery codes, step consumed once, per-account rate limit, Account dialog with QR; API tokens cannot manage it | `tests/mfa.rs` (server), `two_step` and `i18n` tests (desktop). Account deletion removes the factor | Optional per account; no admin-enforced MFA, no passkeys, no SSO. The code is a copy of Ágora's: move it to a shared crate (P1) |
 | Password recovery without email | any | 0 | none (Ágora has it) | | Port with the above |
 | SSO (OIDC, SAML), SCIM, mandatory MFA | Jira, Asana | 0 | none | | After MFA |
 | End-to-end encryption (MLS) | none in the references | 3 | `hito-e2e`, `tests/mvp.rs` | Server can add a device unnoticed (no fingerprint list in the app); no independent audit | Device list with fingerprints, verified identities, external review |
@@ -105,3 +105,8 @@ are not watched on real desktops). Web, Android, iOS: level 0.
 - Rev 1, 2026-12-09: first matrix. Added `net_guard` (webhook destinations): private and loopback
   addresses are now refused unless `allow_private_webhooks = true`; link-local addresses (cloud
   metadata) are always refused; the address is resolved and pinned at delivery.
+
+## Revision history
+
+- Revision 2 (2026-12-09): TOTP two-step verification landed; account deletion now removes the second factor.
+- Revision 1 (2026-12-09): first audit.

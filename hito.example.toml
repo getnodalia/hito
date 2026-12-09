@@ -33,6 +33,11 @@ allow_insecure_public_bind = false
 # are always refused. HITO_ALLOW_PRIVATE_WEBHOOKS overrides the file.
 allow_private_webhooks = false
 
+# File holding the key that seals two-step verification secrets. Created on first start (mode 0600)
+# next to the database as <database>.mfa-key when not set. Back it up with the database.
+# HITO_MFA_KEY_FILE overrides the file.
+# mfa_key_file = "/var/lib/hito/hito.db.mfa-key"
+
 [limits]
 # Sign-in and registration attempts per minute and address.
 auth_per_minute = 10

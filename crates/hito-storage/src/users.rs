@@ -128,7 +128,7 @@ impl Store {
 
     /// Delete an account. The row stays so the comments the person wrote keep their place, but it
     /// is emptied: the username is freed (`deleted-<id>` takes its place), the name and password
-    /// go, and so do the sessions, API tokens, devices, memberships and guest access. Tasks
+    /// go, and so do the sessions, API tokens, two-step verification, devices, memberships and guest access. Tasks
     /// assigned to them become unassigned. Returns the ids of the sessions it ended.
     pub async fn delete_account(&self, user: UserId) -> Result<Vec<i64>> {
         let mut tx = self.pool.begin().await?;
@@ -139,6 +139,7 @@ impl Store {
                 .await?;
         for sql in [
             "DELETE FROM api_tokens WHERE user_id = ?",
+            "DELETE FROM mfa_totp WHERE user_id = ?",
             "DELETE FROM devices WHERE user_id = ?",
             "DELETE FROM project_guests WHERE user_id = ?",
             "DELETE FROM workspace_members WHERE user_id = ?",

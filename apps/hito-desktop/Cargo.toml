@@ -17,6 +17,7 @@ path = "src/main.rs"
 hito-core.workspace = true
 hito-protocol.workspace = true
 hito-client.workspace = true
+qrcode = { version = "0.14", default-features = false }
 eframe.workspace = true
 egui.workspace = true
 nodalia-theme.workspace = true

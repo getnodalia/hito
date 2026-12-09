@@ -99,6 +99,12 @@ this computer.
   They act as their owner but cannot manage tokens; revoke one from **API tokens and webhooks**.
 - **Webhook secrets** are random, shown once, and sign each delivery: the body's HMAC-SHA256 goes
   in `X-Hito-Signature` as `sha256=<hex>`.
+- **Two-step verification (TOTP)** is optional. The secret is sealed with AES-256-GCM, bound to the
+  user id, under the key in `mfa_key_file` (default `<database>.mfa-key`, mode `0600`): **back it up
+  with the database**, because without it enrolled accounts cannot sign in. Recovery codes are stored
+  as SHA-256 and each works once; a used code step is consumed together with the session. Wrong codes
+  are rate-limited per account. Turning it on signs the other devices out, and API tokens cannot
+  manage it.
 - The desktop app keeps a session only when "Stay signed in" is ticked, in `session.json` in its
   config folder, mode `0600`, written atomically. Log out deletes it.
 
@@ -161,7 +167,7 @@ codes, webhook secrets, keys or task text (which it does not have). Keep product
 
 ## Known limits
 
-- No two-factor sign-in, password reset by email or account deletion yet.
+- Two-step verification is optional per account (no admin-enforced policy, no passkeys). There is no password reset by email yet.
 - Webhook destinations are checked (see "Webhook destinations"). With `allow_private_webhooks`
   on, an admin can still point a webhook at services on the server's own network; only admins can
   create webhooks, so treat that role accordingly.

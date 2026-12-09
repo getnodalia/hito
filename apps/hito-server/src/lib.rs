@@ -9,6 +9,8 @@ pub mod config;
 pub mod error;
 pub mod hub;
 pub mod limiter;
+pub mod mfa_crypto;
+pub mod mfa_service;
 pub mod net_guard;
 pub mod routes;
 pub mod state;
@@ -37,12 +39,16 @@ pub async fn build(config: Config) -> Result<(Router, AppState), hito_storage::S
         .map_err(|_| {
             hito_storage::StoreError::Corrupt("could not initialise password hashing".into())
         })?;
+    let mfa = mfa_service::Mfa::load(&config).map_err(|e| {
+        hito_storage::StoreError::Corrupt(format!("two-step verification key: {e}"))
+    })?;
     let state = AppState {
         store,
         config: Arc::new(config),
         hub: Arc::default(),
         limiter: Arc::default(),
         dummy_hash: dummy_hash.into(),
+        mfa: Arc::new(mfa),
     };
     Ok((router(state.clone()), state))
 }

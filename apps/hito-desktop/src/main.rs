@@ -37,6 +37,7 @@ mod settings;
 mod signin;
 mod templates;
 mod timeline;
+mod two_step;
 mod updates;
 mod view;
 mod widgets;
