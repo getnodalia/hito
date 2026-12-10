@@ -78,6 +78,11 @@ pub fn router() -> Router<AppState> {
             get(webhooks::list).post(webhooks::create),
         )
         .route("/webhooks/{id}", delete(webhooks::remove))
+        .route("/webhooks/{id}/deliveries", get(webhooks::deliveries))
+        .route(
+            "/webhooks/{id}/deliveries/{delivery}/retry",
+            post(webhooks::retry_delivery),
+        )
         .route("/projects", get(projects::list_all))
         .route(
             "/projects/{id}",

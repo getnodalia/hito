@@ -19,4 +19,6 @@ pub struct AppState {
     pub dummy_hash: Arc<str>,
     /// The key that seals two-step verification secrets, and secrets awaiting their first code.
     pub mfa: Arc<Mfa>,
+    /// Wakes the webhook worker when a delivery is queued.
+    pub outbox: Arc<tokio::sync::Notify>,
 }

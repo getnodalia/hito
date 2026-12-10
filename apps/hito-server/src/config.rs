@@ -32,6 +32,9 @@ pub struct Config {
     /// can reach. Turn it on when the receiver (Ágora, a CI hook) lives on the same network.
     /// Link-local addresses, which hold cloud metadata services, are refused either way.
     pub allow_private_webhooks: bool,
+    /// The first delay before a webhook delivery is retried, in milliseconds; later delays grow
+    /// from it (6x, 30x, 180x, ... up to 12 hours). Only tests and unusual networks change it.
+    pub webhook_retry_base_ms: u64,
     /// Where the key that seals two-step verification secrets lives. Defaults to a file beside
     /// the database (`hito.db.mfa-key`), created on first start. Back it up with the database.
     pub mfa_key_file: Option<std::path::PathBuf>,
@@ -123,6 +126,7 @@ impl Default for Config {
             trust_proxy: false,
             allow_insecure_public_bind: false,
             allow_private_webhooks: false,
+            webhook_retry_base_ms: 10_000,
             mfa_key_file: None,
             require_post_quantum: false,
             public_url: None,

@@ -5,7 +5,7 @@ use axum::extract::{Path, State};
 use axum::http::StatusCode;
 use axum::Json;
 use hito_core::{validate, IntegrationId, WorkspaceId};
-use hito_protocol::{CreateWebhookRequest, CreatedWebhook, Webhook};
+use hito_protocol::{CreateWebhookRequest, CreatedWebhook, Webhook, WebhookDelivery};
 use hito_storage::webhooks::{NewWebhook, WEBHOOKS_PER_WORKSPACE_MAX};
 use hito_storage::StoreError;
 
@@ -120,5 +120,51 @@ pub async fn remove(
     // Not a member: not found. A member who is not an admin: forbidden.
     check_admin(&state, row.webhook.workspace_id, &auth).await?;
     state.store.delete_webhook(row.webhook.id).await?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
+/// How many deliveries the log shows.
+const DELIVERY_LOG_LIMIT: i64 = 50;
+
+/// `GET /webhooks/{id}/deliveries`: the newest deliveries and what became of them.
+pub async fn deliveries(
+    State(state): State<AppState>,
+    auth: Auth,
+    Path(id): Path<i64>,
+) -> AppResult<Json<Vec<WebhookDelivery>>> {
+    let row = state
+        .store
+        .webhook(IntegrationId(id))
+        .await?
+        .ok_or_else(AppError::not_found)?;
+    check_admin(&state, row.webhook.workspace_id, &auth).await?;
+    Ok(Json(
+        state
+            .store
+            .deliveries(row.webhook.id, DELIVERY_LOG_LIMIT)
+            .await?,
+    ))
+}
+
+/// `POST /webhooks/{id}/deliveries/{delivery}/retry`: queue a delivery that was given up again.
+pub async fn retry_delivery(
+    State(state): State<AppState>,
+    auth: Auth,
+    Path((id, delivery)): Path<(i64, i64)>,
+) -> AppResult<StatusCode> {
+    let row = state
+        .store
+        .webhook(IntegrationId(id))
+        .await?
+        .ok_or_else(AppError::not_found)?;
+    check_admin(&state, row.webhook.workspace_id, &auth).await?;
+    let queued = state
+        .store
+        .retry_delivery(row.webhook.id, delivery, now_ms())
+        .await?;
+    if !queued {
+        return Err(AppError::not_found());
+    }
+    state.outbox.notify_one();
     Ok(StatusCode::NO_CONTENT)
 }

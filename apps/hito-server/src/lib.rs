@@ -49,6 +49,7 @@ pub async fn build(config: Config) -> Result<(Router, AppState), hito_storage::S
         limiter: Arc::default(),
         dummy_hash: dummy_hash.into(),
         mfa: Arc::new(mfa),
+        outbox: Arc::default(),
     };
     Ok((router(state.clone()), state))
 }
@@ -81,8 +82,12 @@ pub async fn serve_state(
     shutdown: impl std::future::Future<Output = ()> + Send + 'static,
 ) -> std::io::Result<()> {
     let hub = state.hub.clone();
+    // The worker that sends queued webhook deliveries lives exactly as long as this server.
+    let (stop, stopped) = tokio::sync::watch::channel(false);
+    webhooks::spawn_worker(state.clone(), stopped);
     serve(listener, router, async move {
         shutdown.await;
+        let _ = stop.send(true);
         hub.close_all();
     })
     .await

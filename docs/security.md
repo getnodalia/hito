@@ -207,6 +207,10 @@ every delivery: the name is resolved, every address it gives must be allowed, an
 connects to those checked addresses, so a name that later answers differently cannot move it
 (DNS rebinding). Redirects are not followed.
 
+Deliveries wait in the database (`webhook_deliveries`) until sent: their bodies hold metadata only,
+the same as a delivery on the wire, and are removed with the webhook, after 7 days when delivered
+and after 30 days when given up.
+
 **Upgrading from 0.6.x:** a webhook to a private address (Hito to an Ágora on the same host or LAN)
 stops being delivered until `allow_private_webhooks = true` is set in `hito.toml` (or
 `HITO_ALLOW_PRIVATE_WEBHOOKS=1`). The server logs `webhook not delivered` with the reason.

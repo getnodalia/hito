@@ -398,3 +398,110 @@ async fn files_belong_to_their_project_and_go_with_it() {
         "deleting the project deletes its files"
     );
 }
+
+async fn hook_for_outbox(w: &World) -> hito_core::IntegrationId {
+    w.s.create_webhook(
+        NewWebhook {
+            workspace: w.ws,
+            project: None,
+            name: "Ágora",
+            url: "https://agora.example/hook",
+            events: &[],
+            secret: "s",
+        },
+        w.ana,
+        3,
+    )
+    .await
+    .unwrap()
+    .webhook
+    .id
+}
+
+#[tokio::test]
+async fn the_outbox_keeps_a_delivery_until_it_is_delivered() {
+    use crate::webhooks::Attempt;
+    use hito_protocol::DeliveryState;
+
+    let w = world().await;
+    let hook = hook_for_outbox(&w).await;
+    assert!(w
+        .s
+        .enqueue_delivery(hook, "d-1", "task.created", b"{}", 10)
+        .await
+        .unwrap());
+
+    // Due at once; not due before its time once an attempt was scheduled later.
+    let due = w.s.due_deliveries(10, 10).await.unwrap();
+    assert_eq!(due.len(), 1);
+    assert_eq!((due[0].attempts, due[0].delivery_id.as_str()), (0, "d-1"));
+    w.s.delivery_attempted(
+        due[0].id,
+        &Attempt::Retry {
+            at: 500,
+            status: Some(503),
+            error: "busy".into(),
+        },
+        11,
+    )
+    .await
+    .unwrap();
+    assert!(w.s.due_deliveries(499, 10).await.unwrap().is_empty());
+    assert_eq!(w.s.next_delivery_due().await.unwrap(), Some(500));
+    let due = w.s.due_deliveries(500, 10).await.unwrap();
+    assert_eq!(due[0].attempts, 1);
+
+    w.s.delivery_attempted(due[0].id, &Attempt::Delivered { status: 200 }, 501)
+        .await
+        .unwrap();
+    assert!(w.s.due_deliveries(10_000, 10).await.unwrap().is_empty());
+    let log = w.s.deliveries(hook, 10).await.unwrap();
+    assert_eq!(log[0].state, DeliveryState::Delivered);
+    assert_eq!((log[0].attempts, log[0].last_status), (2, Some(200)));
+    assert_eq!(log[0].next_attempt_at, None);
+    // The webhook's own summary follows the last attempt.
+    let row = w.s.webhook(hook).await.unwrap().unwrap();
+    assert_eq!(row.webhook.last_delivery_ok, Some(true));
+
+    // A webhook that is gone queues nothing, and its log goes with it.
+    w.s.delete_webhook(hook).await.unwrap();
+    assert!(!w
+        .s
+        .enqueue_delivery(hook, "d-2", "task.created", b"{}", 600)
+        .await
+        .unwrap());
+    assert!(w.s.deliveries(hook, 10).await.unwrap().is_empty());
+}
+
+#[tokio::test]
+async fn a_full_queue_gives_up_on_its_oldest_delivery_and_old_logs_are_pruned() {
+    use crate::webhooks::{Attempt, PENDING_PER_WEBHOOK_MAX};
+    use hito_protocol::DeliveryState;
+
+    let w = world().await;
+    let hook = hook_for_outbox(&w).await;
+    for i in 0..=PENDING_PER_WEBHOOK_MAX {
+        w.s.enqueue_delivery(hook, &format!("d-{i}"), "task.created", b"{}", 10)
+            .await
+            .unwrap();
+    }
+    let log = w.s.deliveries(hook, i64::MAX).await.unwrap();
+    let pending = log
+        .iter()
+        .filter(|d| d.state == DeliveryState::Pending)
+        .count();
+    assert_eq!(pending as i64, PENDING_PER_WEBHOOK_MAX);
+    let oldest = log.last().unwrap();
+    assert_eq!(oldest.state, DeliveryState::Failed);
+    assert_eq!(oldest.last_error.as_deref(), Some("queue full"));
+
+    // Finished deliveries leave the log after a week (delivered) or a month (failed).
+    let due = w.s.due_deliveries(10, 1).await.unwrap();
+    w.s.delivery_attempted(due[0].id, &Attempt::Delivered { status: 200 }, 10)
+        .await
+        .unwrap();
+    let day = 24 * 60 * 60 * 1_000;
+    assert_eq!(w.s.prune_deliveries(10 + 6 * day).await.unwrap(), 0);
+    assert_eq!(w.s.prune_deliveries(10 + 8 * day).await.unwrap(), 1);
+    assert_eq!(w.s.prune_deliveries(10 + 31 * day).await.unwrap(), 1);
+}
