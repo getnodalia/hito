@@ -35,6 +35,10 @@ pub struct Config {
     /// Where the key that seals two-step verification secrets lives. Defaults to a file beside
     /// the database (`hito.db.mfa-key`), created on first start. Back it up with the database.
     pub mfa_key_file: Option<std::path::PathBuf>,
+    /// Refuse to start a project's encryption group in the classical suite: every new project
+    /// must be post-quantum hybrid, which needs every device that may read it to be Hito 0.9.0
+    /// or later. Off by default. Existing classical projects keep working.
+    pub require_post_quantum: bool,
     /// The address people reach this server at (`https://hito.example.com`), for links in
     /// webhook deliveries. Optional.
     pub public_url: Option<String>,
@@ -120,6 +124,7 @@ impl Default for Config {
             allow_insecure_public_bind: false,
             allow_private_webhooks: false,
             mfa_key_file: None,
+            require_post_quantum: false,
             public_url: None,
             limits: Limits::default(),
             updates: Updates::default(),
@@ -208,6 +213,9 @@ impl Config {
         }
         if let Some(v) = get("HITO_MFA_KEY_FILE") {
             self.mfa_key_file = Some(v.into());
+        }
+        if let Some(v) = get("HITO_REQUIRE_POST_QUANTUM") {
+            self.require_post_quantum = matches!(v.as_str(), "1" | "true" | "yes");
         }
         if let Some(v) = get("HITO_ALLOW_PRIVATE_WEBHOOKS") {
             self.allow_private_webhooks = matches!(v.as_str(), "1" | "true" | "yes");

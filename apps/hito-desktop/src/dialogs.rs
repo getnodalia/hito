@@ -778,6 +778,48 @@ fn invite_body(
     *close |= cancel;
 }
 
+/// What the project's key agreement is, and a warning when it should be better than it is.
+fn suite_lines(ui: &mut Ui, main: &Main, look: &Look, project: ProjectId) {
+    use hito_e2e::Suite;
+    let p = &look.palette;
+    let Some(security) = main.model.security.get(&project) else {
+        return;
+    };
+    ui.add_space(8.0);
+    let line = |ui: &mut Ui, text: &str, tone: egui::Color32| {
+        ui.label(RichText::new(text).size(font_size::SMALL).color(tone));
+    };
+    match security.suite {
+        Some(Suite::Hybrid) => line(
+            ui,
+            tr("Post-quantum: keys are agreed with ML-KEM-768 and X25519."),
+            color(p.text_secondary),
+        ),
+        Some(Suite::Classic) => {
+            line(
+                ui,
+                tr("Classical key agreement (X25519): not protected against quantum computers yet."),
+                color(p.text_secondary),
+            );
+            if security.upgradable {
+                line(
+                    ui,
+                    tr("Every device here supports post-quantum encryption, but this project still uses the classical one."),
+                    color(p.status_warning_fg),
+                );
+            }
+        }
+        None => {}
+    }
+    if security.downgraded {
+        line(
+            ui,
+            tr("This server stopped accepting post-quantum keys it accepted before."),
+            color(p.status_danger_fg),
+        );
+    }
+}
+
 #[allow(clippy::too_many_arguments)]
 fn project_settings(
     ui: &mut Ui,
@@ -802,6 +844,7 @@ fn project_settings(
     );
     ui.add_space(8.0);
     ui.checkbox(archived, tr("Archived (read-only for everyone)"));
+    suite_lines(ui, main, look, id);
 
     let guests: Vec<_> = main
         .model

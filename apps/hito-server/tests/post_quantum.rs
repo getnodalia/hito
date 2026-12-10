@@ -186,3 +186,118 @@ async fn the_server_refuses_what_it_cannot_serve() {
     assert_eq!((status.key_packages, status.key_packages_hybrid), (1, 200));
     server.stop().await;
 }
+
+#[tokio::test]
+async fn a_server_can_require_post_quantum_projects() {
+    let server = Server::start_with(
+        hito_server::config::Config {
+            database: "sqlite::memory:".into(),
+            require_post_quantum: true,
+            ..Default::default()
+        },
+        0,
+    )
+    .await;
+    let (ana, luis, ws) = team(&server).await;
+
+    // Everyone can be hybrid: it works as usual.
+    let project = ana
+        .create_project(ws.id, "Híbrido por política")
+        .await
+        .unwrap();
+    let task = ana.task(project.id, "Primera").await;
+    assert_eq!(suite_of(&ana, project.id).await, Suite::Hybrid);
+    assert_eq!(luis.title(&task).await.as_deref(), Some("Primera"));
+
+    // An older device in the audience would force a classical group, which the server refuses
+    // with a message that says what to do.
+    let (old, _key) = old_device(&server, &luis).await;
+    let second = ana
+        .create_project(ws.id, "Con dispositivo viejo")
+        .await
+        .unwrap();
+    let err = ana.e2e.sync(second.id).await.unwrap_err().to_string();
+    assert!(err.contains("post-quantum"), "{err}");
+    drop(old);
+    server.stop().await;
+}
+
+#[tokio::test]
+async fn a_project_that_could_be_hybrid_says_so() {
+    let server = Server::start("sqlite::memory:").await;
+    let (ana, luis, ws) = team(&server).await;
+    let (old, _old_key) = old_device(&server, &luis).await;
+
+    let project = ana
+        .create_project(ws.id, "Clásico por el viejo")
+        .await
+        .unwrap();
+    ana.task(project.id, "Primera").await;
+    let before = ana.e2e.security(project.id).await;
+    assert_eq!(before.suite, Some(Suite::Classic));
+    assert!(!before.upgradable, "an older device is still listed");
+    assert!(!before.downgraded);
+
+    // Once the older device has signed out, every device that may read it could be hybrid.
+    old.logout().await.unwrap();
+    ana.e2e.sync(project.id).await.unwrap();
+    let after = ana.e2e.security(project.id).await;
+    assert_eq!(after.suite, Some(Suite::Classic));
+    assert!(after.upgradable);
+    server.stop().await;
+}
+
+/// A stand-in server that answers like one that once accepted hybrid key packages and now
+/// refuses them.
+async fn refusing_server() -> String {
+    use axum::routing::{post, put};
+    use axum::{http::StatusCode, Json, Router};
+    let prefix = hito_protocol::API_PREFIX;
+    let app = Router::new()
+        .route(
+            &format!("{prefix}/devices/me"),
+            put(|| async {
+                Json(serde_json::json!({"key_packages": 100, "key_packages_hybrid": 0}))
+            }),
+        )
+        .route(
+            &format!("{prefix}/devices/me/key_packages"),
+            post(|| async {
+                (
+                    StatusCode::BAD_REQUEST,
+                    Json(serde_json::json!({"code": "invalid", "message": "not a valid key package"})),
+                )
+            }),
+        );
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let url = format!("http://{}", listener.local_addr().unwrap());
+    tokio::spawn(async move {
+        axum::serve(listener, app).await.unwrap();
+    });
+    url
+}
+
+async fn open_against_refusing_server(floor: bool) -> bool {
+    let url = refusing_server().await;
+    let client = hito_client::Client::new(hito_client::parse_server_url(&url).unwrap()).unwrap();
+    let user = hito_core::UserId(7);
+    let dir = tempfile::tempdir().unwrap();
+    let path = dir.path().join("device.json");
+    let mut device = hito_e2e::Device::new(user).unwrap();
+    if floor {
+        device.note_hybrid_accepted();
+    }
+    std::fs::write(&path, device.to_bytes().unwrap()).unwrap();
+    let secure = hito_client::Secure::open(&client, user, Some(path))
+        .await
+        .unwrap();
+    secure.downgraded().await
+}
+
+#[tokio::test]
+async fn losing_hybrid_support_is_a_downgrade_only_if_it_was_there_before() {
+    // Never accepted: an older server. Everything works, nothing to warn about.
+    assert!(!open_against_refusing_server(false).await);
+    // Accepted before, refused now: say so.
+    assert!(open_against_refusing_server(true).await);
+}

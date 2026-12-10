@@ -19,7 +19,7 @@ use serde::Serialize;
 use url::Url;
 
 pub use realtime::{connect, Realtime, RealtimeEvent};
-pub use secure::Secure;
+pub use secure::{ProjectSecurity, Secure};
 
 #[derive(Debug, thiserror::Error)]
 pub enum ClientError {

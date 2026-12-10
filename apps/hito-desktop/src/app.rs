@@ -847,6 +847,24 @@ impl Main {
         now: f64,
         notify: bool,
     ) -> Result<(), ClientError> {
+        let result = self.handle_reply(net, reply, now, notify);
+        // Once per session: new projects would silently be classical otherwise.
+        if std::mem::take(&mut self.model.downgrade_unseen) {
+            self.notices.push(
+                tr("This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.")
+                    .to_owned(),
+            );
+        }
+        result
+    }
+
+    fn handle_reply(
+        &mut self,
+        net: &Net,
+        reply: Reply,
+        now: f64,
+        notify: bool,
+    ) -> Result<(), ClientError> {
         match reply {
             Reply::Workspaces(result) => {
                 if let Some(pick) = self.model.set_workspaces(result?) {

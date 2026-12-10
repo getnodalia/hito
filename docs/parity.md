@@ -1,7 +1,7 @@
 # Hito parity matrix
 
-Status: revision 3, 2026-12-10. Audit of Hito 0.6.1 at commit `3c67d00`, plus the changes in the
-pull requests that added this file, two-step verification and (0.9.0) the post-quantum row. Maintained in the same pull request as any capability change.
+Status: revision 4, 2026-12-10. Audit of Hito 0.6.1 at commit `3c67d00`, plus the changes in the
+pull requests that added this file, two-step verification, (0.9.0) the post-quantum row and (0.10.0) downgrade detection, the suite indicator and `require_post_quantum`. Maintained in the same pull request as any capability change.
 
 Levels, never percentages:
 
@@ -87,7 +87,7 @@ separate security mode, never a hidden one; it has not been designed.
 | Two-step verification (TOTP, recovery codes), passkeys | any | 3 for TOTP, 0 for passkeys | TOTP ported from Ágora: secret sealed with a key file, recovery codes, step consumed once, per-account rate limit, Account dialog with QR; API tokens cannot manage it | `tests/mfa.rs` (server), `two_step` and `i18n` tests (desktop). Account deletion removes the factor | Optional per account; no admin-enforced MFA, no passkeys, no SSO. The code is a copy of Ágora's: move it to a shared crate (P1) |
 | Password recovery without email | any | 0 | none (Ágora has it) | | Port with the above |
 | SSO (OIDC, SAML), SCIM, mandatory MFA | Jira, Asana | 0 | none | | After MFA |
-| Post-quantum hybrid key agreement (ML-KEM-768 + X25519) | Signal (PQXDH), Apple iMessage (PQ3) | 3 | `hito-e2e` tests, `tests/post_quantum.rs` | New projects only, when every device can; existing projects stay classical; the MLS suite is an Internet-Draft with provisional code points; device signatures are still Ed25519; the desktop's TLS is classical | Migrate existing groups, ML-DSA signatures, TLS with `X25519MLKEM768` |
+| Post-quantum hybrid key agreement (ML-KEM-768 + X25519) | Signal (PQXDH), Apple iMessage (PQ3) | 3 | `hito-e2e` tests, `tests/post_quantum.rs` | New projects only, when every device can; a server that stops accepting hybrid keys is flagged, project settings show the suite, `require_post_quantum` refuses new classical ones; existing projects stay classical; the MLS suite is an Internet-Draft with provisional code points; device signatures are still Ed25519; the desktop's TLS is classical | Migrate existing groups, ML-DSA signatures, TLS with `X25519MLKEM768` |
 | End-to-end encryption (MLS) | none in the references | 3 | `hito-e2e`, `tests/mvp.rs` | Server can add a device unnoticed (no fingerprint list in the app); no independent audit | Device list with fingerprints, verified identities, external review |
 | Audit log, exportable | Jira | 1 | the project activity log (`Activity`) | Per project, not for administrative actions, not exportable | Workspace audit log |
 | Retention policies, legal hold, DLP | enterprise suites | 0 | none | | |
