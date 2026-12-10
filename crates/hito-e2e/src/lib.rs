@@ -565,6 +565,19 @@ impl Device {
         }
     }
 
+    /// Run `f`, turning a panic inside the MLS libraries into an error. Untrusted bytes reach
+    /// them: libcrux-kem 0.0.9, which the hybrid suite uses, panics on short hybrid keys
+    /// (RUSTSEC-2026-0330 and -0331). A panic leaves the work of this call undone, never a
+    /// crashed app; the caller may retry or drop the project's state.
+    fn guarded<T>(&mut self, f: impl FnOnce(&mut Self) -> Result<T>) -> Result<T> {
+        match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| f(self))) {
+            Ok(result) => result,
+            Err(_) => Err(Error::Mls(
+                "the MLS library panicked on this input and it was refused".into(),
+            )),
+        }
+    }
+
     /// Start `project`'s group with this device alone, running `suite`. Returns its GroupInfo
     /// for the server; call [`Device::abort`] if the server already has a group.
     pub fn create(&mut self, project: ProjectId, from_seq: i64, suite: Suite) -> Result<Vec<u8>> {
@@ -596,6 +609,15 @@ impl Device {
     /// Join `project`'s group from the server's latest GroupInfo, by an external commit.
     /// Messages sent before this device joined stay unreadable to it.
     pub fn join(
+        &mut self,
+        project: ProjectId,
+        group_info_bytes: &[u8],
+        from_seq: i64,
+    ) -> Result<Pending> {
+        self.guarded(|d| d.join_inner(project, group_info_bytes, from_seq))
+    }
+
+    fn join_inner(
         &mut self,
         project: ProjectId,
         group_info_bytes: &[u8],
@@ -670,6 +692,14 @@ impl Device {
         project: ProjectId,
         key_packages: &[(Leaf, Vec<u8>)],
     ) -> Result<Option<(Pending, Vec<u8>)>> {
+        self.guarded(|d| d.add_inner(project, key_packages))
+    }
+
+    fn add_inner(
+        &mut self,
+        project: ProjectId,
+        key_packages: &[(Leaf, Vec<u8>)],
+    ) -> Result<Option<(Pending, Vec<u8>)>> {
         let mut group = self.group(project)?;
         if group.pending_commit().is_some() {
             return Err(Error::Pending);
@@ -732,6 +762,10 @@ impl Device {
     /// Enter `project`'s group through a Welcome that another member sent with the commit at
     /// log entry `seq`. Everything after that entry is readable.
     pub fn welcome(&mut self, project: ProjectId, bytes: &[u8], seq: i64) -> Result<()> {
+        self.guarded(|d| d.welcome_inner(project, bytes, seq))
+    }
+
+    fn welcome_inner(&mut self, project: ProjectId, bytes: &[u8], seq: i64) -> Result<()> {
         let MlsMessageBodyIn::Welcome(welcome) = MlsMessageIn::tls_deserialize_exact(bytes)
             .map_err(|_| Error::Malformed)?
             .extract()
@@ -756,6 +790,14 @@ impl Device {
     /// Remove every device for which `keep` answers false (people who left the project, devices
     /// that signed out). `None` when there is nobody to remove.
     pub fn remove(
+        &mut self,
+        project: ProjectId,
+        keep: impl Fn(&Leaf) -> bool,
+    ) -> Result<Option<Pending>> {
+        self.guarded(|d| d.remove_inner(project, keep))
+    }
+
+    fn remove_inner(
         &mut self,
         project: ProjectId,
         keep: impl Fn(&Leaf) -> bool,
@@ -791,6 +833,10 @@ impl Device {
 
     /// The server accepted this device's commit (or group) as entry `seq`.
     pub fn confirm(&mut self, project: ProjectId, seq: Option<i64>) -> Result<()> {
+        self.guarded(|d| d.confirm_inner(project, seq))
+    }
+
+    fn confirm_inner(&mut self, project: ProjectId, seq: Option<i64>) -> Result<()> {
         let mut group = self.group(project)?;
         if group.pending_commit().is_some() {
             group.merge_pending_commit(&self.provider).map_err(mls)?;
@@ -938,6 +984,10 @@ impl Device {
 
     /// Process the next entry of `project`'s log. Entries must come in order.
     pub fn process(&mut self, project: ProjectId, entry: &Entry) -> Result<Outcome> {
+        self.guarded(|d| d.process_inner(project, entry))
+    }
+
+    fn process_inner(&mut self, project: ProjectId, entry: &Entry) -> Result<Outcome> {
         let state = self.project(project);
         if entry.seq <= state.last_seq {
             return Ok(Outcome::Skipped);
