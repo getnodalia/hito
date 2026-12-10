@@ -2,7 +2,7 @@
 //! List, Milestones, Activity).
 
 use egui::{
-    vec2, Align, Color32, CornerRadius, Layout, Margin, Rect, RichText, Sense, Stroke, Ui,
+    pos2, vec2, Align, Color32, CornerRadius, Layout, Margin, Rect, RichText, Sense, Stroke, Ui,
     UiBuilder,
 };
 use hito_core::{Priority, Progress, ProjectId, Status};
@@ -218,95 +218,131 @@ fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
                 ui.add_space(gap);
             }
 
-            subheading(ui, look, tr("Projects"));
-            if projects.is_empty() {
-                muted(ui, look, tr("No projects yet."));
-                if model
-                    .current_workspace()
-                    .is_some_and(|w| w.role.can_create_project())
-                    && cr::primary_button(ui, look, tr("New project"), true).clicked()
-                {
-                    actions.push(Action::Dialog(Dialog::new_project()));
+            let projects_ui = |ui: &mut Ui, actions: &mut Vec<Action>| {
+                subheading(ui, look, tr("Projects"));
+                if projects.is_empty() {
+                    muted(ui, look, tr("No projects yet."));
+                    if model
+                        .current_workspace()
+                        .is_some_and(|w| w.role.can_create_project())
+                        && cr::primary_button(ui, look, tr("New project"), true).clicked()
+                    {
+                        actions.push(Action::Dialog(Dialog::new_project()));
+                    }
                 }
-            }
-            for project in &projects {
-                let progress = model.progress(project);
-                let response = cr::island(look)
-                    .fill(color(p.surface_sunken))
-                    .stroke(Stroke::new(1.0, color(p.border_subtle)))
-                    .inner_margin(Margin::symmetric(14, 12))
-                    .show(ui, |ui| {
-                        ui.set_width(ui.available_width());
-                        ui.horizontal(|ui| {
-                            ui.spacing_mut().item_spacing.x = 8.0;
-                            egui::Frame::NONE
-                                .fill(color(p.accent_subtle))
-                                .corner_radius(CornerRadius::same(8))
-                                .inner_margin(Margin::same(6))
-                                .show(ui, |ui| {
-                                    icon(ui, "folder", 16.0, color(p.accent_text));
-                                });
-                            ui.vertical(|ui| {
-                                ui.spacing_mut().item_spacing.y = 0.0;
-                                ui.label(
-                                    RichText::new(&project.name)
-                                        .strong()
-                                        .size(font_size::LARGE)
-                                        .color(color(p.text_primary)),
-                                );
-                                muted(
-                                    ui,
-                                    look,
-                                    &trf(
-                                        "{} of {} done",
-                                        &[&progress.done.to_string(), &progress.total.to_string()],
-                                    ),
-                                );
-                            });
-                            crate::widgets::trailing(ui, |ui| {
-                                ui.label(
-                                    RichText::new(format!("{} %", progress.percent()))
-                                        .strong()
-                                        .size(font_size::LARGE)
-                                        .color(color(p.text_primary)),
-                                );
-                                if project.overdue > 0 {
-                                    let (fg, bg) = (p.status_danger_fg, p.status_danger_bg);
-                                    chip(
-                                        ui,
-                                        &trf("{} overdue", &[&project.overdue.to_string()]),
-                                        color(fg),
-                                        color(bg),
+                for project in &projects {
+                    let progress = model.progress(project);
+                    let response = cr::island(look)
+                        .fill(color(p.surface_sunken))
+                        .stroke(Stroke::new(1.0, color(p.border_subtle)))
+                        .inner_margin(Margin::symmetric(14, 12))
+                        .show(ui, |ui| {
+                            ui.set_width(ui.available_width());
+                            ui.horizontal(|ui| {
+                                ui.spacing_mut().item_spacing.x = 8.0;
+                                egui::Frame::NONE
+                                    .fill(color(p.accent_subtle))
+                                    .corner_radius(CornerRadius::same(8))
+                                    .inner_margin(Margin::same(6))
+                                    .show(ui, |ui| {
+                                        icon(ui, "folder", 16.0, color(p.accent_text));
+                                    });
+                                ui.vertical(|ui| {
+                                    ui.spacing_mut().item_spacing.y = 0.0;
+                                    ui.label(
+                                        RichText::new(&project.name)
+                                            .strong()
+                                            .size(font_size::LARGE)
+                                            .color(color(p.text_primary)),
                                     );
-                                }
+                                    muted(
+                                        ui,
+                                        look,
+                                        &trf(
+                                            "{} of {} done",
+                                            &[
+                                                &progress.done.to_string(),
+                                                &progress.total.to_string(),
+                                            ],
+                                        ),
+                                    );
+                                });
+                                crate::widgets::trailing(ui, |ui| {
+                                    ui.label(
+                                        RichText::new(format!("{} %", progress.percent()))
+                                            .strong()
+                                            .size(font_size::LARGE)
+                                            .color(color(p.text_primary)),
+                                    );
+                                    if project.overdue > 0 {
+                                        let (fg, bg) = (p.status_danger_fg, p.status_danger_bg);
+                                        chip(
+                                            ui,
+                                            &trf("{} overdue", &[&project.overdue.to_string()]),
+                                            color(fg),
+                                            color(bg),
+                                        );
+                                    }
+                                });
                             });
-                        });
-                        ui.add_space(4.0);
-                        crate::widgets::bar(ui, look, progress);
-                    })
-                    .response
-                    .interact(Sense::click());
-                if response.clicked() {
-                    actions.push(Action::ShowPage(Page::Project(project.id)));
+                            ui.add_space(4.0);
+                            crate::widgets::bar(ui, look, progress);
+                        })
+                        .response
+                        .interact(Sense::click());
+                    if response.clicked() {
+                        actions.push(Action::ShowPage(Page::Project(project.id)));
+                    }
+                    ui.add_space(6.0);
                 }
-                ui.add_space(6.0);
-            }
-
-            subheading(ui, look, tr("Due soon"));
-            let soon: Vec<_> = mine
-                .iter()
-                .filter(|r| r.task.due_at.is_some_and(|d| dates::days_until(d) <= 7))
-                .take(8)
-                .collect();
-            if soon.is_empty() {
-                muted(
-                    ui,
-                    look,
-                    tr("Nothing of yours is due in the next seven days."),
-                );
-            }
-            for r in soon {
-                task_row(ui, main, look, &r.task, Some(&r.project_name), actions);
+            };
+            let soon_ui = |ui: &mut Ui, actions: &mut Vec<Action>| {
+                subheading(ui, look, tr("Due soon"));
+                let soon: Vec<_> = mine
+                    .iter()
+                    .filter(|r| r.task.due_at.is_some_and(|d| dates::days_until(d) <= 7))
+                    .take(8)
+                    .collect();
+                if soon.is_empty() {
+                    muted(
+                        ui,
+                        look,
+                        tr("Nothing of yours is due in the next seven days."),
+                    );
+                }
+                for r in soon {
+                    task_row(ui, main, look, &r.task, Some(&r.project_name), actions);
+                }
+            };
+            // Wide windows put what is due beside the projects; narrow ones stack them.
+            let width = ui.available_width();
+            if width >= 980.0 {
+                let gap = 24.0;
+                let left = ((width - gap) * 0.6).floor();
+                let right = width - gap - left;
+                ui.horizontal_top(|ui| {
+                    ui.spacing_mut().item_spacing.x = 0.0;
+                    ui.allocate_ui_with_layout(
+                        vec2(left, 0.0),
+                        Layout::top_down(Align::Min),
+                        |ui| {
+                            ui.set_width(left);
+                            projects_ui(ui, actions);
+                        },
+                    );
+                    ui.add_space(gap);
+                    ui.allocate_ui_with_layout(
+                        vec2(right, 0.0),
+                        Layout::top_down(Align::Min),
+                        |ui| {
+                            ui.set_width(right);
+                            soon_ui(ui, actions);
+                        },
+                    );
+                });
+            } else {
+                projects_ui(ui, actions);
+                soon_ui(ui, actions);
             }
         });
 }
@@ -421,9 +457,27 @@ fn task_row(
     project: Option<&str>,
     actions: &mut Vec<Action>,
 ) {
+    task_row_with(ui, main, look, task, project, true, actions);
+}
+
+/// `show_status` is off where the heading already says it (a list grouped by status).
+fn task_row_with(
+    ui: &mut Ui,
+    main: &Main,
+    look: &Look,
+    task: &Task,
+    project: Option<&str>,
+    show_status: bool,
+    actions: &mut Vec<Action>,
+) {
     let p = &look.palette;
     let selected = main.task == Some(task.id);
-    let (rect, response) = ui.allocate_exact_size(vec2(ui.available_width(), 36.0), Sense::click());
+    // In a narrow column the chips go on a second line instead of over the title.
+    let compact = ui.available_width() < 560.0;
+    let (rect, response) = ui.allocate_exact_size(
+        vec2(ui.available_width(), if compact { 54.0 } else { 36.0 }),
+        Sense::click(),
+    );
     let fill = if selected {
         color(p.accent_subtle)
     } else if response.hovered() {
@@ -459,20 +513,64 @@ fn task_row(
     if done {
         text = text.strikethrough();
     }
-    ui.add(egui::Label::new(text).truncate().selectable(false));
-    crate::widgets::trailing(ui, |ui| {
-        if let Some(user) = task.assignee_id {
-            let name = main.model.name_of(user).unwrap_or("?");
-            avatar(ui, look, user.0, name, 22.0, None);
-        }
-        due_chip(ui, look, task);
-        plan_chips(ui, main, look, task);
-        let (fg, bg) = status_colors(look, task.status);
-        chip(ui, status_name(task.status), fg, bg);
-        if let Some(project) = project {
-            muted(ui, look, project);
-        }
-    });
+    if compact {
+        crate::widgets::trailing(ui, |ui| {
+            if let Some(user) = task.assignee_id {
+                let name = main.model.name_of(user).unwrap_or("?");
+                avatar(ui, look, user.0, name, 22.0, None);
+            }
+        });
+        // `trailing` reserved nothing, so the text block stops short of the avatar by hand.
+        let block = (rect.width() - 8.0 - 26.0 - 8.0 - 22.0 - 12.0).max(80.0);
+        let mut text_ui = ui.new_child(
+            UiBuilder::new()
+                .max_rect(Rect::from_min_size(
+                    pos2(rect.left() + 8.0 + 26.0, rect.top() + 6.0),
+                    vec2(block, rect.height() - 8.0),
+                ))
+                .layout(Layout::top_down(Align::Min)),
+        );
+        let ui = &mut text_ui;
+        ui.spacing_mut().item_spacing.y = 3.0;
+        ui.add(egui::Label::new(text).truncate().selectable(false));
+        ui.horizontal(|ui| {
+            ui.spacing_mut().interact_size.y = 20.0;
+            ui.spacing_mut().item_spacing.x = 6.0;
+            if let Some(project) = project {
+                ui.add(
+                    egui::Label::new(
+                        RichText::new(project)
+                            .size(font_size::SMALL)
+                            .color(color(p.text_secondary)),
+                    )
+                    .truncate(),
+                );
+            }
+            if show_status {
+                let (fg, bg) = status_colors(look, task.status);
+                chip(ui, status_name(task.status), fg, bg);
+            }
+            due_chip(ui, look, task);
+            plan_chips(ui, main, look, task);
+        });
+    } else {
+        ui.add(egui::Label::new(text).truncate().selectable(false));
+        crate::widgets::trailing(ui, |ui| {
+            if let Some(user) = task.assignee_id {
+                let name = main.model.name_of(user).unwrap_or("?");
+                avatar(ui, look, user.0, name, 22.0, None);
+            }
+            due_chip(ui, look, task);
+            plan_chips(ui, main, look, task);
+            if show_status {
+                let (fg, bg) = status_colors(look, task.status);
+                chip(ui, status_name(task.status), fg, bg);
+            }
+            if let Some(project) = project {
+                muted(ui, look, project);
+            }
+        });
+    }
     if response.clicked() && !check.clicked() {
         actions.push(Action::OpenTask(task.id));
     }
@@ -971,7 +1069,8 @@ fn list_view(ui: &mut Ui, main: &Main, look: &Look, id: ProjectId, actions: &mut
                 }
                 subheading(ui, look, &heading);
                 for task in rows {
-                    task_row(ui, main, look, task, None, actions);
+                    let by_status = main.filters.group == Group::Status;
+                    task_row_with(ui, main, look, task, None, !by_status, actions);
                 }
             }
             if !any {

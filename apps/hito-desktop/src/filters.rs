@@ -153,7 +153,7 @@ pub fn bar(
 ) {
     let p = &look.palette;
     let mut who_options = vec![
-        (Who::Anyone, tr("Anyone").to_string()),
+        (Who::Anyone, tr("Any assignee").to_string()),
         (Who::Me, tr("Me").to_string()),
         (Who::Nobody, tr("Unassigned").to_string()),
     ];

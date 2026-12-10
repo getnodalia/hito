@@ -124,10 +124,17 @@ pub fn show(
             let half = ((width - 10.0) / 2.0).max(280.0);
             ui.horizontal_top(|ui| {
                 ui.spacing_mut().item_spacing.x = 10.0;
-                panel(ui, look, half, tr("Open tasks, last 30 days"), |ui| {
-                    line_chart(ui, look, &burndown);
-                });
-                panel(ui, look, half, tr("Tasks done per week"), |ui| {
+                panel(
+                    ui,
+                    look,
+                    half,
+                    192.0,
+                    tr("Open tasks, last 30 days"),
+                    |ui| {
+                        line_chart(ui, look, &burndown);
+                    },
+                );
+                panel(ui, look, half, 192.0, tr("Tasks done per week"), |ui| {
                     bar_chart(ui, look, &weekly);
                     let average = weekly.iter().sum::<u32>() as f32 / weekly.len().max(1) as f32;
                     forecast(ui, look, open.len(), average, now);
@@ -136,10 +143,10 @@ pub fn show(
             ui.add_space(10.0);
             ui.horizontal_top(|ui| {
                 ui.spacing_mut().item_spacing.x = 10.0;
-                panel(ui, look, half, tr("Workload"), |ui| {
+                panel(ui, look, half, 220.0, tr("Workload"), |ui| {
                     workload(ui, main, look, &tasks);
                 });
-                panel(ui, look, half, tr("Where tasks stand"), |ui| {
+                panel(ui, look, half, 220.0, tr("Where tasks stand"), |ui| {
                     standing(ui, look, &tasks);
                 });
             });
@@ -170,13 +177,22 @@ fn figure(ui: &mut Ui, look: &Look, width: f32, value: &str, label: &str, tint: 
         });
 }
 
-fn panel(ui: &mut Ui, look: &Look, width: f32, title: &str, body: impl FnOnce(&mut Ui)) {
+/// `height` is the least inner height, so the two panels of a row end on the same line.
+fn panel(
+    ui: &mut Ui,
+    look: &Look,
+    width: f32,
+    height: f32,
+    title: &str,
+    body: impl FnOnce(&mut Ui),
+) {
     let p = &look.palette;
     cr::island(look)
         .fill(color(p.surface_window))
         .inner_margin(Margin::symmetric(14, 12))
         .show(ui, |ui| {
             ui.set_width(width - 28.0);
+            ui.set_min_height(height);
             ui.vertical(|ui| {
                 ui.label(RichText::new(title).strong().color(color(p.text_primary)));
                 ui.add_space(8.0);
