@@ -55,6 +55,7 @@ database = "sqlite:///var/lib/hito/hito.db"
 registration = "invite_only"   # subsequent accounts require invitations
 trust_proxy = true             # the proxy below terminates TLS
 allow_private_webhooks = true  # only if a webhook receiver (Ágora) is on this network
+# require_post_quantum = true  # refuse new classical projects (every device on 0.9.0+)
 ```
 
 Webhooks may not reach private addresses (this computer, `10.x`, `192.168.x`) unless

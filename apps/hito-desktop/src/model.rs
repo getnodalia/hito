@@ -23,6 +23,8 @@ pub struct Opened {
     pub subjects: Vec<(ActivityId, String)>,
     /// Whether this device holds each project's keys (false: waiting for a teammate's device).
     pub keys: Vec<(ProjectId, bool)>,
+    /// What each project's encryption is and could be.
+    pub security: Vec<(ProjectId, hito_client::ProjectSecurity)>,
 }
 
 /// One project's loaded tasks, milestones and recent activity.
@@ -95,6 +97,11 @@ pub struct Model {
     pub description_text: HashMap<ProjectId, String>,
     pub subject_text: HashMap<ActivityId, String>,
     pub keys: HashMap<ProjectId, bool>,
+    /// What each project's encryption is and could be.
+    pub security: HashMap<ProjectId, hito_client::ProjectSecurity>,
+    /// The post-quantum downgrade has been seen and not yet told to the person.
+    pub downgrade_unseen: bool,
+    downgrade_noted: bool,
     pub online: HashSet<UserId>,
     pub connection: Connection,
     pub tokens: Vec<ApiToken>,
@@ -119,6 +126,9 @@ impl Model {
             description_text: HashMap::new(),
             subject_text: HashMap::new(),
             keys: HashMap::new(),
+            security: HashMap::new(),
+            downgrade_unseen: false,
+            downgrade_noted: false,
             online: HashSet::new(),
             connection: Connection::Connecting,
             tokens: Vec::new(),
@@ -417,6 +427,13 @@ impl Model {
         self.description_text.extend(opened.descriptions);
         self.subject_text.extend(opened.subjects);
         self.keys.extend(opened.keys);
+        for (project, security) in opened.security {
+            if security.downgraded && !self.downgrade_noted {
+                self.downgrade_noted = true;
+                self.downgrade_unseen = true;
+            }
+            self.security.insert(project, security);
+        }
     }
 
     // --- Events -----------------------------------------------------------------------------------

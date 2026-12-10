@@ -390,3 +390,19 @@ fn a_saved_device_keeps_its_hybrid_group() {
         "Lanzamiento"
     );
 }
+
+#[test]
+fn the_hybrid_floor_is_saved_and_files_from_before_it_still_load() {
+    let mut ana = device(1);
+    assert!(!ana.hybrid_floor());
+    ana.note_hybrid_accepted();
+    let again = Device::from_bytes(&ana.to_bytes().unwrap()).unwrap();
+    assert!(again.hybrid_floor());
+
+    // A device file written before the flag existed has no such field: it loads as "never".
+    let saved: serde_json::Value = serde_json::from_slice(&device(2).to_bytes().unwrap()).unwrap();
+    let mut old = saved.clone();
+    old["state"].as_object_mut().unwrap().remove("hybrid_floor");
+    let loaded = Device::from_bytes(&serde_json::to_vec(&old).unwrap()).unwrap();
+    assert!(!loaded.hybrid_floor());
+}

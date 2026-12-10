@@ -204,6 +204,10 @@ async fn note_keys(secure: &Secure, project: ProjectId, opened: &mut Opened) {
     let has = secure.has_keys(project).await;
     opened.keys.retain(|(p, _)| *p != project);
     opened.keys.push((project, has));
+    opened.security.retain(|(p, _)| *p != project);
+    opened
+        .security
+        .push((project, secure.security(project).await));
 }
 
 async fn open_tasks(secure: &Secure, tasks: &[Task], opened: &mut Opened) {
