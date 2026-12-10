@@ -339,7 +339,7 @@ async fn other_workspaces_and_strangers_are_refused_everywhere() {
             .await
             .err()
             .and_then(|e| e.code()),
-        eva.claim_key_packages(project.id, Vec::new())
+        eva.claim_key_packages(project.id, Vec::new(), None)
             .await
             .err()
             .and_then(|e| e.code()),

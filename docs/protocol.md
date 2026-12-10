@@ -65,13 +65,13 @@ Everything else (statuses, priorities, dates, ids, ranks) is plain JSON.
 
 | Method and path | What |
 |---|---|
-| `PUT /devices/me` | `{public_key}`: this session's device (its MLS signature key) → key packages left |
-| `POST /devices/me/key_packages` | `{key_packages}`: publish MLS key packages of this device |
-| `GET /projects/{id}/mls?after=` | The project's epoch, latest GroupInfo, the devices that may read it, its log after `after`, and a Welcome waiting for this device |
+| `PUT /devices/me` | `{public_key}`: this session's device (its MLS signature key) → `{key_packages, key_packages_hybrid}` left (classical and post-quantum hybrid) |
+| `POST /devices/me/key_packages` | `{key_packages}`: publish MLS key packages of this device, of either suite (the server reads the suite from each package and keeps a stock of 200 per suite) |
+| `GET /projects/{id}/mls?after=` | The project's epoch, latest GroupInfo, the devices that may read it (each with `hybrid`: it can join post-quantum hybrid groups), its log after `after`, and a Welcome waiting for this device |
 | `POST /projects/{id}/mls/group` | `{group_info}`: start the project's group at epoch 0 (`409` if it exists) |
 | `POST /projects/{id}/mls/commit` | `{commit, group_info, welcome?, welcome_to}` made at the current epoch → `{seq, epoch}`; `stale_epoch` if another commit came first |
 | `POST /projects/{id}/mls/keys` | `{data}`: an MLS application message carrying the project's keys, for the devices in the group |
-| `POST /projects/{id}/mls/key_packages` | `{devices}`: claim one key package of each device that may read the project |
+| `POST /projects/{id}/mls/key_packages` | `{devices, suite?}`: claim one key package of each device that may read the project, for the MLS ciphersuite code `suite` (absent = classical; unknown = 400) |
 
 Binary fields are base64. The server checks group ids, epochs and that a key package belongs to
 the device publishing it, which it can do without any key; it never decrypts.
