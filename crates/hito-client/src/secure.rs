@@ -16,10 +16,10 @@ use std::sync::Arc;
 use base64::engine::general_purpose::STANDARD;
 use base64::Engine;
 use hito_core::{validate, ProjectId, UserId};
-use hito_e2e::{Device, Entry, Field, Leaf, Outcome};
+use hito_e2e::{Device, Entry, Field, Leaf, Outcome, Suite};
 use hito_protocol::{
-    Activity, ApiError, Comment, CommitRequest, ErrorCode, Milestone, MilestoneContent, MlsState,
-    Project, Sealed, Task, TaskContent,
+    Activity, ApiError, Comment, CommitRequest, DeviceStatus, ErrorCode, Milestone,
+    MilestoneContent, MlsState, Project, Sealed, Task, TaskContent,
 };
 use serde::de::DeserializeOwned;
 use serde::Serialize;
@@ -107,6 +107,8 @@ pub enum Change {
 struct Inner {
     device: Device,
     path: Option<PathBuf>,
+    /// The server refused hybrid key packages: it predates them. Not saved; asked again next run.
+    hybrid_refused: bool,
 }
 
 impl Inner {
@@ -142,14 +144,28 @@ fn write_private(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
     std::fs::rename(&tmp, path)
 }
 
-/// Keep enough key packages on the server for others to add this device while it is away.
-async fn replenish(client: &Client, inner: &mut Inner, left: u32) -> Result<()> {
-    if left >= KEY_PACKAGES_LOW {
-        return Ok(());
+/// Keep enough key packages on the server for others to add this device while it is away: some
+/// for each suite. A server that predates the hybrid suite refuses its packages; the device then
+/// stops offering them for as long as this process runs and everything else works as before
+/// (projects simply stay classical).
+async fn replenish(client: &Client, inner: &mut Inner, status: &DeviceStatus) -> Result<()> {
+    if status.key_packages < KEY_PACKAGES_LOW {
+        publish(client, inner, Suite::Classic).await?;
     }
+    if status.key_packages_hybrid < KEY_PACKAGES_LOW && !inner.hybrid_refused {
+        match publish(client, inner, Suite::Hybrid).await {
+            Ok(()) => {}
+            Err(ClientError::Api { status: 400, .. }) => inner.hybrid_refused = true,
+            Err(e) => return Err(e),
+        }
+    }
+    Ok(())
+}
+
+async fn publish(client: &Client, inner: &mut Inner, suite: Suite) -> Result<()> {
     let packages = inner
         .device
-        .key_packages(KEY_PACKAGES_BATCH)
+        .key_packages(suite, KEY_PACKAGES_BATCH)
         .map_err(crypto)?;
     // Save the private halves before the public ones are out.
     inner.save()?;
@@ -191,11 +207,15 @@ impl Secure {
             None => Device::new(user).map_err(crypto)?,
         };
         let fingerprint = device.fingerprint();
-        let mut inner = Inner { device, path };
+        let mut inner = Inner {
+            device,
+            path,
+            hybrid_refused: false,
+        };
         let status = client
             .register_device(&STANDARD.encode(inner.device.public_key()))
             .await?;
-        replenish(client, &mut inner, status.key_packages).await?;
+        replenish(client, &mut inner, &status).await?;
         inner.save()?;
         Ok(Secure {
             client: client.clone(),
@@ -340,7 +360,7 @@ impl Secure {
                         .client
                         .register_device(&STANDARD.encode(inner.device.public_key()))
                         .await?;
-                    return replenish(&self.client, inner, status.key_packages).await;
+                    return replenish(&self.client, inner, &status).await;
                 }
             }
         }
@@ -353,9 +373,17 @@ impl Secure {
             let state = self.client.mls_state(project, None).await?;
             match &state.group_info {
                 None => {
+                    // A group is hybrid only if every device that may read it can be added to
+                    // one; any other (an older Hito, say) keeps the project classical.
+                    let suite =
+                        if !state.devices.is_empty() && state.devices.iter().all(|d| d.hybrid) {
+                            Suite::Hybrid
+                        } else {
+                            Suite::Classic
+                        };
                     let info = inner
                         .device
-                        .create(project, state.last_seq)
+                        .create(project, state.last_seq, suite)
                         .map_err(crypto)?;
                     match self
                         .client
@@ -470,7 +498,15 @@ impl Secure {
         if missing.is_empty() {
             return Ok(true);
         }
-        let claimed = self.client.claim_key_packages(project, missing).await?;
+        let suite = inner.device.suite(project).unwrap_or(Suite::Classic);
+        let claimed = self
+            .client
+            .claim_key_packages(
+                project,
+                missing,
+                (suite != Suite::Classic).then(|| suite.code()),
+            )
+            .await?;
         let packages: Vec<(Leaf, Vec<u8>)> = claimed
             .iter()
             .filter_map(|c| {

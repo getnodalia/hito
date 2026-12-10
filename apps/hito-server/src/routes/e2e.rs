@@ -11,7 +11,7 @@ use axum::Json;
 use base64::engine::general_purpose::STANDARD;
 use base64::Engine;
 use hito_core::{ProjectId, UserId};
-use hito_e2e::Kind;
+use hito_e2e::{Kind, Suite};
 use hito_protocol::{
     ClaimKeyPackagesRequest, ClaimedKeyPackage, CommitRequest, CommitResponse, CreateGroupRequest,
     Device, DeviceStatus, MlsEntry, MlsState, MlsWelcome, PublishKeyPackagesRequest,
@@ -75,9 +75,17 @@ fn check_group_info(project: ProjectId, bytes: &[u8]) -> AppResult<u64> {
 }
 
 async fn device_status(state: &AppState, key: &[u8]) -> AppResult<Json<DeviceStatus>> {
-    let count = state.store.key_package_count(key).await?;
+    let classic = state
+        .store
+        .key_package_count(key, Suite::Classic.code())
+        .await?;
+    let hybrid = state
+        .store
+        .key_package_count(key, Suite::Hybrid.code())
+        .await?;
     Ok(Json(DeviceStatus {
-        key_packages: u32::try_from(count).unwrap_or(0),
+        key_packages: u32::try_from(classic).unwrap_or(0),
+        key_packages_hybrid: u32::try_from(hybrid).unwrap_or(0),
     }))
 }
 
@@ -121,10 +129,14 @@ pub async fn publish_key_packages(
     Json(req): Json<PublishKeyPackagesRequest>,
 ) -> AppResult<Json<DeviceStatus>> {
     let key = own_device(&state, &auth).await?;
-    let have = state.store.key_package_count(&key).await?;
-    let room = usize::try_from(KEY_PACKAGES_MAX.saturating_sub(have)).unwrap_or(0);
-    if req.key_packages.len() > room {
-        return Err(AppError::invalid("too many key packages; publish fewer"));
+    // Each suite has its own stock, so the hybrid packages never crowd out the classical ones.
+    let mut room = std::collections::HashMap::new();
+    for suite in [Suite::Classic, Suite::Hybrid] {
+        let have = state.store.key_package_count(&key, suite.code()).await?;
+        room.insert(
+            suite,
+            usize::try_from(KEY_PACKAGES_MAX.saturating_sub(have)).unwrap_or(0),
+        );
     }
     let mut packages = Vec::with_capacity(req.key_packages.len());
     for kp in &req.key_packages {
@@ -132,12 +144,17 @@ pub async fn publish_key_packages(
             return Err(AppError::invalid("a key package is too large"));
         }
         let bytes = decode("key_packages", kp)?;
-        let leaf = hito_e2e::inspect_key_package(&bytes)
+        let (leaf, suite) = hito_e2e::inspect_key_package(&bytes)
             .map_err(|_| AppError::invalid("not a valid key package"))?;
         if leaf.user != auth.user.id || leaf.public_key != key {
             return Err(AppError::invalid("a key package belongs to another device"));
         }
-        packages.push(bytes);
+        let left = room.entry(suite).or_insert(0);
+        if *left == 0 {
+            return Err(AppError::invalid("too many key packages; publish fewer"));
+        }
+        *left -= 1;
+        packages.push((suite.code(), bytes));
     }
     state
         .store
@@ -168,6 +185,12 @@ pub async fn claim_key_packages(
     if req.devices.len() > DEVICES_PER_REQUEST_MAX {
         return Err(AppError::invalid("too many devices"));
     }
+    let suite = match req.suite {
+        None => Suite::Classic,
+        Some(code) => {
+            Suite::from_code(code).ok_or_else(|| AppError::invalid("unknown ciphersuite"))?
+        }
+    };
     let allowed = allowed_devices(&state, access.id()).await?;
     let mut out = Vec::new();
     for wanted in &req.devices {
@@ -175,11 +198,12 @@ pub async fn claim_key_packages(
         let Some((user, _)) = allowed.iter().find(|(_, k)| *k == key) else {
             continue;
         };
-        if let Some(kp) = state.store.claim_key_package(&key).await? {
+        if let Some(kp) = state.store.claim_key_package(&key, suite.code()).await? {
             out.push(ClaimedKeyPackage {
                 device: Device {
                     user_id: *user,
                     public_key: wanted.clone(),
+                    hybrid: false,
                 },
                 key_package: STANDARD.encode(kp),
             });
@@ -209,14 +233,19 @@ pub async fn state(
         Some(key) => state.store.welcome(project, &key).await?,
         None => None,
     };
-    let devices = allowed_devices(&state, access.id())
-        .await?
-        .into_iter()
-        .map(|(user_id, key)| Device {
+    let mut devices = Vec::new();
+    for (user_id, key) in allowed_devices(&state, access.id()).await? {
+        let hybrid = state
+            .store
+            .key_package_count(&key, Suite::Hybrid.code())
+            .await?
+            > 0;
+        devices.push(Device {
             user_id,
             public_key: STANDARD.encode(key),
-        })
-        .collect();
+            hybrid,
+        });
+    }
     let last_seq = state.store.mls_last_seq(project).await?;
     let (entries, has_more) = match q.after {
         Some(after) => {

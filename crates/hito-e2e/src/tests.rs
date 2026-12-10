@@ -8,6 +8,8 @@ struct Server {
     log: Vec<Entry>,
     epoch: u64,
     info: Option<Vec<u8>>,
+    /// The suite the first device creates the group with.
+    suite: Suite,
 }
 
 impl Server {
@@ -53,7 +55,7 @@ impl Server {
         let from = self.log.len() as i64;
         match self.info.clone() {
             None => {
-                self.info = Some(d.create(P, from).unwrap());
+                self.info = Some(d.create(P, from, self.suite).unwrap());
                 d.confirm(P, None).unwrap();
                 let share = d.rotate(P).unwrap();
                 self.post(d, share);
@@ -213,7 +215,7 @@ fn an_offline_device_is_added_with_its_key_package() {
     let (mut ana, mut ben) = (device(1), device(2));
     server.enter(&mut ana);
     let before = ana.seal(P, Field::Task, "antes").unwrap();
-    let kp = ben.key_packages(1).unwrap();
+    let kp = ben.key_packages(Suite::Classic, 1).unwrap();
     let leaf = Leaf {
         user: UserId(2),
         public_key: ben.public_key(),
@@ -251,4 +253,140 @@ fn garbage_is_refused_without_panicking() {
         .unwrap();
     assert_eq!(out, Outcome::Unreadable);
     assert_eq!(fingerprint(b"k").split(' ').count(), 6);
+}
+
+fn hybrid_server() -> Server {
+    Server {
+        suite: Suite::Hybrid,
+        ..Server::default()
+    }
+}
+
+#[test]
+fn a_hybrid_project_hands_out_keys_and_reports_its_suite() {
+    let mut server = hybrid_server();
+    let (mut ana, mut ben) = (device(1), device(2));
+    server.enter(&mut ana);
+    let early = ana.seal(P, Field::Task, "Presupuesto híbrido 🔐").unwrap();
+    server.enter(&mut ben);
+    server.sync(&mut ana);
+    let share = ana.share_keys(P).unwrap();
+    server.post(&mut ana, share);
+    assert_eq!(server.sync(&mut ben), vec![Outcome::Keys { new: 1 }]);
+    assert_eq!(ana.suite(P), Some(Suite::Hybrid));
+    // Joining by external commit follows the GroupInfo's suite.
+    assert_eq!(ben.suite(P), Some(Suite::Hybrid));
+    assert_eq!(
+        group_info_suite(server.info.as_ref().unwrap()).unwrap(),
+        Suite::Hybrid
+    );
+    assert_eq!(
+        ben.open(P, Field::Task, &early).unwrap(),
+        "Presupuesto híbrido 🔐"
+    );
+    for e in &server.log {
+        assert!(!String::from_utf8_lossy(&e.data).contains("híbrido"));
+    }
+}
+
+#[test]
+fn a_classic_project_stays_classic() {
+    let mut server = Server::default();
+    let mut ana = device(1);
+    server.enter(&mut ana);
+    assert_eq!(ana.suite(P), Some(Suite::Classic));
+    assert_eq!(
+        group_info_suite(server.info.as_ref().unwrap()).unwrap(),
+        Suite::Classic
+    );
+}
+
+#[test]
+fn key_packages_are_built_for_their_suite_and_only_added_to_a_group_of_that_suite() {
+    let mut server = hybrid_server();
+    let (mut ana, mut ben) = (device(1), device(2));
+    server.enter(&mut ana);
+    let classic = ben.key_packages(Suite::Classic, 1).unwrap();
+    let hybrid = ben.key_packages(Suite::Hybrid, 1).unwrap();
+    let leaf = Leaf {
+        user: UserId(2),
+        public_key: ben.public_key(),
+    };
+    assert_eq!(
+        inspect_key_package(&classic[0]).unwrap(),
+        (leaf.clone(), Suite::Classic)
+    );
+    assert_eq!(
+        inspect_key_package(&hybrid[0]).unwrap(),
+        (leaf.clone(), Suite::Hybrid)
+    );
+    // A classical key package cannot enter a hybrid group.
+    assert!(ana
+        .add(P, &[(leaf.clone(), classic[0].clone())])
+        .unwrap()
+        .is_none());
+
+    let before = ana.seal(P, Field::Task, "antes").unwrap();
+    let (p, welcome) = ana.add(P, &[(leaf, hybrid[0].clone())]).unwrap().unwrap();
+    let seq = server.commit(UserId(1), &p).unwrap();
+    ana.confirm(P, Some(seq)).unwrap();
+    let share = ana.share_keys(P).unwrap();
+    server.post(&mut ana, share);
+    ben.welcome(P, &welcome, seq).unwrap();
+    server.sync(&mut ben);
+    assert_eq!(ben.suite(P), Some(Suite::Hybrid));
+    assert_eq!(ben.open(P, Field::Task, &before).unwrap(), "antes");
+}
+
+#[test]
+fn removal_rotates_the_key_in_a_hybrid_project_too() {
+    let mut server = hybrid_server();
+    let (mut ana, mut ben) = (device(1), device(2));
+    server.enter(&mut ana);
+    server.enter(&mut ben);
+    server.sync(&mut ana);
+    let share = ana.share_keys(P).unwrap();
+    server.post(&mut ana, share);
+    server.sync(&mut ben);
+    let p = ana
+        .remove(P, |leaf| leaf.user != UserId(2))
+        .unwrap()
+        .unwrap();
+    let seq = server.commit(UserId(1), &p).unwrap();
+    ana.confirm(P, Some(seq)).unwrap();
+    let share = ana.rotate(P).unwrap();
+    server.post(&mut ana, share);
+    let secret = ana.seal(P, Field::Task, "solo para Ana").unwrap();
+    assert!(server.sync(&mut ben).contains(&Outcome::Removed));
+    assert!(matches!(
+        ben.open(P, Field::Task, &secret),
+        Err(Error::NoKey)
+    ));
+}
+
+#[test]
+fn a_hybrid_key_package_fits_the_server_limit() {
+    let mut ben = device(2);
+    let kp = ben.key_packages(Suite::Hybrid, 1).unwrap();
+    // The server refuses anything over 4 KiB; leave real headroom.
+    assert!(kp[0].len() < 3_600, "{} bytes", kp[0].len());
+    // Two 1,184-byte ML-KEM-768 public keys (init key and leaf encryption key) are in there; a
+    // classical package is a few hundred bytes.
+    assert!(kp[0].len() > 2_400, "{} bytes", kp[0].len());
+    let classic = ben.key_packages(Suite::Classic, 1).unwrap();
+    assert!(classic[0].len() < 1_000, "{} bytes", classic[0].len());
+}
+
+#[test]
+fn a_saved_device_keeps_its_hybrid_group() {
+    let mut server = hybrid_server();
+    let mut ana = device(1);
+    server.enter(&mut ana);
+    let sealed = ana.seal(P, Field::Milestone, "Lanzamiento").unwrap();
+    let again = Device::from_bytes(&ana.to_bytes().unwrap()).unwrap();
+    assert_eq!(again.suite(P), Some(Suite::Hybrid));
+    assert_eq!(
+        again.open(P, Field::Milestone, &sealed).unwrap(),
+        "Lanzamiento"
+    );
 }
