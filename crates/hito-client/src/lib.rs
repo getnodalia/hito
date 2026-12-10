@@ -448,6 +448,15 @@ impl Client {
         self.post(&format!("/workspaces/{ws}/webhooks"), req).await
     }
 
+    pub async fn webhook_deliveries(&self, id: IntegrationId) -> Result<Vec<WebhookDelivery>> {
+        self.get(&format!("/webhooks/{id}/deliveries")).await
+    }
+
+    pub async fn retry_webhook_delivery(&self, id: IntegrationId, delivery: i64) -> Result<()> {
+        self.post::<_, ()>(&format!("/webhooks/{id}/deliveries/{delivery}/retry"), &())
+            .await
+    }
+
     pub async fn delete_webhook(&self, id: IntegrationId) -> Result<()> {
         self.delete(&format!("/webhooks/{id}")).await
     }

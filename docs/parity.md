@@ -69,7 +69,7 @@ separate security mode, never a hidden one; it has not been designed.
 
 | Capability | Reference | Level | Evidence | Limits | Next |
 |---|---|---|---|---|---|
-| Outbound signed webhooks | Jira | 3 | `tests/mvp.rs` (`webhooks_carry_signed_metadata_and_no_text`) | One attempt, no retry or queue, no delivery history beyond the last result; metadata only | Persistent delivery queue with retries and a delivery log (P1) |
+| Outbound signed webhooks | Jira | 3 | `tests/mvp.rs` (`webhooks_carry_signed_metadata_and_no_text`), `tests/outbox.rs` | Stored before sending, retried with backoff (8 attempts, about 21 hours), survives a restart, stable `X-Hito-Delivery` id, admin delivery log and manual retry over the API; at-least-once; the desktop app does not show the log; metadata only | Delivery log in the desktop app; Ágora de-duplicating by delivery id |
 | Webhook destination safety (SSRF) | any | 3 | `net_guard.rs`, `tests/mvp.rs` | Private networks refused unless `allow_private_webhooks`; cloud metadata always refused; destination re-resolved and pinned at delivery | |
 | API tokens (metadata only, cannot manage tokens) | Linear | 3 | `tests/mvp.rs` | No scopes, no expiry | Scopes and expiry |
 | Rules engine (trigger, condition, action), approvals, escalations | Jira, Asana | 0 | none | Needs the model decision above | Design: persistent, idempotent, loop-safe, metadata-only first (P1) |
@@ -103,6 +103,7 @@ are not watched on real desktops). Web, Android, iOS: level 0.
 
 ## Changes
 
+- Rev 5, 2026-12-10: outbound webhooks now go through a persistent outbox (migration 0005) with retries, a stable delivery id, a delivery log and manual retry (API only). Level stays 3: no UI, receivers do not de-duplicate yet.
 - Rev 1, 2026-12-09: first matrix. Added `net_guard` (webhook destinations): private and loopback
   addresses are now refused unless `allow_private_webhooks = true`; link-local addresses (cloud
   metadata) are always refused; the address is resolved and pinned at delivery.

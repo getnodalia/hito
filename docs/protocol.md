@@ -60,6 +60,8 @@ Everything else (statuses, priorities, dates, ids, ranks) is plain JSON.
 | `DELETE /comments/{id}` | Delete a comment (its author, or an admin) |
 | `GET /workspaces/{id}/webhooks`, `POST …` | Webhooks; create one (`{name, url, project_id?, events, secret?}` → its secret, shown once; pass `secret`, 16 to 128 printable ASCII characters, when the receiver hands out its own key, as Ágora does). Admins |
 | `DELETE /webhooks/{id}` | Delete a webhook |
+| `GET /webhooks/{id}/deliveries` | The last 50 deliveries (`{id, delivery_id, event, state, attempts, created_at, next_attempt_at?, delivered_at?, last_status?, last_error?}`, state `pending`, `delivered` or `failed`). Admins |
+| `POST /webhooks/{id}/deliveries/{delivery}/retry` | Queue a `failed` delivery again. Admins; 404 for any other state |
 
 ### End-to-end encryption
 
@@ -100,8 +102,13 @@ carry metadata only. Two headers come with it:
 - `X-Hito-Event`: the activity kind (`task_completed`, `milestone_reached`…).
 - `X-Hito-Signature`: `sha256=<hex>`, the HMAC-SHA256 of the raw body keyed with the webhook's
   secret. Check it with a constant-time comparison before trusting the body.
+- `X-Hito-Delivery`: an id that is the same on every attempt of one delivery. Delivery is
+  at-least-once, so a receiver should ignore an id it has already handled.
 
-A receiver has 10 seconds to answer. The kinds are `project_created`, `project_updated`,
+A delivery is stored before it is sent. A receiver has 10 seconds to answer; a 2xx answer
+completes it, a 408, 429, 5xx, timeout or connection error is retried after 10 s, 1 min, 5 min,
+30 min, 2 h, 6 h and 12 h (8 attempts in all, scaled by `webhook_retry_base_ms`), and any other
+answer, or a destination that is refused, ends it as `failed`. The kinds are `project_created`, `project_updated`,
 `project_archived`, `milestone_created`, `milestone_updated`, `milestone_deleted`,
 `milestone_reached`, `task_created`, `task_updated`, `task_moved`, `task_assigned`,
 `task_completed`, `task_reopened`, `task_deleted` and `comment_added`.

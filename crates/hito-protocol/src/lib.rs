@@ -35,6 +35,9 @@ pub const API_TOKEN_PREFIX: &str = "hito_pat_";
 pub const WEBHOOK_SIGNATURE_HEADER: &str = "x-hito-signature";
 /// The header carrying a webhook's event name.
 pub const WEBHOOK_EVENT_HEADER: &str = "x-hito-event";
+/// The header carrying a delivery's id. It is the same on every retry of one delivery, so a
+/// receiver that already handled it can ignore the repeat.
+pub const WEBHOOK_DELIVERY_HEADER: &str = "x-hito-delivery";
 
 /// Milliseconds since the Unix epoch, UTC.
 pub type Timestamp = i64;
@@ -687,6 +690,38 @@ pub struct Webhook {
     /// The last delivery: when, and whether the receiver accepted it.
     pub last_delivery_at: Option<Timestamp>,
     pub last_delivery_ok: Option<bool>,
+}
+
+/// Where one delivery stands.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum DeliveryState {
+    /// Waiting for its first or next attempt.
+    Pending,
+    /// The receiver accepted it.
+    Delivered,
+    /// Given up: the receiver kept refusing, or refused for good, or the address is not allowed.
+    Failed,
+}
+
+/// One entry of a webhook's delivery log.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct WebhookDelivery {
+    pub id: i64,
+    /// The value of the `x-hito-delivery` header.
+    pub delivery_id: String,
+    /// The activity kind, as in the `x-hito-event` header.
+    pub event: String,
+    pub state: DeliveryState,
+    pub attempts: u32,
+    pub created_at: Timestamp,
+    /// When the next attempt is due, while pending.
+    pub next_attempt_at: Option<Timestamp>,
+    pub delivered_at: Option<Timestamp>,
+    /// The receiver's HTTP status on the last attempt, if it answered.
+    pub last_status: Option<u16>,
+    /// Why the last attempt failed, in a few words. Never the body or the secret.
+    pub last_error: Option<String>,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
