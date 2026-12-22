@@ -6,7 +6,7 @@ use egui::{pos2, vec2, Color32, CornerRadius, Key, Modifiers, Rect, RichText, Se
 use nodalia_theme::creator::{self as cr, Look};
 use nodalia_theme::enterprise::{self as ent, Account, Count, Panes, Row, Tone};
 use nodalia_theme::for_egui::color;
-use nodalia_theme::{font_size, window_controls, Mode};
+use nodalia_theme::{font_size, Mode};
 
 use crate::app::{Action, App, Backstage, Main, Screen};
 use crate::chrome;
@@ -137,13 +137,7 @@ fn top_bar(
     ndl: bool,
     actions: &mut Vec<Action>,
 ) {
-    let labels = window_controls::Labels {
-        minimize: tr("Minimize"),
-        maximize: tr("Maximize"),
-        restore: tr("Restore"),
-        close: tr("Close"),
-    };
-    ent::top_bar(ui, look, mode, ndl, bar, labels, |ui| {
+    chrome::top_bar(ui, look, mode, ndl, bar, |ui| {
         ent::main_menu(ui, look, tr("Main menu"), |ui| {
             if ui.button(tr("Home")).clicked() {
                 actions.push(Action::Backstage(Some(Backstage::Home)));
