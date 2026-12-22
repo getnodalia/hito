@@ -12,11 +12,10 @@ use nodalia_theme::for_egui::color;
 
 use crate::administration::{AccountForm, WorkspaceForm};
 use crate::app::{Action, Main};
-use crate::chrome;
 use crate::dates;
-use crate::i18n::{tr, trf, Lang};
+use crate::i18n::{tr, trf};
 use crate::pages::{priority_name, status_name};
-use crate::settings::{Settings, Theme, WindowControls};
+use crate::settings::Settings;
 use crate::templates::Kind;
 
 /// The integrations dialog: this person's API tokens and the workspace's webhooks.
@@ -180,6 +179,7 @@ impl Dialog {
             | Dialog::Workspace(_)
             | Dialog::Account(_) => 520.0,
             Dialog::Palette { .. } => 560.0,
+            Dialog::Preferences => crate::prefs::WIDTH,
             _ => 400.0,
         }
     }
@@ -203,7 +203,7 @@ pub fn show(
     let response = egui::Modal::new(Id::unique("hito-dialog"))
         .frame(frame)
         .show(ctx, |ui| {
-            ui.set_width(dialog.width());
+            ui.set_width(dialog.width().min(ctx.content_rect().width() - 60.0));
             ui.horizontal(|ui| {
                 ui.label(
                     RichText::new(dialog.title())
@@ -223,12 +223,18 @@ pub fn show(
             });
             ui.add_space(12.0);
             let max_height = (ctx.content_rect().height() - 160.0).max(160.0);
-            egui::ScrollArea::vertical()
+            // egui sizes the scroller from the previous frame and can come up a few points short,
+            // which clips the last row, so ask for the height the content had.
+            let key = Id::unique("dialog-body-height");
+            let known: f32 = ctx.data(|d| d.get_temp(key)).unwrap_or(0.0);
+            let out = egui::ScrollArea::vertical()
                 .id_salt("dialog-body")
                 .max_height(max_height)
+                .min_scrolled_height(known.min(max_height))
                 .show(ui, |ui| {
                     body(ui, main, settings, look, &mut dialog, actions, &mut close)
                 });
+            ctx.data_mut(|d| d.insert_temp(key, out.content_size.y));
         });
     if response.should_close() {
         close = true;
@@ -594,7 +600,7 @@ fn body(
             actions,
             close,
         ),
-        Dialog::Preferences => preferences(ui, settings, look, actions),
+        Dialog::Preferences => crate::prefs::show(ui, settings, look, actions),
         Dialog::Shortcuts => shortcuts(ui, look),
         Dialog::About => about(ui, look),
         Dialog::Palette { query, selected } => {
@@ -1089,80 +1095,6 @@ fn integrations(
 }
 
 // --- Preferences, shortcuts and About ---------------------------------------------------------
-
-fn preferences(ui: &mut Ui, settings: &mut Settings, look: &Look, actions: &mut Vec<Action>) {
-    let p = &look.palette;
-    let before = settings.clone();
-    let heading = |ui: &mut Ui, t: &str| {
-        ui.add_space(10.0);
-        ui.label(RichText::new(t).strong().color(color(p.text_primary)));
-    };
-    heading(ui, tr("Appearance"));
-    label(ui, look, tr("Theme"));
-    ui.horizontal(|ui| {
-        ui.selectable_value(&mut settings.theme, Theme::System, tr("System"));
-        ui.selectable_value(&mut settings.theme, Theme::Light, tr("Light"));
-        ui.selectable_value(&mut settings.theme, Theme::Dark, tr("Dark"));
-    });
-    ui.checkbox(&mut settings.high_contrast, tr("High contrast"));
-    ui.checkbox(&mut settings.reduced_motion, tr("Reduce motion"));
-    if chrome::NDL_CONTROLS_POSSIBLE {
-        heading(ui, tr("Window"));
-        label(ui, look, tr("Window buttons"));
-        ui.horizontal(|ui| {
-            ui.selectable_value(
-                &mut settings.window_controls,
-                WindowControls::Nodalia,
-                tr("Nodalia"),
-            );
-            ui.selectable_value(
-                &mut settings.window_controls,
-                WindowControls::System,
-                tr("The desktop's own"),
-            );
-        });
-    }
-    heading(ui, tr("Language"));
-    {
-        let choices = [None, Some(Lang::Es), Some(Lang::En)];
-        let names = [tr("System"), Lang::Es.name(), Lang::En.name()];
-        let at = choices.iter().position(|c| *c == settings.language);
-        let current = at.and_then(|i| names.get(i)).copied().unwrap_or("");
-        if let Some(picked) =
-            nodalia_theme::enterprise::picker(ui, look, "language", current, &names, at, 220.0)
-        {
-            if let Some(choice) = choices.get(picked) {
-                settings.language = *choice;
-            }
-        }
-        note(
-            ui,
-            look,
-            tr("Project templates are written in the language chosen when the project is created."),
-        );
-    }
-    heading(ui, tr("Account"));
-    ui.checkbox(
-        &mut settings.remember,
-        tr("Stay signed in on this computer"),
-    );
-    #[cfg(target_os = "linux")]
-    {
-        heading(ui, tr("Notifications"));
-        ui.checkbox(
-            &mut settings.notifications,
-            tr("When a task is assigned to me"),
-        );
-        note(
-            ui,
-            look,
-            tr("Notifications never include a task's title or its project."),
-        );
-    }
-    if *settings != before {
-        actions.push(Action::SettingsChanged);
-    }
-}
 
 fn shortcuts(ui: &mut Ui, look: &Look) {
     let p = &look.palette;
