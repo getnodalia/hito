@@ -7,9 +7,9 @@ use nodalia_theme::enterprise::{self as ent, Panes};
 use nodalia_theme::font_size;
 use nodalia_theme::for_egui::color;
 use nodalia_theme::office;
-use nodalia_theme::window_controls;
 
 use crate::app::{Action, App, Screen};
+use crate::chrome;
 use crate::dates;
 use crate::dialogs::Dialog;
 use crate::i18n::{tr, trf};
@@ -33,13 +33,7 @@ pub fn show(ui: &mut Ui, app: &mut App) -> Vec<Action> {
     }
 
     let panes = Panes::new(full, None);
-    let labels = window_controls::Labels {
-        minimize: tr("Minimize"),
-        maximize: tr("Maximize"),
-        restore: tr("Restore"),
-        close: tr("Close"),
-    };
-    ent::top_bar(ui, &look, mode, ndl, panes.bar, labels, |ui| {
+    chrome::top_bar(ui, &look, mode, ndl, panes.bar, |ui| {
         if ui.button(tr("Back")).clicked() {
             actions.push(Action::Backstage(None));
         }
