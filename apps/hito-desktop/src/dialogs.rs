@@ -766,7 +766,7 @@ fn invite_body(
         },
     );
     label(ui, look, tr("How many people may use it"));
-    ui.add(egui::Slider::new(uses, 1..=100));
+    ui.add(nodalia_theme::slider::Slider::new(uses, 1..=100));
     label(ui, look, tr("Valid for"));
     ui.horizontal(|ui| {
         ui.selectable_value(hours, 24, tr("1 day"));

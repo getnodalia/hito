@@ -191,6 +191,7 @@ fn home(ui: &mut Ui, app: &App, look: &office::Look, actions: &mut Vec<Action>) 
                 folder: &workspace,
                 when: w,
                 path: &p.name,
+                thumb: None,
             })
             .collect();
         if let Some(i) = office::recents(
