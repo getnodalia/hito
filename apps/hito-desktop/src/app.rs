@@ -40,7 +40,7 @@ pub struct App {
     pub settings: Settings,
     pub screen: Screen,
     pub toasts: Vec<Toast>,
-    applied: Option<(Theme, bool, bool)>,
+    applied: Option<(Theme, bool, bool, bool, u16)>,
     decorated: Option<bool>,
     updates: crate::updates::Runtime,
     #[cfg(target_os = "linux")]
@@ -238,6 +238,8 @@ pub struct Main {
     pub realtime: Option<Realtime>,
     pub page: Page,
     pub tab: Tab,
+    /// The page the first workspace opens on, from Preferences; the overview after that.
+    pub start_page: Page,
     /// The task in the detail panel.
     pub task: Option<TaskId>,
     pub editor: Option<Editor>,
@@ -423,11 +425,31 @@ impl Action {
     }
 }
 
+fn start_page(page: settings::StartPage) -> Page {
+    match page {
+        settings::StartPage::Overview => Page::Overview,
+        settings::StartPage::MyTasks => Page::MyTasks,
+    }
+}
+
+fn project_tab(view: settings::ProjectView) -> Tab {
+    use settings::ProjectView as V;
+    match view {
+        V::Board => Tab::Board,
+        V::List => Tab::List,
+        V::Milestones => Tab::Milestones,
+        V::Timeline => Tab::Timeline,
+        V::Insights => Tab::Insights,
+        V::Activity => Tab::Activity,
+    }
+}
+
 impl App {
     pub fn new(cc: &eframe::CreationContext<'_>) -> std::io::Result<App> {
         let dir = settings::dir();
         let settings = Settings::load(dir.as_deref());
         i18n::set(settings.language.unwrap_or_else(i18n::Lang::system));
+        dates::set(settings.twelve_hours, settings.date_format);
         let net = Net::new(cc.egui_ctx.clone())?;
         let mut app = App {
             net,
@@ -472,16 +494,23 @@ impl App {
             self.settings.theme,
             self.settings.high_contrast,
             self.settings.reduced_motion,
+            self.settings.compact,
+            self.settings.ui_scale,
         );
         if self.applied == Some(key) {
             return;
         }
         self.applied = Some(key);
+        ctx.set_zoom_factor(self.settings.zoom());
         let appearance = |dark: bool| Appearance {
             mode: mode_for(dark, self.settings.high_contrast),
             accent: Accent::Hito,
             reduced_motion: self.settings.reduced_motion,
-            ..Appearance::default()
+            density: if self.settings.compact {
+                nodalia_theme::Density::COMPACT
+            } else {
+                nodalia_theme::Density::REGULAR
+            },
         };
         match self.settings.theme {
             Theme::System => for_egui::apply_system(ctx, &appearance(false)),
@@ -644,8 +673,9 @@ impl App {
             secure,
             model: Model::new(me),
             realtime: Some(realtime),
-            page: Page::Overview,
-            tab: Tab::Board,
+            page: start_page(self.settings.start_page),
+            start_page: start_page(self.settings.start_page),
+            tab: project_tab(self.settings.project_view),
             task: None,
             editor: None,
             comment: String::new(),
@@ -781,6 +811,7 @@ impl App {
                 Action::CheckForUpdates => self.updates.start(true),
                 Action::SettingsChanged => {
                     i18n::set(self.settings.language.unwrap_or_else(i18n::Lang::system));
+                    dates::set(self.settings.twelve_hours, self.settings.date_format);
                     self.apply_appearance(ctx);
                     if !self.settings.remember {
                         settings::forget_session(self.dir.as_deref());
@@ -1313,7 +1344,7 @@ impl Main {
 
     fn select_workspace(&mut self, net: &Net, ws: WorkspaceId) {
         self.model.workspace = Some(ws);
-        self.page = Page::Overview;
+        self.page = std::mem::replace(&mut self.start_page, Page::Overview);
         self.task = None;
         self.editor = None;
         self.load_projects(net, ws);

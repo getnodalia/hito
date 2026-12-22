@@ -1,9 +1,12 @@
 //! Dates as people type and read them: `YYYY-MM-DD` in the computer's time zone. A due date means
 //! the end of that day, so a task due today is not overdue until tonight.
 
-use chrono::{Datelike, Local, NaiveDate, TimeZone, Timelike};
+use std::sync::atomic::{AtomicBool, AtomicU8, Ordering};
+
+use chrono::{Datelike, Local, NaiveDate, NaiveTime, TimeZone};
 
 use crate::i18n::tr;
+use crate::settings::DateFormat;
 
 /// The day a timestamp (milliseconds) falls on here, as `YYYY-MM-DD`.
 pub fn date_text(at: i64) -> String {
@@ -32,12 +35,44 @@ pub fn month_short(month: u32) -> &'static str {
     }
 }
 
-/// A short readable day ("18 Nov 2026").
+static TWELVE_HOURS: AtomicBool = AtomicBool::new(false);
+static DATE: AtomicU8 = AtomicU8::new(0);
+
+/// How [`short`] and [`when`] write, from Preferences. Kept for the whole app, like the language.
+pub fn set(twelve_hours: bool, date: DateFormat) {
+    TWELVE_HOURS.store(twelve_hours, Ordering::Relaxed);
+    DATE.store(date as u8, Ordering::Relaxed);
+}
+
+fn format() -> DateFormat {
+    match DATE.load(Ordering::Relaxed) {
+        1 => DateFormat::DayFirst,
+        2 => DateFormat::MonthFirst,
+        3 => DateFormat::Iso,
+        _ => DateFormat::Words,
+    }
+}
+
+fn day_text(d: NaiveDate, format: DateFormat) -> String {
+    match format {
+        DateFormat::Words => format!("{} {} {}", d.day(), month_short(d.month()), d.year()),
+        DateFormat::DayFirst => d.format("%d/%m/%Y").to_string(),
+        DateFormat::MonthFirst => d.format("%m/%d/%Y").to_string(),
+        DateFormat::Iso => d.format("%Y-%m-%d").to_string(),
+    }
+}
+
+fn time_text(t: NaiveTime, twelve_hours: bool) -> String {
+    let pattern = if twelve_hours { "%-I:%M %p" } else { "%H:%M" };
+    t.format(pattern).to_string()
+}
+
+/// A short readable day ("18 Nov 2026"), in the format chosen in Preferences.
 pub fn short(at: i64) -> String {
     Local
         .timestamp_millis_opt(at)
         .single()
-        .map(|d| format!("{} {} {}", d.day(), month_short(d.month()), d.year()))
+        .map(|d| day_text(d.date_naive(), format()))
         .unwrap_or_default()
 }
 
@@ -48,12 +83,9 @@ pub fn when(at: i64) -> String {
         .single()
         .map(|d| {
             format!(
-                "{} {} {}, {:02}:{:02}",
-                d.day(),
-                month_short(d.month()),
-                d.year(),
-                d.hour(),
-                d.minute()
+                "{}, {}",
+                day_text(d.date_naive(), format()),
+                time_text(d.time(), TWELVE_HOURS.load(Ordering::Relaxed))
             )
         })
         .unwrap_or_default()
@@ -125,6 +157,22 @@ mod tests {
         };
         assert_eq!(date_text(start), "2026-11-18");
         assert!(start < end && end - start < 86_400_000);
+    }
+
+    #[test]
+    fn each_format_writes_the_same_moment_its_own_way() {
+        let (Some(day), Some(time)) = (
+            NaiveDate::from_ymd_opt(2026, 11, 8),
+            NaiveTime::from_hms_opt(15, 5, 0),
+        ) else {
+            panic!("a valid moment");
+        };
+        assert_eq!(day_text(day, DateFormat::DayFirst), "08/11/2026");
+        assert_eq!(day_text(day, DateFormat::MonthFirst), "11/08/2026");
+        assert_eq!(day_text(day, DateFormat::Iso), "2026-11-08");
+        assert!(day_text(day, DateFormat::Words).starts_with("8 "));
+        assert_eq!(time_text(time, false), "15:05");
+        assert_eq!(time_text(time, true), "3:05 PM");
     }
 
     #[test]

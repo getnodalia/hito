@@ -30,6 +30,46 @@ pub enum WindowControls {
     System,
 }
 
+/// How dates read across the app.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum DateFormat {
+    /// 21 Dec 2026
+    #[default]
+    Words,
+    /// 21/12/2026
+    DayFirst,
+    /// 12/21/2026
+    MonthFirst,
+    /// 2026-12-21
+    Iso,
+}
+
+/// The interface sizes Preferences offers, in percent.
+pub const UI_SCALES: [u16; 7] = [80, 90, 100, 110, 125, 150, 175];
+
+/// The page shown after signing in.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum StartPage {
+    #[default]
+    Overview,
+    MyTasks,
+}
+
+/// The view a project opens on.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ProjectView {
+    #[default]
+    Board,
+    List,
+    Milestones,
+    Timeline,
+    Insights,
+    Activity,
+}
+
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Settings {
@@ -48,6 +88,15 @@ pub struct Settings {
     pub context_panel: bool,
     /// Generic OS notifications on supported systems; no message text.
     pub notifications: bool,
+    /// The interface size in percent, one of [`UI_SCALES`].
+    pub ui_scale: u16,
+    /// Less room between rows and controls.
+    pub compact: bool,
+    /// 3:45 PM instead of 15:45.
+    pub twelve_hours: bool,
+    pub date_format: DateFormat,
+    pub start_page: StartPage,
+    pub project_view: ProjectView,
 }
 
 impl Default for Settings {
@@ -63,6 +112,12 @@ impl Default for Settings {
             remember: true,
             context_panel: true,
             notifications: false,
+            ui_scale: 100,
+            compact: false,
+            twelve_hours: false,
+            date_format: DateFormat::default(),
+            start_page: StartPage::default(),
+            project_view: ProjectView::default(),
         }
     }
 }
@@ -88,6 +143,12 @@ impl Settings {
         dir.and_then(|d| std::fs::read(d.join("settings.json")).ok())
             .and_then(|bytes| serde_json::from_slice(&bytes).ok())
             .unwrap_or_default()
+    }
+
+    /// The zoom the window is drawn at. The file is a person's to edit, so the size is kept
+    /// where the window stays usable.
+    pub fn zoom(&self) -> f32 {
+        f32::from(self.ui_scale.clamp(80, 175)) / 100.0
     }
 
     pub fn save(&self, dir: Option<&Path>) -> std::io::Result<()> {
@@ -172,6 +233,13 @@ mod tests {
         let partial = Settings::load(Some(&dir));
         assert_eq!(partial.username, "ana");
         assert_eq!(partial.server, Settings::default().server);
+        assert_eq!(
+            (partial.ui_scale, partial.date_format),
+            (100, DateFormat::default())
+        );
+
+        std::fs::write(dir.join("settings.json"), br#"{"ui_scale":9000}"#).unwrap();
+        assert_eq!(Settings::load(Some(&dir)).zoom(), 1.75);
 
         std::fs::write(dir.join("settings.json"), b"not json").unwrap();
         assert_eq!(Settings::load(Some(&dir)), Settings::default());
