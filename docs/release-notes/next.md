@@ -1,6 +1,4 @@
-Hito 0.14.0 estrena los iconos propios de Nodalia y un icono de aplicación nuevo.
-
-*Hito 0.14.0 brings Nodalia's own icons and a new app icon.*
+# Pendiente para la próxima versión · Pending for the next release
 
 ## Español
 
@@ -19,14 +17,3 @@ Hito 0.14.0 estrena los iconos propios de Nodalia y un icono de aplicación nuev
 - **One language.** All the Enterprise apps draw their icons from the same set, so the same command looks the same in every one.
 - **Sharp in light and dark.** Edges are fitted to the pixels of the screen, and a disabled command is drawn in a single tone.
 - **A new app icon.** Lillian Gilbreth is still the face of Hito, now drawn by Nodalia, in front of a project plan with its milestone, all in green. The Enterprise apps use one deep colour, so they are recognised together at a glance.
-
-## Descargas · Downloads
-
-| Sistema · System | Archivo · File |
-|---|---|
-| Linux, app | `hito-0.14.0-linux-x86_64.AppImage`, `hito-0.14.0-linux-x86_64.deb`, `hito-0.14.0-linux-x86_64.rpm`, `hito-0.14.0-linux-x86_64.tar.gz` |
-| Linux, servidor · server | `hito-server-0.14.0-linux-x86_64.tar.gz`, `hito-server-0.14.0-linux-x86_64.deb`, `hito-server-0.14.0-linux-x86_64.rpm` |
-| macOS 11+ | `hito-0.14.0-macos-universal.dmg`, `hito-server-0.14.0-macos-universal.zip` |
-| Windows 10/11 x64 | `hito-0.14.0-windows-x64.zip` |
-
-Sumas de comprobación · Checksums: `SHA256SUMS`, `SHA256SUMS-macos`, `SHA256SUMS-windows`.
