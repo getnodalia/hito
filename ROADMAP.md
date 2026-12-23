@@ -71,6 +71,10 @@ Where Hito is and what comes next. Only what is under "Done" exists; everything 
 - Account settings in the app: display name, change the password (it signs the other devices out),
   sign out other devices, and delete the account.
 
+## Done (next release)
+
+- Nodalia's own icon set in every button and list, and a redrawn app icon.
+
 ## Next
 
 - A project's devices with their fingerprints in the app, so a device the server added shows.

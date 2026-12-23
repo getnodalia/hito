@@ -253,9 +253,8 @@ and what is still moving to Nodalia Design is in [`NODALIA_MIGRATION.md`](NODALI
 ## App icon
 
 Lillian Moller Gilbreth, the engineer who studied how work is done and planned so that people could
-do it better. The portrait comes from a Smithsonian Institution photograph with no known
-restrictions, cut out in black and white on Hito's
-green like every Nodalia app icon. Sources, sizes and licence are in
+do it better. The drawing is made after a Smithsonian Institution photograph with no known
+restrictions. Sources, sizes and licence are in
 [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## The Nodalia suite
