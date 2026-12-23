@@ -138,6 +138,15 @@ crate and X25519, both inside `hpke-rs` as OpenMLS uses them; Hito implements no
 is no independent audit of these crates' post-quantum code, and OpenMLS offers a `libcrux`
 provider (formally verified ML-KEM) that Hito may move to.
 
+**RUSTSEC-2026-0330 and -0331.** `cargo audit` reports these panics in `libcrux-kem 0.0.9`
+because `Cargo.lock` names that crate: `hpke-rs` lists its `libcrux` backend as an optional
+dependency. Hito does not turn it on and no build compiles it
+(`cargo tree -i libcrux-kem --target all` finds nothing to print), so the advisories do not apply. The
+hybrid key agreement is RustCrypto's `x-wing`, which answers a key of the wrong length with an
+error; a test checks that. The lockfile entry goes away, or moves to a fixed version, with
+OpenMLS 0.10. That release also renumbers the hybrid suite (0x004E to 0x0011), so taking it
+needs a plan for the hybrid projects that already exist.
+
 ## Transport
 
 The server speaks plain HTTP and WebSocket and expects a TLS reverse proxy in front of it
