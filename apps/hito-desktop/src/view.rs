@@ -356,7 +356,12 @@ fn project_row(
     let painter = ui.painter();
     let glyph = Rect::from_min_size(inner.min + vec2(0.0, 1.0), vec2(15.0, 15.0));
     if let Some(i) = nodalia_theme::icons::get(if archived { "archive" } else { "folder" }) {
-        nodalia_theme::icons::paint(painter, glyph, i, nodalia_theme::icons::Style::bold(ink));
+        let accent = if archived {
+            ink
+        } else {
+            color(p.accent_default)
+        };
+        nodalia_theme::icons::suite::paint_tool(painter, glyph, i, ink, accent);
     }
     let font = egui::FontId::proportional(font_size::BODY);
     let mut job = egui::text::LayoutJob::simple_singleline(name.to_string(), font, ink);

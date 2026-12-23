@@ -26,7 +26,7 @@ None: Hito has no upstream.
 
 - `nodalia-theme` (egui, `creator` feature): palette with `Accent::Hito` (`#3D9A2B`), islands,
   buttons, fields, window controls, icons.
-- `tools/app-portrait` in nodalia-design made the icon.
+- `tools/app-icon` in nodalia-design made the icon.
 
 ## NDL work pending
 
