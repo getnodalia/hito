@@ -253,8 +253,8 @@ and what is still moving to Nodalia Design is in [`NODALIA_MIGRATION.md`](NODALI
 ## App icon
 
 Lillian Moller Gilbreth, the engineer who studied how work is done and planned so that people could
-do it better. The drawing is made after a Smithsonian Institution photograph with no known
-restrictions. Sources, sizes and licence are in
+do it better. The icon is an original drawing by Nodalia; Preferences offers two more.
+Sizes and licence are in
 [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## The Nodalia suite
