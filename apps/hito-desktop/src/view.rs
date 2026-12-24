@@ -175,7 +175,7 @@ fn top_bar(
                 actions.push(Action::Logout);
             }
         });
-        ent::brand(ui, look, &crate::icon::texture(ui.ctx()), "Hito");
+        ent::brand(ui, look, &crate::icon::texture(ui.ctx(), 22.0), "Hito");
 
         let response = ent::bar_search(
             ui,
@@ -218,7 +218,7 @@ fn connection_pill(ui: &mut Ui, look: &Look, connection: &Connection) {
 
 /// The app icon, drawn from the embedded PNG.
 pub fn logo(ui: &mut Ui, _look: &Look, size: f32) {
-    ent::logo(ui, &crate::icon::texture(ui.ctx()), size);
+    ent::logo(ui, &crate::icon::texture(ui.ctx(), size), size);
 }
 
 // --- Sidebar -----------------------------------------------------------------------------------

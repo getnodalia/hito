@@ -37,7 +37,7 @@ pub fn show(ui: &mut Ui, app: &mut App) -> Vec<Action> {
         if ui.button(tr("Back")).clicked() {
             actions.push(Action::Backstage(None));
         }
-        ent::brand(ui, &look, &crate::icon::texture(ui.ctx()), "Hito");
+        ent::brand(ui, &look, &crate::icon::texture(ui.ctx(), 22.0), "Hito");
     });
 
     let typing = ctx.memory(|m| m.focused().is_some());
