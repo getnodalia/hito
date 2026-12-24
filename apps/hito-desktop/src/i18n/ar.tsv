@@ -1,0 +1,595 @@
+1 day	يوم واحد
+21 Dec 2026	21 ديسمبر 2026
+30 days	30 يومًا
+7 days	7 أيام
+A milestone was reached	تم الوصول إلى معلم رئيسي
+A new colleague's first weeks.	الأسابيع الأولى لزميل جديد.
+A short cycle with a review at the end.	دورة قصيرة مع مراجعة في النهاية.
+A task was assigned to you.	أُسندت إليك مهمة.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	يتيح الرمز لتطبيق آخر (Ágora أو سكربت) العمل باسمك: يرى ما تراه ويغيّر ما يمكنك تغييره. ألغِه حين لا يُحتاج إليه.
+A workspace holds your company's projects and people.	تحتوي مساحة العمل على مشاريع الشركة وأشخاصها.
+API tokens	رموز API
+API tokens and webhooks	رموز API وwebhooks
+API tokens cannot manage API tokens	لا يمكن لرموز API إدارة رموز API
+About Hito	حول Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	يأتي اللون المميز والخطوط والأيقونات وعناصر النافذة من لغة تصميم Nodalia.
+Account	الحساب
+Acme Inc.	Acme Inc.
+Active projects	المشاريع النشطة
+Activity	النشاط
+Add a blocker	إضافة عائق
+Add a task	إضافة مهمة
+Add an item	إضافة عنصر
+Add details, links or notes	أضف التفاصيل أو الروابط أو الملاحظات
+Add milestone	إضافة معلم رئيسي
+Add task	إضافة مهمة
+Add webhook	إضافة webhook
+Address	العنوان
+Admin	مسؤول
+Agree on the first goals	الاتفاق على الأهداف الأولى
+Agree on the goals and the date	الاتفاق على الأهداف والموعد
+Agree on what the role needs	الاتفاق على ما يحتاجه الدور
+An empty board.	لوحة فارغة.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	يشاركها جهاز عضو آخر بمجرد أن يتصل. لا يمكن قراءة شيء هنا أو تغييره حتى ذلك الحين.
+Any assignee	أي مكلّف
+Any label	أي تسمية
+Any priority	أي أولوية
+Anyone can create an account.	يمكن لأي شخص إنشاء حساب.
+Appearance	المظهر
+Apr	أبريل
+Archived	مؤرشف
+Archived (read-only for everyone)	مؤرشف (للقراءة فقط للجميع)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	اطلب رمزًا من تطبيق المصادقة عند تسجيل الدخول، إلى جانب كلمة المرور. تفعيله يُخرج أجهزتك الأخرى من الحساب.
+Assign an owner to each goal	عيّن مالكًا لكل هدف
+Assignee	المكلّف
+At least 10 characters.	10 أحرف على الأقل.
+At {} tasks a week, the {} open ones are done around {}.	بمعدل {} مهام أسبوعيًا، تُنجَز المهام المفتوحة البالغ عددها {} حوالي {}.
+Attach files	إرفاق ملفات
+Attachments ({})	المرفقات ({})
+Aug	أغسطس
+Back	رجوع
+Back to sign in	الرجوع إلى تسجيل الدخول
+Before day one	قبل اليوم الأول
+Beta ready	جاهز للتجربة
+Blank project	مشروع فارغ
+Blocked	محظور
+Blocked by	محظور بواسطة
+Blocked tasks	المهام المحظورة
+Board	اللوحة
+Board order	ترتيب اللوحة
+Book the venue	احجز المكان
+Both apply the next time Hito opens.	ينطبق كلاهما في المرة القادمة التي يُفتح فيها Hito.
+Build	البناء
+Build the first version	ابنِ النسخة الأولى
+Cancel	إلغاء
+Cannot reach the server. Check the address and your connection.	تعذّر الوصول إلى الخادم. تحقّق من العنوان والاتصال.
+Change password	تغيير كلمة المرور
+Changing it signs every other device out.	تغييره يُخرج كل جهاز آخر من الحساب.
+Check for updates…	التحقق من التحديثات…
+Check references	تحقّق من المراجع
+Checklist	قائمة مراجعة
+Choose three goals	اختر ثلاثة أهداف
+Classical key agreement (X25519): not protected against quantum computers yet.	اتفاقية المفاتيح الكلاسيكية (X25519): غير محمية بعد من الحواسيب الكمومية.
+Clear filters	امسح المرشّحات
+Client project	مشروع العميل
+Client review	مراجعة العميل
+Close	إغلاق
+Close the task or this view	أغلق المهمة أو هذا العرض
+Code from your authenticator app	الرمز من تطبيق المصادقة
+Command	أمر
+Command palette	لوحة الأوامر
+Commands	الأوامر
+Comment	تعليق
+Comment added	تمت إضافة التعليق
+Comments ({})	التعليقات ({})
+Compact layout	تخطيط مضغوط
+Completing the task makes the next one.	إنهاء المهمة يفتح التالية.
+Confirm the scope and budget	أكّد النطاق والميزانية
+Connected	متصل
+Connecting…	جارٍ الاتصال…
+Continue	متابعة
+Copied.	تم النسخ.
+Copy	نسخ
+Copy code	نسخ الرمز
+Copy it now: it is shown only once.	انسخه الآن: يُعرض مرة واحدة فقط.
+Could not save on this computer: {}	تعذّر الحفظ على هذا الحاسوب: {}
+Could not use the file: {}	تعذّر استخدام الملف: {}
+Create	إنشاء
+Create a project first, then add its tasks.	أنشئ مشروعًا أولًا، ثم أضف مهامه.
+Create a workspace	إنشاء مساحة عمل
+Create a workspace for your company, or join one with an invitation code.	أنشئ مساحة عمل لشركتك، أو انضم إلى واحدة بدعوة.
+Create account	إنشاء حساب
+Create an account	إنشاء حساب
+Create invitation	إنشاء دعوة
+Create project	إنشاء مشروع
+Create token	إنشاء رمز
+Credits	الاعتمادات
+Current password	كلمة المرور الحالية
+Daily check-ins	عمليات التحقق اليومية
+Dark	داكن
+Date format	تنسيق التاريخ
+Days	أيام
+Dec	ديسمبر
+Define the audience and the message	حدّد الجمهور والرسالة
+Delete	حذف
+Delete account	حذف الحساب
+Delete account…	حذف الحساب…
+Delete comment	حذف التعليق
+Delete milestone	حذف المعلم الرئيسي
+Delete my account	حذف حسابي
+Delete task	حذف المهمة
+Delete this milestone?	حذف هذا المعلم الرئيسي؟
+Delete this task?	حذف هذه المهمة؟
+Delete workspace	حذف مساحة العمل
+Delete workspace…	حذف مساحة العمل…
+Delivery	التسليم
+Demo	عرض توضيحي
+Description	الوصف
+Design	التصميم
+Design the main pages	صمّم الصفحات الرئيسية
+Disconnected. Retrying in {} s.	انقطع الاتصال. إعادة المحاولة خلال {} ث.
+Display name	الاسم المعروض
+Does not repeat	لا يتكرر
+Done	تم
+Done across projects	مكتمل عبر المشاريع
+Done this week	مكتمل هذا الأسبوع
+Drop what is not working	أفلت ما لا يعمل
+Due date	تاريخ الاستحقاق
+Due soon	يُستحق قريبًا
+Edit milestone	تعديل المعلم الرئيسي
+Encrypting and uploading…	جارٍ التشفير والرفع…
+Encryption failed: {}	فشل التشفير: {}
+Estimate	تقدير
+Estimate (points)	تقدير (بالنقاط)
+Event	حدث
+Every (in {})	كل (في {})
+Every day	كل يوم
+Every device here supports post-quantum encryption, but this project still uses the classical one.	كل جهاز هنا يدعم التشفير ما بعد الكمّي، لكن هذا المشروع ما زال يستخدم التشفير الكلاسيكي.
+Every month	كل شهر
+Every project	كل مشروع
+Every week	كل أسبوع
+Every weekday	كل يوم عمل
+Every year	كل سنة
+Everything	الكل
+Everything assigned to you, in every project.	كل ما هو مكلَّف به لك، في كل مشروع.
+Feb	فبراير
+File	ملف
+Filter tasks	تصفية المهام
+Filter tasks by title or label	صفِّ المهام حسب العنوان أو التسمية
+Final changes	التعديلات النهائية
+First delivery	أول تسليم
+First month	الشهر الأول
+First week	الأسبوع الأول
+From the job post to the first day.	من إعلان الوظيفة إلى اليوم الأول.
+From the kickoff to the handover.	من الانطلاقة حتى التسليم.
+Go to	انتقل إلى
+Goals	الأهداف
+Goals, work and review for three months.	الأهداف والعمل والمراجعة لثلاثة أشهر.
+Group by	تجميع حسب
+Guest	ضيف
+Guests cannot create projects. Ask an admin of the workspace.	لا يستطيع الضيوف إنشاء مشاريع. اطلب ذلك من مسؤول مساحة العمل.
+Guests see only the projects you add them to, and can comment there.	يرى الضيوف فقط المشاريع التي تضيفهم إليها، ويمكنهم التعليق فيها.
+Guests who can see this project	الضيوف الذين يمكنهم رؤية هذا المشروع
+Handover	التسليم
+Hello, {}	مرحبًا، {}
+Hello, {}.	مرحبًا، {}.
+High	عالٍ
+High contrast	تباين عالٍ
+Hiring	التوظيف
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	ينشر Hito كل تغيير إلى العنوان، موقّعًا بسر. في Ágora، أضف webhook وارد من Hito إلى قناة والصق عنوانه هنا.
+Hold the interviews	أجرِ المقابلات
+Hold the one-month check-in	أجرِ مراجعة الشهر الأول
+Home	الرئيسية
+How many people may use it	كم شخصًا يمكنه استخدامه
+Idea	الفكرة
+Idea, production and the weeks it runs.	الفكرة والإنتاج والأسابيع التي يستغرقها.
+In progress	قيد التنفيذ
+In review	قيد المراجعة
+Insights	الرؤى
+Insights appear once the project has tasks.	تظهر الرؤى بعد أن يحتوي المشروع على مهام.
+Interface language	لغة الواجهة
+Interface size	حجم الواجهة
+Interviews	المقابلات
+Introduce the team	عرّف الفريق
+Invitation code	رمز الدعوة
+Invitation code (if you have one)	رمز الدعوة (إن كان لديك)
+Invite people	ادعُ أشخاصًا
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	تُحذف مشاريعها ومهامها وتعليقاتها لدى الجميع. لا يمكن التراجع عن ذلك.
+Its tasks stay in the project, without a milestone. This cannot be undone.	تبقى مهامها في المشروع دون معلم رئيسي. لا يمكن التراجع عن ذلك.
+Jan	يناير
+Join	انضمام
+Join a workspace	انضم إلى مساحة عمل
+Jul	يوليو
+Jun	يونيو
+Keep	احتفظ
+Keep me signed in on this computer	أبقِني مسجّلًا للدخول على هذا الحاسوب
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	احفظ رموز الاستعادة هذه في مكان آمن. كل رمز يسجّل دخولك مرة واحدة إن فقدت تطبيق المصادقة. تُعرض الآن فقط.
+Keyboard shortcuts	اختصارات لوحة المفاتيح
+Kickoff	البداية
+Kickoff meeting	اجتماع البداية
+Labels	التسميات
+Language	اللغة
+Language and time	اللغة والوقت
+Later	لاحقًا
+Launch	الإطلاق
+Leave or delete	غادر أو احذف
+Leave workspace	مغادرة مساحة العمل
+Less room between rows and controls.	مسافة أقل بين الصفوف وعناصر التحكم.
+Light	فاتح
+List	قائمة
+List the pages and what each is for	اسرد الصفحات وما يخدمه كل منها
+Live	مباشر
+Loading…	جارٍ التحميل…
+Log out	تسجيل الخروج
+Low	منخفض
+Main menu	القائمة الرئيسية
+Make new codes	أنشئ رموزًا جديدة
+Mar	مارس
+Mark as done	وضع علامة كمنجز
+Marketing campaign	حملة تسويقية
+Maximize	تكبير
+May	مايو
+Me	أنا
+Member	عضو
+Members see every project and work on every task.	يرى الأعضاء كل مشروع ويعملون على كل مهمة.
+Milestone	المعلم الرئيسي
+Milestone added	تمت إضافة المعلم الرئيسي
+Milestone changed	تم تغيير المعلم الرئيسي
+Milestone deleted	تم حذف المعلم الرئيسي
+Milestone reached	تم الوصول إلى المعلم الرئيسي
+Milestones	المعالم الرئيسية
+Milestones mark the points that matter: a delivery, a launch, a review.	تُبرز المعالم الرئيسية النقاط المهمة: تسليم، أو إطلاق، أو مراجعة.
+Minimize	تصغير
+Months	أشهر
+My tasks	مهامي
+Name	الاسم
+Name saved.	تم حفظ الاسم.
+New milestone	معلم رئيسي جديد
+New password	كلمة مرور جديدة
+New project	مشروع جديد
+New recovery codes…	رموز استعادة جديدة…
+New task	مهمة جديدة
+Next: “{}” is on the board.	التالي: “{}” موجودة على اللوحة.
+Next: “{}”, due {}.	التالي: “{}”، تاريخ الاستحقاق {}.
+No date	بلا تاريخ
+No milestone	بلا معلم رئيسي
+No projects yet.	لا توجد مشاريع بعد.
+No projects yet. Create the first one with +.	لا توجد مشاريع بعد. أنشئ الأول بالرمز +.
+No projects yet. Start one from a template above.	لا توجد مشاريع بعد. ابدأ واحدًا من قالب أعلاه.
+No projects you can see yet.	لا توجد مشاريع يمكنك رؤيتها بعد.
+No task matches these filters.	لا توجد مهمة تطابق هذه المرشحات.
+No tasks here yet.	لا توجد مهام هنا بعد.
+Nobody	لا أحد
+Nodalia	Nodalia
+Normal	عادي
+Nothing assigned to you is open. Well done.	لا شيء مكلّف به لك مفتوح. أحسنت.
+Nothing has happened here yet.	لم يحدث شيء هنا بعد.
+Nothing is open.	لا شيء مفتوح.
+Nothing matches.	لا يطابق شيء.
+Nothing of yours is due in the next seven days.	لا شيء من مهامك مستحق خلال الأيام السبعة القادمة.
+Nothing was finished in these weeks, so there is no pace to forecast from.	لم يُنجَز شيء في هذه الأسابيع، فلا يوجد إيقاع للتنبؤ منه.
+Notifications	الإشعارات
+Notifications are not available on this desktop.	الإشعارات غير متاحة على سطح المكتب هذا.
+Notifications never include a task's title or its project.	لا تتضمن الإشعارات أبدًا عنوان المهمة أو مشروعها.
+Nov	نوف
+Now	الآن
+Oct	أكت
+Of yours, overdue	المتأخرة الخاصة بك
+Offer	عرض
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	مفعّلة. يتطلب تسجيل الدخول رمزًا من تطبيق المصادقة. رموز الاستعادة المتبقية: {}.
+Onboarding	الإعداد الأولي
+Only owners and admins can rename the workspace.	يمكن للمالكين والمسؤولين فقط إعادة تسمية مساحة العمل.
+Only people with an invitation can register.	لا يمكن التسجيل إلا للأشخاص الذين لديهم دعوة.
+Only the workspace's owners and admins manage webhooks.	يدير المالكون والمسؤولون في مساحة العمل الـWebhooks فقط.
+Open tasks	المهام المفتوحة
+Open tasks for you	المهام المفتوحة لك
+Open tasks, last 30 days	المهام المفتوحة، آخر 30 يومًا
+Open the role	افتح الدور
+Order the catering	اطلب الضيافة
+Other devices	أجهزة أخرى
+Overdue	متأخر
+Overdue in the workspace	متأخر في مساحة العمل
+Overview	نظرة عامة
+Owner	المالك
+Panels and lists change at once, with no animation.	تتغير اللوحات والقوائم فورًا، دون رسوم متحركة.
+Part of Nodalia · Enterprise	جزء من Nodalia · Enterprise
+Password	كلمة المرور
+Password changed. Other devices were signed out.	تم تغيير كلمة المرور. تم تسجيل خروج الأجهزة الأخرى.
+Paste the invitation code someone in the workspace sent you.	الصق رمز الدعوة الذي أرسله إليك أحد أعضاء مساحة العمل.
+People	الأشخاص
+Pick a workspace first.	اختر مساحة عمل أولًا.
+Plan	الخطة
+Plan, build, launch: three milestones.	الخطة والبناء والإطلاق: ثلاثة معالم رئيسية.
+Points left	النقاط المتبقية
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	ما بعد الكمّي: تُتفق المفاتيح باستخدام ML-KEM-768 وX25519.
+Preferences	التفضيلات
+Preparation	التحضير
+Prepare the accounts and the desk	جهّز الحسابات والمكتب
+Prepare the announcement	جهّز الإعلان
+Prepare the images	جهّز الصور
+Priority	الأولوية
+Privacy	الخصوصية
+Product launch	إطلاق المنتج
+Production	الإنتاج
+Progress	التقدم
+Progress review	مراجعة التقدم
+Project	المشروع
+Project archived	تمت أرشفة المشروع
+Project changed	تم تغيير المشروع
+Project created	تم إنشاء المشروع
+Project settings	إعدادات المشروع
+Project templates are written in the language chosen when the project is created.	قوالب المشاريع مكتوبة باللغة المختارة عند إنشاء المشروع.
+Project view	عرض المشروع
+Projects	المشاريع
+Publish	نشر
+Quarter plan	خطة الربع
+Quit	إنهاء
+Really leave	نعم، غادر فعلًا
+Really remove	نعم، أزل فعلًا
+Recent projects	المشاريع الأخيرة
+Recovery code	رمز الاستعادة
+Redirect the old addresses	إعادة توجيه العناوين القديمة
+Reduce motion	تقليل الحركة
+Refresh	تحديث
+Registration is closed on this server.	التسجيل مغلق على هذا الخادم.
+Remove	إزالة
+Removes your access for good. Your comments stay, under “Deleted account”.	يزيل وصولك نهائيًا. تبقى تعليقاتك تحت «حساب محذوف».
+Rename	إعادة تسمية
+Repeat	تكرار
+Repeat until	تكرار حتى
+Report an issue	الإبلاغ عن مشكلة
+Report the results	الإبلاغ عن النتائج
+Restore	استعادة
+Retrospective	استرجاع
+Review progress at the halfway point	مراجعة التقدم عند منتصف الطريق
+Review the old content	مراجعة المحتوى القديم
+Revoke	إلغاء
+Save	حفظ
+Save file	حفظ الملف
+Save name	حفظ الاسم
+Save the open task	حفظ المهمة المفتوحة
+Saved {}.	تم حفظ {}.
+Saving…	جارٍ الحفظ…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	امسح هذا الرمز بتطبيق المصادقة (أي تطبيق يدعم TOTP)، أو اكتب المفتاح. ثم أدخل الأرقام الستة التي يعرضها.
+Schedule the posts	جدولة المنشورات
+Screen the applications	فحص الطلبات
+Send	إرسال
+Send the invitations	أرسل الدعوات
+Send the invoice	أرسل الفاتورة
+Send the offer	أرسل العرض
+Send the welcome message	أرسل رسالة الترحيب
+Send this code to the people you are inviting. It is shown only once.	أرسل هذا الرمز إلى الأشخاص الذين تدعوهم. يُعرض مرة واحدة فقط.
+Sep	سبتمبر
+Server	الخادم
+Set the budget	ضع الميزانية
+Set up the room	جهّز الغرفة
+Share it with the team	شاركها مع الفريق
+Show older activity	أظهر النشاط الأقدم
+Sign in	تسجيل الدخول
+Sign in to Hito	تسجيل الدخول إلى Hito
+Sign out everywhere else. This device stays signed in.	سجّل الخروج من كل مكان آخر. يبقى هذا الجهاز مسجّل الدخول.
+Sign out other devices	تسجيل خروج الأجهزة الأخرى
+Signed in as @{}.	مسجّل الدخول باسم @{}.
+Signed out of your other devices.	تم تسجيل خروجك من أجهزتك الأخرى.
+Signed out. Sign in again.	تم تسجيل الخروج. سجّل الدخول مجددًا.
+Signing key (optional)	مفتاح التوقيع (اختياري)
+Someone	شخص ما
+Someone changed this task while you were editing it. It shows their version now.	غيّر شخص ما هذه المهمة أثناء تحريرك لها. تعرض الآن نسخته.
+Sort	ترتيب
+Sprint planning	تخطيط السبرنت
+Sprint review	مراجعة السبرنت
+Start a project	ابدأ مشروعًا
+Start date	تاريخ البدء
+Start from	ابدأ من
+Start on	ابدأ في
+Status	الحالة
+Stay	ابقَ
+Stay signed in on this computer	ابقَ مسجّل الدخول على هذا الحاسوب
+Structure	البنية
+Structure, design and launch of a site.	بنية وتصميم وإطلاق موقع.
+System	النظام
+Task	مهمة
+Task added	تمت إضافة المهمة
+Task assigned	أُسندت المهمة
+Task changed	تم تغيير المهمة
+Task completed	اكتملت المهمة
+Task deleted	حُذفت المهمة
+Task moved	نُقلت المهمة
+Task reopened	أُعيد فتح المهمة
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	عناوين المهام وأوصافها وقوائمها ووسومها وتعليقاتها وأسماء معالمها مشفّرة من طرف إلى طرف: لا يستطيع قراءتها إلا أجهزة فريقك. يرى الخادم الباقي: أسماء المشاريع، ومن هو المكلّف، والحالات، والأولويات، والتواريخ، وسجل النشاط.
+Tasks	المهام
+Tasks done per week	المهام المنجزة في الأسبوع
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	تظهر المهام التي لها تاريخ بدء أو استحقاق هنا كأشرطة. امنحها تواريخ من لوحة المهمة.
+Tasks, milestones and progress for your company, on a server you run yourself.	المهام والمعالم الرئيسية والتقدم لشركتك، على خادم تشغّله بنفسك.
+Test it on a phone	جرّبه على هاتف
+Test with five customers	اختبر مع خمسة عملاء
+Thank the guests	اشكر الضيوف
+That already exists.	هذا موجود بالفعل.
+That code is not valid. Check the time on this computer and try again.	ذلك الرمز غير صالح. تحقّق من الوقت على هذا الحاسوب وحاول مرة أخرى.
+That is not valid.	هذا غير صالح.
+That no longer exists, or you cannot see it.	لم يعد هذا موجودًا، أو لا يمكنك رؤيته.
+That project is no longer available.	هذا المشروع لم يعد متاحًا.
+The address	العنوان
+The attachments	المرفقات
+The checklist item	عنصر قائمة المراجعة
+The comment	التعليق
+The day	اليوم
+The description	الوصف
+The desktop's own	الإعداد الخاص بسطح المكتب
+The display name	اسم العرض
+The label	التسمية
+The labels	التسميات
+The milestone name	اسم المعلم الرئيسي
+The old recovery codes stop working. Enter a code from your authenticator app.	رموز الاستعادة القديمة لم تعد تعمل. أدخل رمزًا من تطبيق المصادقة.
+The password	كلمة المرور
+The password is not right.	كلمة المرور غير صحيحة.
+The project name	اسم المشروع
+The project's description, milestones and tasks are end-to-end encrypted.	وصف المشروع ومعالمه ومهامه مشفّرة من طرف إلى طرف.
+The search	البحث
+The secret	السر
+The server address is not valid.	عنوان الخادم غير صالح.
+The server answered something unexpected. Is it running a compatible version of Hito?	أجاب الخادم بشيء غير متوقع. هل يعمل بإصدار متوافق من Hito؟
+The server failed. Try again later.	فشل الخادم. حاول مرة أخرى لاحقًا.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	تُحذف المهمة وقائمة مراجعتها وتعليقاتها لدى الجميع. لا يمكن التراجع عن ذلك.
+The text	النص
+The title	العنوان
+The token name	اسم الرمز
+The username	اسم المستخدم
+The workspace name	اسم مساحة العمل
+Theme	السمة
+They join as	ينضمون بصفة
+This account uses two-step verification.	يستخدم هذا الحساب التحقق بخطوتين.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	يستخدم هذا العنوان http: فكلمات المرور وكل ما يراه الخادم تنتقل دون تشفير. استخدمه فقط على حاسوبك أو شبكتك الخاصة.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	لا يمكن التراجع عن ذلك. إن كنت المالك الوحيد لمساحة عمل، فسلّمها أو احذفها أولًا.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	ليس لدى هذا الجهاز مفاتيح هذا المشروع بعد. تصل عند فتح Hito من زميل له صلاحية.
+This server does not accept new accounts.	لا يقبل هذا الخادم حسابات جديدة.
+This server stopped accepting post-quantum keys it accepted before.	توقّف هذا الخادم عن قبول مفاتيح ما بعد الكمّي التي قبلها من قبل.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	توقّف هذا الخادم عن قبول مفاتيح ما بعد الكمّي التي قبلها من قبل. لن تكون المشاريع الجديدة محمية حتى يُصلح ذلك.
+This week	هذا الأسبوع
+Time format	تنسيق الوقت
+Timeline	الجدول الزمني
+Title	العنوان
+To do	المهام المطلوبة
+Today	اليوم
+Token name, e.g. Ágora	اسم الرمز، مثل Ágora
+Too many attempts. Wait a minute.	محاولات كثيرة جدًا. انتظر دقيقة.
+Too many requests. Wait a moment and try again.	طلبات كثيرة جدًا. انتظر لحظة ثم حاول مجددًا.
+Turn off	إيقاف
+Turn off…	إيقاف…
+Turn on	تشغيل
+Turn on…	تشغيل…
+Two-step verification	التحقق بخطوتين
+Two-week sprint	سبرنت من أسبوعين
+Type a command, a project or a task	اكتب أمرًا أو مشروعًا أو مهمة
+Type your username (@{}) to confirm	اكتب اسم المستخدم (@{}) للتأكيد
+Type “{}” to confirm	اكتب “{}” للتأكيد
+Unassigned	غير مُسندة
+Unsaved changes	تغييرات غير محفوظة
+Urgent	عاجل
+Use a recovery code	استخدم رمز استعادة
+Use the authenticator app	استخدم تطبيق المصادقة
+Username	اسم المستخدم
+Valid for	صالح لمدة
+Venue, guests and the day itself.	المكان والضيوف واليوم نفسه.
+Version {}	الإصدار {}
+View	العرض
+Waiting for this project's keys	في انتظار مفاتيح هذا المشروع
+Walk through the tools	تعرّف على الأدوات
+Webhooks	Webhooks
+Website	الموقع
+Website redesign	إعادة تصميم الموقع
+Website relaunch	إعادة إطلاق الموقع
+Weeks	أسابيع
+What needs doing	ما الذي يجب إنجازه
+What reaching it means (optional)	ماذا يعني الوصول إليه (اختياري)
+What this project is for (optional)	الغرض من هذا المشروع (اختياري)
+When a task is assigned to me	عندما تُسند إليّ مهمة
+When it is off, the session ends when the app closes.	عند إيقافه، تنتهي الجلسة عند إغلاق التطبيق.
+Where tasks stand	أين تقف المهام
+Window	النافذة
+Window buttons	أزرار النافذة
+Without it, anyone with your password can sign in.	بدونه، يستطيع أي شخص يعرف كلمة مرورك تسجيل الدخول.
+Workload	عبء العمل
+Workspace renamed.	أُعيدت تسمية مساحة العمل.
+Workspace settings	إعدادات مساحة العمل
+Workspaces	مساحات العمل
+Wrap-up	الخاتمة
+Write a comment	اكتب تعليقًا
+Write and publish the job post	اكتب إعلان الوظيفة وانشره
+Write how often it repeats as a number from 1 to 99.	اكتب عدد مرات التكرار كرقم من 1 إلى 99.
+Write the brief	اكتب الموجز
+Write the closing summary	اكتب الملخص الختامي
+Write the copy	اكتب النص
+Write the date as YYYY-MM-DD.	اكتب التاريخ بصيغة YYYY-MM-DD.
+Write the estimate as a whole number.	اكتب التقدير كعدد صحيح.
+You are not allowed to do that.	لا يُسمح لك بفعل ذلك.
+You are the only owner. Make someone else an owner, or delete the workspace.	أنت المالك الوحيد. اجعل شخصًا آخر مالكًا، أو احذف مساحة العمل.
+You lose access to its projects. Someone has to invite you again.	تفقد الوصول إلى مشاريعها. يجب أن يُدعى شخص ما إليها مجددًا.
+Your account was deleted.	تم حذف حسابك.
+Your session ended. Sign in again.	انتهت جلستك. سجّل الدخول مجددًا.
+a key package belongs to another device	حزمة مفاتيح تنتمي إلى جهاز آخر
+a key package is too large	حزمة المفاتيح كبيرة جدًا
+a limit was reached; delete something first	تم بلوغ حد؛ احذف شيئًا أولًا
+a new group starts at epoch 0	تبدأ مجموعة جديدة من الحقبة 0
+an API token cannot do this; sign in with the app	لا يستطيع رمز API فعل هذا؛ سجّل الدخول عبر التطبيق
+authentication failed	فشلت المصادقة
+days	أيام
+design, backend	تصميم، واجهة خلفية
+enter the code from your authenticator app	أدخل الرمز من تطبيق المصادقة
+guests can read and comment, not edit	يستطيع الضيوف القراءة والتعليق، لا التحرير
+guests cannot create projects	لا يستطيع الضيوف إنشاء مشاريع
+it already exists	موجود بالفعل
+log in to continue	سجّل الدخول للمتابعة
+months	شهور
+must not be empty	لا يجوز أن يكون فارغًا
+never used	لم يُستخدم أبدًا
+not a valid key package	ليست حزمة مفاتيح صالحة
+not an MLS GroupInfo	ليست MLS GroupInfo
+not an MLS message	ليست رسالة MLS
+not found	غير موجود
+not valid base64	ليس base64 صالحًا
+only owners and admins can change roles	يستطيع المالكون والمسؤولون فقط تغيير الأدوار
+only owners and admins can rename the workspace	يستطيع المالكون والمسؤولون فقط إعادة تسمية مساحة العمل
+only the workspace owner can delete it	يستطيع مالك مساحة العمل فقط حذفها
+public_key is too long	public_key طويل جدًا
+register this session's device first	سجّل هذا الجهاز أولًا
+server initialization is not authorized or already completed	تهيئة الخادم غير مصرّح بها أو اكتملت بالفعل
+someone else changed it first; reload it and try again	غيّره شخص آخر أولًا؛ أعد تحميله وحاول مجددًا
+start again: the setup expired	ابدأ من جديد: انتهت صلاحية الإعداد
+storage failure	فشل التخزين
+that code is not valid	ذلك الرمز غير صالح
+that code is not valid; check the time on your device	ذلك الرمز غير صالح؛ تحقق من الوقت على جهازك
+that username is taken	اسم المستخدم مأخوذ
+the assignee cannot see this project	لا يستطيع المكلّف رؤية هذا المشروع
+the milestone is not in this project	المعلم الرئيسي ليس في هذا المشروع
+the project's encryption moved on; catch up and try again	تغيّر تشفير المشروع؛ تابع وحاول مجددًا
+the server failed; see its log	فشل الخادم؛ راجع سجلّه
+this invitation has expired or been used up	انتهت صلاحية هذه الدعوة أو استُنفدت
+this key belongs to another account	هذا المفتاح يخص حسابًا آخر
+this project already has a group; join it	لهذا المشروع مجموعة بالفعل؛ انضم إليها
+too many devices	أجهزة كثيرة جدًا
+too many key packages; publish fewer	حزم مفاتيح كثيرة جدًا؛ انشر عددًا أقل
+too many keys in one message	مفاتيح كثيرة جدًا في رسالة واحدة
+too many requests; try again shortly	طلبات كثيرة جدًا؛ حاول بعد قليل
+two-step verification disabled	تم تعطيل التحقق بخطوتين
+two-step verification enabled	تم تفعيل التحقق بخطوتين
+two-step verification failed	فشل التحقق بخطوتين
+two-step verification is already on	التحقق بخطوتين مفعّل بالفعل
+type the workspace's name exactly to confirm deleting it	اكتب اسم مساحة العمل بالضبط لتأكيد حذفها
+type your username exactly to confirm deleting the account	اكتب اسم المستخدم بالضبط لتأكيد حذف الحساب
+unexpected kind of MLS message	نوع رسالة MLS غير متوقع
+used {}	استُخدم {}
+weeks	أسابيع
+years	سنوات
+you are the only owner: make someone else an owner or delete the workspace	أنت المالك الوحيد: اجعل شخصًا آخر مالكًا أو احذف مساحة العمل
+you cannot change your own role: ask another owner, or delete the workspace	لا يمكنك تغيير دورك بنفسك: اطلب ذلك من مالك آخر، أو احذف مساحة العمل
+you cannot give or take that role: only owners manage admins and owners	لا يمكنك منح هذا الدور أو سحبه: المالكون فقط يديرون المسؤولين والمالكين
+you cannot remove this person	لا يمكنك إزالة هذا الشخص
+you own a workspace: make someone else an owner, or delete the workspace, first	أنت تملك مساحة عمل: اجعل شخصًا آخر مالكًا، أو احذف مساحة العمل، أولًا
+{} % done · {}	{} % منجز · {}
+{} (you)	{} (أنت)
+{} added a milestone	أضاف {} معلمًا رئيسيًا
+{} added a task	أضاف {} مهمة
+{} archived the project	أرشف {} المشروع
+{} assigned a task	أسند {} مهمة
+{} changed a milestone	غيّر {} معلمًا رئيسيًا
+{} changed a task	غيّر {} مهمة
+{} changed the project	غيّر {} المشروع
+{} commented on a task	علّق {} على مهمة
+{} completed a task	أنهى {} مهمة
+{} contains characters that are not allowed	{} يحتوي على أحرف غير مسموح بها
+{} created the project	أنشأ {} المشروع
+{} days ago	منذ {} أيام
+{} deleted a milestone	حذف {} معلمًا رئيسيًا
+{} deleted a task	حذف {} مهمة
+{} is empty	{} فارغ
+{} is too long (at most {} characters)	{} طويل جدًا (بحد أقصى {} حرفًا)
+{} is too short (at least {} characters)	{} قصير جدًا (بحد أدنى {} حرفًا)
+{} moved a task	{} نقل مهمة
+{} of {} done	{} من {} منجز
+{} of {} tasks done	{} من {} مهام منجزة
+{} overdue	{} متأخرة
+{} pt	{} نقطة
+{} reopened a task	أعاد {} فتح مهمة
+{} · up to {} people · until {}	{} · حتى {} أشخاص · حتى {}
+Ágora #product	Ágora #product

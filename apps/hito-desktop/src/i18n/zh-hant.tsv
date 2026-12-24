@@ -1,0 +1,595 @@
+1 day	1 天
+21 Dec 2026	2026 年 12 月 21 日
+30 days	30 天
+7 days	7 天
+A milestone was reached	已達成里程碑
+A new colleague's first weeks.	新同事的頭幾週。
+A short cycle with a review at the end.	結尾有檢討的短週期。
+A task was assigned to you.	有任務指派給你。
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	權杖讓其他應用程式（Ágora、指令碼等）以你的身分運作：它能看到並變更你能存取的內容。不再需要時請撤銷。
+A workspace holds your company's projects and people.	工作區包含公司的專案和成員。
+API tokens	API 權杖
+API tokens and webhooks	API 權杖和 Webhook
+API tokens cannot manage API tokens	API 權杖無法管理 API 權杖
+About Hito	關於 Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	強調色、字型、圖示和視窗控制項來自 Nodalia Design Language。
+Account	帳號
+Acme Inc.	Acme Inc.
+Active projects	進行中的專案
+Activity	活動
+Add a blocker	新增阻礙項目
+Add a task	新增任務
+Add an item	新增項目
+Add details, links or notes	新增詳細資料、連結或備註
+Add milestone	新增里程碑
+Add task	新增任務
+Add webhook	新增 Webhook
+Address	位址
+Admin	管理員
+Agree on the first goals	確定首批目標
+Agree on the goals and the date	確定目標和日期
+Agree on what the role needs	確認此角色的需求
+An empty board.	空白看板。
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	其他成員的裝置上線後會立即分享。在此之前，這裡的內容無法讀取或變更。
+Any assignee	任何負責人
+Any label	任何標籤
+Any priority	任何優先順序
+Anyone can create an account.	任何人都可以建立帳號。
+Appearance	外觀
+Apr	4 月
+Archived	已封存
+Archived (read-only for everyone)	已封存（所有人唯讀）
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	登入時除了密碼，還會要求輸入驗證器應用程式中的驗證碼。開啟後會讓你的其他裝置登出。
+Assign an owner to each goal	為每個目標指定負責人
+Assignee	負責人
+At least 10 characters.	至少 10 個字元。
+At {} tasks a week, the {} open ones are done around {}.	依每週 {} 項任務計算，剩下的 {} 項約在 {} 完成。
+Attach files	附加檔案
+Attachments ({})	附件（{}）
+Aug	8 月
+Back	返回
+Back to sign in	返回登入
+Before day one	入職前
+Beta ready	測試版就緒
+Blank project	空白專案
+Blocked	已封鎖
+Blocked by	受阻於
+Blocked tasks	已封鎖的任務
+Board	看板
+Board order	看板順序
+Book the venue	預訂場地
+Both apply the next time Hito opens.	兩者都會在下次開啟 Hito 時生效。
+Build	建置
+Build the first version	建立第一個版本
+Cancel	取消
+Cannot reach the server. Check the address and your connection.	無法連線到伺服器。請檢查位址和網路連線。
+Change password	變更密碼
+Changing it signs every other device out.	變更後會讓其他所有裝置登出。
+Check for updates…	檢查更新…
+Check references	核對參考資料
+Checklist	檢查清單
+Choose three goals	選擇三個目標
+Classical key agreement (X25519): not protected against quantum computers yet.	傳統金鑰協商（X25519）：尚未防範量子電腦。
+Clear filters	清除篩選
+Client project	客戶專案
+Client review	客戶審查
+Close	關閉
+Close the task or this view	關閉任務或此檢視
+Code from your authenticator app	驗證器應用程式中的驗證碼
+Command	指令
+Command palette	指令面板
+Commands	指令
+Comment	留言
+Comment added	已新增留言
+Comments ({})	留言（{}）
+Compact layout	緊湊版面配置
+Completing the task makes the next one.	完成這項任務後會產生下一項。
+Confirm the scope and budget	確認範圍和預算
+Connected	已連接
+Connecting…	連線中…
+Continue	繼續
+Copied.	已複製。
+Copy	複製
+Copy code	複製程式碼
+Copy it now: it is shown only once.	請立即複製：只會顯示一次。
+Could not save on this computer: {}	無法儲存到這台電腦：{}
+Could not use the file: {}	無法使用此檔案：{}
+Create	建立
+Create a project first, then add its tasks.	請先建立專案，再新增任務。
+Create a workspace	建立工作區
+Create a workspace for your company, or join one with an invitation code.	為公司建立工作區，或使用邀請碼加入。
+Create account	建立帳號
+Create an account	建立帳號
+Create invitation	建立邀請
+Create project	建立專案
+Create token	建立權杖
+Credits	致謝
+Current password	目前密碼
+Daily check-ins	每日簽到
+Dark	深色
+Date format	日期格式
+Days	天
+Dec	12 月
+Define the audience and the message	定義受眾和訊息
+Delete	刪除
+Delete account	刪除帳號
+Delete account…	刪除帳號…
+Delete comment	刪除留言
+Delete milestone	刪除里程碑
+Delete my account	刪除我的帳號
+Delete task	刪除任務
+Delete this milestone?	要刪除此里程碑嗎？
+Delete this task?	要刪除此任務嗎？
+Delete workspace	刪除工作區
+Delete workspace…	刪除工作區…
+Delivery	交付
+Demo	示範
+Description	說明
+Design	設計
+Design the main pages	設計主要頁面
+Disconnected. Retrying in {} s.	已中斷連線。{} 秒後重試。
+Display name	顯示名稱
+Does not repeat	不重複
+Done	完成
+Done across projects	跨專案完成
+Done this week	本週完成
+Drop what is not working	停止無效的做法
+Due date	截止日期
+Due soon	即將到期
+Edit milestone	編輯里程碑
+Encrypting and uploading…	正在加密並上傳…
+Encryption failed: {}	加密失敗：{}
+Estimate	預估
+Estimate (points)	預估（點數）
+Event	事件
+Every (in {})	每隔（{}）
+Every day	每天
+Every device here supports post-quantum encryption, but this project still uses the classical one.	此處的所有裝置都支援抗量子加密，但此專案仍在使用傳統加密。
+Every month	每月
+Every project	所有專案
+Every week	每週
+Every weekday	每個工作日
+Every year	每年
+Everything	全部
+Everything assigned to you, in every project.	所有專案中指派給你的全部內容。
+Feb	2 月
+File	檔案
+Filter tasks	篩選任務
+Filter tasks by title or label	依標題或標籤篩選任務
+Final changes	最終修改
+First delivery	首次交付
+First month	第一個月
+First week	第一週
+From the job post to the first day.	從發布職缺到入職第一天。
+From the kickoff to the handover.	從啟動會議到交接。
+Go to	前往
+Goals	目標
+Goals, work and review for three months.	為期三個月的目標、工作與檢討。
+Group by	分組方式
+Guest	訪客
+Guests cannot create projects. Ask an admin of the workspace.	訪客無法建立專案。請聯絡工作區管理員。
+Guests see only the projects you add them to, and can comment there.	訪客只能看到你將其加入的專案，並可以在其中留言。
+Guests who can see this project	可以查看此專案的訪客
+Handover	交接
+Hello, {}	你好，{}
+Hello, {}.	你好，{}。
+High	高
+High contrast	高對比
+Hiring	招募
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito 會將每次變更以密鑰簽章後傳送到此位址。在 Ágora 中，為頻道新增一個傳入的 Hito Webhook，並在此貼上其位址。
+Hold the interviews	進行面試
+Hold the one-month check-in	進行一個月的回顧
+Home	首頁
+How many people may use it	允許多少人使用
+Idea	創意
+Idea, production and the weeks it runs.	創意、製作以及執行的週數。
+In progress	進行中
+In review	審查中
+Insights	洞察
+Insights appear once the project has tasks.	專案有任務後會顯示洞察。
+Interface language	介面語言
+Interface size	介面大小
+Interviews	面試
+Introduce the team	介紹團隊
+Invitation code	邀請碼
+Invitation code (if you have one)	邀請碼（如有）
+Invite people	邀請成員
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	其專案、任務和留言將對所有人刪除。此操作無法復原。
+Its tasks stay in the project, without a milestone. This cannot be undone.	其任務會保留在專案中，但不再關聯里程碑。此操作無法復原。
+Jan	1 月
+Join	加入
+Join a workspace	加入工作區
+Jul	7 月
+Jun	6 月
+Keep	保留
+Keep me signed in on this computer	在這台電腦上保持登入
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	請妥善保存這些復原碼。如果你遺失了驗證器應用程式，每個復原碼可讓你登入一次。只會顯示這一次。
+Keyboard shortcuts	鍵盤快速鍵
+Kickoff	啟動
+Kickoff meeting	啟動會議
+Labels	標籤
+Language	語言
+Language and time	語言和時間
+Later	稍後
+Launch	上線
+Leave or delete	離開或刪除
+Leave workspace	離開工作區
+Less room between rows and controls.	縮小列與控制項之間的間距。
+Light	淺色
+List	清單
+List the pages and what each is for	列出各頁面及其用途
+Live	即時
+Loading…	載入中…
+Log out	登出
+Low	低
+Main menu	主選單
+Make new codes	產生新代碼
+Mar	3 月
+Mark as done	標記為完成
+Marketing campaign	行銷活動
+Maximize	最大化
+May	5 月
+Me	我
+Member	成員
+Members see every project and work on every task.	成員可以查看所有專案，並處理所有任務。
+Milestone	里程碑
+Milestone added	已新增里程碑
+Milestone changed	里程碑已變更
+Milestone deleted	里程碑已刪除
+Milestone reached	已達成里程碑
+Milestones	里程碑
+Milestones mark the points that matter: a delivery, a launch, a review.	里程碑標記重要的節點：交付、上線、審查。
+Minimize	最小化
+Months	個月
+My tasks	我的任務
+Name	名稱
+Name saved.	名稱已儲存。
+New milestone	新里程碑
+New password	新密碼
+New project	新專案
+New recovery codes…	新復原碼…
+New task	新任務
+Next: “{}” is on the board.	下一項：「{}」已在看板上。
+Next: “{}”, due {}.	下一項：「{}」，截止 {}。
+No date	無日期
+No milestone	無里程碑
+No projects yet.	目前沒有專案。
+No projects yet. Create the first one with +.	目前沒有專案。點選 + 建立第一個專案。
+No projects yet. Start one from a template above.	目前沒有專案。從上方的範本開始一個吧。
+No projects you can see yet.	你目前看不到任何專案。
+No task matches these filters.	沒有符合這些篩選條件的任務。
+No tasks here yet.	這裡還沒有任務。
+Nobody	無人
+Nodalia	Nodalia
+Normal	一般
+Nothing assigned to you is open. Well done.	指派給你的任務都已完成。做得好。
+Nothing has happened here yet.	這裡還沒有任何活動。
+Nothing is open.	沒有未完成的項目。
+Nothing matches.	沒有符合的項目。
+Nothing of yours is due in the next seven days.	未來七天內你沒有到期的項目。
+Nothing was finished in these weeks, so there is no pace to forecast from.	這些週內沒有完成任何項目，因此無法依此預測進度。
+Notifications	通知
+Notifications are not available on this desktop.	此桌面環境不支援通知。
+Notifications never include a task's title or its project.	通知絕不包含任務標題或所屬專案。
+Nov	11 月
+Now	現在
+Oct	10 月
+Of yours, overdue	你的逾期項目
+Offer	報價
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	已開啟。登入時會要求輸入驗證器應用程式中的驗證碼。剩餘復原碼：{}。
+Onboarding	入職引導
+Only owners and admins can rename the workspace.	只有擁有者和管理員可以重新命名工作區。
+Only people with an invitation can register.	只有持有邀請的人才能註冊。
+Only the workspace's owners and admins manage webhooks.	只有工作區的擁有者和管理員可以管理 Webhook。
+Open tasks	未完成的任務
+Open tasks for you	你的未完成任務
+Open tasks, last 30 days	未完成的任務（近 30 天）
+Open the role	開啟角色
+Order the catering	預訂餐飲
+Other devices	其他裝置
+Overdue	已逾期
+Overdue in the workspace	工作區中已逾期
+Overview	總覽
+Owner	擁有者
+Panels and lists change at once, with no animation.	面板和清單會立即切換，沒有動畫。
+Part of Nodalia · Enterprise	Nodalia · Enterprise 的一部分
+Password	密碼
+Password changed. Other devices were signed out.	密碼已變更。其他裝置已登出。
+Paste the invitation code someone in the workspace sent you.	貼上工作區成員寄給你的邀請碼。
+People	人員
+Pick a workspace first.	請先選擇一個工作區。
+Plan	計畫
+Plan, build, launch: three milestones.	規劃、建置、上線：三個里程碑。
+Points left	剩餘點數
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	抗量子：金鑰透過 ML-KEM-768 和 X25519 協商。
+Preferences	偏好設定
+Preparation	準備
+Prepare the accounts and the desk	準備帳號和工作桌面
+Prepare the announcement	準備公告
+Prepare the images	準備圖片
+Priority	優先順序
+Privacy	隱私
+Product launch	產品上線
+Production	正式環境
+Progress	進度
+Progress review	進度審查
+Project	專案
+Project archived	專案已封存
+Project changed	專案已變更
+Project created	專案已建立
+Project settings	專案設定
+Project templates are written in the language chosen when the project is created.	專案範本會以建立專案時選擇的語言撰寫。
+Project view	專案檢視
+Projects	專案
+Publish	發布
+Quarter plan	季度計畫
+Quit	結束
+Really leave	確定要離開嗎
+Really remove	確定要移除嗎
+Recent projects	最近的專案
+Recovery code	復原碼
+Redirect the old addresses	重新導向舊位址
+Reduce motion	減少動態效果
+Refresh	重新整理
+Registration is closed on this server.	此伺服器已關閉註冊。
+Remove	移除
+Removes your access for good. Your comments stay, under “Deleted account”.	永久移除你的存取權限。你的留言會保留，並顯示在「已刪除的帳號」之下。
+Rename	重新命名
+Repeat	重複
+Repeat until	重複至
+Report an issue	回報問題
+Report the results	回報結果
+Restore	還原
+Retrospective	回顧
+Review progress at the halfway point	在中途審查進度
+Review the old content	檢視舊內容
+Revoke	撤銷
+Save	儲存
+Save file	儲存檔案
+Save name	儲存名稱
+Save the open task	儲存未完成的任務
+Saved {}.	已儲存 {}。
+Saving…	儲存中…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	使用驗證器應用程式（任何支援 TOTP 的應用程式）掃描此代碼，或輸入金鑰。然後輸入它顯示的六位數字。
+Schedule the posts	排程貼文
+Screen the applications	篩選申請
+Send	傳送
+Send the invitations	傳送邀請
+Send the invoice	傳送發票
+Send the offer	傳送報價
+Send the welcome message	傳送歡迎訊息
+Send this code to the people you are inviting. It is shown only once.	將此代碼傳送給被邀請的人。只會顯示一次。
+Sep	9 月
+Server	伺服器
+Set the budget	設定預算
+Set up the room	布置會議室
+Share it with the team	與團隊分享
+Show older activity	顯示較早的活動
+Sign in	登入
+Sign in to Hito	登入 Hito
+Sign out everywhere else. This device stays signed in.	登出其他所有位置。此裝置保持登入。
+Sign out other devices	登出其他裝置
+Signed in as @{}.	已以 @{} 登入。
+Signed out of your other devices.	已登出你的其他裝置。
+Signed out. Sign in again.	已登出。請重新登入。
+Signing key (optional)	簽章金鑰（選填）
+Someone	某人
+Someone changed this task while you were editing it. It shows their version now.	你編輯時，有人變更了此任務。現在顯示的是對方的版本。
+Sort	排序
+Sprint planning	衝刺規劃
+Sprint review	衝刺審查
+Start a project	開始專案
+Start date	開始日期
+Start from	起始來源
+Start on	開始於
+Status	狀態
+Stay	留下
+Stay signed in on this computer	在這台電腦上保持登入
+Structure	結構
+Structure, design and launch of a site.	網站的結構、設計與上線。
+System	系統
+Task	任務
+Task added	已新增任務
+Task assigned	已指派任務
+Task changed	任務已變更
+Task completed	任務已完成
+Task deleted	任務已刪除
+Task moved	任務已移動
+Task reopened	任務已重新開啟
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	任務標題、描述、檢查清單、標籤、留言和里程碑名稱皆經過端對端加密，只有你團隊的裝置可以讀取。伺服器可以看到其餘資訊：專案名稱、負責人、狀態、優先順序、日期和活動紀錄。
+Tasks	任務
+Tasks done per week	每週完成的任務
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	有開始或截止日期的任務會以長條圖顯示在這裡。請在任務面板中設定日期。
+Tasks, milestones and progress for your company, on a server you run yourself.	你在自己的伺服器上執行的公司任務、里程碑和進度。
+Test it on a phone	在手機上測試
+Test with five customers	與五位客戶一起測試
+Thank the guests	感謝訪客
+That already exists.	已經存在。
+That code is not valid. Check the time on this computer and try again.	此驗證碼無效。請檢查這台電腦的時間，然後再試一次。
+That is not valid.	無效。
+That no longer exists, or you cannot see it.	已不存在，或你無權查看。
+That project is no longer available.	此專案已無法使用。
+The address	位址
+The attachments	附件
+The checklist item	檢查清單項目
+The comment	留言
+The day	天
+The description	描述
+The desktop's own	桌面預設設定
+The display name	顯示名稱
+The label	標籤
+The labels	標籤
+The milestone name	里程碑名稱
+The old recovery codes stop working. Enter a code from your authenticator app.	舊的復原碼將失效。請輸入驗證器應用程式中的驗證碼。
+The password	密碼
+The password is not right.	密碼不正確。
+The project name	專案名稱
+The project's description, milestones and tasks are end-to-end encrypted.	專案的描述、里程碑和任務皆經過端對端加密。
+The search	搜尋
+The secret	金鑰
+The server address is not valid.	伺服器位址無效。
+The server answered something unexpected. Is it running a compatible version of Hito?	伺服器傳回了非預期的回應。執行的是相容版本的 Hito 嗎？
+The server failed. Try again later.	伺服器發生錯誤。請稍後再試。
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	任務、檢查清單及其留言將對所有人刪除。此操作無法復原。
+The text	文字
+The title	標題
+The token name	權杖名稱
+The username	使用者名稱
+The workspace name	工作區名稱
+Theme	主題
+They join as	加入身分
+This account uses two-step verification.	此帳號已啟用兩步驟驗證。
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	此位址使用 http：密碼以及伺服器接收的所有內容都會以未加密方式傳輸。請只在你自己的電腦或網路上使用。
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	此操作無法復原。如果你是工作區的唯一擁有者，請先移交或刪除。
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	此裝置尚未取得此專案的金鑰。當有權限的團隊成員開啟 Hito 時，金鑰就會送達。
+This server does not accept new accounts.	此伺服器不再接受新帳號。
+This server stopped accepting post-quantum keys it accepted before.	此伺服器已停止接受先前接受過的抗量子金鑰。
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	此伺服器已停止接受先前接受過的抗量子金鑰。在修復之前，新專案將不受保護。
+This week	本週
+Time format	時間格式
+Timeline	時間軸
+Title	標題
+To do	待辦
+Today	今天
+Token name, e.g. Ágora	權杖名稱，例如 Ágora
+Too many attempts. Wait a minute.	嘗試次數過多。請等待一分鐘。
+Too many requests. Wait a moment and try again.	要求過多。請稍候再試。
+Turn off	關閉
+Turn off…	關閉…
+Turn on	開啟
+Turn on…	開啟…
+Two-step verification	兩步驟驗證
+Two-week sprint	兩週衝刺
+Type a command, a project or a task	輸入指令、專案或任務
+Type your username (@{}) to confirm	輸入你的使用者名稱（@{}）以確認
+Type “{}” to confirm	輸入「{}」以確認
+Unassigned	未指派
+Unsaved changes	未儲存的變更
+Urgent	緊急
+Use a recovery code	使用復原碼
+Use the authenticator app	使用驗證器應用程式
+Username	使用者名稱
+Valid for	有效期間
+Venue, guests and the day itself.	場地、來賓以及當天本身。
+Version {}	版本 {}
+View	檢視
+Waiting for this project's keys	等待此專案的金鑰
+Walk through the tools	瀏覽工具
+Webhooks	Webhook
+Website	網站
+Website redesign	網站重新設計
+Website relaunch	網站重新上線
+Weeks	週
+What needs doing	需要完成的事
+What reaching it means (optional)	達成目標的意義（選填）
+What this project is for (optional)	此專案的用途（選填）
+When a task is assigned to me	任務指派給我時
+When it is off, the session ends when the app closes.	關閉時，應用程式關閉後工作階段即結束。
+Where tasks stand	任務進展
+Window	視窗
+Window buttons	視窗按鈕
+Without it, anyone with your password can sign in.	不啟用的話，任何知道你密碼的人都能登入。
+Workload	工作量
+Workspace renamed.	工作區已重新命名。
+Workspace settings	工作區設定
+Workspaces	工作區
+Wrap-up	收尾
+Write a comment	撰寫留言
+Write and publish the job post	撰寫並發布職缺
+Write how often it repeats as a number from 1 to 99.	請輸入 1 到 99 之間的數字，表示重複的頻率。
+Write the brief	撰寫簡報
+Write the closing summary	撰寫結語摘要
+Write the copy	撰寫文案
+Write the date as YYYY-MM-DD.	請以 YYYY-MM-DD 格式輸入日期。
+Write the estimate as a whole number.	請以整數輸入預估值。
+You are not allowed to do that.	你沒有權限執行此操作。
+You are the only owner. Make someone else an owner, or delete the workspace.	你是唯一的擁有者。請將其他人設為擁有者，或刪除工作區。
+You lose access to its projects. Someone has to invite you again.	你將失去其專案的存取權限。需要有人重新邀請你。
+Your account was deleted.	你的帳號已被刪除。
+Your session ended. Sign in again.	你的工作階段已結束。請重新登入。
+a key package belongs to another device	金鑰套件屬於另一台裝置
+a key package is too large	金鑰套件過大
+a limit was reached; delete something first	已達上限；請先刪除一些內容
+a new group starts at epoch 0	新群組從紀元 0 開始
+an API token cannot do this; sign in with the app	API 權杖無法執行此操作；請使用應用程式登入
+authentication failed	驗證失敗
+days	天
+design, backend	設計、後端
+enter the code from your authenticator app	請輸入驗證器應用程式中的驗證碼
+guests can read and comment, not edit	訪客可以閱讀和留言，但不能編輯
+guests cannot create projects	訪客無法建立專案
+it already exists	已經存在
+log in to continue	請登入以繼續
+months	個月
+must not be empty	不能為空
+never used	從未使用
+not a valid key package	不是有效的金鑰套件
+not an MLS GroupInfo	不是 MLS GroupInfo
+not an MLS message	不是 MLS 訊息
+not found	找不到
+not valid base64	不是有效的 base64
+only owners and admins can change roles	只有擁有者和管理員可以變更角色
+only owners and admins can rename the workspace	只有擁有者和管理員可以重新命名工作區
+only the workspace owner can delete it	只有工作區擁有者可以刪除它
+public_key is too long	public_key 過長
+register this session's device first	請先註冊此工作階段的裝置
+server initialization is not authorized or already completed	伺服器初始化未獲授權或已完成
+someone else changed it first; reload it and try again	其他人先變更了它；請重新載入後再試
+start again: the setup expired	請重新開始：設定已過期
+storage failure	儲存失敗
+that code is not valid	此驗證碼無效
+that code is not valid; check the time on your device	此驗證碼無效；請檢查裝置的時間
+that username is taken	此使用者名稱已被使用
+the assignee cannot see this project	負責人無法查看此專案
+the milestone is not in this project	此里程碑不在此專案中
+the project's encryption moved on; catch up and try again	專案的加密已更新；請同步後再試
+the server failed; see its log	伺服器發生錯誤；請查看其紀錄
+this invitation has expired or been used up	此邀請已過期或已用完
+this key belongs to another account	此金鑰屬於另一個帳號
+this project already has a group; join it	此專案已有群組；請加入它
+too many devices	裝置過多
+too many key packages; publish fewer	金鑰套件過多；請減少發布數量
+too many keys in one message	單則訊息中的金鑰過多
+too many requests; try again shortly	要求過多；請稍後再試
+two-step verification disabled	兩步驟驗證已關閉
+two-step verification enabled	兩步驟驗證已開啟
+two-step verification failed	兩步驟驗證失敗
+two-step verification is already on	兩步驟驗證已經開啟
+type the workspace's name exactly to confirm deleting it	請準確輸入工作區名稱以確認刪除
+type your username exactly to confirm deleting the account	請準確輸入你的使用者名稱以確認刪除帳號
+unexpected kind of MLS message	MLS 訊息類型不符預期
+used {}	已使用 {}
+weeks	週
+years	年
+you are the only owner: make someone else an owner or delete the workspace	你是唯一的擁有者：請將其他人設為擁有者，或刪除工作區
+you cannot change your own role: ask another owner, or delete the workspace	你不能變更自己的角色：請其他擁有者處理，或刪除工作區
+you cannot give or take that role: only owners manage admins and owners	你不能授予或撤銷該角色：只有擁有者可以管理管理員和擁有者
+you cannot remove this person	你無法移除此人
+you own a workspace: make someone else an owner, or delete the workspace, first	你是工作區的擁有者：請先將其他人設為擁有者，或刪除工作區
+{} % done · {}	{}% 已完成 · {}
+{} (you)	{}（你）
+{} added a milestone	{} 新增了一個里程碑
+{} added a task	{} 新增了一項任務
+{} archived the project	{} 封存了此專案
+{} assigned a task	{} 指派了一項任務
+{} changed a milestone	{} 變更了一個里程碑
+{} changed a task	{} 變更了一項任務
+{} changed the project	{} 變更了專案
+{} commented on a task	{} 在任務中留言
+{} completed a task	{} 完成了一項任務
+{} contains characters that are not allowed	{} 包含不允許的字元
+{} created the project	{} 建立了此專案
+{} days ago	{} 天前
+{} deleted a milestone	{} 刪除了一個里程碑
+{} deleted a task	{} 刪除了一項任務
+{} is empty	{} 為空
+{} is too long (at most {} characters)	{} 過長（最多 {} 個字元）
+{} is too short (at least {} characters)	{} 過短（至少 {} 個字元）
+{} moved a task	{} 移動了一項任務
+{} of {} done	已完成 {} / {}
+{} of {} tasks done	已完成 {} / {} 項任務
+{} overdue	{} 項已逾期
+{} pt	{} pt
+{} reopened a task	{} 重新開啟了一項任務
+{} · up to {} people · until {}	{} · 最多 {} 人 · 至 {}
+Ágora #product	Ágora #product

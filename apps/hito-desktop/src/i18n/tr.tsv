@@ -1,0 +1,595 @@
+1 day	1 gün
+21 Dec 2026	21 Ara 2026
+30 days	30 gün
+7 days	7 gün
+A milestone was reached	Bir kilometre taşına ulaşıldı
+A new colleague's first weeks.	Yeni bir meslektaşın ilk haftaları.
+A short cycle with a review at the end.	Sonunda bir incelemesi olan kısa bir döngü.
+A task was assigned to you.	Sana bir görev atandı.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Bir belirteç, başka bir uygulamanın (Ágora, bir betik) senin yerine işlem yapmasına izin verir: senin görebildiğini ve değiştirebildiğini görür ve değiştirir. Artık gerekmediğinde iptal et.
+A workspace holds your company's projects and people.	Bir çalışma alanı, şirketinin projelerini ve kişilerini barındırır.
+API tokens	API belirteçleri
+API tokens and webhooks	API belirteçleri ve webhook'lar
+API tokens cannot manage API tokens	API belirteçleri, API belirteçlerini yönetemez
+About Hito	Hito hakkında
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Vurgu rengi, yazı tipleri, simgeler ve pencere denetimleri Nodalia Tasarım Dilinden gelir.
+Account	Hesap
+Acme Inc.	Acme Inc.
+Active projects	Etkin projeler
+Activity	Etkinlik
+Add a blocker	Engel ekle
+Add a task	Görev ekle
+Add an item	Öğe ekle
+Add details, links or notes	Ayrıntı, bağlantı veya not ekle
+Add milestone	Kilometre taşı ekle
+Add task	Görev ekle
+Add webhook	Webhook ekle
+Address	Adres
+Admin	Yönetici
+Agree on the first goals	İlk hedefler üzerinde anlaşın
+Agree on the goals and the date	Hedefler ve tarih üzerinde anlaşın
+Agree on what the role needs	Rolün neye ihtiyacı olduğu üzerinde anlaşın
+An empty board.	Boş pano.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Başka bir üyenin cihazı çevrimiçi olur olmaz bunları paylaşır. O zamana kadar burada hiçbir şey okunamaz veya değiştirilemez.
+Any assignee	Herhangi bir atanan
+Any label	Herhangi bir etiket
+Any priority	Herhangi bir öncelik
+Anyone can create an account.	Herkes hesap oluşturabilir.
+Appearance	Görünüm
+Apr	Nis
+Archived	Arşivlendi
+Archived (read-only for everyone)	Arşivlendi (herkes için salt okunur)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Oturum açarken parolanın yanında kimlik doğrulayıcı uygulamadan bir kod ister. Bunu açmak diğer cihazlarının oturumunu kapatır.
+Assign an owner to each goal	Her hedefe bir sahip atayın
+Assignee	Atanan
+At least 10 characters.	En az 10 karakter.
+At {} tasks a week, the {} open ones are done around {}.	Haftada {} görevle, açık olan {} görev yaklaşık {} içinde tamamlanır.
+Attach files	Dosya ekle
+Attachments ({})	Ekler ({})
+Aug	Ağu
+Back	Geri
+Back to sign in	Oturum açmaya dön
+Before day one	İlk günden önce
+Beta ready	Beta hazır
+Blank project	Boş proje
+Blocked	Engellendi
+Blocked by	Engelleyen
+Blocked tasks	Engellenen görevler
+Board	Pano
+Board order	Pano sırası
+Book the venue	Mekânı ayır
+Both apply the next time Hito opens.	Hito bir sonraki açılışında ikisi de uygulanır.
+Build	Derleme
+Build the first version	İlk sürümü derle
+Cancel	İptal
+Cannot reach the server. Check the address and your connection.	Sunucuya ulaşılamıyor. Adresi ve bağlantını kontrol et.
+Change password	Parolayı değiştir
+Changing it signs every other device out.	Bunu değiştirmek diğer tüm cihazların oturumunu kapatır.
+Check for updates…	Güncellemeleri denetle…
+Check references	Başvuruları denetle
+Checklist	Yapılacaklar listesi
+Choose three goals	Üç hedef seç
+Classical key agreement (X25519): not protected against quantum computers yet.	Klasik anahtar anlaşması (X25519): henüz kuantum bilgisayarlara karşı korunmuyor.
+Clear filters	Filtreleri temizle
+Client project	Müşteri projesi
+Client review	Müşteri incelemesi
+Close	Kapat
+Close the task or this view	Görevi veya bu görünümü kapat
+Code from your authenticator app	Kimlik doğrulayıcı uygulamandan kod
+Command	Komut
+Command palette	Komut paleti
+Commands	Komutlar
+Comment	Yorum
+Comment added	Yorum eklendi
+Comments ({})	Yorumlar ({})
+Compact layout	Sıkı düzen
+Completing the task makes the next one.	Görevi tamamlamak sonrakini başlatır.
+Confirm the scope and budget	Kapsamı ve bütçeyi onayla
+Connected	Bağlandı
+Connecting…	Bağlanıyor…
+Continue	Devam et
+Copied.	Kopyalandı.
+Copy	Kopyala
+Copy code	Kodu kopyala
+Copy it now: it is shown only once.	Hemen kopyala: yalnızca bir kez gösterilir.
+Could not save on this computer: {}	Bu bilgisayara kaydedilemedi: {}
+Could not use the file: {}	Dosya kullanılamadı: {}
+Create	Oluştur
+Create a project first, then add its tasks.	Önce bir proje oluşturun, sonra görevlerini ekleyin.
+Create a workspace	Çalışma alanı oluştur
+Create a workspace for your company, or join one with an invitation code.	Şirketiniz için bir çalışma alanı oluşturun veya davet koduyla birine katılın.
+Create account	Hesap oluştur
+Create an account	Hesap oluştur
+Create invitation	Davet oluştur
+Create project	Proje oluştur
+Create token	Belirteç oluştur
+Credits	Katkıda bulunanlar
+Current password	Mevcut parola
+Daily check-ins	Günlük yoklamalar
+Dark	Koyu
+Date format	Tarih biçimi
+Days	Gün
+Dec	Ara
+Define the audience and the message	Hedef kitleyi ve iletiyi tanımla
+Delete	Sil
+Delete account	Hesabı sil
+Delete account…	Hesabı sil…
+Delete comment	Yorumu sil
+Delete milestone	Kilometre taşını sil
+Delete my account	Hesabımı sil
+Delete task	Görevi sil
+Delete this milestone?	Bu kilometre taşı silinsin mi?
+Delete this task?	Bu görev silinsin mi?
+Delete workspace	Çalışma alanını sil
+Delete workspace…	Çalışma alanını sil…
+Delivery	Teslimat
+Demo	Demo
+Description	Açıklama
+Design	Tasarım
+Design the main pages	Ana sayfaları tasarla
+Disconnected. Retrying in {} s.	Bağlantı kesildi. {} sn içinde yeniden denenecek.
+Display name	Görünen ad
+Does not repeat	Tekrarlanmaz
+Done	Bitti
+Done across projects	Tüm projelerde bitti
+Done this week	Bu hafta bitti
+Drop what is not working	Çalışmayanı bırak
+Due date	Son tarih
+Due soon	Yakında son tarihli
+Edit milestone	Kilometre taşını düzenle
+Encrypting and uploading…	Şifreleniyor ve yükleniyor…
+Encryption failed: {}	Şifreleme başarısız: {}
+Estimate	Tahmin
+Estimate (points)	Tahmin (puan)
+Event	Etkinlik
+Every (in {})	Her ({} sonra)
+Every day	Her gün
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Buradaki tüm cihazlar kuantum sonrası şifrelemeyi destekliyor, ancak bu proje hâlâ klasik şifrelemeyi kullanıyor.
+Every month	Her ay
+Every project	Her proje
+Every week	Her hafta
+Every weekday	Her hafta içi
+Every year	Her yıl
+Everything	Her şey
+Everything assigned to you, in every project.	Her projedeki size atanan her şey.
+Feb	Şub
+File	Dosya
+Filter tasks	Görevleri filtrele
+Filter tasks by title or label	Görevleri başlığa veya etikete göre filtrele
+Final changes	Son değişiklikler
+First delivery	İlk teslimat
+First month	İlk ay
+First week	İlk hafta
+From the job post to the first day.	İlan yayınından ilk güne kadar.
+From the kickoff to the handover.	Başlangıçtan devir teslime kadar.
+Go to	Git
+Goals	Hedefler
+Goals, work and review for three months.	Üç aylık hedefler, çalışma ve inceleme.
+Group by	Şuna göre grupla
+Guest	Misafir
+Guests cannot create projects. Ask an admin of the workspace.	Misafirler proje oluşturamaz. Çalışma alanının bir yöneticisine sorun.
+Guests see only the projects you add them to, and can comment there.	Misafirler yalnızca eklendikleri projeleri görür ve orada yorum yapabilir.
+Guests who can see this project	Bu projeyi görebilen misafirler
+Handover	Devir teslim
+Hello, {}	Merhaba, {}
+Hello, {}.	Merhaba, {}.
+High	Yüksek
+High contrast	Yüksek kontrast
+Hiring	İşe alım
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito her değişikliği bir sırla imzalayarak adrese gönderir. Ágora'da bir kanala gelen bir Hito webhook'u ekleyin ve adresini buraya yapıştırın.
+Hold the interviews	Görüşmeleri yap
+Hold the one-month check-in	Bir aylık değerlendirmeyi yap
+Home	Ana sayfa
+How many people may use it	Kaç kişi kullanabilir
+Idea	Fikir
+Idea, production and the weeks it runs.	Fikir, üretim ve çalıştığı haftalar.
+In progress	Devam ediyor
+In review	İncelemede
+Insights	Öngörüler
+Insights appear once the project has tasks.	Öngörüler, projede görev olduğunda görünür.
+Interface language	Arayüz dili
+Interface size	Arayüz boyutu
+Interviews	Görüşmeler
+Introduce the team	Ekibi tanıtın
+Invitation code	Davet kodu
+Invitation code (if you have one)	Davet kodu (varsa)
+Invite people	İnsanları davet et
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Projeleri, görevleri ve yorumları herkes için silinir. Bu geri alınamaz.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Görevleri kilometre taşı olmadan projede kalır. Bu geri alınamaz.
+Jan	Oca
+Join	Katıl
+Join a workspace	Bir çalışma alanına katıl
+Jul	Tem
+Jun	Haz
+Keep	Tut
+Keep me signed in on this computer	Bu bilgisayarda oturumumu açık tut
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Bu kurtarma kodlarını güvenli bir yerde saklayın. Kimlik doğrulayıcı uygulamanızı kaybederseniz her biri bir kez oturum açmanızı sağlar. Yalnızca şimdi gösterilirler.
+Keyboard shortcuts	Klavye kısayolları
+Kickoff	Başlangıç
+Kickoff meeting	Başlangıç toplantısı
+Labels	Etiketler
+Language	Dil
+Language and time	Dil ve saat
+Later	Daha sonra
+Launch	Yayınla
+Leave or delete	Ayrıl veya sil
+Leave workspace	Çalışma alanından ayrıl
+Less room between rows and controls.	Satırlar ve denetimler arasında daha az boşluk.
+Light	Açık
+List	Liste
+List the pages and what each is for	Sayfaları ve her birinin amacını listele
+Live	Canlı
+Loading…	Yükleniyor…
+Log out	Oturumu kapat
+Low	Düşük
+Main menu	Ana menü
+Make new codes	Yeni kodlar oluştur
+Mar	Mar
+Mark as done	Tamamlandı olarak işaretle
+Marketing campaign	Pazarlama kampanyası
+Maximize	Büyüt
+May	May
+Me	Ben
+Member	Üye
+Members see every project and work on every task.	Üyeler her projeyi görür ve her görevde çalışabilir.
+Milestone	Kilometre taşı
+Milestone added	Kilometre taşı eklendi
+Milestone changed	Kilometre taşı değiştirildi
+Milestone deleted	Kilometre taşı silindi
+Milestone reached	Kilometre taşına ulaşıldı
+Milestones	Kilometre taşları
+Milestones mark the points that matter: a delivery, a launch, a review.	Kilometre taşları önemli noktaları işaretler: bir teslimat, bir yayın, bir inceleme.
+Minimize	Küçült
+Months	Ay
+My tasks	Görevlerim
+Name	Ad
+Name saved.	Ad kaydedildi.
+New milestone	Yeni kilometre taşı
+New password	Yeni parola
+New project	Yeni proje
+New recovery codes…	Yeni kurtarma kodları…
+New task	Yeni görev
+Next: “{}” is on the board.	Sırada: “{}” panoda.
+Next: “{}”, due {}.	Sırada: “{}”, son tarih {}.
+No date	Tarih yok
+No milestone	Kilometre taşı yok
+No projects yet.	Henüz proje yok.
+No projects yet. Create the first one with +.	Henüz proje yok. + ile ilkini oluşturun.
+No projects yet. Start one from a template above.	Henüz proje yok. Yukarıdaki şablonlardan birini seçerek başlayın.
+No projects you can see yet.	Henüz görebileceğiniz proje yok.
+No task matches these filters.	Hiçbir görev bu filtrelerle eşleşmiyor.
+No tasks here yet.	Henüz burada görev yok.
+Nobody	Kimse
+Nodalia	Nodalia
+Normal	Normal
+Nothing assigned to you is open. Well done.	Size atanan açık bir şey yok. Tebrikler!
+Nothing has happened here yet.	Burada henüz bir şey olmadı.
+Nothing is open.	Açık bir şey yok.
+Nothing matches.	Hiçbir şey eşleşmiyor.
+Nothing of yours is due in the next seven days.	Önümüzdeki yedi gün içinde son tarihi olan bir şeyiniz yok.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Bu haftalarda hiçbir şey bitmedi, bu yüzden tahmin edilecek bir tempo yok.
+Notifications	Bildirimler
+Notifications are not available on this desktop.	Bildirimler bu masaüstünde kullanılamıyor.
+Notifications never include a task's title or its project.	Bildirimler hiçbir zaman bir görevin başlığını veya projesini içermez.
+Nov	Kas
+Now	Şimdi
+Oct	Eki
+Of yours, overdue	Sizin olan, gecikmiş
+Offer	Teklif
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Açık. Oturum açarken kimlik doğrulayıcı uygulamanızdan bir kod istenir. Kalan kurtarma kodları: {}.
+Onboarding	Oryantasyon
+Only owners and admins can rename the workspace.	Yalnızca sahipler ve yöneticiler çalışma alanını yeniden adlandırabilir.
+Only people with an invitation can register.	Yalnızca davetiyesi olan kişiler kayıt olabilir.
+Only the workspace's owners and admins manage webhooks.	Webhook'ları yalnızca çalışma alanının sahipleri ve yöneticileri yönetir.
+Open tasks	Açık görevler
+Open tasks for you	Sizin için açık görevler
+Open tasks, last 30 days	Açık görevler, son 30 gün
+Open the role	Rolü aç
+Order the catering	İkram siparişi ver
+Other devices	Diğer cihazlar
+Overdue	Gecikmiş
+Overdue in the workspace	Çalışma alanında gecikmiş
+Overview	Genel bakış
+Owner	Sahip
+Panels and lists change at once, with no animation.	Paneller ve listeler animasyon olmadan anında değişir.
+Part of Nodalia · Enterprise	Nodalia'nın parçası · Enterprise
+Password	Parola
+Password changed. Other devices were signed out.	Parola değiştirildi. Diğer cihazların oturumu kapatıldı.
+Paste the invitation code someone in the workspace sent you.	Çalışma alanındaki birinin size gönderdiği davet kodunu yapıştırın.
+People	Kişiler
+Pick a workspace first.	Önce bir çalışma alanı seçin.
+Plan	Plan
+Plan, build, launch: three milestones.	Planla, geliştir, yayınla: üç kilometre taşı.
+Points left	Kalan puan
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Kuantum sonrası: anahtarlar ML-KEM-768 ve X25519 ile anlaşılır.
+Preferences	Tercihler
+Preparation	Hazırlık
+Prepare the accounts and the desk	Hesapları ve masayı hazırla
+Prepare the announcement	Duyuruyu hazırla
+Prepare the images	Görselleri hazırla
+Priority	Öncelik
+Privacy	Gizlilik
+Product launch	Ürün lansmanı
+Production	Üretim
+Progress	İlerleme
+Progress review	İlerleme incelemesi
+Project	Proje
+Project archived	Proje arşivlendi
+Project changed	Proje değiştirildi
+Project created	Proje oluşturuldu
+Project settings	Proje ayarları
+Project templates are written in the language chosen when the project is created.	Proje şablonları, projenin oluşturulduğu sırada seçilen dilde yazılır.
+Project view	Proje görünümü
+Projects	Projeler
+Publish	Yayımla
+Quarter plan	Çeyrek planı
+Quit	Çık
+Really leave	Gerçekten ayrıl
+Really remove	Gerçekten kaldır
+Recent projects	Son projeler
+Recovery code	Kurtarma kodu
+Redirect the old addresses	Eski adresleri yönlendir
+Reduce motion	Hareketi azalt
+Refresh	Yenile
+Registration is closed on this server.	Bu sunucuda kayıt kapalı.
+Remove	Kaldır
+Removes your access for good. Your comments stay, under “Deleted account”.	Erişiminizi kalıcı olarak kaldırır. Yorumlarınız “Silinmiş hesap” altında kalır.
+Rename	Yeniden adlandır
+Repeat	Yinele
+Repeat until	Şuraya kadar yinele
+Report an issue	Sorun bildir
+Report the results	Sonuçları bildir
+Restore	Geri yükle
+Retrospective	Geriye dönük değerlendirme
+Review progress at the halfway point	Yarı yolda ilerlemeyi gözden geçir
+Review the old content	Eski içeriği gözden geçir
+Revoke	İptal et
+Save	Kaydet
+Save file	Dosyayı kaydet
+Save name	Adı kaydet
+Save the open task	Açık görevi kaydet
+Saved {}.	{} kaydedildi.
+Saving…	Kaydediliyor…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Bu kodu bir kimlik doğrulayıcı uygulamayla tarayın (TOTP destekleyen herhangi bir uygulama) veya anahtarı yazın. Sonra gösterilen altı haneyi girin.
+Schedule the posts	Gönderileri planla
+Screen the applications	Başvuruları eleyin
+Send	Gönder
+Send the invitations	Davetleri gönder
+Send the invoice	Faturayı gönder
+Send the offer	Teklifi gönder
+Send the welcome message	Hoş geldin iletisini gönder
+Send this code to the people you are inviting. It is shown only once.	Bu kodu davet ettiğiniz kişilere gönderin. Yalnızca bir kez gösterilir.
+Sep	Eyl
+Server	Sunucu
+Set the budget	Bütçeyi belirle
+Set up the room	Odayı hazırla
+Share it with the team	Ekiple paylaşın
+Show older activity	Eski etkinliği göster
+Sign in	Oturum aç
+Sign in to Hito	Hito'ya oturum aç
+Sign out everywhere else. This device stays signed in.	Bu cihaz oturumda kalır; diğer her yerden oturumu kapat.
+Sign out other devices	Diğer cihazların oturumunu kapat
+Signed in as @{}.	@{} olarak oturum açıldı.
+Signed out of your other devices.	Diğer cihazlarınızın oturumu kapatıldı.
+Signed out. Sign in again.	Oturum kapatıldı. Yeniden oturum açın.
+Signing key (optional)	İmzalama anahtarı (isteğe bağlı)
+Someone	Biri
+Someone changed this task while you were editing it. It shows their version now.	Siz düzenlerken biri bu görevi değiştirdi. Şimdi onların sürümünü gösteriyor.
+Sort	Sırala
+Sprint planning	Sprint planlaması
+Sprint review	Sprint incelemesi
+Start a project	Proje başlat
+Start date	Başlangıç tarihi
+Start from	Başlangıç noktası
+Start on	Başlangıç tarihi
+Status	Durum
+Stay	Kal
+Stay signed in on this computer	Bu bilgisayarda oturumda kal
+Structure	Yapı
+Structure, design and launch of a site.	Bir sitenin yapısı, tasarımı ve lansmanı.
+System	Sistem
+Task	Görev
+Task added	Görev eklendi
+Task assigned	Görev atandı
+Task changed	Görev değiştirildi
+Task completed	Görev tamamlandı
+Task deleted	Görev silindi
+Task moved	Görev taşındı
+Task reopened	Görev yeniden açıldı
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Görev başlıkları, açıklamaları, yapılacaklar listeleri, etiketleri, yorumları ve kilometre taşı adları uçtan uca şifrelidir: yalnızca ekibinizin cihazları okuyabilir. Sunucu geri kalanı görür: proje adlarını, kimin atandığını, durumları, öncelikleri, tarihleri ve etkinlik günlüğünü.
+Tasks	Görevler
+Tasks done per week	Haftalık tamamlanan görevler
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Başlangıç veya son tarihi olan görevler burada çubuk olarak görünür. Görev panelinde tarih verin.
+Tasks, milestones and progress for your company, on a server you run yourself.	Kendi çalıştırdığınız bir sunucuda şirketinizin görevleri, kilometre taşları ve ilerlemesi.
+Test it on a phone	Bir telefonda deneyin
+Test with five customers	Beş müşteriyle deneyin
+Thank the guests	Misafirlere teşekkür et
+That already exists.	Bu zaten var.
+That code is not valid. Check the time on this computer and try again.	Bu kod geçerli değil. Bu bilgisayardaki saati kontrol edip yeniden deneyin.
+That is not valid.	Bu geçerli değil.
+That no longer exists, or you cannot see it.	Bu artık yok ya da göremiyorsunuz.
+That project is no longer available.	Bu proje artık kullanılamıyor.
+The address	Adres
+The attachments	Ekler
+The checklist item	Yapılacaklar listesi öğesi
+The comment	Yorum
+The day	Gün
+The description	Açıklama
+The desktop's own	Masaüstünün kendi
+The display name	Görünen ad
+The label	Etiket
+The labels	Etiketler
+The milestone name	Kilometre taşı adı
+The old recovery codes stop working. Enter a code from your authenticator app.	Eski kurtarma kodları artık çalışmaz. Kimlik doğrulayıcı uygulamanızdan bir kod girin.
+The password	Parola
+The password is not right.	Parola doğru değil.
+The project name	Proje adı
+The project's description, milestones and tasks are end-to-end encrypted.	Projenin açıklaması, kilometre taşları ve görevleri uçtan uca şifrelidir.
+The search	Arama
+The secret	Sır
+The server address is not valid.	Sunucu adresi geçerli değil.
+The server answered something unexpected. Is it running a compatible version of Hito?	Sunucu beklenmeyen bir yanıt verdi. Uyumlu bir Hito sürümü mü çalışıyor?
+The server failed. Try again later.	Sunucuda bir hata oluştu. Daha sonra yeniden deneyin.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Görev, yapılacaklar listesi ve yorumları herkes için silinir. Bu geri alınamaz.
+The text	Metin
+The title	Başlık
+The token name	Belirteç adı
+The username	Kullanıcı adı
+The workspace name	Çalışma alanı adı
+Theme	Tema
+They join as	Şu şekilde katılır
+This account uses two-step verification.	Bu hesap iki adımlı doğrulama kullanıyor.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Bu adres http kullanır: parolalar ve sunucunun gördüğü her şey şifrelenmeden iletilir. Yalnızca kendi bilgisayarınızda veya ağınızda kullanın.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Bu geri alınamaz. Bir çalışma alanının tek sahibiyseniz, önce devredin veya silin.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Bu cihazın henüz bu projenin anahtarları yok. Erişimi olan bir takım arkadaşı Hito'yu açtığında gelirler.
+This server does not accept new accounts.	Bu sunucu yeni hesapları kabul etmiyor.
+This server stopped accepting post-quantum keys it accepted before.	Bu sunucu, daha önce kabul ettiği kuantum sonrası anahtarları kabul etmeyi bıraktı.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Bu sunucu, daha önce kabul ettiği kuantum sonrası anahtarları kabul etmeyi bıraktı. Düzeltilene kadar yeni projeler korunmayacak.
+This week	Bu hafta
+Time format	Saat biçimi
+Timeline	Zaman çizelgesi
+Title	Başlık
+To do	Yapılacak
+Today	Bugün
+Token name, e.g. Ágora	Belirteç adı, ör. Ágora
+Too many attempts. Wait a minute.	Çok fazla deneme. Bir dakika bekleyin.
+Too many requests. Wait a moment and try again.	Çok fazla istek. Bir süre bekleyip yeniden deneyin.
+Turn off	Kapat
+Turn off…	Kapat…
+Turn on	Aç
+Turn on…	Aç…
+Two-step verification	İki adımlı doğrulama
+Two-week sprint	İki haftalık sprint
+Type a command, a project or a task	Bir komut, proje veya görev yazın
+Type your username (@{}) to confirm	Onaylamak için kullanıcı adınızı (@{}) yazın
+Type “{}” to confirm	Onaylamak için “{}” yazın
+Unassigned	Atanmamış
+Unsaved changes	Kaydedilmemiş değişiklikler
+Urgent	Acil
+Use a recovery code	Bir kurtarma kodu kullan
+Use the authenticator app	Kimlik doğrulayıcı uygulamayı kullan
+Username	Kullanıcı adı
+Valid for	Geçerlilik süresi
+Venue, guests and the day itself.	Mekân, misafirler ve günün kendisi.
+Version {}	Sürüm {}
+View	Görüntüle
+Waiting for this project's keys	Bu projenin anahtarları bekleniyor
+Walk through the tools	Araçları gözden geçir
+Webhooks	Webhook'lar
+Website	Web sitesi
+Website redesign	Web sitesi yeniden tasarımı
+Website relaunch	Web sitesi yeniden lansmanı
+Weeks	Hafta
+What needs doing	Yapılması gerekenler
+What reaching it means (optional)	Ulaşmanın ne anlama geldiği (isteğe bağlı)
+What this project is for (optional)	Bu projenin amacı (isteğe bağlı)
+When a task is assigned to me	Bana bir görev atandığında
+When it is off, the session ends when the app closes.	Kapalıyken oturum uygulama kapandığında sona erer.
+Where tasks stand	Görevlerin durumu
+Window	Pencere
+Window buttons	Pencere düğmeleri
+Without it, anyone with your password can sign in.	Bu olmadan parolanızı bilen herkes oturum açabilir.
+Workload	İş yükü
+Workspace renamed.	Çalışma alanı yeniden adlandırıldı.
+Workspace settings	Çalışma alanı ayarları
+Workspaces	Çalışma alanları
+Wrap-up	Kapanış
+Write a comment	Yorum yaz
+Write and publish the job post	İlanı yazın ve yayımlayın
+Write how often it repeats as a number from 1 to 99.	Ne sıklıkla tekrarlandığını 1 ile 99 arasında bir sayı olarak yazın.
+Write the brief	Özeti yazın
+Write the closing summary	Kapanış özetini yazın
+Write the copy	Metni yazın
+Write the date as YYYY-MM-DD.	Tarihi YYYY-AA-GG biçiminde yazın.
+Write the estimate as a whole number.	Tahmini tam sayı olarak yazın.
+You are not allowed to do that.	Bunu yapmanıza izin verilmiyor.
+You are the only owner. Make someone else an owner, or delete the workspace.	Tek sahipsiniz. Başka birini sahip yapın veya çalışma alanını silin.
+You lose access to its projects. Someone has to invite you again.	Projelerine erişiminizi kaybedersiniz. Birinin sizi yeniden davet etmesi gerekir.
+Your account was deleted.	Hesabınız silindi.
+Your session ended. Sign in again.	Oturumunuz sona erdi. Yeniden oturum açın.
+a key package belongs to another device	bir anahtar paketi başka bir cihaza ait
+a key package is too large	anahtar paketi çok büyük
+a limit was reached; delete something first	bir sınıra ulaşıldı; önce bir şey silin
+a new group starts at epoch 0	yeni bir grup 0. dönemde başlar
+an API token cannot do this; sign in with the app	API belirteci bunu yapamaz; uygulamayla oturum açın
+authentication failed	kimlik doğrulama başarısız
+days	gün
+design, backend	tasarım, arka uç
+enter the code from your authenticator app	kimlik doğrulayıcı uygulamanızdaki kodu girin
+guests can read and comment, not edit	misafirler okuyabilir ve yorum yapabilir, düzenleyemez
+guests cannot create projects	misafirler proje oluşturamaz
+it already exists	bu zaten var
+log in to continue	devam etmek için oturum açın
+months	ay
+must not be empty	boş olmamalı
+never used	hiç kullanılmadı
+not a valid key package	geçerli bir anahtar paketi değil
+not an MLS GroupInfo	bir MLS GroupInfo değil
+not an MLS message	bir MLS iletisi değil
+not found	bulunamadı
+not valid base64	geçerli base64 değil
+only owners and admins can change roles	rolleri yalnızca sahipler ve yöneticiler değiştirebilir
+only owners and admins can rename the workspace	çalışma alanını yalnızca sahipler ve yöneticiler yeniden adlandırabilir
+only the workspace owner can delete it	çalışma alanını yalnızca çalışma alanı sahibi silebilir
+public_key is too long	public_key çok uzun
+register this session's device first	önce bu oturumun cihazını kaydedin
+server initialization is not authorized or already completed	sunucu başlatması yetkili değil veya zaten tamamlanmış
+someone else changed it first; reload it and try again	başka biri daha önce değiştirdi; yeniden yükleyip tekrar deneyin
+start again: the setup expired	baştan başlayın: kurulumun süresi doldu
+storage failure	depolama hatası
+that code is not valid	bu kod geçerli değil
+that code is not valid; check the time on your device	bu kod geçerli değil; cihazınızdaki saati kontrol edin
+that username is taken	bu kullanıcı adı alınmış
+the assignee cannot see this project	atanan kişi bu projeyi göremez
+the milestone is not in this project	kilometre taşı bu projede değil
+the project's encryption moved on; catch up and try again	projenin şifrelemesi ilerledi; güncelleyip yeniden deneyin
+the server failed; see its log	sunucu başarısız oldu; günlüğüne bakın
+this invitation has expired or been used up	bu davetin süresi doldu veya kullanım sınırına ulaşıldı
+this key belongs to another account	bu anahtar başka bir hesaba ait
+this project already has a group; join it	bu projenin zaten bir grubu var; ona katılın
+too many devices	çok fazla cihaz
+too many key packages; publish fewer	çok fazla anahtar paketi; daha az yayımlayın
+too many keys in one message	tek bir iletide çok fazla anahtar
+too many requests; try again shortly	çok fazla istek; kısa süre sonra tekrar deneyin
+two-step verification disabled	iki adımlı doğrulama kapatıldı
+two-step verification enabled	iki adımlı doğrulama açıldı
+two-step verification failed	iki adımlı doğrulama başarısız
+two-step verification is already on	iki adımlı doğrulama zaten açık
+type the workspace's name exactly to confirm deleting it	silinmesini onaylamak için çalışma alanının adını tam olarak yazın
+type your username exactly to confirm deleting the account	hesabın silinmesini onaylamak için kullanıcı adınızı tam olarak yazın
+unexpected kind of MLS message	beklenmeyen MLS iletisi türü
+used {}	{} kullanıldı
+weeks	hafta
+years	yıl
+you are the only owner: make someone else an owner or delete the workspace	tek sahipsiniz: başka birini sahip yapın veya çalışma alanını silin
+you cannot change your own role: ask another owner, or delete the workspace	kendi rolünüzü değiştiremezsiniz: başka bir sahipten isteyin veya çalışma alanını silin
+you cannot give or take that role: only owners manage admins and owners	bu rolü veremez veya alamazsınız: yalnızca sahipler yöneticileri ve sahipleri yönetir
+you cannot remove this person	bu kişiyi kaldıramazsınız
+you own a workspace: make someone else an owner, or delete the workspace, first	bir çalışma alanının sahibisiniz: önce başka birini sahip yapın veya çalışma alanını silin
+{} % done · {}	{} % tamamlandı · {}
+{} (you)	{} (siz)
+{} added a milestone	{} bir kilometre taşı ekledi
+{} added a task	{} bir görev ekledi
+{} archived the project	{} projeyi arşivledi
+{} assigned a task	{} bir görevi atadı
+{} changed a milestone	{} bir kilometre taşını değiştirdi
+{} changed a task	{} bir görevi değiştirdi
+{} changed the project	{} projeyi değiştirdi
+{} commented on a task	{} bir göreve yorum yaptı
+{} completed a task	{} bir görevi tamamladı
+{} contains characters that are not allowed	{} izin verilmeyen karakterler içeriyor
+{} created the project	{} projeyi oluşturdu
+{} days ago	{} gün önce
+{} deleted a milestone	{} bir kilometre taşını sildi
+{} deleted a task	{} bir görevi sildi
+{} is empty	{} boş
+{} is too long (at most {} characters)	{} çok uzun (en fazla {} karakter)
+{} is too short (at least {} characters)	{} çok kısa (en az {} karakter)
+{} moved a task	{} bir görevi taşıdı
+{} of {} done	{} / {} tamamlandı
+{} of {} tasks done	{} / {} görev tamamlandı
+{} overdue	{} gecikmiş
+{} pt	{} pt
+{} reopened a task	{} bir görevi yeniden açtı
+{} · up to {} people · until {}	{} · en fazla {} kişi · {} tarihine kadar
+Ágora #product	Ágora #product

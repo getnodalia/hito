@@ -1,0 +1,595 @@
+1 day	vor 1 Tag
+21 Dec 2026	21. Dez. 2026
+30 days	30 Tage
+7 days	7 Tage
+A milestone was reached	Ein Meilenstein wurde erreicht
+A new colleague's first weeks.	Die ersten Wochen einer neuen Kollegin oder eines neuen Kollegen.
+A short cycle with a review at the end.	Ein kurzer Zyklus mit einer Überprüfung am Ende.
+A task was assigned to you.	Dir wurde eine Aufgabe zugewiesen.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Ein Token erlaubt einer anderen App (Ágora, einem Skript), in deinem Namen zu handeln: Sie sieht und ändert, was du sehen und ändern kannst. Widerrufe es, wenn du es nicht mehr brauchst.
+A workspace holds your company's projects and people.	Ein Arbeitsbereich enthält die Projekte und Personen deines Unternehmens.
+API tokens	API-Tokens
+API tokens and webhooks	API-Tokens und Webhooks
+API tokens cannot manage API tokens	API-Tokens können keine API-Tokens verwalten
+About Hito	Über Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Akzent, Schriften, Symbole und Fenstersteuerelemente stammen aus der Nodalia Design Language.
+Account	Konto
+Acme Inc.	Acme Inc.
+Active projects	Aktive Projekte
+Activity	Aktivität
+Add a blocker	Blocker hinzufügen
+Add a task	Aufgabe hinzufügen
+Add an item	Element hinzufügen
+Add details, links or notes	Details, Links oder Notizen hinzufügen
+Add milestone	Meilenstein hinzufügen
+Add task	Aufgabe hinzufügen
+Add webhook	Webhook hinzufügen
+Address	Adresse
+Admin	Administrator
+Agree on the first goals	Auf die ersten Ziele einigen
+Agree on the goals and the date	Auf die Ziele und das Datum einigen
+Agree on what the role needs	Festlegen, was die Rolle braucht
+An empty board.	Ein leeres Board.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Das Gerät eines anderen Mitglieds teilt sie, sobald es online ist. Bis dahin kann hier nichts gelesen oder geändert werden.
+Any assignee	Beliebige Zuständige
+Any label	Beliebiges Label
+Any priority	Beliebige Priorität
+Anyone can create an account.	Jeder kann ein Konto erstellen.
+Appearance	Darstellung
+Apr	Apr.
+Archived	Archiviert
+Archived (read-only for everyone)	Archiviert (für alle nur lesbar)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Beim Anmelden zusätzlich zum Passwort einen Code aus einer Authenticator-App abfragen. Wenn du das aktivierst, werden deine anderen Geräte abgemeldet.
+Assign an owner to each goal	Jedem Ziel einen Verantwortlichen zuweisen
+Assignee	Zuständig
+At least 10 characters.	Mindestens 10 Zeichen.
+At {} tasks a week, the {} open ones are done around {}.	Bei {} Aufgaben pro Woche sind die {} offenen bis etwa {} erledigt.
+Attach files	Dateien anhängen
+Attachments ({})	Anhänge ({})
+Aug	Aug.
+Back	Zurück
+Back to sign in	Zurück zur Anmeldung
+Before day one	Vor dem ersten Tag
+Beta ready	Beta bereit
+Blank project	Leeres Projekt
+Blocked	Blockiert
+Blocked by	Blockiert durch
+Blocked tasks	Blockierte Aufgaben
+Board	Board
+Board order	Reihenfolge im Board
+Book the venue	Den Veranstaltungsort buchen
+Both apply the next time Hito opens.	Beides gilt, sobald Hito das nächste Mal geöffnet wird.
+Build	Build
+Build the first version	Die erste Version erstellen
+Cancel	Abbrechen
+Cannot reach the server. Check the address and your connection.	Der Server ist nicht erreichbar. Prüfe die Adresse und deine Verbindung.
+Change password	Passwort ändern
+Changing it signs every other device out.	Wenn du es änderst, werden alle anderen Geräte abgemeldet.
+Check for updates…	Nach Updates suchen…
+Check references	Referenzen prüfen
+Checklist	Checkliste
+Choose three goals	Drei Ziele auswählen
+Classical key agreement (X25519): not protected against quantum computers yet.	Klassische Schlüsselvereinbarung (X25519): noch nicht gegen Quantencomputer geschützt.
+Clear filters	Filter löschen
+Client project	Kundenprojekt
+Client review	Kundenprüfung
+Close	Schließen
+Close the task or this view	Aufgabe oder diese Ansicht schließen
+Code from your authenticator app	Code aus deiner Authenticator-App
+Command	Befehl
+Command palette	Befehlspalette
+Commands	Befehle
+Comment	Kommentar
+Comment added	Kommentar hinzugefügt
+Comments ({})	Kommentare ({})
+Compact layout	Kompaktes Layout
+Completing the task makes the next one.	Mit dem Erledigen einer Aufgabe entsteht die nächste.
+Confirm the scope and budget	Umfang und Budget bestätigen
+Connected	Verbunden
+Connecting…	Verbindung wird hergestellt…
+Continue	Weiter
+Copied.	Kopiert.
+Copy	Kopieren
+Copy code	Code kopieren
+Copy it now: it is shown only once.	Kopiere ihn jetzt: Er wird nur einmal angezeigt.
+Could not save on this computer: {}	Auf diesem Computer konnte nicht gespeichert werden: {}
+Could not use the file: {}	Die Datei konnte nicht verwendet werden: {}
+Create	Erstellen
+Create a project first, then add its tasks.	Erstelle zuerst ein Projekt und füge dann seine Aufgaben hinzu.
+Create a workspace	Arbeitsbereich erstellen
+Create a workspace for your company, or join one with an invitation code.	Erstelle einen Arbeitsbereich für dein Unternehmen oder tritt mit einem Einladungscode einem bei.
+Create account	Konto erstellen
+Create an account	Konto erstellen
+Create invitation	Einladung erstellen
+Create project	Projekt erstellen
+Create token	Token erstellen
+Credits	Danksagungen
+Current password	Aktuelles Passwort
+Daily check-ins	Tägliche Check-ins
+Dark	Dunkel
+Date format	Datumsformat
+Days	Tage
+Dec	Dez.
+Define the audience and the message	Zielgruppe und Botschaft festlegen
+Delete	Löschen
+Delete account	Konto löschen
+Delete account…	Konto löschen…
+Delete comment	Kommentar löschen
+Delete milestone	Meilenstein löschen
+Delete my account	Mein Konto löschen
+Delete task	Aufgabe löschen
+Delete this milestone?	Diesen Meilenstein löschen?
+Delete this task?	Diese Aufgabe löschen?
+Delete workspace	Arbeitsbereich löschen
+Delete workspace…	Arbeitsbereich löschen…
+Delivery	Zustellung
+Demo	Demo
+Description	Beschreibung
+Design	Design
+Design the main pages	Die wichtigsten Seiten gestalten
+Disconnected. Retrying in {} s.	Getrennt. Neuer Versuch in {} s.
+Display name	Anzeigename
+Does not repeat	Wiederholt sich nicht
+Done	Erledigt
+Done across projects	Über Projekte hinweg erledigt
+Done this week	Diese Woche erledigt
+Drop what is not working	Lass fallen, was nicht funktioniert
+Due date	Fälligkeitsdatum
+Due soon	Bald fällig
+Edit milestone	Meilenstein bearbeiten
+Encrypting and uploading…	Wird verschlüsselt und hochgeladen…
+Encryption failed: {}	Verschlüsselung fehlgeschlagen: {}
+Estimate	Schätzung
+Estimate (points)	Schätzung (Punkte)
+Event	Ereignis
+Every (in {})	Alle (in {})
+Every day	Jeden Tag
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Jedes Gerät hier unterstützt Post-Quanten-Verschlüsselung, aber dieses Projekt nutzt noch die klassische.
+Every month	Jeden Monat
+Every project	Jedes Projekt
+Every week	Jede Woche
+Every weekday	Jeden Wochentag
+Every year	Jedes Jahr
+Everything	Alles
+Everything assigned to you, in every project.	Alles, was dir zugewiesen ist, in jedem Projekt.
+Feb	Feb.
+File	Datei
+Filter tasks	Aufgaben filtern
+Filter tasks by title or label	Aufgaben nach Titel oder Label filtern
+Final changes	Letzte Änderungen
+First delivery	Erste Auslieferung
+First month	Erster Monat
+First week	Erste Woche
+From the job post to the first day.	Vom Stellenangebot bis zum ersten Tag.
+From the kickoff to the handover.	Vom Kickoff bis zur Übergabe.
+Go to	Gehe zu
+Goals	Ziele
+Goals, work and review for three months.	Ziele, Arbeit und Überprüfung für drei Monate.
+Group by	Gruppieren nach
+Guest	Gast
+Guests cannot create projects. Ask an admin of the workspace.	Gäste können keine Projekte erstellen. Frag einen Administrator des Arbeitsbereichs.
+Guests see only the projects you add them to, and can comment there.	Gäste sehen nur die Projekte, zu denen du sie hinzufügst, und können dort kommentieren.
+Guests who can see this project	Gäste, die dieses Projekt sehen können
+Handover	Übergabe
+Hello, {}	Hallo, {}
+Hello, {}.	Hallo, {}.
+High	Hoch
+High contrast	Hoher Kontrast
+Hiring	Einstellung
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito sendet jede Änderung signiert mit einem Geheimnis an die Adresse. Füge in Ágora einem Kanal einen eingehenden Hito-Webhook hinzu und füge dessen Adresse hier ein.
+Hold the interviews	Vorstellungsgespräche führen
+Hold the one-month check-in	Das Einmonats-Gespräch führen
+Home	Start
+How many people may use it	Wie viele Personen es nutzen dürfen
+Idea	Idee
+Idea, production and the weeks it runs.	Idee, Produktion und die Wochen, in denen es läuft.
+In progress	In Arbeit
+In review	In Prüfung
+Insights	Einblicke
+Insights appear once the project has tasks.	Einblicke erscheinen, sobald das Projekt Aufgaben hat.
+Interface language	Sprache der Oberfläche
+Interface size	Größe der Oberfläche
+Interviews	Vorstellungsgespräche
+Introduce the team	Das Team vorstellen
+Invitation code	Einladungscode
+Invitation code (if you have one)	Einladungscode (falls du einen hast)
+Invite people	Personen einladen
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Ihre Projekte, Aufgaben und Kommentare werden für alle gelöscht. Das kann nicht rückgängig gemacht werden.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Ihre Aufgaben bleiben ohne Meilenstein im Projekt. Das kann nicht rückgängig gemacht werden.
+Jan	Jan.
+Join	Beitreten
+Join a workspace	Einem Arbeitsbereich beitreten
+Jul	Juli
+Jun	Juni
+Keep	Behalten
+Keep me signed in on this computer	Auf diesem Computer angemeldet bleiben
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Bewahre diese Wiederherstellungscodes an einem sicheren Ort auf. Jeder meldet dich einmal an, falls du deine Authenticator-App verlierst. Sie werden nur jetzt angezeigt.
+Keyboard shortcuts	Tastenkürzel
+Kickoff	Start
+Kickoff meeting	Kickoff-Besprechung
+Labels	Labels
+Language	Sprache
+Language and time	Sprache und Zeit
+Later	Später
+Launch	Launch
+Leave or delete	Verlassen oder löschen
+Leave workspace	Arbeitsbereich verlassen
+Less room between rows and controls.	Weniger Abstand zwischen Zeilen und Bedienelementen.
+Light	Hell
+List	Liste
+List the pages and what each is for	Die Seiten und den Zweck jeder Seite auflisten
+Live	Live
+Loading…	Wird geladen…
+Log out	Abmelden
+Low	Niedrig
+Main menu	Hauptmenü
+Make new codes	Neue Codes erstellen
+Mar	März
+Mark as done	Als erledigt markieren
+Marketing campaign	Marketingkampagne
+Maximize	Maximieren
+May	Mai
+Me	Ich
+Member	Mitglied
+Members see every project and work on every task.	Mitglieder sehen jedes Projekt und können an jeder Aufgabe arbeiten.
+Milestone	Meilenstein
+Milestone added	Meilenstein hinzugefügt
+Milestone changed	Meilenstein geändert
+Milestone deleted	Meilenstein gelöscht
+Milestone reached	Meilenstein erreicht
+Milestones	Meilensteine
+Milestones mark the points that matter: a delivery, a launch, a review.	Meilensteine markieren die wichtigen Punkte: eine Auslieferung, einen Launch, eine Überprüfung.
+Minimize	Minimieren
+Months	Monate
+My tasks	Meine Aufgaben
+Name	Name
+Name saved.	Name gespeichert.
+New milestone	Neuer Meilenstein
+New password	Neues Passwort
+New project	Neues Projekt
+New recovery codes…	Neue Wiederherstellungscodes…
+New task	Neue Aufgabe
+Next: “{}” is on the board.	Als Nächstes: „{}“ steht auf dem Board.
+Next: “{}”, due {}.	Als Nächstes: „{}“, fällig am {}.
+No date	Kein Datum
+No milestone	Kein Meilenstein
+No projects yet.	Noch keine Projekte.
+No projects yet. Create the first one with +.	Noch keine Projekte. Erstelle das erste mit +.
+No projects yet. Start one from a template above.	Noch keine Projekte. Starte eines aus einer Vorlage oben.
+No projects you can see yet.	Noch keine Projekte, die du sehen kannst.
+No task matches these filters.	Keine Aufgabe passt zu diesen Filtern.
+No tasks here yet.	Hier gibt es noch keine Aufgaben.
+Nobody	Niemand
+Nodalia	Nodalia
+Normal	Normal
+Nothing assigned to you is open. Well done.	Nichts, was dir zugewiesen ist, ist offen. Gut gemacht.
+Nothing has happened here yet.	Hier ist noch nichts passiert.
+Nothing is open.	Nichts ist offen.
+Nothing matches.	Nichts passt.
+Nothing of yours is due in the next seven days.	In den nächsten sieben Tagen ist nichts von dir fällig.
+Nothing was finished in these weeks, so there is no pace to forecast from.	In diesen Wochen wurde nichts erledigt, daher gibt es kein Tempo für eine Prognose.
+Notifications	Benachrichtigungen
+Notifications are not available on this desktop.	Benachrichtigungen sind auf diesem Desktop nicht verfügbar.
+Notifications never include a task's title or its project.	Benachrichtigungen enthalten nie den Titel einer Aufgabe oder ihr Projekt.
+Nov	Nov.
+Now	Jetzt
+Oct	Okt.
+Of yours, overdue	Von dir, überfällig
+Offer	Angebot
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	An. Die Anmeldung fragt nach einem Code aus deiner Authenticator-App. Verbleibende Wiederherstellungscodes: {}.
+Onboarding	Einarbeitung
+Only owners and admins can rename the workspace.	Nur Inhaber und Administratoren können den Arbeitsbereich umbenennen.
+Only people with an invitation can register.	Nur Personen mit einer Einladung können sich registrieren.
+Only the workspace's owners and admins manage webhooks.	Nur Inhaber und Administratoren des Arbeitsbereichs verwalten Webhooks.
+Open tasks	Offene Aufgaben
+Open tasks for you	Offene Aufgaben für dich
+Open tasks, last 30 days	Offene Aufgaben, letzte 30 Tage
+Open the role	Rolle öffnen
+Order the catering	Catering bestellen
+Other devices	Andere Geräte
+Overdue	Überfällig
+Overdue in the workspace	Im Arbeitsbereich überfällig
+Overview	Übersicht
+Owner	Inhaber
+Panels and lists change at once, with no animation.	Panels und Listen ändern sich sofort, ohne Animation.
+Part of Nodalia · Enterprise	Teil von Nodalia · Enterprise
+Password	Passwort
+Password changed. Other devices were signed out.	Passwort geändert. Andere Geräte wurden abgemeldet.
+Paste the invitation code someone in the workspace sent you.	Füge den Einladungscode ein, den dir jemand aus dem Arbeitsbereich geschickt hat.
+People	Personen
+Pick a workspace first.	Wähle zuerst einen Arbeitsbereich aus.
+Plan	Plan
+Plan, build, launch: three milestones.	Planen, bauen, starten: drei Meilensteine.
+Points left	Verbleibende Punkte
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Post-Quanten: Schlüssel werden mit ML-KEM-768 und X25519 vereinbart.
+Preferences	Einstellungen
+Preparation	Vorbereitung
+Prepare the accounts and the desk	Konten und Arbeitsplatz vorbereiten
+Prepare the announcement	Ankündigung vorbereiten
+Prepare the images	Bilder vorbereiten
+Priority	Priorität
+Privacy	Datenschutz
+Product launch	Produkteinführung
+Production	Produktion
+Progress	Fortschritt
+Progress review	Fortschrittsprüfung
+Project	Projekt
+Project archived	Projekt archiviert
+Project changed	Projekt geändert
+Project created	Projekt erstellt
+Project settings	Projekteinstellungen
+Project templates are written in the language chosen when the project is created.	Projektvorlagen werden in der Sprache verfasst, die beim Erstellen des Projekts gewählt wurde.
+Project view	Projektansicht
+Projects	Projekte
+Publish	Veröffentlichen
+Quarter plan	Quartalsplan
+Quit	Beenden
+Really leave	Wirklich verlassen
+Really remove	Wirklich entfernen
+Recent projects	Zuletzt verwendete Projekte
+Recovery code	Wiederherstellungscode
+Redirect the old addresses	Alte Adressen weiterleiten
+Reduce motion	Bewegung reduzieren
+Refresh	Aktualisieren
+Registration is closed on this server.	Die Registrierung ist auf diesem Server geschlossen.
+Remove	Entfernen
+Removes your access for good. Your comments stay, under “Deleted account”.	Entfernt deinen Zugriff endgültig. Deine Kommentare bleiben unter „Gelöschtes Konto“ erhalten.
+Rename	Umbenennen
+Repeat	Wiederholen
+Repeat until	Wiederholen bis
+Report an issue	Ein Problem melden
+Report the results	Ergebnisse präsentieren
+Restore	Wiederherstellen
+Retrospective	Retrospektive
+Review progress at the halfway point	Fortschritt zur Halbzeit überprüfen
+Review the old content	Alten Inhalt prüfen
+Revoke	Widerrufen
+Save	Speichern
+Save file	Datei speichern
+Save name	Name speichern
+Save the open task	Offene Aufgabe speichern
+Saved {}.	{} gespeichert.
+Saving…	Wird gespeichert…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Scanne diesen Code mit einer Authenticator-App (jede App, die TOTP unterstützt), oder gib den Schlüssel ein. Gib dann die sechs angezeigten Ziffern ein.
+Schedule the posts	Beiträge planen
+Screen the applications	Bewerbungen sichten
+Send	Senden
+Send the invitations	Einladungen senden
+Send the invoice	Rechnung senden
+Send the offer	Angebot senden
+Send the welcome message	Willkommensnachricht senden
+Send this code to the people you are inviting. It is shown only once.	Sende diesen Code an die Personen, die du einlädst. Er wird nur einmal angezeigt.
+Sep	Sep.
+Server	Server
+Set the budget	Budget festlegen
+Set up the room	Den Raum vorbereiten
+Share it with the team	Mit dem Team teilen
+Show older activity	Ältere Aktivitäten anzeigen
+Sign in	Anmelden
+Sign in to Hito	Bei Hito anmelden
+Sign out everywhere else. This device stays signed in.	Überall sonst abmelden. Dieses Gerät bleibt angemeldet.
+Sign out other devices	Andere Geräte abmelden
+Signed in as @{}.	Angemeldet als @{}.
+Signed out of your other devices.	Auf deinen anderen Geräten abgemeldet.
+Signed out. Sign in again.	Abgemeldet. Melde dich erneut an.
+Signing key (optional)	Signierschlüssel (optional)
+Someone	Jemand
+Someone changed this task while you were editing it. It shows their version now.	Jemand hat diese Aufgabe geändert, während du sie bearbeitet hast. Es wird jetzt ihre Version angezeigt.
+Sort	Sortieren
+Sprint planning	Sprintplanung
+Sprint review	Sprint-Review
+Start a project	Projekt starten
+Start date	Startdatum
+Start from	Starten ab
+Start on	Beginnt am
+Status	Status
+Stay	Bleiben
+Stay signed in on this computer	Auf diesem Computer angemeldet bleiben
+Structure	Struktur
+Structure, design and launch of a site.	Struktur, Design und Launch einer Website.
+System	System
+Task	Aufgabe
+Task added	Aufgabe hinzugefügt
+Task assigned	Aufgabe zugewiesen
+Task changed	Aufgabe geändert
+Task completed	Aufgabe erledigt
+Task deleted	Aufgabe gelöscht
+Task moved	Aufgabe verschoben
+Task reopened	Aufgabe wieder geöffnet
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Aufgabentitel, Beschreibungen, Checklisten, Labels, Kommentare und Meilensteinnamen sind Ende-zu-Ende-verschlüsselt: Nur die Geräte deines Teams können sie lesen. Der Server sieht den Rest: Projektnamen, Zuständige, Status, Prioritäten, Daten und das Aktivitätsprotokoll.
+Tasks	Aufgaben
+Tasks done per week	Erledigte Aufgaben pro Woche
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Aufgaben mit Start- oder Fälligkeitsdatum erscheinen hier als Balken. Gib ihnen im Aufgabenbereich Daten.
+Tasks, milestones and progress for your company, on a server you run yourself.	Aufgaben, Meilensteine und Fortschritt für dein Unternehmen, auf einem Server, den du selbst betreibst.
+Test it on a phone	Auf einem Telefon testen
+Test with five customers	Mit fünf Kunden testen
+Thank the guests	Gäste bedanken
+That already exists.	Das existiert bereits.
+That code is not valid. Check the time on this computer and try again.	Dieser Code ist ungültig. Prüfe die Uhrzeit auf diesem Computer und versuche es erneut.
+That is not valid.	Das ist nicht gültig.
+That no longer exists, or you cannot see it.	Das existiert nicht mehr, oder du kannst es nicht sehen.
+That project is no longer available.	Dieses Projekt ist nicht mehr verfügbar.
+The address	Die Adresse
+The attachments	Die Anhänge
+The checklist item	Der Checklistenpunkt
+The comment	Der Kommentar
+The day	Der Tag
+The description	Die Beschreibung
+The desktop's own	Die eigene des Desktops
+The display name	Der Anzeigename
+The label	Das Label
+The labels	Die Labels
+The milestone name	Der Meilensteinname
+The old recovery codes stop working. Enter a code from your authenticator app.	Die alten Wiederherstellungscodes funktionieren nicht mehr. Gib einen Code aus deiner Authenticator-App ein.
+The password	Das Passwort
+The password is not right.	Das Passwort ist nicht richtig.
+The project name	Der Projektname
+The project's description, milestones and tasks are end-to-end encrypted.	Beschreibung, Meilensteine und Aufgaben des Projekts sind Ende-zu-Ende-verschlüsselt.
+The search	Die Suche
+The secret	Das Geheimnis
+The server address is not valid.	Die Serveradresse ist nicht gültig.
+The server answered something unexpected. Is it running a compatible version of Hito?	Der Server hat etwas Unerwartetes geantwortet. Läuft darauf eine kompatible Version von Hito?
+The server failed. Try again later.	Der Server ist fehlgeschlagen. Versuche es später erneut.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Die Aufgabe, ihre Checkliste und ihre Kommentare werden für alle gelöscht. Das kann nicht rückgängig gemacht werden.
+The text	Der Text
+The title	Der Titel
+The token name	Der Name des Tokens
+The username	Der Benutzername
+The workspace name	Der Name des Arbeitsbereichs
+Theme	Design
+They join as	Sie treten bei als
+This account uses two-step verification.	Dieses Konto verwendet die Zwei-Schritt-Bestätigung.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Diese Adresse verwendet http: Passwörter und alles, was der Server sieht, wird unverschlüsselt übertragen. Verwende sie nur auf deinem eigenen Computer oder Netzwerk.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Das kann nicht rückgängig gemacht werden. Wenn du der einzige Inhaber eines Arbeitsbereichs bist, übergib ihn oder lösche ihn zuerst.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Dieses Gerät hat die Schlüssel für dieses Projekt noch nicht. Sie kommen an, sobald ein Teammitglied mit Zugriff Hito öffnet.
+This server does not accept new accounts.	Dieser Server nimmt keine neuen Konten an.
+This server stopped accepting post-quantum keys it accepted before.	Dieser Server hat aufgehört, Post-Quanten-Schlüssel anzunehmen, die er zuvor akzeptiert hat.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Dieser Server hat aufgehört, Post-Quanten-Schlüssel anzunehmen, die er zuvor akzeptiert hat. Neue Projekte sind nicht geschützt, bis das behoben ist.
+This week	Diese Woche
+Time format	Zeitformat
+Timeline	Zeitleiste
+Title	Titel
+To do	Zu erledigen
+Today	Heute
+Token name, e.g. Ágora	Token-Name, z. B. Ágora
+Too many attempts. Wait a minute.	Zu viele Versuche. Warte eine Minute.
+Too many requests. Wait a moment and try again.	Zu viele Anfragen. Warte einen Moment und versuche es erneut.
+Turn off	Ausschalten
+Turn off…	Ausschalten…
+Turn on	Einschalten
+Turn on…	Einschalten…
+Two-step verification	Zwei-Schritt-Bestätigung
+Two-week sprint	Zwei-Wochen-Sprint
+Type a command, a project or a task	Gib einen Befehl, ein Projekt oder eine Aufgabe ein
+Type your username (@{}) to confirm	Gib zur Bestätigung deinen Benutzernamen (@{}) ein
+Type “{}” to confirm	Gib „{}“ zur Bestätigung ein
+Unassigned	Nicht zugewiesen
+Unsaved changes	Ungespeicherte Änderungen
+Urgent	Dringend
+Use a recovery code	Einen Wiederherstellungscode verwenden
+Use the authenticator app	Die Authenticator-App verwenden
+Username	Benutzername
+Valid for	Gültig für
+Venue, guests and the day itself.	Der Veranstaltungsort, die Gäste und der Tag selbst.
+Version {}	Version {}
+View	Ansicht
+Waiting for this project's keys	Warten auf die Schlüssel dieses Projekts
+Walk through the tools	Die Werkzeuge durchgehen
+Webhooks	Webhooks
+Website	Website
+Website redesign	Website-Relaunch
+Website relaunch	Website-Neustart
+Weeks	Wochen
+What needs doing	Was zu tun ist
+What reaching it means (optional)	Was das Erreichen bedeutet (optional)
+What this project is for (optional)	Wofür dieses Projekt ist (optional)
+When a task is assigned to me	Wenn mir eine Aufgabe zugewiesen wird
+When it is off, the session ends when the app closes.	Wenn es ausgeschaltet ist, endet die Sitzung, wenn die App geschlossen wird.
+Where tasks stand	Wo die Aufgaben stehen
+Window	Fenster
+Window buttons	Fenstertasten
+Without it, anyone with your password can sign in.	Ohne sie kann jeder, der dein Passwort kennt, sich anmelden.
+Workload	Auslastung
+Workspace renamed.	Arbeitsbereich umbenannt.
+Workspace settings	Arbeitsbereichseinstellungen
+Workspaces	Arbeitsbereiche
+Wrap-up	Abschluss
+Write a comment	Kommentar schreiben
+Write and publish the job post	Stellenausschreibung schreiben und veröffentlichen
+Write how often it repeats as a number from 1 to 99.	Gib als Zahl von 1 bis 99 an, wie oft es sich wiederholt.
+Write the brief	Briefing schreiben
+Write the closing summary	Abschlusszusammenfassung schreiben
+Write the copy	Text schreiben
+Write the date as YYYY-MM-DD.	Gib das Datum im Format JJJJ-MM-TT ein.
+Write the estimate as a whole number.	Gib die Schätzung als ganze Zahl ein.
+You are not allowed to do that.	Das darfst du nicht.
+You are the only owner. Make someone else an owner, or delete the workspace.	Du bist der einzige Inhaber. Mach jemand anderen zum Inhaber oder lösche den Arbeitsbereich.
+You lose access to its projects. Someone has to invite you again.	Du verlierst den Zugriff auf seine Projekte. Jemand muss dich erneut einladen.
+Your account was deleted.	Dein Konto wurde gelöscht.
+Your session ended. Sign in again.	Deine Sitzung ist beendet. Melde dich erneut an.
+a key package belongs to another device	ein Schlüsselpaket gehört zu einem anderen Gerät
+a key package is too large	ein Schlüsselpaket ist zu groß
+a limit was reached; delete something first	ein Limit wurde erreicht; lösche zuerst etwas
+a new group starts at epoch 0	eine neue Gruppe beginnt bei Epoche 0
+an API token cannot do this; sign in with the app	ein API-Token kann das nicht; melde dich mit der App an
+authentication failed	Authentifizierung fehlgeschlagen
+days	Tage
+design, backend	Design, Backend
+enter the code from your authenticator app	gib den Code aus deiner Authenticator-App ein
+guests can read and comment, not edit	Gäste können lesen und kommentieren, aber nicht bearbeiten
+guests cannot create projects	Gäste können keine Projekte erstellen
+it already exists	existiert bereits
+log in to continue	melde dich an, um fortzufahren
+months	Monate
+must not be empty	darf nicht leer sein
+never used	nie verwendet
+not a valid key package	kein gültiges Schlüsselpaket
+not an MLS GroupInfo	keine MLS-GroupInfo
+not an MLS message	keine MLS-Nachricht
+not found	nicht gefunden
+not valid base64	kein gültiges Base64
+only owners and admins can change roles	nur Inhaber und Administratoren können Rollen ändern
+only owners and admins can rename the workspace	nur Inhaber und Administratoren können den Arbeitsbereich umbenennen
+only the workspace owner can delete it	nur der Inhaber des Arbeitsbereichs kann ihn löschen
+public_key is too long	public_key ist zu lang
+register this session's device first	registriere zuerst das Gerät dieser Sitzung
+server initialization is not authorized or already completed	die Serverinitialisierung ist nicht autorisiert oder bereits abgeschlossen
+someone else changed it first; reload it and try again	jemand anderes hat es zuerst geändert; lade es neu und versuche es erneut
+start again: the setup expired	starte neu: die Einrichtung ist abgelaufen
+storage failure	Speicherfehler
+that code is not valid	dieser Code ist ungültig
+that code is not valid; check the time on your device	dieser Code ist ungültig; prüfe die Uhrzeit auf deinem Gerät
+that username is taken	dieser Benutzername ist bereits vergeben
+the assignee cannot see this project	der Zuständige kann dieses Projekt nicht sehen
+the milestone is not in this project	der Meilenstein gehört nicht zu diesem Projekt
+the project's encryption moved on; catch up and try again	die Verschlüsselung des Projekts hat sich weiterentwickelt; hol auf und versuche es erneut
+the server failed; see its log	der Server ist fehlgeschlagen; siehe das Protokoll
+this invitation has expired or been used up	diese Einladung ist abgelaufen oder aufgebraucht
+this key belongs to another account	dieser Schlüssel gehört zu einem anderen Konto
+this project already has a group; join it	dieses Projekt hat bereits eine Gruppe; tritt ihr bei
+too many devices	zu viele Geräte
+too many key packages; publish fewer	zu viele Schlüsselpakete; veröffentliche weniger
+too many keys in one message	zu viele Schlüssel in einer Nachricht
+too many requests; try again shortly	zu viele Anfragen; versuche es gleich erneut
+two-step verification disabled	Zwei-Schritt-Bestätigung deaktiviert
+two-step verification enabled	Zwei-Schritt-Bestätigung aktiviert
+two-step verification failed	Zwei-Schritt-Bestätigung fehlgeschlagen
+two-step verification is already on	Zwei-Schritt-Bestätigung ist bereits aktiviert
+type the workspace's name exactly to confirm deleting it	gib den Namen des Arbeitsbereichs exakt ein, um das Löschen zu bestätigen
+type your username exactly to confirm deleting the account	gib deinen Benutzernamen exakt ein, um das Löschen des Kontos zu bestätigen
+unexpected kind of MLS message	unerwartete Art einer MLS-Nachricht
+used {}	{} verwendet
+weeks	Wochen
+years	Jahre
+you are the only owner: make someone else an owner or delete the workspace	du bist der einzige Inhaber: mach jemand anderen zum Inhaber oder lösche den Arbeitsbereich
+you cannot change your own role: ask another owner, or delete the workspace	du kannst deine eigene Rolle nicht ändern: frage einen anderen Inhaber oder lösche den Arbeitsbereich
+you cannot give or take that role: only owners manage admins and owners	du kannst diese Rolle nicht vergeben oder entziehen: nur Inhaber verwalten Administratoren und Inhaber
+you cannot remove this person	du kannst diese Person nicht entfernen
+you own a workspace: make someone else an owner, or delete the workspace, first	du besitzt einen Arbeitsbereich: mach zuerst jemand anderen zum Inhaber oder lösche den Arbeitsbereich
+{} % done · {}	{} % erledigt · {}
+{} (you)	{} (du)
+{} added a milestone	{} hat einen Meilenstein hinzugefügt
+{} added a task	{} hat eine Aufgabe hinzugefügt
+{} archived the project	{} hat das Projekt archiviert
+{} assigned a task	{} hat eine Aufgabe zugewiesen
+{} changed a milestone	{} hat einen Meilenstein geändert
+{} changed a task	{} hat eine Aufgabe geändert
+{} changed the project	{} hat das Projekt geändert
+{} commented on a task	{} hat eine Aufgabe kommentiert
+{} completed a task	{} hat eine Aufgabe erledigt
+{} contains characters that are not allowed	{} enthält nicht erlaubte Zeichen
+{} created the project	{} hat das Projekt erstellt
+{} days ago	vor {} Tagen
+{} deleted a milestone	{} hat einen Meilenstein gelöscht
+{} deleted a task	{} hat eine Aufgabe gelöscht
+{} is empty	{} ist leer
+{} is too long (at most {} characters)	{} ist zu lang (höchstens {} Zeichen)
+{} is too short (at least {} characters)	{} ist zu kurz (mindestens {} Zeichen)
+{} moved a task	{} hat eine Aufgabe verschoben
+{} of {} done	{} von {} erledigt
+{} of {} tasks done	{} von {} Aufgaben erledigt
+{} overdue	{} überfällig
+{} pt	{} pt
+{} reopened a task	{} hat eine Aufgabe wieder geöffnet
+{} · up to {} people · until {}	{} · bis zu {} Personen · bis {}
+Ágora #product	Ágora #produkt

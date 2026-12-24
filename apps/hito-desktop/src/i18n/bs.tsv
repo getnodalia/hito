@@ -1,0 +1,595 @@
+1 day	1 dan
+21 Dec 2026	21. dec 2026
+30 days	30 dana
+7 days	7 dana
+A milestone was reached	Dostignut je prekretnica
+A new colleague's first weeks.	Prve sedmice novog kolege.
+A short cycle with a review at the end.	Kratak ciklus s pregledom na kraju.
+A task was assigned to you.	Dodijeljen vam je zadatak.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Token omogućava drugoj aplikaciji („Ágora“, skripta) da djeluje u vaše ime: vidi i mijenja sve što možete vi. Opozovite ga kada više nije potreban.
+A workspace holds your company's projects and people.	Radni prostor sadrži projekte i ljude vaše kompanije.
+API tokens	API tokeni
+API tokens and webhooks	API tokeni i webhookovi
+API tokens cannot manage API tokens	API tokenima se ne mogu upravljati API tokeni
+About Hito	O aplikaciji Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Akcenat, fontovi, ikone i kontrole prozora dolaze iz Nodalia jezika dizajna.
+Account	Račun
+Acme Inc.	Acme Inc.
+Active projects	Aktivni projekti
+Activity	Aktivnost
+Add a blocker	Dodaj blokadu
+Add a task	Dodaj zadatak
+Add an item	Dodaj stavku
+Add details, links or notes	Dodajte detalje, linkove ili bilješke
+Add milestone	Dodaj prekretnicu
+Add task	Dodaj zadatak
+Add webhook	Dodaj webhook
+Address	Adresa
+Admin	Administrator
+Agree on the first goals	Dogovorite prve ciljeve
+Agree on the goals and the date	Dogovorite ciljeve i datum
+Agree on what the role needs	Dogovorite šta uloga treba
+An empty board.	Prazna tabla.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Uređaj drugog člana ih dijeli čim je na mreži. Dotle se ovdje ništa ne može čitati ili mijenjati.
+Any assignee	Bilo koji izvršilac
+Any label	Bilo koja oznaka
+Any priority	Bilo koji prioritet
+Anyone can create an account.	Svako može napraviti račun.
+Appearance	Izgled
+Apr	apr
+Archived	Arhivirano
+Archived (read-only for everyone)	Arhivirano (samo za čitanje za sve)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Pri prijavi traži kod iz aplikacije za autentifikaciju, uz lozinku. Uključivanje odjavljuje vaše ostale uređaje.
+Assign an owner to each goal	Dodijelite vlasnika svakom cilju
+Assignee	Izvršilac
+At least 10 characters.	Najmanje 10 znakova.
+At {} tasks a week, the {} open ones are done around {}.	Uz {} zadataka sedmično, otvorenih {} bit će završeno oko {}.
+Attach files	Priloži datoteke
+Attachments ({})	Prilozi ({})
+Aug	avg
+Back	Nazad
+Back to sign in	Nazad na prijavu
+Before day one	Prije prvog dana
+Beta ready	Beta spremna
+Blank project	Prazan projekat
+Blocked	Blokirano
+Blocked by	Blokirano sa
+Blocked tasks	Blokirani zadaci
+Board	Tabla
+Board order	Redoslijed na tabli
+Book the venue	Rezervišite lokaciju
+Both apply the next time Hito opens.	Oboje se primjenjuje pri sljedećem otvaranju Hita.
+Build	Izgradnja
+Build the first version	Izgradite prvu verziju
+Cancel	Otkaži
+Cannot reach the server. Check the address and your connection.	Ne mogu dosegnuti server. Provjerite adresu i vezu.
+Change password	Promijeni lozinku
+Changing it signs every other device out.	Promjena odjavljuje sve ostale uređaje.
+Check for updates…	Provjeri ažuriranja…
+Check references	Provjeri reference
+Checklist	Lista provjere
+Choose three goals	Odaberite tri cilja
+Classical key agreement (X25519): not protected against quantum computers yet.	Klasični dogovor o ključevima (X25519): još nije zaštićen od kvantnih računara.
+Clear filters	Očisti filtere
+Client project	Klijentski projekat
+Client review	Pregled klijenta
+Close	Zatvori
+Close the task or this view	Zatvori zadatak ili ovaj prikaz
+Code from your authenticator app	Kod iz aplikacije za autentifikaciju
+Command	Naredba
+Command palette	Paleta naredbi
+Commands	Naredbe
+Comment	Komentar
+Comment added	Komentar dodan
+Comments ({})	Komentari ({})
+Compact layout	Kompaktni raspored
+Completing the task makes the next one.	Završetak zadatka pravi sljedeći.
+Confirm the scope and budget	Potvrdite obim i budžet
+Connected	Povezano
+Connecting…	Povezivanje…
+Continue	Nastavi
+Copied.	Kopirano.
+Copy	Kopiraj
+Copy code	Kopiraj kod
+Copy it now: it is shown only once.	Kopirajte sada: prikazuje se samo jednom.
+Could not save on this computer: {}	Nije moguće sačuvati na ovom računaru: {}
+Could not use the file: {}	Nije moguće koristiti datoteku: {}
+Create	Kreiraj
+Create a project first, then add its tasks.	Prvo kreirajte projekat, pa dodajte zadatke.
+Create a workspace	Kreiraj radni prostor
+Create a workspace for your company, or join one with an invitation code.	Kreirajte radni prostor za svoju kompaniju ili se pridružite postojećem pozivnicom.
+Create account	Kreiraj račun
+Create an account	Kreiraj račun
+Create invitation	Kreiraj pozivnicu
+Create project	Kreiraj projekat
+Create token	Kreiraj token
+Credits	Zasluge
+Current password	Trenutna lozinka
+Daily check-ins	Dnevne prijave
+Dark	Tamna
+Date format	Format datuma
+Days	Dani
+Dec	dec
+Define the audience and the message	Definišite publiku i poruku
+Delete	Obriši
+Delete account	Obriši račun
+Delete account…	Obriši račun…
+Delete comment	Obriši komentar
+Delete milestone	Obriši prekretnicu
+Delete my account	Obriši moj račun
+Delete task	Obriši zadatak
+Delete this milestone?	Obrisati ovu prekretnicu?
+Delete this task?	Obrisati ovaj zadatak?
+Delete workspace	Obriši radni prostor
+Delete workspace…	Obriši radni prostor…
+Delivery	Isporuka
+Demo	Demo
+Description	Opis
+Design	Dizajn
+Design the main pages	Dizajnirajte glavne stranice
+Disconnected. Retrying in {} s.	Veza je prekinuta. Novi pokušaj za {} s.
+Display name	Prikazano ime
+Does not repeat	Ne ponavlja se
+Done	Gotovo
+Done across projects	Gotovo u projektima
+Done this week	Gotovo ove sedmice
+Drop what is not working	Ukinite ono što ne radi
+Due date	Rok
+Due soon	Uskoro rok
+Edit milestone	Uredi prekretnicu
+Encrypting and uploading…	Šifrovanje i otpremanje…
+Encryption failed: {}	Šifrovanje nije uspjelo: {}
+Estimate	Procjena
+Estimate (points)	Procjena (bodovi)
+Event	Događaj
+Every (in {})	Svakih (za {})
+Every day	Svaki dan
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Svi uređaji ovdje podržavaju postkvantno šifrovanje, ali ovaj projekat i dalje koristi klasično.
+Every month	Svaki mjesec
+Every project	Svi projekti
+Every week	Svake sedmice
+Every weekday	Svakog radnog dana
+Every year	Svake godine
+Everything	Sve
+Everything assigned to you, in every project.	Sve što je dodijeljeno vama, u svim projektima.
+Feb	feb
+File	Datoteka
+Filter tasks	Filtriraj zadatke
+Filter tasks by title or label	Filtrirajte zadatke po naslovu ili oznaci
+Final changes	Završne izmjene
+First delivery	Prva isporuka
+First month	Prvi mjesec
+First week	Prva sedmica
+From the job post to the first day.	Od oglasa za posao do prvog dana.
+From the kickoff to the handover.	Od početka do predaje.
+Go to	Idi na
+Goals	Ciljevi
+Goals, work and review for three months.	Ciljevi, rad i pregled za tri mjeseca.
+Group by	Grupiši po
+Guest	Gost
+Guests cannot create projects. Ask an admin of the workspace.	Gosti ne mogu kreirati projekte. Zamolite administratora radnog prostora.
+Guests see only the projects you add them to, and can comment there.	Gosti vide samo projekte u koje ih dodate i mogu komentarisati tamo.
+Guests who can see this project	Gosti koji mogu vidjeti ovaj projekat
+Handover	Predaja
+Hello, {}	Zdravo, {}
+Hello, {}.	Zdravo, {}.
+High	Visok
+High contrast	Visok kontrast
+Hiring	Zapošljavanje
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito šalje svaku promjenu na adresu, potpisanu tajnom. U Ágori dodajte dolazni Hito webhook u kanal i nalijepite njegovu adresu ovdje.
+Hold the interviews	Održite intervjue
+Hold the one-month check-in	Održite provjeru nakon mjesec dana
+Home	Početna
+How many people may use it	Koliko ljudi ga može koristiti
+Idea	Ideja
+Idea, production and the weeks it runs.	Ideja, proizvodnja i sedmice u kojima se odvija.
+In progress	U toku
+In review	Na pregledu
+Insights	Uvidi
+Insights appear once the project has tasks.	Uvidi se pojavljuju kada projekat ima zadatke.
+Interface language	Jezik sučelja
+Interface size	Veličina sučelja
+Interviews	Intervjui
+Introduce the team	Predstavite tim
+Invitation code	Kod za pozivnicu
+Invitation code (if you have one)	Kod za pozivnicu (ako ga imate)
+Invite people	Pozovite ljude
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Njegovi projekti, zadaci i komentari bit će obrisani za sve. Ovo se ne može poništiti.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Njegovi zadaci ostaju u projektu, bez prekretnice. Ovo se ne može poništiti.
+Jan	jan
+Join	Pridruži se
+Join a workspace	Pridruži se radnom prostoru
+Jul	jul
+Jun	jun
+Keep	Zadrži
+Keep me signed in on this computer	Ostani prijavljen na ovom računaru
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Sačuvajte ove kodove za oporavak na sigurnom mjestu. Svaki vas prijavi jednom ako izgubite aplikaciju za autentifikaciju. Prikazuju se samo sada.
+Keyboard shortcuts	Prečice na tastaturi
+Kickoff	Početak
+Kickoff meeting	Sastanak za početak
+Labels	Oznake
+Language	Jezik
+Language and time	Jezik i vrijeme
+Later	Kasnije
+Launch	Lansiranje
+Leave or delete	Napusti ili obriši
+Leave workspace	Napusti radni prostor
+Less room between rows and controls.	Manje prostora između redova i kontrola.
+Light	Svijetla
+List	Lista
+List the pages and what each is for	Navedite stranice i čemu služi svaka
+Live	Uživo
+Loading…	Učitavanje…
+Log out	Odjava
+Low	Nisko
+Main menu	Glavni meni
+Make new codes	Napravi nove kodove
+Mar	mar
+Mark as done	Označi kao završeno
+Marketing campaign	Marketinška kampanja
+Maximize	Maksimiziraj
+May	maj
+Me	Ja
+Member	Član
+Members see every project and work on every task.	Članovi vide sve projekte i rade na svim zadacima.
+Milestone	Prekretnica
+Milestone added	Prekretnica dodana
+Milestone changed	Prekretnica promijenjena
+Milestone deleted	Prekretnica obrisana
+Milestone reached	Prekretnica dostignuta
+Milestones	Prekretnice
+Milestones mark the points that matter: a delivery, a launch, a review.	Prekretnice označavaju važne tačke: isporuku, lansiranje, pregled.
+Minimize	Minimiziraj
+Months	Mjeseci
+My tasks	Moji zadaci
+Name	Ime
+Name saved.	Naziv sačuvan.
+New milestone	Nova prekretnica
+New password	Nova lozinka
+New project	Novi projekat
+New recovery codes…	Novi kodovi za oporavak…
+New task	Novi zadatak
+Next: “{}” is on the board.	Sljedeće: „{}“ je na tabli.
+Next: “{}”, due {}.	Sljedeće: „{}“, rok {}.
+No date	Bez datuma
+No milestone	Bez prekretnice
+No projects yet.	Još nema projekata.
+No projects yet. Create the first one with +.	Još nema projekata. Napravite prvi pomoću +.
+No projects yet. Start one from a template above.	Još nema projekata. Počnite iz šablona iznad.
+No projects you can see yet.	Još ne vidite nijedan projekat.
+No task matches these filters.	Nijedan zadatak ne odgovara ovim filterima.
+No tasks here yet.	Još nema zadataka.
+Nobody	Niko
+Nodalia	Nodalia
+Normal	Normalno
+Nothing assigned to you is open. Well done.	Ništa što je dodijeljeno vama nije otvoreno. Odlično.
+Nothing has happened here yet.	Ovdje se još ništa nije desilo.
+Nothing is open.	Ništa nije otvoreno.
+Nothing matches.	Ništa ne odgovara.
+Nothing of yours is due in the next seven days.	Ništa vaše nema rok u narednih sedam dana.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Ništa nije završeno ovih sedmica, pa nema tempa iz kojeg bi se prognoziralo.
+Notifications	Obavještenja
+Notifications are not available on this desktop.	Obavještenja nisu dostupna na ovom računaru.
+Notifications never include a task's title or its project.	Obavještenja nikada ne sadrže naslov zadatka ni njegov projekat.
+Nov	nov
+Now	Sada
+Oct	okt
+Of yours, overdue	Vaši, zakašnjeli
+Offer	Ponuda
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Uključeno. Prijava traži kod iz aplikacije za autentifikaciju. Preostalo kodova za oporavak: {}.
+Onboarding	Upoznavanje
+Only owners and admins can rename the workspace.	Samo vlasnici i administratori mogu preimenovati radni prostor.
+Only people with an invitation can register.	Registrovati se mogu samo ljudi s pozivnicom.
+Only the workspace's owners and admins manage webhooks.	Webhookovima upravljaju samo vlasnici i administratori radnog prostora.
+Open tasks	Otvoreni zadaci
+Open tasks for you	Vaši otvoreni zadaci
+Open tasks, last 30 days	Otvoreni zadaci u posljednjih 30 dana
+Open the role	Otvori ulogu
+Order the catering	Naručite ketering
+Other devices	Ostali uređaji
+Overdue	Zakašnjelo
+Overdue in the workspace	Zakašnjelo u radnom prostoru
+Overview	Pregled
+Owner	Vlasnik
+Panels and lists change at once, with no animation.	Paneli i liste se mijenjaju odmah, bez animacije.
+Part of Nodalia · Enterprise	Dio Nodalia · Enterprise
+Password	Lozinka
+Password changed. Other devices were signed out.	Lozinka je promijenjena. Ostali uređaji su odjavljeni.
+Paste the invitation code someone in the workspace sent you.	Nalijepite kod za pozivnicu koji vam je poslao neko iz radnog prostora.
+People	Ljudi
+Pick a workspace first.	Prvo odaberite radni prostor.
+Plan	Plan
+Plan, build, launch: three milestones.	Plan, izgradnja, lansiranje: tri prekretnice.
+Points left	Preostalo bodova
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Postkvantno: ključevi se dogovaraju pomoću ML-KEM-768 i X25519.
+Preferences	Postavke
+Preparation	Priprema
+Prepare the accounts and the desk	Pripremite naloge i radni sto
+Prepare the announcement	Pripremite najavu
+Prepare the images	Pripremite slike
+Priority	Prioritet
+Privacy	Privatnost
+Product launch	Lansiranje proizvoda
+Production	Produkcija
+Progress	Napredak
+Progress review	Pregled napretka
+Project	Projekat
+Project archived	Projekat arhiviran
+Project changed	Projekat promijenjen
+Project created	Projekat kreiran
+Project settings	Postavke projekta
+Project templates are written in the language chosen when the project is created.	Šabloni projekata napisani su na jeziku odabranom pri kreiranju projekta.
+Project view	Prikaz projekta
+Projects	Projekti
+Publish	Objavi
+Quarter plan	Plan za kvartal
+Quit	Izlaz
+Really leave	Zaista napusti
+Really remove	Zaista ukloni
+Recent projects	Nedavni projekti
+Recovery code	Kod za oporavak
+Redirect the old addresses	Preusmjeri stare adrese
+Reduce motion	Smanji pokret
+Refresh	Osvježi
+Registration is closed on this server.	Registracija je zatvorena na ovom serveru.
+Remove	Ukloni
+Removes your access for good. Your comments stay, under “Deleted account”.	Trajno uklanja vaš pristup. Vaši komentari ostaju pod „Obrisani račun“.
+Rename	Preimenuj
+Repeat	Ponavljaj
+Repeat until	Ponavljaj do
+Report an issue	Prijavi problem
+Report the results	Prijavi rezultate
+Restore	Vrati
+Retrospective	Retrospektiva
+Review progress at the halfway point	Pregled napretka na pola puta
+Review the old content	Pregledajte stari sadržaj
+Revoke	Opozovi
+Save	Sačuvaj
+Save file	Sačuvaj datoteku
+Save name	Sačuvaj naziv
+Save the open task	Sačuvaj otvoreni zadatak
+Saved {}.	Sačuvano: {}.
+Saving…	Čuvanje…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skenirajte ovaj kod aplikacijom za autentifikaciju (bilo kojom koja podržava TOTP) ili unesite ključ. Zatim unesite šest cifara koje prikaže.
+Schedule the posts	Zakažite objave
+Screen the applications	Pregledajte prijave
+Send	Pošalji
+Send the invitations	Pošalji pozivnice
+Send the invoice	Pošalji fakturu
+Send the offer	Pošalji ponudu
+Send the welcome message	Pošalji poruku dobrodošlice
+Send this code to the people you are inviting. It is shown only once.	Pošaljite ovaj kod ljudima koje pozivate. Prikazuje se samo jednom.
+Sep	sep
+Server	Server
+Set the budget	Postavi budžet
+Set up the room	Pripremite prostoriju
+Share it with the team	Podijelite s timom
+Show older activity	Prikaži stariju aktivnost
+Sign in	Prijava
+Sign in to Hito	Prijava u Hito
+Sign out everywhere else. This device stays signed in.	Odjavi se svuda osim ovdje. Ovaj uređaj ostaje prijavljen.
+Sign out other devices	Odjavi ostale uređaje
+Signed in as @{}.	Prijavljeni ste kao @{}.
+Signed out of your other devices.	Odjavljeni ste s ostalih uređaja.
+Signed out. Sign in again.	Odjavljeni ste. Prijavite se ponovo.
+Signing key (optional)	Ključ za potpisivanje (opcionalno)
+Someone	Neko
+Someone changed this task while you were editing it. It shows their version now.	Neko je promijenio ovaj zadatak dok ste ga uređivali. Sada se prikazuje njegova verzija.
+Sort	Sortiraj
+Sprint planning	Planiranje sprinta
+Sprint review	Pregled sprinta
+Start a project	Pokreni projekat
+Start date	Datum početka
+Start from	Počni od
+Start on	Počinje
+Status	Status
+Stay	Ostani
+Stay signed in on this computer	Ostani prijavljen na ovom računaru
+Structure	Struktura
+Structure, design and launch of a site.	Struktura, dizajn i lansiranje sajta.
+System	Sistem
+Task	Zadatak
+Task added	Zadatak dodan
+Task assigned	Zadatak dodijeljen
+Task changed	Zadatak promijenjen
+Task completed	Zadatak završen
+Task deleted	Zadatak obrisan
+Task moved	Zadatak premješten
+Task reopened	Zadatak ponovo otvoren
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Naslovi zadataka, opisi, liste provjere, oznake, komentari i nazivi prekretnica šifrovani su od kraja do kraja: čitaju ih samo uređaji vašeg tima. Server vidi ostalo: nazive projekata, ko je dodijeljen, statuse, prioritete, datume i dnevnik aktivnosti.
+Tasks	Zadaci
+Tasks done per week	Završeni zadaci sedmično
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Zadaci s datumom početka ili roka pojavljuju se ovdje kao trake. Dodijelite im datume u panelu zadatka.
+Tasks, milestones and progress for your company, on a server you run yourself.	Zadaci, prekretnice i napredak za vašu kompaniju, na serveru koji sami vodite.
+Test it on a phone	Probajte na telefonu
+Test with five customers	Testirajte s pet klijenata
+Thank the guests	Zahvalite gostima
+That already exists.	To već postoji.
+That code is not valid. Check the time on this computer and try again.	Taj kod nije valjan. Provjerite vrijeme na ovom računaru i pokušajte ponovo.
+That is not valid.	To nije valjano.
+That no longer exists, or you cannot see it.	To više ne postoji ili ga ne možete vidjeti.
+That project is no longer available.	Taj projekat više nije dostupan.
+The address	Adresa
+The attachments	Prilozi
+The checklist item	Stavka liste provjere
+The comment	Komentar
+The day	Dan
+The description	Opis
+The desktop's own	Sistemski
+The display name	Prikazano ime
+The label	Oznaka
+The labels	Oznake
+The milestone name	Naziv prekretnice
+The old recovery codes stop working. Enter a code from your authenticator app.	Stari kodovi za oporavak prestaju raditi. Unesite kod iz aplikacije za autentifikaciju.
+The password	Lozinka
+The password is not right.	Lozinka nije tačna.
+The project name	Naziv projekta
+The project's description, milestones and tasks are end-to-end encrypted.	Opis projekta, prekretnice i zadaci šifrovani su od kraja do kraja.
+The search	Pretraga
+The secret	Tajna
+The server address is not valid.	Adresa servera nije valjana.
+The server answered something unexpected. Is it running a compatible version of Hito?	Server je odgovorio nešto neočekivano. Radi li na njemu kompatibilna verzija Hita?
+The server failed. Try again later.	Server je pao. Pokušajte kasnije.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Zadatak, njegova lista provjere i komentari bit će obrisani za sve. Ovo se ne može poništiti.
+The text	Tekst
+The title	Naslov
+The token name	Naziv tokena
+The username	Korisničko ime
+The workspace name	Naziv radnog prostora
+Theme	Tema
+They join as	Pridružuju se kao
+This account uses two-step verification.	Ovaj račun koristi dvostepenu verifikaciju.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Ova adresa koristi http: lozinke i sve što server vidi putuju nešifrovano. Koristite je samo na svom računaru ili mreži.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Ovo se ne može poništiti. Ako ste jedini vlasnik radnog prostora, prvo ga predajte ili obrišite.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Ovaj uređaj još nema ključeve za ovaj projekat. Stići će kad kolega s pristupom otvori Hito.
+This server does not accept new accounts.	Ovaj server ne prihvata nove račune.
+This server stopped accepting post-quantum keys it accepted before.	Ovaj server je prestao prihvatati postkvantne ključeve koje je prihvatao ranije.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Ovaj server je prestao prihvatati postkvantne ključeve koje je prihvatao ranije. Novi projekti neće biti zaštićeni dok se to ne popravi.
+This week	Ove sedmice
+Time format	Format vremena
+Timeline	Vremenska linija
+Title	Naslov
+To do	Za uraditi
+Today	Danas
+Token name, e.g. Ágora	Naziv tokena, npr. Ágora
+Too many attempts. Wait a minute.	Previše pokušaja. Sačekajte minut.
+Too many requests. Wait a moment and try again.	Previše zahtjeva. Sačekajte malo i pokušajte ponovo.
+Turn off	Isključi
+Turn off…	Isključi…
+Turn on	Uključi
+Turn on…	Uključi…
+Two-step verification	Dvostepena verifikacija
+Two-week sprint	Dvonedeljni sprint
+Type a command, a project or a task	Upišite naredbu, projekat ili zadatak
+Type your username (@{}) to confirm	Upišite korisničko ime (@{}) za potvrdu
+Type “{}” to confirm	Upišite „{}“ za potvrdu
+Unassigned	Nedodijeljeno
+Unsaved changes	Nesačuvane izmjene
+Urgent	Hitno
+Use a recovery code	Koristi kod za oporavak
+Use the authenticator app	Koristi aplikaciju za autentifikaciju
+Username	Korisničko ime
+Valid for	Važi za
+Venue, guests and the day itself.	Mjesto, gosti i sam dan.
+Version {}	Verzija {}
+View	Prikaz
+Waiting for this project's keys	Čekanje na ključeve ovog projekta
+Walk through the tools	Prođite kroz alate
+Webhooks	Webhookovi
+Website	Web stranica
+Website redesign	Redizajn sajta
+Website relaunch	Ponovno lansiranje sajta
+Weeks	Sedmice
+What needs doing	Šta treba uraditi
+What reaching it means (optional)	Šta znači dostizanje (opcionalno)
+What this project is for (optional)	Čemu služi ovaj projekat (opcionalno)
+When a task is assigned to me	Kad mi se dodijeli zadatak
+When it is off, the session ends when the app closes.	Kad je isključeno, sesija se završava kad se aplikacija zatvori.
+Where tasks stand	Stanje zadataka
+Window	Prozor
+Window buttons	Dugmad prozora
+Without it, anyone with your password can sign in.	Bez toga svako ko zna vašu lozinku može se prijaviti.
+Workload	Opterećenje
+Workspace renamed.	Radni prostor je preimenovan.
+Workspace settings	Postavke radnog prostora
+Workspaces	Radni prostori
+Wrap-up	Završetak
+Write a comment	Napišite komentar
+Write and publish the job post	Napišite i objavite oglas za posao
+Write how often it repeats as a number from 1 to 99.	Napišite koliko se često ponavlja, kao broj od 1 do 99.
+Write the brief	Napišite brif
+Write the closing summary	Napišite završni sažetak
+Write the copy	Napišite tekst
+Write the date as YYYY-MM-DD.	Napišite datum u formatu GGGG-MM-DD.
+Write the estimate as a whole number.	Napišite procjenu kao cijeli broj.
+You are not allowed to do that.	Ne smijete to uraditi.
+You are the only owner. Make someone else an owner, or delete the workspace.	Vi ste jedini vlasnik. Učinite nekog drugog vlasnikom ili obrišite radni prostor.
+You lose access to its projects. Someone has to invite you again.	Gubite pristup njegovim projektima. Neko vas mora ponovo pozvati.
+Your account was deleted.	Vaš račun je obrisan.
+Your session ended. Sign in again.	Sesija vam je istekla. Prijavite se ponovo.
+a key package belongs to another device	paket ključeva pripada drugom uređaju
+a key package is too large	paket ključeva je prevelik
+a limit was reached; delete something first	dostignuto je ograničenje; prvo nešto obrišite
+a new group starts at epoch 0	nova grupa počinje u epohi 0
+an API token cannot do this; sign in with the app	API token to ne može; prijavite se putem aplikacije
+authentication failed	autentifikacija nije uspjela
+days	dana
+design, backend	dizajn, backend
+enter the code from your authenticator app	unesite kod iz aplikacije za autentifikaciju
+guests can read and comment, not edit	gosti mogu čitati i komentarisati, ali ne uređivati
+guests cannot create projects	gosti ne mogu kreirati projekte
+it already exists	već postoji
+log in to continue	prijavite se da nastavite
+months	mjeseci
+must not be empty	ne smije biti prazno
+never used	nikad nije korišteno
+not a valid key package	nije valjan paket ključeva
+not an MLS GroupInfo	nije MLS GroupInfo
+not an MLS message	nije MLS poruka
+not found	nije pronađeno
+not valid base64	nije valjan base64
+only owners and admins can change roles	samo vlasnici i administratori mogu mijenjati uloge
+only owners and admins can rename the workspace	samo vlasnici i administratori mogu preimenovati radni prostor
+only the workspace owner can delete it	samo vlasnik radnog prostora može ga obrisati
+public_key is too long	public_key je predugačak
+register this session's device first	prvo registrujte uređaj ove sesije
+server initialization is not authorized or already completed	inicijalizacija servera nije ovlaštena ili je već završena
+someone else changed it first; reload it and try again	neko drugi je ranije to promijenio; ponovo učitajte i pokušajte ponovo
+start again: the setup expired	počnite ispočetka: postavljanje je isteklo
+storage failure	greška u pohrani
+that code is not valid	taj kod nije valjan
+that code is not valid; check the time on your device	taj kod nije valjan; provjerite vrijeme na svom uređaju
+that username is taken	to korisničko ime je zauzeto
+the assignee cannot see this project	dodijeljeni ne može vidjeti ovaj projekat
+the milestone is not in this project	prekretnica nije u ovom projektu
+the project's encryption moved on; catch up and try again	šifrovanje projekta se promijenilo; sustignite i pokušajte ponovo
+the server failed; see its log	server je pao; pogledajte njegov dnevnik
+this invitation has expired or been used up	ova pozivnica je istekla ili iskorištena
+this key belongs to another account	taj ključ pripada drugom računu
+this project already has a group; join it	ovaj projekat već ima grupu; pridružite joj se
+too many devices	previše uređaja
+too many key packages; publish fewer	previše paketa ključeva; objavite manje
+too many keys in one message	previše ključeva u jednoj poruci
+too many requests; try again shortly	previše zahtjeva; pokušajte uskoro ponovo
+two-step verification disabled	dvostepena verifikacija isključena
+two-step verification enabled	dvostepena verifikacija uključena
+two-step verification failed	dvostepena verifikacija nije uspjela
+two-step verification is already on	dvostepena verifikacija je već uključena
+type the workspace's name exactly to confirm deleting it	za potvrdu brisanja tačno upišite naziv radnog prostora
+type your username exactly to confirm deleting the account	za potvrdu brisanja računa tačno upišite korisničko ime
+unexpected kind of MLS message	neočekivana vrsta MLS poruke
+used {}	iskorišteno {}
+weeks	sedmica
+years	godina
+you are the only owner: make someone else an owner or delete the workspace	vi ste jedini vlasnik: učinite nekog drugog vlasnikom ili prvo obrišite radni prostor
+you cannot change your own role: ask another owner, or delete the workspace	ne možete promijeniti sopstvenu ulogu: zamolite drugog vlasnika ili obrišite radni prostor
+you cannot give or take that role: only owners manage admins and owners	ne možete dodijeliti ili oduzeti tu ulogu: samo vlasnici upravljaju administratorima i vlasnicima
+you cannot remove this person	ne možete ukloniti ovu osobu
+you own a workspace: make someone else an owner, or delete the workspace, first	vi posjedujete radni prostor: prvo učinite nekog drugog vlasnikom ili obrišite radni prostor
+{} % done · {}	{} % završeno · {}
+{} (you)	{} (vi)
+{} added a milestone	{} je dodao/la prekretnicu
+{} added a task	{} je dodao/la zadatak
+{} archived the project	{} je arhivirao/la projekat
+{} assigned a task	{} je dodijelio/la zadatak
+{} changed a milestone	{} je promijenio/la prekretnicu
+{} changed a task	{} je promijenio/la zadatak
+{} changed the project	{} je promijenio/la projekat
+{} commented on a task	{} je komentarisao/la zadatak
+{} completed a task	{} je završio/la zadatak
+{} contains characters that are not allowed	{} sadrži nedozvoljene znakove
+{} created the project	{} je kreirao/la projekat
+{} days ago	prije {} dana
+{} deleted a milestone	{} je obrisao/la prekretnicu
+{} deleted a task	{} je obrisao/la zadatak
+{} is empty	{} je prazno
+{} is too long (at most {} characters)	{} je predugačak (najviše {} znakova)
+{} is too short (at least {} characters)	{} je prekratak (najmanje {} znakova)
+{} moved a task	{} je premjestio/la zadatak
+{} of {} done	{} od {} završeno
+{} of {} tasks done	{} od {} zadataka završeno
+{} overdue	{} zakašnjelo
+{} pt	{} pt
+{} reopened a task	{} je ponovo otvorio/la zadatak
+{} · up to {} people · until {}	{} · do {} ljudi · do {}
+Ágora #product	Ágora #proizvod

@@ -1,0 +1,595 @@
+1 day	1일
+21 Dec 2026	2026년 12월 21일
+30 days	30일
+7 days	7일
+A milestone was reached	마일스톤에 도달했어요
+A new colleague's first weeks.	새 동료의 첫 몇 주.
+A short cycle with a review at the end.	마지막에 검토가 있는 짧은 주기.
+A task was assigned to you.	작업이 나에게 할당되었어요.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	토큰을 사용하면 다른 앱(Ágora, 스크립트 등)이 나처럼 동작할 수 있어요. 내가 볼 수 있고 바꿀 수 있는 것을 똑같이 보고 바꿀 수 있어요. 더 이상 필요 없으면 취소하세요.
+A workspace holds your company's projects and people.	워크스페이스에는 회사의 프로젝트와 사람이 들어 있어요.
+API tokens	API 토큰
+API tokens and webhooks	API 토큰 및 웹훅
+API tokens cannot manage API tokens	API 토큰으로는 API 토큰을 관리할 수 없어요
+About Hito	Hito 정보
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	강조색, 서체, 아이콘, 창 컨트롤은 Nodalia Design Language에서 가져왔어요.
+Account	계정
+Acme Inc.	Acme Inc.
+Active projects	진행 중인 프로젝트
+Activity	활동
+Add a blocker	차단 요인 추가
+Add a task	작업 추가
+Add an item	항목 추가
+Add details, links or notes	세부 정보, 링크 또는 메모 추가
+Add milestone	마일스톤 추가
+Add task	작업 추가
+Add webhook	웹훅 추가
+Address	주소
+Admin	관리자
+Agree on the first goals	첫 목표에 합의하기
+Agree on the goals and the date	목표와 날짜에 합의하기
+Agree on what the role needs	이 역할에 필요한 것에 합의하기
+An empty board.	빈 보드예요.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	다른 멤버의 기기가 온라인이 되면 바로 공유돼요. 그전까지는 여기 있는 내용을 읽거나 바꿀 수 없어요.
+Any assignee	모든 담당자
+Any label	모든 라벨
+Any priority	모든 우선순위
+Anyone can create an account.	누구나 계정을 만들 수 있어요.
+Appearance	모양
+Apr	4월
+Archived	보관됨
+Archived (read-only for everyone)	보관됨(모두 읽기 전용)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	로그인할 때 비밀번호와 함께 인증 앱의 코드를 요구해요. 켜면 다른 기기는 모두 로그아웃돼요.
+Assign an owner to each goal	각 목표에 소유자 지정하기
+Assignee	담당자
+At least 10 characters.	10자 이상이어야 해요.
+At {} tasks a week, the {} open ones are done around {}.	주당 작업 {}개를 처리하면, 열려 있는 {}개는 {} 무렵 끝나요.
+Attach files	파일 첨부
+Attachments ({})	첨부 파일 ({})
+Aug	8월
+Back	뒤로
+Back to sign in	로그인으로 돌아가기
+Before day one	첫날 이전
+Beta ready	베타 준비 완료
+Blank project	빈 프로젝트
+Blocked	차단됨
+Blocked by	차단 요인
+Blocked tasks	차단된 작업
+Board	보드
+Board order	보드 순서
+Book the venue	장소 예약하기
+Both apply the next time Hito opens.	둘 다 다음에 Hito를 열 때 적용돼요.
+Build	빌드
+Build the first version	첫 버전 만들기
+Cancel	취소
+Cannot reach the server. Check the address and your connection.	서버에 연결할 수 없어요. 주소와 연결 상태를 확인하세요.
+Change password	비밀번호 변경
+Changing it signs every other device out.	변경하면 다른 모든 기기에서 로그아웃돼요.
+Check for updates…	업데이트 확인…
+Check references	참고 자료 확인
+Checklist	체크리스트
+Choose three goals	목표 3개 선택
+Classical key agreement (X25519): not protected against quantum computers yet.	기존 키 합의(X25519): 아직 양자 컴퓨터에 대비되어 있지 않아요.
+Clear filters	필터 지우기
+Client project	고객 프로젝트
+Client review	고객 검토
+Close	닫기
+Close the task or this view	작업 또는 이 보기 닫기
+Code from your authenticator app	인증 앱의 코드
+Command	명령
+Command palette	명령 팔레트
+Commands	명령
+Comment	댓글
+Comment added	댓글 추가됨
+Comments ({})	댓글 ({})
+Compact layout	간결한 레이아웃
+Completing the task makes the next one.	작업을 완료하면 다음 작업이 만들어져요.
+Confirm the scope and budget	범위와 예산 확인하기
+Connected	연결됨
+Connecting…	연결 중…
+Continue	계속
+Copied.	복사했어요.
+Copy	복사
+Copy code	코드 복사
+Copy it now: it is shown only once.	지금 복사하세요. 한 번만 표시돼요.
+Could not save on this computer: {}	이 컴퓨터에 저장할 수 없어요: {}
+Could not use the file: {}	파일을 사용할 수 없어요: {}
+Create	만들기
+Create a project first, then add its tasks.	먼저 프로젝트를 만든 다음 작업을 추가하세요.
+Create a workspace	워크스페이스 만들기
+Create a workspace for your company, or join one with an invitation code.	회사를 위한 워크스페이스를 만들거나 초대 코드로 참여하세요.
+Create account	계정 만들기
+Create an account	계정 만들기
+Create invitation	초대 만들기
+Create project	프로젝트 만들기
+Create token	토큰 만들기
+Credits	크레딧
+Current password	현재 비밀번호
+Daily check-ins	일일 체크인
+Dark	다크
+Date format	날짜 형식
+Days	일
+Dec	12월
+Define the audience and the message	대상과 메시지 정의하기
+Delete	삭제
+Delete account	계정 삭제
+Delete account…	계정 삭제…
+Delete comment	댓글 삭제
+Delete milestone	마일스톤 삭제
+Delete my account	내 계정 삭제
+Delete task	작업 삭제
+Delete this milestone?	이 마일스톤을 삭제할까요?
+Delete this task?	이 작업을 삭제할까요?
+Delete workspace	워크스페이스 삭제
+Delete workspace…	워크스페이스 삭제…
+Delivery	전달
+Demo	데모
+Description	설명
+Design	디자인
+Design the main pages	주요 페이지 디자인하기
+Disconnected. Retrying in {} s.	연결이 끊겼어요. {}초 후 다시 시도해요.
+Display name	표시 이름
+Does not repeat	반복 안 함
+Done	완료
+Done across projects	프로젝트 전체에서 완료
+Done this week	이번 주 완료
+Drop what is not working	효과 없는 것은 그만두기
+Due date	마감일
+Due soon	곧 마감
+Edit milestone	마일스톤 편집
+Encrypting and uploading…	암호화하여 업로드하는 중…
+Encryption failed: {}	암호화 실패: {}
+Estimate	예상 작업량
+Estimate (points)	예상 작업량(포인트)
+Event	이벤트
+Every (in {})	매 ({} 단위)
+Every day	매일
+Every device here supports post-quantum encryption, but this project still uses the classical one.	여기 있는 모든 기기는 양자내성 암호를 지원하지만, 이 프로젝트는 여전히 기존 방식을 사용해요.
+Every month	매월
+Every project	모든 프로젝트
+Every week	매주
+Every weekday	주중 매일
+Every year	매년
+Everything	전체
+Everything assigned to you, in every project.	모든 프로젝트에서 나에게 할당된 항목.
+Feb	2월
+File	파일
+Filter tasks	작업 필터
+Filter tasks by title or label	제목 또는 라벨로 작업 필터링
+Final changes	최종 수정
+First delivery	첫 전달
+First month	첫 달
+First week	첫 주
+From the job post to the first day.	채용 공고부터 첫날까지.
+From the kickoff to the handover.	킥오프부터 인계까지.
+Go to	이동
+Goals	목표
+Goals, work and review for three months.	3개월 동안의 목표, 작업, 검토.
+Group by	그룹화 기준
+Guest	게스트
+Guests cannot create projects. Ask an admin of the workspace.	게스트는 프로젝트를 만들 수 없어요. 워크스페이스 관리자에게 문의하세요.
+Guests see only the projects you add them to, and can comment there.	게스트는 추가된 프로젝트만 보고 그곳에 댓글을 달 수 있어요.
+Guests who can see this project	이 프로젝트를 볼 수 있는 게스트
+Handover	인계
+Hello, {}	안녕하세요, {}
+Hello, {}.	안녕하세요, {}.
+High	높음
+High contrast	고대비
+Hiring	채용
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito는 변경 사항마다 비밀 키로 서명해서 이 주소로 보내요. Ágora에서 채널에 Hito 수신 웹훅을 추가하고 주소를 여기에 붙여 넣으세요.
+Hold the interviews	면접 진행하기
+Hold the one-month check-in	한 달 체크인 진행하기
+Home	홈
+How many people may use it	사용할 수 있는 사람 수
+Idea	아이디어
+Idea, production and the weeks it runs.	아이디어, 제작, 진행 기간(주).
+In progress	진행 중
+In review	검토 중
+Insights	인사이트
+Insights appear once the project has tasks.	프로젝트에 작업이 생기면 인사이트가 표시돼요.
+Interface language	인터페이스 언어
+Interface size	인터페이스 크기
+Interviews	면접
+Introduce the team	팀 소개하기
+Invitation code	초대 코드
+Invitation code (if you have one)	초대 코드(있는 경우)
+Invite people	사람 초대
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	프로젝트, 작업, 댓글이 모두에게서 삭제돼요. 이 작업은 되돌릴 수 없어요.
+Its tasks stay in the project, without a milestone. This cannot be undone.	작업은 마일스톤 없이 프로젝트에 남아요. 이 작업은 되돌릴 수 없어요.
+Jan	1월
+Join	참여
+Join a workspace	워크스페이스에 참여
+Jul	7월
+Jun	6월
+Keep	유지
+Keep me signed in on this computer	이 컴퓨터에서 로그인 유지
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	이 복구 코드는 안전한 곳에 보관하세요. 인증 앱을 잃어버리면 코드마다 한 번씩 로그인할 수 있어요. 지금만 표시돼요.
+Keyboard shortcuts	키보드 단축키
+Kickoff	킥오프
+Kickoff meeting	킥오프 회의
+Labels	라벨
+Language	언어
+Language and time	언어 및 시간
+Later	나중에
+Launch	출시
+Leave or delete	나가기 또는 삭제
+Leave workspace	워크스페이스 나가기
+Less room between rows and controls.	행과 컨트롤 사이 여백을 줄여요.
+Light	라이트
+List	목록
+List the pages and what each is for	페이지와 각 페이지의 용도 나열하기
+Live	라이브
+Loading…	불러오는 중…
+Log out	로그아웃
+Low	낮음
+Main menu	주 메뉴
+Make new codes	새 코드 만들기
+Mar	3월
+Mark as done	완료로 표시
+Marketing campaign	마케팅 캠페인
+Maximize	최대화
+May	5월
+Me	나
+Member	멤버
+Members see every project and work on every task.	멤버는 모든 프로젝트를 보고 모든 작업에 참여할 수 있어요.
+Milestone	마일스톤
+Milestone added	마일스톤 추가됨
+Milestone changed	마일스톤 변경됨
+Milestone deleted	마일스톤 삭제됨
+Milestone reached	마일스톤 도달
+Milestones	마일스톤
+Milestones mark the points that matter: a delivery, a launch, a review.	마일스톤은 전달, 출시, 검토처럼 중요한 지점을 표시해요.
+Minimize	최소화
+Months	개월
+My tasks	내 작업
+Name	이름
+Name saved.	이름을 저장했어요.
+New milestone	새 마일스톤
+New password	새 비밀번호
+New project	새 프로젝트
+New recovery codes…	새 복구 코드…
+New task	새 작업
+Next: “{}” is on the board.	다음: “{}”이(가) 보드에 있어요.
+Next: “{}”, due {}.	다음: “{}”, 마감 {}.
+No date	날짜 없음
+No milestone	마일스톤 없음
+No projects yet.	아직 프로젝트가 없어요.
+No projects yet. Create the first one with +.	아직 프로젝트가 없어요. +로 첫 프로젝트를 만드세요.
+No projects yet. Start one from a template above.	아직 프로젝트가 없어요. 위의 템플릿으로 시작하세요.
+No projects you can see yet.	아직 볼 수 있는 프로젝트가 없어요.
+No task matches these filters.	이 필터에 맞는 작업이 없어요.
+No tasks here yet.	아직 작업이 없어요.
+Nobody	없음
+Nodalia	Nodalia
+Normal	보통
+Nothing assigned to you is open. Well done.	나에게 할당된 열린 항목이 없어요. 잘하셨어요.
+Nothing has happened here yet.	아직 여기서 일어난 일이 없어요.
+Nothing is open.	열린 항목이 없어요.
+Nothing matches.	일치하는 항목이 없어요.
+Nothing of yours is due in the next seven days.	앞으로 7일 안에 마감되는 항목이 없어요.
+Nothing was finished in these weeks, so there is no pace to forecast from.	이 기간에 완료된 항목이 없어서 예측할 진행 속도가 없어요.
+Notifications	알림
+Notifications are not available on this desktop.	이 데스크톱에서는 알림을 사용할 수 없어요.
+Notifications never include a task's title or its project.	알림에는 작업 제목이나 프로젝트가 절대 포함되지 않아요.
+Nov	11월
+Now	지금
+Oct	10월
+Of yours, overdue	내 기한 지난 항목
+Offer	제안
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	켜짐. 로그인할 때 인증 앱의 코드를 요구해요. 남은 복구 코드: {}.
+Onboarding	온보딩
+Only owners and admins can rename the workspace.	워크스페이스 이름은 소유자와 관리자만 변경할 수 있어요.
+Only people with an invitation can register.	초대받은 사람만 가입할 수 있어요.
+Only the workspace's owners and admins manage webhooks.	웹훅은 워크스페이스 소유자와 관리자만 관리해요.
+Open tasks	열린 작업
+Open tasks for you	나의 열린 작업
+Open tasks, last 30 days	열린 작업, 최근 30일
+Open the role	역할 열기
+Order the catering	케이터링 주문하기
+Other devices	다른 기기
+Overdue	기한 지남
+Overdue in the workspace	워크스페이스의 기한 지남
+Overview	개요
+Owner	소유자
+Panels and lists change at once, with no animation.	패널과 목록은 애니메이션 없이 바로 바뀌어요.
+Part of Nodalia · Enterprise	Nodalia · Enterprise의 일부
+Password	비밀번호
+Password changed. Other devices were signed out.	비밀번호를 변경했어요. 다른 기기에서는 로그아웃됐어요.
+Paste the invitation code someone in the workspace sent you.	워크스페이스의 누군가가 보낸 초대 코드를 붙여 넣으세요.
+People	사람
+Pick a workspace first.	먼저 워크스페이스를 선택하세요.
+Plan	계획
+Plan, build, launch: three milestones.	계획, 구축, 출시: 마일스톤 3개.
+Points left	남은 포인트
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	양자내성: 키는 ML-KEM-768과 X25519로 합의해요.
+Preferences	환경설정
+Preparation	준비
+Prepare the accounts and the desk	계정과 업무 공간 준비하기
+Prepare the announcement	공지 준비하기
+Prepare the images	이미지 준비하기
+Priority	우선순위
+Privacy	개인정보 보호
+Product launch	제품 출시
+Production	프로덕션
+Progress	진행률
+Progress review	진행 검토
+Project	프로젝트
+Project archived	프로젝트 보관됨
+Project changed	프로젝트 변경됨
+Project created	프로젝트 생성됨
+Project settings	프로젝트 설정
+Project templates are written in the language chosen when the project is created.	프로젝트 템플릿은 프로젝트를 만들 때 선택한 언어로 작성돼요.
+Project view	프로젝트 보기
+Projects	프로젝트
+Publish	게시
+Quarter plan	분기 계획
+Quit	종료
+Really leave	정말 나가기
+Really remove	정말 제거
+Recent projects	최근 프로젝트
+Recovery code	복구 코드
+Redirect the old addresses	이전 주소 리디렉션
+Reduce motion	움직임 줄이기
+Refresh	새로 고침
+Registration is closed on this server.	이 서버에서는 가입이 중단되었어요.
+Remove	제거
+Removes your access for good. Your comments stay, under “Deleted account”.	접근 권한을 영구히 제거해요. 댓글은 “삭제된 계정”으로 남아요.
+Rename	이름 변경
+Repeat	반복
+Repeat until	다음까지 반복
+Report an issue	문제 신고
+Report the results	결과 보고하기
+Restore	복원
+Retrospective	회고
+Review progress at the halfway point	중간 지점에서 진행 검토하기
+Review the old content	오래된 콘텐츠 검토하기
+Revoke	취소
+Save	저장
+Save file	파일 저장
+Save name	이름 저장
+Save the open task	열린 작업 저장하기
+Saved {}.	{} 저장됨.
+Saving…	저장 중…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	인증 앱(TOTP를 지원하는 앱이면 무엇이든)으로 이 코드를 스캔하거나 키를 입력하세요. 그런 다음 표시된 6자리 숫자를 입력하세요.
+Schedule the posts	게시물 예약하기
+Screen the applications	지원서 심사하기
+Send	보내기
+Send the invitations	초대장 보내기
+Send the invoice	청구서 보내기
+Send the offer	제안서 보내기
+Send the welcome message	환영 메시지 보내기
+Send this code to the people you are inviting. It is shown only once.	초대하는 사람에게 이 코드를 보내세요. 한 번만 표시돼요.
+Sep	9월
+Server	서버
+Set the budget	예산 설정하기
+Set up the room	공간 준비하기
+Share it with the team	팀과 공유하기
+Show older activity	이전 활동 보기
+Sign in	로그인
+Sign in to Hito	Hito에 로그인
+Sign out everywhere else. This device stays signed in.	다른 모든 곳에서 로그아웃해요. 이 기기는 로그인 상태를 유지해요.
+Sign out other devices	다른 기기에서 로그아웃
+Signed in as @{}.	@{}(으)로 로그인됨.
+Signed out of your other devices.	다른 기기에서 로그아웃했어요.
+Signed out. Sign in again.	로그아웃했어요. 다시 로그인하세요.
+Signing key (optional)	서명 키(선택)
+Someone	누군가
+Someone changed this task while you were editing it. It shows their version now.	편집하는 동안 누군가 이 작업을 변경했어요. 지금은 그 사람의 버전이 표시돼요.
+Sort	정렬
+Sprint planning	스프린트 계획
+Sprint review	스프린트 리뷰
+Start a project	프로젝트 시작
+Start date	시작일
+Start from	시작 기준
+Start on	시작일
+Status	상태
+Stay	머무르기
+Stay signed in on this computer	이 컴퓨터에서 로그인 유지
+Structure	구조
+Structure, design and launch of a site.	사이트의 구조, 디자인, 출시.
+System	시스템
+Task	작업
+Task added	작업 추가됨
+Task assigned	작업 할당됨
+Task changed	작업 변경됨
+Task completed	작업 완료됨
+Task deleted	작업 삭제됨
+Task moved	작업 이동됨
+Task reopened	작업 다시 열림
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	작업 제목, 설명, 체크리스트, 라벨, 댓글, 마일스톤 이름은 종단간 암호화되어 팀의 기기만 읽을 수 있어요. 서버는 프로젝트 이름, 담당자, 상태, 우선순위, 날짜, 활동 로그 등 나머지를 볼 수 있어요.
+Tasks	작업
+Tasks done per week	주당 완료된 작업
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	시작일이나 마감일이 있는 작업은 여기에 막대로 표시돼요. 작업 패널에서 날짜를 지정하세요.
+Tasks, milestones and progress for your company, on a server you run yourself.	직접 운영하는 서버에 있는 회사의 작업, 마일스톤, 진행률.
+Test it on a phone	휴대폰에서 테스트하기
+Test with five customers	고객 5명과 테스트하기
+Thank the guests	게스트에게 감사 인사하기
+That already exists.	이미 존재해요.
+That code is not valid. Check the time on this computer and try again.	이 코드는 유효하지 않아요. 이 컴퓨터의 시간을 확인하고 다시 시도하세요.
+That is not valid.	유효하지 않아요.
+That no longer exists, or you cannot see it.	더 이상 존재하지 않거나 볼 수 없어요.
+That project is no longer available.	이 프로젝트는 더 이상 사용할 수 없어요.
+The address	주소
+The attachments	첨부 파일
+The checklist item	체크리스트 항목
+The comment	댓글
+The day	날
+The description	설명
+The desktop's own	데스크톱 기본 설정
+The display name	표시 이름
+The label	라벨
+The labels	라벨
+The milestone name	마일스톤 이름
+The old recovery codes stop working. Enter a code from your authenticator app.	이전 복구 코드는 더 이상 사용할 수 없어요. 인증 앱의 코드를 입력하세요.
+The password	비밀번호
+The password is not right.	비밀번호가 맞지 않아요.
+The project name	프로젝트 이름
+The project's description, milestones and tasks are end-to-end encrypted.	프로젝트의 설명, 마일스톤, 작업은 종단간 암호화돼요.
+The search	검색
+The secret	시크릿
+The server address is not valid.	서버 주소가 유효하지 않아요.
+The server answered something unexpected. Is it running a compatible version of Hito?	서버가 예상치 못한 응답을 보냈어요. 호환되는 버전의 Hito가 실행 중인가요?
+The server failed. Try again later.	서버에 문제가 생겼어요. 나중에 다시 시도하세요.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	작업, 체크리스트, 댓글이 모두에게서 삭제돼요. 이 작업은 되돌릴 수 없어요.
+The text	텍스트
+The title	제목
+The token name	토큰 이름
+The username	사용자 이름
+The workspace name	워크스페이스 이름
+Theme	테마
+They join as	참여 역할
+This account uses two-step verification.	이 계정은 2단계 인증을 사용해요.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	이 주소는 http를 사용하므로 비밀번호와 서버가 받는 모든 내용이 암호화되지 않은 채 전송돼요. 내 컴퓨터나 내 네트워크에서만 사용하세요.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	이 작업은 되돌릴 수 없어요. 워크스페이스의 유일한 소유자라면 먼저 소유권을 넘기거나 삭제하세요.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	이 기기에는 아직 이 프로젝트의 키가 없어요. 접근 권한이 있는 팀원이 Hito를 열면 키가 전달돼요.
+This server does not accept new accounts.	이 서버는 새 계정을 받지 않아요.
+This server stopped accepting post-quantum keys it accepted before.	이 서버는 이전에 받던 양자내성 키를 더 이상 받지 않아요.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	이 서버는 이전에 받던 양자내성 키를 더 이상 받지 않아요. 수정될 때까지 새 프로젝트는 보호되지 않아요.
+This week	이번 주
+Time format	시간 형식
+Timeline	타임라인
+Title	제목
+To do	할 일
+Today	오늘
+Token name, e.g. Ágora	토큰 이름(예: Ágora)
+Too many attempts. Wait a minute.	시도 횟수가 너무 많아요. 1분 기다리세요.
+Too many requests. Wait a moment and try again.	요청이 너무 많아요. 잠시 기다렸다가 다시 시도하세요.
+Turn off	끄기
+Turn off…	끄기…
+Turn on	켜기
+Turn on…	켜기…
+Two-step verification	2단계 인증
+Two-week sprint	2주 스프린트
+Type a command, a project or a task	명령, 프로젝트 또는 작업 입력
+Type your username (@{}) to confirm	확인하려면 사용자 이름(@{})을 입력하세요
+Type “{}” to confirm	확인하려면 “{}”을(를) 입력하세요
+Unassigned	담당자 없음
+Unsaved changes	저장되지 않은 변경 사항
+Urgent	긴급
+Use a recovery code	복구 코드 사용
+Use the authenticator app	인증 앱 사용
+Username	사용자 이름
+Valid for	유효 기간
+Venue, guests and the day itself.	장소, 게스트, 그날 자체.
+Version {}	버전 {}
+View	보기
+Waiting for this project's keys	이 프로젝트의 키를 기다리는 중
+Walk through the tools	도구 둘러보기
+Webhooks	웹훅
+Website	웹사이트
+Website redesign	웹사이트 리디자인
+Website relaunch	웹사이트 재출시
+Weeks	주
+What needs doing	해야 할 일
+What reaching it means (optional)	도달했다는 의미(선택)
+What this project is for (optional)	이 프로젝트의 목적(선택)
+When a task is assigned to me	작업이 나에게 할당되면
+When it is off, the session ends when the app closes.	끄면 앱을 닫을 때 세션이 끝나요.
+Where tasks stand	작업 진행 상황
+Window	창
+Window buttons	창 버튼
+Without it, anyone with your password can sign in.	없으면 비밀번호를 아는 누구나 로그인할 수 있어요.
+Workload	업무량
+Workspace renamed.	워크스페이스 이름을 변경했어요.
+Workspace settings	워크스페이스 설정
+Workspaces	워크스페이스
+Wrap-up	마무리
+Write a comment	댓글 작성
+Write and publish the job post	채용 공고 작성 및 게시
+Write how often it repeats as a number from 1 to 99.	반복 주기를 1~99 사이의 숫자로 입력하세요.
+Write the brief	브리프 작성하기
+Write the closing summary	마무리 요약 작성하기
+Write the copy	문구 작성하기
+Write the date as YYYY-MM-DD.	날짜를 YYYY-MM-DD 형식으로 입력하세요.
+Write the estimate as a whole number.	예상 작업량을 정수로 입력하세요.
+You are not allowed to do that.	그 작업은 허용되지 않아요.
+You are the only owner. Make someone else an owner, or delete the workspace.	유일한 소유자예요. 다른 사람을 소유자로 지정하거나 워크스페이스를 삭제하세요.
+You lose access to its projects. Someone has to invite you again.	그 프로젝트에 대한 접근 권한을 잃어요. 누군가 다시 초대해야 해요.
+Your account was deleted.	계정이 삭제되었어요.
+Your session ended. Sign in again.	세션이 종료되었어요. 다시 로그인하세요.
+a key package belongs to another device	키 패키지가 다른 기기의 것이에요
+a key package is too large	키 패키지가 너무 커요
+a limit was reached; delete something first	한도에 도달했어요. 먼저 무언가를 삭제하세요
+a new group starts at epoch 0	새 그룹은 에포크 0에서 시작해요
+an API token cannot do this; sign in with the app	API 토큰으로는 할 수 없어요. 앱으로 로그인하세요
+authentication failed	인증 실패
+days	일
+design, backend	디자인, 백엔드
+enter the code from your authenticator app	인증 앱의 코드를 입력하세요
+guests can read and comment, not edit	게스트는 읽고 댓글을 달 수 있지만 편집할 수는 없어요
+guests cannot create projects	게스트는 프로젝트를 만들 수 없어요
+it already exists	이미 존재해요
+log in to continue	계속하려면 로그인하세요
+months	개월
+must not be empty	비워 둘 수 없어요
+never used	사용한 적 없음
+not a valid key package	올바른 키 패키지가 아니에요
+not an MLS GroupInfo	MLS GroupInfo가 아니에요
+not an MLS message	MLS 메시지가 아니에요
+not found	찾을 수 없음
+not valid base64	올바른 base64가 아니에요
+only owners and admins can change roles	소유자와 관리자만 역할을 변경할 수 있어요
+only owners and admins can rename the workspace	소유자와 관리자만 워크스페이스 이름을 변경할 수 있어요
+only the workspace owner can delete it	워크스페이스 소유자만 삭제할 수 있어요
+public_key is too long	public_key가 너무 길어요
+register this session's device first	먼저 이 세션의 기기를 등록하세요
+server initialization is not authorized or already completed	서버 초기화가 허가되지 않았거나 이미 완료되었어요
+someone else changed it first; reload it and try again	다른 사람이 먼저 변경했어요. 새로고침하고 다시 시도하세요
+start again: the setup expired	다시 시작하세요: 설정이 만료되었어요
+storage failure	저장소 오류
+that code is not valid	이 코드는 유효하지 않아요
+that code is not valid; check the time on your device	이 코드는 유효하지 않아요. 기기의 시간을 확인하세요
+that username is taken	이 사용자 이름은 이미 사용 중이에요
+the assignee cannot see this project	담당자가 이 프로젝트를 볼 수 없어요
+the milestone is not in this project	이 마일스톤은 이 프로젝트에 없어요
+the project's encryption moved on; catch up and try again	프로젝트의 암호화가 진행되었어요. 최신 상태로 맞춘 뒤 다시 시도하세요
+the server failed; see its log	서버에 문제가 생겼어요. 로그를 확인하세요
+this invitation has expired or been used up	이 초대는 만료되었거나 사용 횟수를 모두 채웠어요
+this key belongs to another account	이 키는 다른 계정의 것이에요
+this project already has a group; join it	이 프로젝트에는 이미 그룹이 있어요. 참여하세요
+too many devices	기기가 너무 많아요
+too many key packages; publish fewer	키 패키지가 너무 많아요. 더 적게 게시하세요
+too many keys in one message	메시지 하나에 키가 너무 많아요
+too many requests; try again shortly	요청이 너무 많아요. 잠시 후 다시 시도하세요
+two-step verification disabled	2단계 인증이 꺼졌어요
+two-step verification enabled	2단계 인증이 켜졌어요
+two-step verification failed	2단계 인증 실패
+two-step verification is already on	2단계 인증이 이미 켜져 있어요
+type the workspace's name exactly to confirm deleting it	삭제를 확인하려면 워크스페이스 이름을 정확히 입력하세요
+type your username exactly to confirm deleting the account	계정 삭제를 확인하려면 사용자 이름을 정확히 입력하세요
+unexpected kind of MLS message	예상하지 못한 종류의 MLS 메시지예요
+used {}	사용 {}
+weeks	주
+years	년
+you are the only owner: make someone else an owner or delete the workspace	유일한 소유자예요: 다른 사람을 소유자로 지정하거나 워크스페이스를 삭제하세요
+you cannot change your own role: ask another owner, or delete the workspace	내 역할은 바꿀 수 없어요. 다른 소유자에게 요청하거나 워크스페이스를 삭제하세요
+you cannot give or take that role: only owners manage admins and owners	그 역할을 주거나 뺏을 수 없어요. 관리자와 소유자는 소유자만 관리할 수 있어요
+you cannot remove this person	이 사람은 제거할 수 없어요
+you own a workspace: make someone else an owner, or delete the workspace, first	워크스페이스의 소유자예요. 먼저 다른 사람을 소유자로 지정하거나 워크스페이스를 삭제하세요
+{} % done · {}	{}% 완료 · {}
+{} (you)	{}(나)
+{} added a milestone	{}님이 마일스톤을 추가했어요
+{} added a task	{}님이 작업을 추가했어요
+{} archived the project	{}님이 프로젝트를 보관했어요
+{} assigned a task	{}님이 작업을 할당했어요
+{} changed a milestone	{}님이 마일스톤을 변경했어요
+{} changed a task	{}님이 작업을 변경했어요
+{} changed the project	{}님이 프로젝트를 변경했어요
+{} commented on a task	{}님이 작업에 댓글을 달았어요
+{} completed a task	{}님이 작업을 완료했어요
+{} contains characters that are not allowed	{}에 허용되지 않는 문자가 있어요
+{} created the project	{}님이 프로젝트를 만들었어요
+{} days ago	{}일 전
+{} deleted a milestone	{}님이 마일스톤을 삭제했어요
+{} deleted a task	{}님이 작업을 삭제했어요
+{} is empty	{}이(가) 비어 있어요
+{} is too long (at most {} characters)	{}이(가) 너무 길어요(최대 {}자)
+{} is too short (at least {} characters)	{}이(가) 너무 짧아요(최소 {}자)
+{} moved a task	{}님이 작업을 이동했어요
+{} of {} done	{}/{} 완료
+{} of {} tasks done	{}/{} 작업 완료
+{} overdue	기한 지남 {}개
+{} pt	{} pt
+{} reopened a task	{}님이 작업을 다시 열었어요
+{} · up to {} people · until {}	{} · 최대 {}명 · {}까지
+Ágora #product	Ágora #product

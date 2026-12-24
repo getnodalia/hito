@@ -1,0 +1,595 @@
+1 day	1 dag
+21 Dec 2026	21. des. 2026
+30 days	30 dager
+7 days	7 dager
+A milestone was reached	En milepæl er nådd
+A new colleague's first weeks.	En ny kollegas første uker.
+A short cycle with a review at the end.	En kort syklus med en gjennomgang til slutt.
+A task was assigned to you.	En oppgave er tildelt deg.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Et token lar en annen app (Ágora, et skript) handle som deg: den ser og endrer det du kan. Tilbakekall det når det ikke lenger trengs.
+A workspace holds your company's projects and people.	En arbeidsområde inneholder bedriftens prosjekter og personer.
+API tokens	API-tokener
+API tokens and webhooks	API-tokener og webhooks
+API tokens cannot manage API tokens	API-tokener kan ikke administrere API-tokener
+About Hito	Om Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Aksent, skrifttyper, ikoner og vindusknapper kommer fra Nodalia Design Language.
+Account	Konto
+Acme Inc.	Acme Inc.
+Active projects	Aktive prosjekter
+Activity	Aktivitet
+Add a blocker	Legg til en blokkering
+Add a task	Legg til en oppgave
+Add an item	Legg til et element
+Add details, links or notes	Legg til detaljer, lenker eller notater
+Add milestone	Legg til milepæl
+Add task	Legg til oppgave
+Add webhook	Legg til webhook
+Address	Adresse
+Admin	Administrator
+Agree on the first goals	Bli enige om de første målene
+Agree on the goals and the date	Bli enige om målene og datoen
+Agree on what the role needs	Bli enige om hva rollen krever
+An empty board.	En tom tavle.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Et annet medlems enhet deler dem så snart den er på nett. Ingenting her kan leses eller endres før da.
+Any assignee	Alle ansvarlige
+Any label	Alle etiketter
+Any priority	Alle prioriteter
+Anyone can create an account.	Alle kan opprette en konto.
+Appearance	Utseende
+Apr	apr.
+Archived	Arkivert
+Archived (read-only for everyone)	Arkivert (skrivebeskyttet for alle)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Be om en kode fra en autentiseringsapp når du logger inn, i tillegg til passordet. Når dette slås på, logges de andre enhetene dine av.
+Assign an owner to each goal	Tildel en eier til hvert mål
+Assignee	Ansvarlig
+At least 10 characters.	Minst 10 tegn.
+At {} tasks a week, the {} open ones are done around {}.	Med {} oppgaver i uken er de {} åpne ferdige rundt {}.
+Attach files	Legg ved filer
+Attachments ({})	Vedlegg ({})
+Aug	aug.
+Back	Tilbake
+Back to sign in	Tilbake til innlogging
+Before day one	Før første dag
+Beta ready	Beta klar
+Blank project	Tomt prosjekt
+Blocked	Blokkert
+Blocked by	Blokkert av
+Blocked tasks	Blokkerte oppgaver
+Board	Tavle
+Board order	Tavlerekkefølge
+Book the venue	Book lokalet
+Both apply the next time Hito opens.	Begge gjelder neste gang Hito åpnes.
+Build	Bygg
+Build the first version	Bygg den første versjonen
+Cancel	Avbryt
+Cannot reach the server. Check the address and your connection.	Får ikke kontakt med serveren. Sjekk adressen og tilkoblingen din.
+Change password	Endre passord
+Changing it signs every other device out.	Å endre den logger alle andre enheter av.
+Check for updates…	Se etter oppdateringer…
+Check references	Sjekk referanser
+Checklist	Sjekkliste
+Choose three goals	Velg tre mål
+Classical key agreement (X25519): not protected against quantum computers yet.	Klassisk nøkkelutveksling (X25519): ikke beskyttet mot kvantedatamaskiner ennå.
+Clear filters	Tøm filtre
+Client project	Kundeprosjekt
+Client review	Kundegjennomgang
+Close	Lukk
+Close the task or this view	Lukk oppgaven eller denne visningen
+Code from your authenticator app	Kode fra autentiseringsappen din
+Command	Kommando
+Command palette	Kommandopalett
+Commands	Kommandoer
+Comment	Kommentar
+Comment added	Kommentar lagt til
+Comments ({})	Kommentarer ({})
+Compact layout	Kompakt layout
+Completing the task makes the next one.	Når oppgaven er fullført, opprettes neste.
+Confirm the scope and budget	Bekreft omfang og budsjett
+Connected	Tilkoblet
+Connecting…	Kobler til…
+Continue	Fortsett
+Copied.	Kopiert.
+Copy	Kopier
+Copy code	Kopier kode
+Copy it now: it is shown only once.	Kopier den nå: den vises bare én gang.
+Could not save on this computer: {}	Kunne ikke lagre på denne datamaskinen: {}
+Could not use the file: {}	Kunne ikke bruke filen: {}
+Create	Opprett
+Create a project first, then add its tasks.	Opprett et prosjekt først, og legg deretter til oppgavene.
+Create a workspace	Opprett et arbeidsområde
+Create a workspace for your company, or join one with an invitation code.	Opprett et arbeidsområde for bedriften din, eller bli med i et med en invitasjonskode.
+Create account	Opprett konto
+Create an account	Opprett en konto
+Create invitation	Opprett invitasjon
+Create project	Opprett prosjekt
+Create token	Opprett token
+Credits	Bidragsytere
+Current password	Nåværende passord
+Daily check-ins	Daglige innsjekkinger
+Dark	Mørk
+Date format	Datoformat
+Days	Dager
+Dec	des.
+Define the audience and the message	Definer målgruppen og budskapet
+Delete	Slett
+Delete account	Slett konto
+Delete account…	Slett konto…
+Delete comment	Slett kommentar
+Delete milestone	Slett milepæl
+Delete my account	Slett kontoen min
+Delete task	Slett oppgave
+Delete this milestone?	Slette denne milepælen?
+Delete this task?	Slette denne oppgaven?
+Delete workspace	Slett arbeidsområde
+Delete workspace…	Slett arbeidsområde…
+Delivery	Levering
+Demo	Demo
+Description	Beskrivelse
+Design	Design
+Design the main pages	Design hovedsidene
+Disconnected. Retrying in {} s.	Frakoblet. Prøver igjen om {} s.
+Display name	Visningsnavn
+Does not repeat	Gjentas ikke
+Done	Ferdig
+Done across projects	Ferdige på tvers av prosjekter
+Done this week	Ferdige denne uken
+Drop what is not working	Slipp det som ikke fungerer
+Due date	Forfallsdato
+Due soon	Forfaller snart
+Edit milestone	Rediger milepæl
+Encrypting and uploading…	Krypterer og laster opp…
+Encryption failed: {}	Kryptering mislyktes: {}
+Estimate	Estimat
+Estimate (points)	Estimat (poeng)
+Event	Hendelse
+Every (in {})	Hver (om {})
+Every day	Hver dag
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Alle enheter her støtter post-kvantekryptering, men dette prosjektet bruker fortsatt den klassiske.
+Every month	Hver måned
+Every project	Hvert prosjekt
+Every week	Hver uke
+Every weekday	Hver ukedag
+Every year	Hvert år
+Everything	Alt
+Everything assigned to you, in every project.	Alt som er tildelt deg, i alle prosjekter.
+Feb	feb.
+File	Fil
+Filter tasks	Filtrer oppgaver
+Filter tasks by title or label	Filtrer oppgaver etter tittel eller etikett
+Final changes	Siste endringer
+First delivery	Første leveranse
+First month	Første måned
+First week	Første uke
+From the job post to the first day.	Fra stillingsannonsen til første dag.
+From the kickoff to the handover.	Fra oppstartsmøtet til overleveringen.
+Go to	Gå til
+Goals	Mål
+Goals, work and review for three months.	Mål, arbeid og gjennomgang for tre måneder.
+Group by	Grupper etter
+Guest	Gjest
+Guests cannot create projects. Ask an admin of the workspace.	Gjester kan ikke opprette prosjekter. Spør en administrator i arbeidsområdet.
+Guests see only the projects you add them to, and can comment there.	Gjester ser bare prosjektene du legger dem til i, og kan kommentere der.
+Guests who can see this project	Gjester som kan se dette prosjektet
+Handover	Overlevering
+Hello, {}	Hei, {}
+Hello, {}.	Hei, {}.
+High	Høy
+High contrast	Høy kontrast
+Hiring	Ansettelser
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito sender hver endring til adressen, signert med en hemmelighet. I Ágora legger du til en innkommende Hito-webhook i en kanal og limer inn adressen her.
+Hold the interviews	Hold intervjuene
+Hold the one-month check-in	Hold oppfølgingen etter én måned
+Home	Hjem
+How many people may use it	Hvor mange som kan bruke den
+Idea	Idé
+Idea, production and the weeks it runs.	Idé, produksjon og ukene den går.
+In progress	Pågår
+In review	Under gjennomgang
+Insights	Innsikt
+Insights appear once the project has tasks.	Innsikt vises når prosjektet har oppgaver.
+Interface language	Grensesnittspråk
+Interface size	Grensesnittstørrelse
+Interviews	Intervjuer
+Introduce the team	Presenter teamet
+Invitation code	Invitasjonskode
+Invitation code (if you have one)	Invitasjonskode (hvis du har en)
+Invite people	Inviter personer
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Prosjektene, oppgavene og kommentarene slettes for alle. Dette kan ikke angres.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Oppgavene forblir i prosjektet, uten milepæl. Dette kan ikke angres.
+Jan	jan.
+Join	Bli med
+Join a workspace	Bli med i et arbeidsområde
+Jul	juli
+Jun	juni
+Keep	Behold
+Keep me signed in on this computer	Hold meg innlogget på denne datamaskinen
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Oppbevar disse gjenopprettingskodene trygt. Hver enkelt logger deg inn én gang hvis du mister autentiseringsappen. De vises bare nå.
+Keyboard shortcuts	Hurtigtaster
+Kickoff	Oppstart
+Kickoff meeting	Oppstartsmøte
+Labels	Etiketter
+Language	Språk
+Language and time	Språk og tid
+Later	Senere
+Launch	Lansering
+Leave or delete	Forlat eller slett
+Leave workspace	Forlat arbeidsområde
+Less room between rows and controls.	Mindre plass mellom rader og kontroller.
+Light	Lys
+List	Liste
+List the pages and what each is for	List sidene og hva hver enkelt er til for
+Live	Direkte
+Loading…	Laster…
+Log out	Logg ut
+Low	Lav
+Main menu	Hovedmeny
+Make new codes	Lag nye koder
+Mar	mars
+Mark as done	Merk som ferdig
+Marketing campaign	Markedsføringskampanje
+Maximize	Maksimer
+May	mai
+Me	Meg
+Member	Medlem
+Members see every project and work on every task.	Medlemmer ser alle prosjekter og jobber med alle oppgaver.
+Milestone	Milepæl
+Milestone added	Milepæl lagt til
+Milestone changed	Milepæl endret
+Milestone deleted	Milepæl slettet
+Milestone reached	Milepæl nådd
+Milestones	Milepæler
+Milestones mark the points that matter: a delivery, a launch, a review.	Milepæler markerer de viktige punktene: en leveranse, en lansering, en gjennomgang.
+Minimize	Minimer
+Months	Måneder
+My tasks	Mine oppgaver
+Name	Navn
+Name saved.	Navn lagret.
+New milestone	Ny milepæl
+New password	Nytt passord
+New project	Nytt prosjekt
+New recovery codes…	Nye gjenopprettingskoder…
+New task	Ny oppgave
+Next: “{}” is on the board.	Neste: “{}” er på tavlen.
+Next: “{}”, due {}.	Neste: “{}”, forfaller {}.
+No date	Ingen dato
+No milestone	Ingen milepæl
+No projects yet.	Ingen prosjekter ennå.
+No projects yet. Create the first one with +.	Ingen prosjekter ennå. Opprett det første med +.
+No projects yet. Start one from a template above.	Ingen prosjekter ennå. Start et fra en mal over.
+No projects you can see yet.	Ingen prosjekter du kan se ennå.
+No task matches these filters.	Ingen oppgaver samsvarer med disse filtrene.
+No tasks here yet.	Ingen oppgaver her ennå.
+Nobody	Ingen
+Nodalia	Nodalia
+Normal	Normal
+Nothing assigned to you is open. Well done.	Ingenting som er tildelt deg, er åpent. Godt jobbet.
+Nothing has happened here yet.	Ingenting har skjedd her ennå.
+Nothing is open.	Ingenting er åpent.
+Nothing matches.	Ingenting samsvarer.
+Nothing of yours is due in the next seven days.	Ingenting av ditt forfaller de neste syv dagene.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Ingenting ble ferdig i disse ukene, så det finnes ingen tempo å prognosere ut fra.
+Notifications	Varsler
+Notifications are not available on this desktop.	Varsler er ikke tilgjengelige på dette skrivebordet.
+Notifications never include a task's title or its project.	Varsler inneholder aldri tittelen på en oppgave eller prosjektet den tilhører.
+Nov	nov.
+Now	Nå
+Oct	okt.
+Of yours, overdue	Dine, forfalt
+Offer	Tilbud
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	På. Innlogging krever en kode fra autentiseringsappen din. Gjenopprettingskoder igjen: {}.
+Onboarding	Introduksjon
+Only owners and admins can rename the workspace.	Bare eiere og administratorer kan gi arbeidsområdet nytt navn.
+Only people with an invitation can register.	Bare personer med en invitasjon kan registrere seg.
+Only the workspace's owners and admins manage webhooks.	Bare eierne og administratorene i arbeidsområdet administrerer webhooks.
+Open tasks	Åpne oppgaver
+Open tasks for you	Åpne oppgaver for deg
+Open tasks, last 30 days	Åpne oppgaver, siste 30 dager
+Open the role	Åpne rollen
+Order the catering	Bestill catering
+Other devices	Andre enheter
+Overdue	Forfalt
+Overdue in the workspace	Forfalt i arbeidsområdet
+Overview	Oversikt
+Owner	Eier
+Panels and lists change at once, with no animation.	Paneler og lister endres med en gang, uten animasjon.
+Part of Nodalia · Enterprise	En del av Nodalia · Enterprise
+Password	Passord
+Password changed. Other devices were signed out.	Passordet er endret. Andre enheter ble logget av.
+Paste the invitation code someone in the workspace sent you.	Lim inn invitasjonskoden noen i arbeidsområdet sendte deg.
+People	Personer
+Pick a workspace first.	Velg et arbeidsområde først.
+Plan	Plan
+Plan, build, launch: three milestones.	Planlegg, bygg, lansér: tre milepæler.
+Points left	Poeng igjen
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Post-kvante: nøkler avtales med ML-KEM-768 og X25519.
+Preferences	Innstillinger
+Preparation	Forberedelse
+Prepare the accounts and the desk	Forbered kontoer og skrivebordet
+Prepare the announcement	Forbered kunngjøringen
+Prepare the images	Forbered bildene
+Priority	Prioritet
+Privacy	Personvern
+Product launch	Produktlansering
+Production	Produksjon
+Progress	Fremdrift
+Progress review	Fremdriftsgjennomgang
+Project	Prosjekt
+Project archived	Prosjekt arkivert
+Project changed	Prosjekt endret
+Project created	Prosjekt opprettet
+Project settings	Prosjektinnstillinger
+Project templates are written in the language chosen when the project is created.	Prosjektmaler skrives på språket som er valgt når prosjektet opprettes.
+Project view	Prosjektvisning
+Projects	Prosjekter
+Publish	Publiser
+Quarter plan	Kvartalsplan
+Quit	Avslutt
+Really leave	Vil du virkelig forlate
+Really remove	Vil du virkelig fjerne
+Recent projects	Nylige prosjekter
+Recovery code	Gjenopprettingskode
+Redirect the old addresses	Omdiriger de gamle adressene
+Reduce motion	Reduser bevegelse
+Refresh	Oppdater
+Registration is closed on this server.	Registrering er stengt på denne serveren.
+Remove	Fjern
+Removes your access for good. Your comments stay, under “Deleted account”.	Fjerner tilgangen din for godt. Kommentarene dine blir værende, under «Slettet konto».
+Rename	Gi nytt navn
+Repeat	Gjenta
+Repeat until	Gjenta til
+Report an issue	Rapporter en sak
+Report the results	Rapporter resultatene
+Restore	Gjenopprett
+Retrospective	Retrospektiv
+Review progress at the halfway point	Gjennomgå fremdriften halvveis
+Review the old content	Gå gjennom det gamle innholdet
+Revoke	Tilbakekall
+Save	Lagre
+Save file	Lagre fil
+Save name	Lagre navn
+Save the open task	Lagre den åpne oppgaven
+Saved {}.	Lagret {}.
+Saving…	Lagrer…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skann denne koden med en autentiseringsapp (en hvilken som helst app som støtter TOTP), eller skriv av nøkkelen. Skriv deretter inn de seks sifrene den viser.
+Schedule the posts	Planlegg innleggene
+Screen the applications	Gå gjennom søknadene
+Send	Send
+Send the invitations	Send invitasjonene
+Send the invoice	Send fakturaen
+Send the offer	Send tilbudet
+Send the welcome message	Send velkomstmeldingen
+Send this code to the people you are inviting. It is shown only once.	Send denne koden til personene du inviterer. Den vises bare én gang.
+Sep	sep.
+Server	Server
+Set the budget	Sett budsjettet
+Set up the room	Sett opp rommet
+Share it with the team	Del det med teamet
+Show older activity	Vis eldre aktivitet
+Sign in	Logg inn
+Sign in to Hito	Logg inn i Hito
+Sign out everywhere else. This device stays signed in.	Logg ut overalt annet. Denne enheten forblir innlogget.
+Sign out other devices	Logg ut andre enheter
+Signed in as @{}.	Innlogget som @{}.
+Signed out of your other devices.	Logget ut av de andre enhetene dine.
+Signed out. Sign in again.	Logget ut. Logg inn igjen.
+Signing key (optional)	Signeringsnøkkel (valgfri)
+Someone	Noen
+Someone changed this task while you were editing it. It shows their version now.	Noen endret denne oppgaven mens du redigerte den. Den viser nå deres versjon.
+Sort	Sorter
+Sprint planning	Sprintplanlegging
+Sprint review	Sprintgjennomgang
+Start a project	Start et prosjekt
+Start date	Startdato
+Start from	Start fra
+Start on	Start den
+Status	Status
+Stay	Bli
+Stay signed in on this computer	Hold meg innlogget på denne datamaskinen
+Structure	Struktur
+Structure, design and launch of a site.	Struktur, design og lansering av et nettsted.
+System	System
+Task	Oppgave
+Task added	Oppgave lagt til
+Task assigned	Oppgave tildelt
+Task changed	Oppgave endret
+Task completed	Oppgave fullført
+Task deleted	Oppgave slettet
+Task moved	Oppgave flyttet
+Task reopened	Oppgave gjenåpnet
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Oppgavetitler, beskrivelser, sjekklister, etiketter, kommentarer og navn på milepæler er ende-til-ende-kryptert: bare teamets enheter kan lese dem. Serveren ser resten: prosjektnavn, hvem som er tildelt, statuser, prioriteter, datoer og aktivitetsloggen.
+Tasks	Oppgaver
+Tasks done per week	Oppgaver ferdige per uke
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Oppgaver med start- eller forfallsdato vises her som søyler. Oppgi datoer i oppgavepanelet.
+Tasks, milestones and progress for your company, on a server you run yourself.	Oppgaver, milepæler og fremdrift for bedriften din, på en server du kjører selv.
+Test it on a phone	Test på en telefon
+Test with five customers	Test med fem kunder
+Thank the guests	Takk gjestene
+That already exists.	Det finnes allerede.
+That code is not valid. Check the time on this computer and try again.	Den koden er ikke gyldig. Sjekk klokkeslettet på denne datamaskinen og prøv igjen.
+That is not valid.	Det er ikke gyldig.
+That no longer exists, or you cannot see it.	Det finnes ikke lenger, eller du kan ikke se det.
+That project is no longer available.	Prosjektet er ikke lenger tilgjengelig.
+The address	Adressen
+The attachments	Vedleggene
+The checklist item	Sjekklistepunktet
+The comment	Kommentaren
+The day	Dagen
+The description	Beskrivelsen
+The desktop's own	Skrivebordets egen
+The display name	Visningsnavnet
+The label	Etiketten
+The labels	Etikettene
+The milestone name	Navnet på milepælen
+The old recovery codes stop working. Enter a code from your authenticator app.	De gamle gjenopprettingskodene slutter å virke. Skriv inn en kode fra autentiseringsappen din.
+The password	Passordet
+The password is not right.	Passordet er ikke riktig.
+The project name	Prosjektnavnet
+The project's description, milestones and tasks are end-to-end encrypted.	Prosjektets beskrivelse, milepæler og oppgaver er ende-til-ende-kryptert.
+The search	Søket
+The secret	Hemmeligheten
+The server address is not valid.	Serveradressen er ikke gyldig.
+The server answered something unexpected. Is it running a compatible version of Hito?	Serveren svarte med noe uventet. Kjører den en kompatibel versjon av Hito?
+The server failed. Try again later.	Serveren feilet. Prøv igjen senere.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Oppgaven, sjekklisten og kommentarene slettes for alle. Dette kan ikke angres.
+The text	Teksten
+The title	Tittelen
+The token name	Tokennavnet
+The username	Brukernavnet
+The workspace name	Navnet på arbeidsområdet
+Theme	Tema
+They join as	De blir med som
+This account uses two-step verification.	Denne kontoen bruker tofaktorautentisering.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Denne adressen bruker http: passord, og alt serveren ser, sendes ukryptert. Bruk den bare på din egen datamaskin eller ditt eget nettverk.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Dette kan ikke angres. Hvis du er eneste eier av et arbeidsområde, må du overlevere det eller slette det først.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Denne enheten har ikke dette prosjektets nøkler ennå. De kommer når en kollega med tilgang åpner Hito.
+This server does not accept new accounts.	Denne serveren tar ikke imot nye kontoer.
+This server stopped accepting post-quantum keys it accepted before.	Denne serveren har sluttet å akseptere post-kvantenøkler den tidligere aksepterte.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Denne serveren har sluttet å akseptere post-kvantenøkler den tidligere aksepterte. Nye prosjekter blir ikke beskyttet før det er rettet.
+This week	Denne uken
+Time format	Tidsformat
+Timeline	Tidslinje
+Title	Tittel
+To do	Å gjøre
+Today	I dag
+Token name, e.g. Ágora	Tokennavn, f.eks. Ágora
+Too many attempts. Wait a minute.	For mange forsøk. Vent ett minutt.
+Too many requests. Wait a moment and try again.	For mange forespørsler. Vent litt og prøv igjen.
+Turn off	Slå av
+Turn off…	Slå av…
+Turn on	Slå på
+Turn on…	Slå på…
+Two-step verification	Tofaktorautentisering
+Two-week sprint	To ukers sprint
+Type a command, a project or a task	Skriv en kommando, et prosjekt eller en oppgave
+Type your username (@{}) to confirm	Skriv brukernavnet ditt (@{}) for å bekrefte
+Type “{}” to confirm	Skriv “{}” for å bekrefte
+Unassigned	Ikke tildelt
+Unsaved changes	Ulagrede endringer
+Urgent	Haster
+Use a recovery code	Bruk en gjenopprettingskode
+Use the authenticator app	Bruk autentiseringsappen
+Username	Brukernavn
+Valid for	Gyldig i
+Venue, guests and the day itself.	Lokalet, gjestene og selve dagen.
+Version {}	Versjon {}
+View	Visning
+Waiting for this project's keys	Venter på dette prosjektets nøkler
+Walk through the tools	Gå gjennom verktøyene
+Webhooks	Webhooks
+Website	Nettsted
+Website redesign	Ny design av nettsted
+Website relaunch	Ny lansering av nettsted
+Weeks	Uker
+What needs doing	Hva som må gjøres
+What reaching it means (optional)	Hva det betyr å nå det (valgfritt)
+What this project is for (optional)	Hva dette prosjektet er til for (valgfritt)
+When a task is assigned to me	Når en oppgave tildeles meg
+When it is off, the session ends when the app closes.	Når den er av, avsluttes økten når appen lukkes.
+Where tasks stand	Hvor oppgavene står
+Window	Vindu
+Window buttons	Vindusknapper
+Without it, anyone with your password can sign in.	Uten den kan alle med passordet ditt logge inn.
+Workload	Arbeidsmengde
+Workspace renamed.	Arbeidsområdet fikk nytt navn.
+Workspace settings	Innstillinger for arbeidsområdet
+Workspaces	Arbeidsområder
+Wrap-up	Avslutning
+Write a comment	Skriv en kommentar
+Write and publish the job post	Skriv og publiser stillingsannonsen
+Write how often it repeats as a number from 1 to 99.	Skriv hvor ofte det gjentas, som et tall fra 1 til 99.
+Write the brief	Skriv oppdraget
+Write the closing summary	Skriv den avsluttende oppsummeringen
+Write the copy	Skriv teksten
+Write the date as YYYY-MM-DD.	Skriv datoen som ÅÅÅÅ-MM-DD.
+Write the estimate as a whole number.	Skriv estimatet som et heltall.
+You are not allowed to do that.	Du har ikke lov til å gjøre det.
+You are the only owner. Make someone else an owner, or delete the workspace.	Du er eneste eier. Gjør noen andre til eier, eller slett arbeidsområdet.
+You lose access to its projects. Someone has to invite you again.	Du mister tilgangen til prosjektene. Noen må invitere deg igjen.
+Your account was deleted.	Kontoen din ble slettet.
+Your session ended. Sign in again.	Økten din er avsluttet. Logg inn igjen.
+a key package belongs to another device	en nøkkelpakke tilhører en annen enhet
+a key package is too large	en nøkkelpakke er for stor
+a limit was reached; delete something first	en grense er nådd; slett noe først
+a new group starts at epoch 0	en ny gruppe starter ved epoke 0
+an API token cannot do this; sign in with the app	et API-token kan ikke gjøre dette; logg inn med appen
+authentication failed	autentisering mislyktes
+days	dager
+design, backend	design, backend
+enter the code from your authenticator app	skriv inn koden fra autentiseringsappen
+guests can read and comment, not edit	gjester kan lese og kommentere, ikke redigere
+guests cannot create projects	gjester kan ikke opprette prosjekter
+it already exists	det finnes allerede
+log in to continue	logg inn for å fortsette
+months	måneder
+must not be empty	kan ikke være tom
+never used	aldri brukt
+not a valid key package	ikke en gyldig nøkkelpakke
+not an MLS GroupInfo	ikke en MLS GroupInfo
+not an MLS message	ikke en MLS-melding
+not found	ikke funnet
+not valid base64	ikke gyldig base64
+only owners and admins can change roles	bare eiere og administratorer kan endre roller
+only owners and admins can rename the workspace	bare eiere og administratorer kan gi arbeidsområdet nytt navn
+only the workspace owner can delete it	bare eieren av arbeidsområdet kan slette det
+public_key is too long	public_key er for lang
+register this session's device first	registrer denne øktens enhet først
+server initialization is not authorized or already completed	serveroppsettet er ikke autorisert eller allerede fullført
+someone else changed it first; reload it and try again	noen andre endret det først; last inn på nytt og prøv igjen
+start again: the setup expired	start på nytt: oppsettet er utløpt
+storage failure	lagringsfeil
+that code is not valid	den koden er ikke gyldig
+that code is not valid; check the time on your device	den koden er ikke gyldig; sjekk klokkeslettet på enheten din
+that username is taken	det brukernavnet er tatt
+the assignee cannot see this project	den ansvarlige kan ikke se dette prosjektet
+the milestone is not in this project	milepælen finnes ikke i dette prosjektet
+the project's encryption moved on; catch up and try again	prosjektets kryptering har gått videre; ta igjen og prøv igjen
+the server failed; see its log	serveren feilet; se loggen
+this invitation has expired or been used up	denne invitasjonen har utløpt eller er brukt opp
+this key belongs to another account	denne nøkkelen tilhører en annen konto
+this project already has a group; join it	dette prosjektet har allerede en gruppe; bli med i den
+too many devices	for mange enheter
+too many key packages; publish fewer	for mange nøkkelpakker; publiser færre
+too many keys in one message	for mange nøkler i én melding
+too many requests; try again shortly	for mange forespørsler; prøv igjen om litt
+two-step verification disabled	tofaktorautentisering slått av
+two-step verification enabled	tofaktorautentisering slått på
+two-step verification failed	tofaktorautentisering mislyktes
+two-step verification is already on	tofaktorautentisering er allerede på
+type the workspace's name exactly to confirm deleting it	skriv arbeidsområdets navn nøyaktig for å bekrefte sletting
+type your username exactly to confirm deleting the account	skriv brukernavnet ditt nøyaktig for å bekrefte sletting av kontoen
+unexpected kind of MLS message	uventet type MLS-melding
+used {}	brukt {}
+weeks	uker
+years	år
+you are the only owner: make someone else an owner or delete the workspace	du er eneste eier: gjør noen andre til eier, eller slett arbeidsområdet
+you cannot change your own role: ask another owner, or delete the workspace	du kan ikke endre din egen rolle: spør en annen eier, eller slett arbeidsområdet
+you cannot give or take that role: only owners manage admins and owners	du kan ikke gi eller ta den rollen: bare eiere administrerer administratorer og eiere
+you cannot remove this person	du kan ikke fjerne denne personen
+you own a workspace: make someone else an owner, or delete the workspace, first	du eier et arbeidsområde: gjør først noen andre til eier, eller slett arbeidsområdet
+{} % done · {}	{} % ferdig · {}
+{} (you)	{} (du)
+{} added a milestone	{} la til en milepæl
+{} added a task	{} la til en oppgave
+{} archived the project	{} arkiverte prosjektet
+{} assigned a task	{} tildelte en oppgave
+{} changed a milestone	{} endret en milepæl
+{} changed a task	{} endret en oppgave
+{} changed the project	{} endret prosjektet
+{} commented on a task	{} kommenterte en oppgave
+{} completed a task	{} fullførte en oppgave
+{} contains characters that are not allowed	{} inneholder tegn som ikke er tillatt
+{} created the project	{} opprettet prosjektet
+{} days ago	{} dager siden
+{} deleted a milestone	{} slettet en milepæl
+{} deleted a task	{} slettet en oppgave
+{} is empty	{} er tom
+{} is too long (at most {} characters)	{} er for lang (maksimalt {} tegn)
+{} is too short (at least {} characters)	{} er for kort (minst {} tegn)
+{} moved a task	{} flyttet en oppgave
+{} of {} done	{} av {} ferdig
+{} of {} tasks done	{} av {} oppgaver ferdige
+{} overdue	{} forfalt
+{} pt	{} pt
+{} reopened a task	{} gjenåpnet en oppgave
+{} · up to {} people · until {}	{} · opptil {} personer · til {}
+Ágora #product	Ágora #product

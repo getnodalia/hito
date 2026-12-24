@@ -1,0 +1,595 @@
+1 day	1 დღე
+21 Dec 2026	21 დეკ 2026
+30 days	30 დღე
+7 days	7 დღე
+A milestone was reached	მიღწეულია საფეხური
+A new colleague's first weeks.	ახალი კოლეგის პირველი კვირები.
+A short cycle with a review at the end.	მოკლე ციკლი ბოლოს მიმოხილვით.
+A task was assigned to you.	დაგენიშნათ დავალება.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	ტოკენი საშუალებას აძლევს სხვა აპლიკაციას (Ágora, სკრიპტი) იმოქმედოს თქვენი სახელით: ის ხედავს და ცვლის იმას, რაც თქვენ შეგიძლიათ. გააუქმეთ, როცა აღარ გჭირდებათ.
+A workspace holds your company's projects and people.	სამუშაო სივრცე შეიცავს თქვენი კომპანიის პროექტებსა და ადამიანებს.
+API tokens	API ტოკენები
+API tokens and webhooks	API ტოკენები და webhook-ები
+API tokens cannot manage API tokens	API ტოკენებით API ტოკენების მართვა შეუძლებელია
+About Hito	Hito-ს შესახებ
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	აქცენტის ფერი, შრიფტები, ხატულები და ფანჯრის კონტროლები მოდის Nodalia-ს დიზაინის ენიდან.
+Account	ანგარიში
+Acme Inc.	Acme Inc.
+Active projects	აქტიური პროექტები
+Activity	აქტივობა
+Add a blocker	ბლოკერის დამატება
+Add a task	დავალების დამატება
+Add an item	ელემენტის დამატება
+Add details, links or notes	დაამატეთ დეტალები, ბმულები ან შენიშვნები
+Add milestone	საფეხურის დამატება
+Add task	დავალების დამატება
+Add webhook	webhook-ის დამატება
+Address	მისამართი
+Admin	ადმინისტრატორი
+Agree on the first goals	შეთანხმდით პირველ მიზნებზე
+Agree on the goals and the date	შეთანხმდით მიზნებსა და თარიღზე
+Agree on what the role needs	შეთანხმდით, რა სჭირდება როლს
+An empty board.	ცარიელი დაფა.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	სხვა წევრის მოწყობილობა მათ გაუზიარებს, როგორც კი ონლაინ იქნება. სანამ ეს არ მოხდება, აქ ვერაფერს ვერ წაიკითხავთ და ვერ შეცვლით.
+Any assignee	ნებისმიერი პასუხისმგებელი
+Any label	ნებისმიერი ეტიკეტი
+Any priority	ნებისმიერი პრიორიტეტი
+Anyone can create an account.	ნებისმიერს შეუძლია ანგარიშის შექმნა.
+Appearance	გარეგნობა
+Apr	აპრ
+Archived	დაარქივებული
+Archived (read-only for everyone)	დაარქივებული (ყველასთვის მხოლოდ კითხვადი)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	სისტემაში შესვლისას მოითხოვეთ კოდი ავთენტიფიკატორის აპიდან, პაროლთან ერთად. ჩართვა სხვა მოწყობილობებს გამოგიყვანთ სისტემიდან.
+Assign an owner to each goal	მიანიჭეთ მფლობელი თითოეულ მიზანს
+Assignee	პასუხისმგებელი
+At least 10 characters.	მინიმუმ 10 სიმბოლო.
+At {} tasks a week, the {} open ones are done around {}.	კვირაში {} დავალების ტემპით, {} ღია დავალება დასრულდება დაახლოებით {}-ისთვის.
+Attach files	ფაილების მიმაგრება
+Attachments ({})	დანართები ({})
+Aug	აგვ
+Back	უკან
+Back to sign in	უკან შესვლაზე
+Before day one	პირველ დღემდე
+Beta ready	მზადაა ბეტა-ვერსია
+Blank project	ცარიელი პროექტი
+Blocked	დაბლოკილი
+Blocked by	დაბლოკილია
+Blocked tasks	დაბლოკილი დავალებები
+Board	დაფა
+Board order	დაფის თანმიმდევრობა
+Book the venue	ადგილის დაჯავშნა
+Both apply the next time Hito opens.	ორივე გამოიყენება Hito-ს შემდეგი გახსნისას.
+Build	build
+Build the first version	პირველი ვერსიის აშენება
+Cancel	გაუქმება
+Cannot reach the server. Check the address and your connection.	სერვერთან კავშირი ვერ მოხერხდა. შეამოწმეთ მისამართი და კავშირი.
+Change password	პაროლის შეცვლა
+Changing it signs every other device out.	მისი შეცვლა სხვა ყველა მოწყობილობას გამოგიყვანთ სისტემიდან.
+Check for updates…	განახლებების შემოწმება…
+Check references	მითითებების შემოწმება
+Checklist	საკონტროლო სია
+Choose three goals	აირჩიეთ სამი მიზანი
+Classical key agreement (X25519): not protected against quantum computers yet.	კლასიკური გასაღებების შეთანხმება (X25519): ჯერ არ არის დაცული კვანტური კომპიუტერებისგან.
+Clear filters	ფილტრების გასუფთავება
+Client project	კლიენტის პროექტი
+Client review	კლიენტის მიმოხილვა
+Close	დახურვა
+Close the task or this view	დახურეთ დავალება ან ეს ხედი
+Code from your authenticator app	კოდი ავთენტიფიკატორის აპიდან
+Command	ბრძანება
+Command palette	ბრძანებების პანელი
+Commands	ბრძანებები
+Comment	კომენტარი
+Comment added	კომენტარი დაემატა
+Comments ({})	კომენტარები ({})
+Compact layout	კომპაქტური განლაგება
+Completing the task makes the next one.	დავალების დასრულება ქმნის შემდეგს.
+Confirm the scope and budget	დაადასტურეთ მასშტაბი და ბიუჯეტი
+Connected	დაკავშირებული
+Connecting…	მიმდინარეობს დაკავშირება…
+Continue	გაგრძელება
+Copied.	კოპირებულია.
+Copy	კოპირება
+Copy code	კოდის კოპირება
+Copy it now: it is shown only once.	დააკოპირეთ ახლავე: ის მხოლოდ ერთხელ გამოჩნდება.
+Could not save on this computer: {}	ამ კომპიუტერზე შენახვა ვერ მოხერხდა: {}
+Could not use the file: {}	ფაილის გამოყენება ვერ მოხერხდა: {}
+Create	შექმნა
+Create a project first, then add its tasks.	ჯერ შექმენით პროექტი, შემდეგ დაამატეთ მისი დავალებები.
+Create a workspace	სამუშაო სივრცის შექმნა
+Create a workspace for your company, or join one with an invitation code.	შექმენით სამუშაო სივრცე თქვენი კომპანიისთვის ან შეუერთდით არსებულს მოწვევის კოდით.
+Create account	ანგარიშის შექმნა
+Create an account	ანგარიშის შექმნა
+Create invitation	მოწვევის შექმნა
+Create project	პროექტის შექმნა
+Create token	ტოკენის შექმნა
+Credits	მადლობები
+Current password	მიმდინარე პაროლი
+Daily check-ins	ყოველდღიური შემოწმებები
+Dark	მუქი
+Date format	თარიღის ფორმატი
+Days	დღეები
+Dec	დეკ
+Define the audience and the message	განსაზღვრეთ აუდიტორია და შეტყობინება
+Delete	წაშლა
+Delete account	ანგარიშის წაშლა
+Delete account…	ანგარიშის წაშლა…
+Delete comment	კომენტარის წაშლა
+Delete milestone	საფეხურის წაშლა
+Delete my account	ჩემი ანგარიშის წაშლა
+Delete task	დავალების წაშლა
+Delete this milestone?	წავშალო ეს საფეხური?
+Delete this task?	წავშალო ეს დავალება?
+Delete workspace	სამუშაო სივრცის წაშლა
+Delete workspace…	სამუშაო სივრცის წაშლა…
+Delivery	მიწოდება
+Demo	დემო
+Description	აღწერა
+Design	დიზაინი
+Design the main pages	მთავარი გვერდების დიზაინი
+Disconnected. Retrying in {} s.	გათიშულია. ხელახლა ცდა {} წმ-ში.
+Display name	ნაჩვენები სახელი
+Does not repeat	არ მეორდება
+Done	მზადაა
+Done across projects	დასრულებული პროექტებში
+Done this week	დასრულებული ამ კვირაში
+Drop what is not working	ჩააგდეთ ის, რაც არ მუშაობს
+Due date	ვადა
+Due soon	მალე ამოიწურება
+Edit milestone	საფეხურის რედაქტირება
+Encrypting and uploading…	მიმდინარეობს დაშიფვრა და ატვირთვა…
+Encryption failed: {}	დაშიფვრა ვერ მოხერხდა: {}
+Estimate	შეფასება
+Estimate (points)	შეფასება (ქულები)
+Event	ღონისძიება
+Every (in {})	ყოველი (-ში {})
+Every day	ყოველდღე
+Every device here supports post-quantum encryption, but this project still uses the classical one.	ამ მოწყობილობებიდან ყველა მხარს უჭერს პოსტ-კვანტურ დაშიფვრას, მაგრამ ეს პროექტი ჯერ კიდევ კლასიკურს იყენებს.
+Every month	ყოველ თვე
+Every project	ყოველი პროექტი
+Every week	ყოველ კვირას
+Every weekday	ყოველ სამუშაო დღეს
+Every year	ყოველ წელს
+Everything	ყველაფერი
+Everything assigned to you, in every project.	ყველაფერი, რაც თქვენ გენიჭებათ, ყველა პროექტში.
+Feb	თებ
+File	ფაილი
+Filter tasks	დავალებების ფილტრი
+Filter tasks by title or label	დავალებების გაფილტვრა სათაურით ან ეტიკეტით
+Final changes	საბოლოო ცვლილებები
+First delivery	პირველი მიწოდება
+First month	პირველი თვე
+First week	პირველი კვირა
+From the job post to the first day.	სამუშაო განცხადებიდან პირველ დღემდე.
+From the kickoff to the handover.	დასაწყისიდან მიწოდებამდე.
+Go to	გადასვლა
+Goals	მიზნები
+Goals, work and review for three months.	მიზნები, სამუშაო და მიმოხილვა სამი თვისთვის.
+Group by	დაჯგუფება
+Guest	სტუმარი
+Guests cannot create projects. Ask an admin of the workspace.	სტუმრებს არ შეუძლიათ პროექტების შექმნა. ჰკითხეთ სამუშაო სივრცის ადმინისტრატორს.
+Guests see only the projects you add them to, and can comment there.	სტუმრები ხედავენ მხოლოდ იმ პროექტებს, რომლებშიც მათ ამატებთ, და შეუძლიათ იქ კომენტარის დაწერა.
+Guests who can see this project	სტუმრები, რომლებსაც შეუძლიათ ამ პროექტის ნახვა
+Handover	გადაცემა
+Hello, {}	გამარჯობა, {}
+Hello, {}.	გამარჯობა, {}.
+High	მაღალი
+High contrast	მაღალი კონტრასტი
+Hiring	დაქირავება
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito აგზავნის ყველა ცვლილებას მისამართზე, საიდუმლოთი ხელმოწერილს. Ágora-ში არხზე დაამატეთ შემომავალი Hito webhook და ჩასვით მისი მისამართი აქ.
+Hold the interviews	ჩაატარეთ ინტერვიუები
+Hold the one-month check-in	ჩაატარეთ ერთთვიანი შემოწმება
+Home	მთავარი
+How many people may use it	რამდენ ადამიანს შეუძლია მისი გამოყენება
+Idea	იდეა
+Idea, production and the weeks it runs.	იდეა, წარმოება და კვირები, რომლის განმავლობაშიც ის გრძელდება.
+In progress	მიმდინარე
+In review	მიმოხილვაზე
+Insights	ანალიტიკა
+Insights appear once the project has tasks.	ანალიტიკა გამოჩნდება, როგორც კი პროექტს ექნება დავალებები.
+Interface language	ინტერფეისის ენა
+Interface size	ინტერფეისის ზომა
+Interviews	ინტერვიუები
+Introduce the team	გუნდის წარდგენა
+Invitation code	მოწვევის კოდი
+Invitation code (if you have one)	მოწვევის კოდი (თუ გაქვთ)
+Invite people	მოიწვიეთ ადამიანები
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	მისი პროექტები, დავალებები და კომენტარები ყველასთვის წაიშლება. ამის გაუქმება შეუძლებელია.
+Its tasks stay in the project, without a milestone. This cannot be undone.	მისი დავალებები პროექტში დარჩება, საფეხურის გარეშე. ამის გაუქმება შეუძლებელია.
+Jan	იან
+Join	შეერთება
+Join a workspace	სამუშაო სივრცეში შეერთება
+Jul	ივლ
+Jun	ივნ
+Keep	შენახვა
+Keep me signed in on this computer	შემინარჩუნეთ სისტემაში შესვლა ამ კომპიუტერზე
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	შეინახეთ ეს აღდგენის კოდები უსაფრთხო ადგილას. თითოეული ერთხელ შეგიყვანთ სისტემაში, თუ დაკარგავთ ავთენტიფიკატორის აპს. ისინი მხოლოდ ახლა გამოჩნდება.
+Keyboard shortcuts	კლავიატურის მალსახმობები
+Kickoff	დაწყება
+Kickoff meeting	დაწყების შეხვედრა
+Labels	ეტიკეტები
+Language	ენა
+Language and time	ენა და დრო
+Later	მოგვიანებით
+Launch	გაშვება
+Leave or delete	გასვლა ან წაშლა
+Leave workspace	სამუშაო სივრცედან გასვლა
+Less room between rows and controls.	ნაკლები სივრცე მწკრივებსა და მართვის ელემენტებს შორის.
+Light	ნათელი
+List	სია
+List the pages and what each is for	ჩამოთვალეთ გვერდები და თითოეულის დანიშნულება
+Live	პირდაპირი
+Loading…	იტვირთება…
+Log out	სისტემიდან გასვლა
+Low	დაბალი
+Main menu	მთავარი მენიუ
+Make new codes	ახალი კოდების შექმნა
+Mar	მარტი
+Mark as done	მონიშვნა შესრულებულად
+Marketing campaign	მარკეტინგული კამპანია
+Maximize	გაფართოება
+May	მაისი
+Me	მე
+Member	წევრი
+Members see every project and work on every task.	წევრები ხედავენ ყველა პროექტს და მუშაობენ ყველა დავალებაზე.
+Milestone	საფეხური
+Milestone added	საფეხური დაემატა
+Milestone changed	საფეხური შეიცვალა
+Milestone deleted	საფეხური წაიშალა
+Milestone reached	საფეხურს მიაღწია
+Milestones	საფეხურები
+Milestones mark the points that matter: a delivery, a launch, a review.	საფეხურები აღნიშნავს მნიშვნელოვან წერტილებს: მიწოდებას, გაშვებას, მიმოხილვას.
+Minimize	ჩაკეცვა
+Months	თვეები
+My tasks	ჩემი დავალებები
+Name	სახელი
+Name saved.	სახელი შენახულია.
+New milestone	ახალი საფეხური
+New password	ახალი პაროლი
+New project	ახალი პროექტი
+New recovery codes…	ახალი აღდგენის კოდები…
+New task	ახალი დავალება
+Next: “{}” is on the board.	შემდეგი: “{}” დაფაზეა.
+Next: “{}”, due {}.	შემდეგი: “{}”, ვადა {}.
+No date	თარიღის გარეშე
+No milestone	საფეხურის გარეშე
+No projects yet.	ჯერ პროექტები არ არის.
+No projects yet. Create the first one with +.	ჯერ პროექტები არ არის. შექმენით პირველი + ღილაკით.
+No projects yet. Start one from a template above.	ჯერ პროექტები არ არის. დაიწყეთ ერთი ზემოთ მოცემული შაბლონიდან.
+No projects you can see yet.	ჯერ პროექტები არ არის, რომლებსაც ხედავთ.
+No task matches these filters.	ამ ფილტრებს არცერთი დავალება არ შეესაბამება.
+No tasks here yet.	აქ ჯერ დავალებები არ არის.
+Nobody	არავინ
+Nodalia	Nodalia
+Normal	ჩვეულებრივი
+Nothing assigned to you is open. Well done.	თქვენთვის მინიჭებული არაფერი ღია არ არის. კარგი საქმე.
+Nothing has happened here yet.	აქ ჯერ არაფერი მომხდარა.
+Nothing is open.	ღია არაფერია.
+Nothing matches.	არაფერი შეესაბამება.
+Nothing of yours is due in the next seven days.	თქვენი არაფერი არ იწურება მომდევნო შვიდ დღეში.
+Nothing was finished in these weeks, so there is no pace to forecast from.	ამ კვირებში არაფერი დასრულებულა, ამიტომ პროგნოზისთვის ტემპი არ არის.
+Notifications	შეტყობინებები
+Notifications are not available on this desktop.	შეტყობინებები ამ დესკტოპზე მიუწვდომელია.
+Notifications never include a task's title or its project.	შეტყობინებები არასდროს შეიცავს დავალების სათაურს ან მის პროექტს.
+Nov	ნოე
+Now	ახლა
+Oct	ოქტ
+Of yours, overdue	თქვენი, ვადაგადაცილებული
+Offer	შემოთავაზება
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	ჩართულია. სისტემაში შესვლისას საჭიროა კოდი ავთენტიფიკატორის აპიდან. დარჩენილი აღდგენის კოდები: {}.
+Onboarding	ადაპტაცია
+Only owners and admins can rename the workspace.	მხოლოდ მფლობელებსა და ადმინისტრატორებს შეუძლიათ სამუშაო სივრცის სახელის შეცვლა.
+Only people with an invitation can register.	მხოლოდ მოწვევის მქონე ადამიანებს შეუძლიათ რეგისტრაცია.
+Only the workspace's owners and admins manage webhooks.	მხოლოდ სამუშაო სივრცის მფლობელები და ადმინისტრატორები მართავენ webhook-ებს.
+Open tasks	ღია დავალებები
+Open tasks for you	თქვენთვის ღია დავალებები
+Open tasks, last 30 days	ღია დავალებები, ბოლო 30 დღე
+Open the role	გახსენით როლი
+Order the catering	შეუკვეთეთ კეიტერინგი
+Other devices	სხვა მოწყობილობები
+Overdue	ვადაგადაცილებული
+Overdue in the workspace	ვადაგადაცილებული სამუშაო სივრცეში
+Overview	მიმოხილვა
+Owner	მფლობელი
+Panels and lists change at once, with no animation.	პანელები და სიები მაშინვე იცვლება, ანიმაციის გარეშე.
+Part of Nodalia · Enterprise	Nodalia-ს ნაწილი · Enterprise
+Password	პაროლი
+Password changed. Other devices were signed out.	პაროლი შეიცვალა. სხვა მოწყობილობები სისტემიდან გამოვიდა.
+Paste the invitation code someone in the workspace sent you.	ჩასვით მოწვევის კოდი, რომელიც სამუშაო სივრცის ვიღაცამ გამოგიგზავნათ.
+People	ადამიანები
+Pick a workspace first.	ჯერ აირჩიეთ სამუშაო სივრცე.
+Plan	გეგმა
+Plan, build, launch: three milestones.	გეგმა, აშენება, გაშვება: სამი საფეხური.
+Points left	დარჩენილი ქულები
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	პოსტ-კვანტური: გასაღებები შეთანხმებულია ML-KEM-768 და X25519-ით.
+Preferences	პარამეტრები
+Preparation	მომზადება
+Prepare the accounts and the desk	მოამზადეთ ანგარიშები და სამუშაო მაგიდა
+Prepare the announcement	მოამზადეთ განცხადება
+Prepare the images	მოამზადეთ სურათები
+Priority	პრიორიტეტი
+Privacy	კონფიდენციალურობა
+Product launch	პროდუქტის გაშვება
+Production	წარმოება
+Progress	პროგრესი
+Progress review	პროგრესის მიმოხილვა
+Project	პროექტი
+Project archived	პროექტი დაარქივდა
+Project changed	პროექტი შეიცვალა
+Project created	პროექტი შეიქმნა
+Project settings	პროექტის პარამეტრები
+Project templates are written in the language chosen when the project is created.	პროექტის შაბლონები დაწერილია იმ ენაზე, რომელიც პროექტის შექმნისას აირჩიეთ.
+Project view	პროექტის ხედი
+Projects	პროექტები
+Publish	გამოქვეყნება
+Quarter plan	კვარტალის გეგმა
+Quit	გასვლა
+Really leave	ნამდვილად დატოვება
+Really remove	ნამდვილად წაშლა
+Recent projects	ბოლო პროექტები
+Recovery code	აღდგენის კოდი
+Redirect the old addresses	ძველი მისამართების გადამისამართება
+Reduce motion	მოძრაობის შემცირება
+Refresh	განახლება
+Registration is closed on this server.	რეგისტრაცია ამ სერვერზე დახურულია.
+Remove	წაშლა
+Removes your access for good. Your comments stay, under “Deleted account”.	სამუდამოდ გააუქმებს თქვენს წვდომას. თქვენი კომენტარები დარჩება „წაშლილი ანგარიშის“ ქვეშ.
+Rename	სახელის შეცვლა
+Repeat	გამეორება
+Repeat until	გამეორება სანამ
+Report an issue	პრობლემის შეტყობინება
+Report the results	შედეგების შეტყობინება
+Restore	აღდგენა
+Retrospective	რეტროსპექტივა
+Review progress at the halfway point	პროგრესის მიმოხილვა შუა გზაზე
+Review the old content	ძველი შინაარსის გადახედვა
+Revoke	გაუქმება
+Save	შენახვა
+Save file	ფაილის შენახვა
+Save name	სახელის შენახვა
+Save the open task	ღია დავალების შენახვა
+Saved {}.	შენახულია: {}.
+Saving…	ინახება…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	ამ კოდის ავთენტიფიკატორის აპით (ნებისმიერი TOTP-მხარდამჭერი აპი) დასკანირება, ან გასაღების აკრეფა. შემდეგ შეიყვანეთ ის ექვსი ციფრი, რომელსაც ის აჩვენებს.
+Schedule the posts	პოსტების დაგეგმვა
+Screen the applications	განაცხადების გადახედვა
+Send	გაგზავნა
+Send the invitations	მოწვევების გაგზავნა
+Send the invoice	ინვოისის გაგზავნა
+Send the offer	შემოთავაზების გაგზავნა
+Send the welcome message	მისალმების შეტყობინების გაგზავნა
+Send this code to the people you are inviting. It is shown only once.	ეს კოდი გაუგზავნეთ ადამიანებს, რომლებსაც იწვევთ. ის მხოლოდ ერთხელ გამოჩნდება.
+Sep	სექ
+Server	სერვერი
+Set the budget	ბიუჯეტის დაყენება
+Set up the room	ოთახის მომზადება
+Share it with the team	გაუზიარეთ გუნდს
+Show older activity	ძველი აქტივობის ჩვენება
+Sign in	სისტემაში შესვლა
+Sign in to Hito	სისტემაში შესვლა Hito-ში
+Sign out everywhere else. This device stays signed in.	გამოდით ყველგან სხვაგან. ეს მოწყობილობა სისტემაში დარჩება.
+Sign out other devices	სხვა მოწყობილობებიდან გამოსვლა
+Signed in as @{}.	სისტემაში შესული როგორც @{}.
+Signed out of your other devices.	თქვენ სხვა მოწყობილობებიდან გახვედრებული ხართ.
+Signed out. Sign in again.	სისტემიდან გამოხვედით. შედით ხელახლა.
+Signing key (optional)	ხელმოწერის გასაღები (არასავალდებულო)
+Someone	ვიღაც
+Someone changed this task while you were editing it. It shows their version now.	ვიღაცამ ეს დავალება შეცვალა, სანამ თქვენ არედაქტირებდით. ახლა ჩანს მისი ვერსია.
+Sort	დალაგება
+Sprint planning	სპრინტის დაგეგმვა
+Sprint review	სპრინტის მიმოხილვა
+Start a project	პროექტის დაწყება
+Start date	დაწყების თარიღი
+Start from	დაწყება ასეთით
+Start on	დაწყება
+Status	სტატუსი
+Stay	დარჩენა
+Stay signed in on this computer	დარჩით სისტემაში ამ კომპიუტერზე
+Structure	სტრუქტურა
+Structure, design and launch of a site.	საიტის სტრუქტურა, დიზაინი და გაშვება.
+System	სისტემა
+Task	დავალება
+Task added	დავალება დაემატა
+Task assigned	დავალება მინიჭებულია
+Task changed	დავალება შეიცვალა
+Task completed	დავალება შესრულდა
+Task deleted	დავალება წაიშალა
+Task moved	დავალება გადავიდა
+Task reopened	დავალება ხელახლა გაიხსნა
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	დავალებების სათაურები, აღწერები, საკონტროლო სიები, ეტიკეტები, კომენტარები და საფეხურების სახელები დაშიფრულია ბოლომდე: წაიკითხავს მხოლოდ თქვენი გუნდის მოწყობილობები. სერვერი ხედავს დანარჩენს: პროექტების სახელებს, ვის აქვს დანიშვნა, სტატუსებს, პრიორიტეტებს, თარიღებსა და აქტივობის ჟურნალს.
+Tasks	დავალებები
+Tasks done per week	კვირაში შესრულებული დავალებები
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	საწყისი ან ვადის მქონე დავალებები აქ ზოლების სახით გამოჩნდება. დაუყენეთ მათ თარიღები დავალების პანელში.
+Tasks, milestones and progress for your company, on a server you run yourself.	დავალებები, საფეხურები და პროგრესი თქვენი კომპანიისთვის, სერვერზე, რომელსაც თავად მართავთ.
+Test it on a phone	გამოცადეთ ტელეფონზე
+Test with five customers	გამოცადეთ ხუთ მომხმარებელთან
+Thank the guests	გაუმადლეთ სტუმრებს
+That already exists.	ეს უკვე არსებობს.
+That code is not valid. Check the time on this computer and try again.	ეს კოდი არასწორია. შეამოწმეთ დრო ამ კომპიუტერზე და სცადეთ ხელახლა.
+That is not valid.	ეს არასწორია.
+That no longer exists, or you cannot see it.	ეს აღარ არსებობს, ან თქვენ ვერ ხედავთ მას.
+That project is no longer available.	ეს პროექტი აღარ არის ხელმისაწვდომი.
+The address	მისამართი
+The attachments	დანართები
+The checklist item	საკონტროლო სიის ელემენტი
+The comment	კომენტარი
+The day	დღე
+The description	აღწერა
+The desktop's own	სამუშაო მაგიდის საკუთარი
+The display name	ნაჩვენები სახელი
+The label	ეტიკეტი
+The labels	ეტიკეტები
+The milestone name	საფეხურის სახელი
+The old recovery codes stop working. Enter a code from your authenticator app.	ძველი აღდგენის კოდები აღარ იმუშავებს. შეიყვანეთ კოდი თქვენი ავთენტიფიკატორის აპიდან.
+The password	პაროლი
+The password is not right.	პაროლი არასწორია.
+The project name	პროექტის სახელი
+The project's description, milestones and tasks are end-to-end encrypted.	პროექტის აღწერა, საფეხურები და დავალებები დაშიფრულია ბოლომდე.
+The search	ძებნა
+The secret	საიდუმლო
+The server address is not valid.	სერვერის მისამართი არასწორია.
+The server answered something unexpected. Is it running a compatible version of Hito?	სერვერმა მოულოდნელი პასუხი გასცა. ეშვება თუ არა Hito-ს თავსებადი ვერსია?
+The server failed. Try again later.	სერვერმა ვერ შეასრულა მოთხოვნა. სცადეთ მოგვიანებით.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	დავალება, მისი საკონტროლო სია და კომენტარები ყველასთვის წაიშლება. ამის გაუქმება შეუძლებელია.
+The text	ტექსტი
+The title	სათაური
+The token name	ტოკენის სახელი
+The username	მომხმარებლის სახელი
+The workspace name	სამუშაო სივრცის სახელი
+Theme	თემა
+They join as	შემოუერთდებიან როგორც
+This account uses two-step verification.	ამ ანგარიშზე ჩართულია ორსაფეხურიანი დადასტურება.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	ეს მისამართი იყენებს http:-ს: პაროლები და ყველაფერი, რასაც სერვერი ხედავს, დაუშიფრავად მოძრაობს. გამოიყენეთ მხოლოდ თქვენს კომპიუტერზე ან ქსელში.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	ამის გაუქმება შეუძლებელია. თუ თქვენ ხართ სამუშაო სივრცის ერთადერთი მფლობელი, ჯერ გადაეცით ან წაშალეთ იგი.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	ამ მოწყობილობას ჯერ არ აქვს ამ პროექტის გასაღებები. ისინი მოდის, როცა უფლების მქონე თანამშრომელი Hito-ს გახსნის.
+This server does not accept new accounts.	ეს სერვერი ახალ ანგარიშებს არ იღებს.
+This server stopped accepting post-quantum keys it accepted before.	ეს სერვერი შეწყვიტა პოსტ-კვანტური გასაღებების მიღება, რომლებსაც ადრე იღებდა.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	ეს სერვერი შეწყვიტა პოსტ-კვანტური გასაღებების მიღება, რომლებსაც ადრე იღებდა. ახალი პროექტები დაცული არ იქნება, სანამ ეს არ გამოსწორდება.
+This week	ამ კვირაში
+Time format	დროის ფორმატი
+Timeline	ვადების ხაზი
+Title	სათაური
+To do	გასაკეთებელი
+Today	დღეს
+Token name, e.g. Ágora	ტოკენის სახელი, მაგალითად Ágora
+Too many attempts. Wait a minute.	ძალიან ბევრი მცდელობა. დაელოდეთ წუთს.
+Too many requests. Wait a moment and try again.	ძალიან ბევრი მოთხოვნა. დაელოდეთ ცოტა და სცადეთ ხელახლა.
+Turn off	გამორთვა
+Turn off…	გამორთვა…
+Turn on	ჩართვა
+Turn on…	ჩართვა…
+Two-step verification	ორსაფეხურიანი დადასტურება
+Two-week sprint	ორკვირიანი სპრინტი
+Type a command, a project or a task	ჩაწერეთ ბრძანება, პროექტი ან დავალება
+Type your username (@{}) to confirm	ჩაწერეთ თქვენი მომხმარებლის სახელი (@{}) დასადასტურებლად
+Type “{}” to confirm	ჩაწერეთ „{}“ დასადასტურებლად
+Unassigned	არ არის მინიჭებული
+Unsaved changes	შეუნახავი ცვლილებები
+Urgent	სასწრაფო
+Use a recovery code	აღდგენის კოდის გამოყენება
+Use the authenticator app	ავთენტიფიკატორის აპის გამოყენება
+Username	მომხმარებლის სახელი
+Valid for	მოქმედებს
+Venue, guests and the day itself.	ადგილი, სტუმრები და თავად დღე.
+Version {}	ვერსია {}
+View	ხედი
+Waiting for this project's keys	ველოდებით ამ პროექტის გასაღებებს
+Walk through the tools	გაეცანით ინსტრუმენტებს
+Webhooks	Webhook-ები
+Website	ვებსაიტი
+Website redesign	ვებსაიტის ხელახალი დიზაინი
+Website relaunch	ვებსაიტის ხელახალი გაშვება
+Weeks	კვირები
+What needs doing	რა უნდა გაკეთდეს
+What reaching it means (optional)	რას ნიშნავს მასთან მიღწევა (არასავალდებულო)
+What this project is for (optional)	რისთვისაა ეს პროექტი (არასავალდებულო)
+When a task is assigned to me	როცა დავალება მე მენიჭება
+When it is off, the session ends when the app closes.	როცა გამორთულია, სესია მთავრდება აპლიკაციის დახურვისას.
+Where tasks stand	სად დგას დავალებები
+Window	ფანჯარა
+Window buttons	ფანჯრის ღილაკები
+Without it, anyone with your password can sign in.	მისი გარეშე, ვისაც თქვენი პაროლი იცით, შეძლებს სისტემაში შესვლას.
+Workload	სამუშაო დატვირთვა
+Workspace renamed.	სამუშაო სივრცის სახელი შეიცვალა.
+Workspace settings	სამუშაო სივრცის პარამეტრები
+Workspaces	სამუშაო სივრცეები
+Wrap-up	დასკვნა
+Write a comment	კომენტარის წერა
+Write and publish the job post	სამუშაო განცხადების დაწერა და გამოქვეყნება
+Write how often it repeats as a number from 1 to 99.	ჩაწერეთ, რამდენად ხშირად მეორდება, როგორც რიცხვი 1-დან 99-მდე.
+Write the brief	მოკლე აღწერის დაწერა
+Write the closing summary	დასკვნითი შეჯამების დაწერა
+Write the copy	ტექსტის დაწერა
+Write the date as YYYY-MM-DD.	თარიღის ჩაწერა ფორმატით YYYY-MM-DD.
+Write the estimate as a whole number.	შეფასების ჩაწერა მთელი რიცხვით.
+You are not allowed to do that.	ამის გაკეთება არ გაქვთ უფლება.
+You are the only owner. Make someone else an owner, or delete the workspace.	თქვენ ერთადერთი მფლობელი ხართ. დანიშნეთ სხვა მფლობელი ან წაშალეთ სამუშაო სივრცე.
+You lose access to its projects. Someone has to invite you again.	დაკარგავთ წვდომას მის პროექტებზე. ვიღაცამ თქვენ ისევ უნდა მოგიწვიოთ.
+Your account was deleted.	თქვენი ანგარიში წაიშალა.
+Your session ended. Sign in again.	თქვენი სესია დასრულდა. შედით ხელახლა.
+a key package belongs to another device	გასაღების ჯგუფი სხვა მოწყობილობას ეკუთვნის
+a key package is too large	გასაღების ჯგუფი ძალიან დიდია
+a limit was reached; delete something first	ლიმიტს მიაღწიეთ; ჯერ რამე წაშალეთ
+a new group starts at epoch 0	ახალი ჯგუფი იწყება ეპოქა 0-ზე
+an API token cannot do this; sign in with the app	API ტოკენს ამის გაკეთება არ შეუძლია; შედით აპლიკაციით
+authentication failed	ავთენტიფიკაცია ვერ მოხერხდა
+days	დღე
+design, backend	დიზაინი, back-end
+enter the code from your authenticator app	შეიყვანეთ კოდი ავთენტიფიკატორის აპიდან
+guests can read and comment, not edit	სტუმრებს შეუძლიათ კითხვა და კომენტარი, რედაქტირება არა
+guests cannot create projects	სტუმრებს არ შეუძლიათ პროექტების შექმნა
+it already exists	უკვე არსებობს
+log in to continue	სისტემაში შესვლა გასაგრძელებლად
+months	თვე
+must not be empty	არ შეიძლება ცარიელი იყოს
+never used	არასდროს გამოყენებული
+not a valid key package	არასწორი გასაღების ჯგუფი
+not an MLS GroupInfo	არ არის MLS GroupInfo
+not an MLS message	არ არის MLS შეტყობინება
+not found	ვერ მოიძებნა
+not valid base64	არასწორი base64
+only owners and admins can change roles	მხოლოდ მფლობელებს და ადმინისტრატორებს შეუძლიათ როლების შეცვლა
+only owners and admins can rename the workspace	მხოლოდ მფლობელებს და ადმინისტრატორებს შეუძლიათ სამუშაო სივრცის სახელის შეცვლა
+only the workspace owner can delete it	სამუშაო სივრცის წაშლა მხოლოდ მის მფლობელს შეუძლია
+public_key is too long	public_key ძალიან გრძელია
+register this session's device first	ჯერ დაარეგისტრირეთ ამ სესიის მოწყობილობა
+server initialization is not authorized or already completed	სერვერის ინიციალიზაცია არ არის ავტორიზებული ან უკვე დასრულებულია
+someone else changed it first; reload it and try again	ვინმემ სხვამ უკვე შეცვალა; ჩატვირთეთ თავიდან და სცადეთ ხელახლა
+start again: the setup expired	დაიწყეთ თავიდან: დაყენებას ვადა გაუვიდა
+storage failure	შენახვის შეცდომა
+that code is not valid	ეს კოდი არასწორია
+that code is not valid; check the time on your device	ეს კოდი არასწორია; შეამოწმეთ დრო თქვენს მოწყობილობაზე
+that username is taken	ეს მომხმარებლის სახელი დაკავებულია
+the assignee cannot see this project	დავალების შემსრულებელს ამ პროექტის ნახვა არ შეუძლია
+the milestone is not in this project	ეს საფეხური ამ პროექტში არ არის
+the project's encryption moved on; catch up and try again	პროექტის დაშიფვრა შეიცვალა; დაეწიეთ და სცადეთ ხელახლა
+the server failed; see its log	სერვერმა ვერ იმუშავა; ნახეთ მისი ჟურნალი
+this invitation has expired or been used up	ეს მოწვევა ვადაგასულია ან გამოყენებულია
+this key belongs to another account	ეს გასაღები სხვა ანგარიშს ეკუთვნის
+this project already has a group; join it	ამ პროექტს უკვე აქვს ჯგუფი; შეუერთდით მას
+too many devices	ზედმეტად ბევრი მოწყობილობა
+too many key packages; publish fewer	ზედმეტად ბევრი გასაღების ჯგუფი; გამოაქვეყნეთ ნაკლები
+too many keys in one message	ერთ შეტყობინებაში ზედმეტად ბევრი გასაღებია
+too many requests; try again shortly	ზედმეტად ბევრი მოთხოვნა; სცადეთ მალე
+two-step verification disabled	ორსაფეხურიანი დადასტურება გამორთულია
+two-step verification enabled	ორსაფეხურიანი დადასტურება ჩართულია
+two-step verification failed	ორსაფეხურიანი დადასტურება ვერ მოხერხდა
+two-step verification is already on	ორსაფეხურიანი დადასტურება უკვე ჩართულია
+type the workspace's name exactly to confirm deleting it	სამუშაო სივრცის სახელი ზუსტად ჩაწერეთ წაშლის დასადასტურებლად
+type your username exactly to confirm deleting the account	თქვენი მომხმარებლის სახელი ზუსტად ჩაწერეთ ანგარიშის წაშლის დასადასტურებლად
+unexpected kind of MLS message	MLS შეტყობინების მოულოდნელი ტიპი
+used {}	გამოყენებულია {}
+weeks	კვირა
+years	წელი
+you are the only owner: make someone else an owner or delete the workspace	თქვენ ერთადერთი მფლობელი ხართ: დანიშნეთ სხვა მფლობელი ან წაშალეთ სამუშაო სივრცე
+you cannot change your own role: ask another owner, or delete the workspace	თქვენი საკუთარი როლის შეცვლა არ შეგიძლიათ: სთხოვეთ სხვა მფლობელს ან წაშალეთ სამუშაო სივრცე
+you cannot give or take that role: only owners manage admins and owners	ამ როლის მინიჭება ან მოხსნა არ შეგიძლიათ: მფლობელები მართავენ მხოლოდ ადმინისტრატორებსა და მფლობელებს
+you cannot remove this person	ამ ადამიანის წაშლა არ შეგიძლიათ
+you own a workspace: make someone else an owner, or delete the workspace, first	თქვენ ფლობთ სამუშაო სივრცეს: ჯერ დანიშნეთ სხვა მფლობელი ან წაშალეთ სამუშაო სივრცე
+{} % done · {}	{} % შესრულებულია · {}
+{} (you)	{} (თქვენ)
+{} added a milestone	{}-მა დაამატა საფეხური
+{} added a task	{}-მა დაამატა დავალება
+{} archived the project	{}-მა პროექტი დაარქივა
+{} assigned a task	{}-მა დავალება მიანიჭა
+{} changed a milestone	{}-მა საფეხური შეცვალა
+{} changed a task	{}-მა დავალება შეცვალა
+{} changed the project	{}-მა პროექტი შეცვალა
+{} commented on a task	{}-მა დავალებას კომენტარი დაუწერა
+{} completed a task	{}-მა დავალება დაასრულა
+{} contains characters that are not allowed	{} შეიცავს დაუშვებელ სიმბოლოებს
+{} created the project	{}-მა პროექტი შექმნა
+{} days ago	{} დღის წინ
+{} deleted a milestone	{}-მა საფეხური წაშალა
+{} deleted a task	{}-მა დავალება წაშალა
+{} is empty	{} ცარიელია
+{} is too long (at most {} characters)	{} ძალიან გრძელია (მაქსიმუმ {} სიმბოლო)
+{} is too short (at least {} characters)	{} ძალიან მოკლეა (მინიმუმ {} სიმბოლო)
+{} moved a task	{}-მა დავალება გადაიტანა
+{} of {} done	{} შესრულებულია {}-დან
+{} of {} tasks done	{} დავალება შესრულებულია {}-დან
+{} overdue	{} ვადაგადაცილებული
+{} pt	{} ქულა
+{} reopened a task	{}-მა დავალება ხელახლა გახსნა
+{} · up to {} people · until {}	{} · {} ადამიანამდე · {}-მდე
+Ágora #product	Ágora #product
