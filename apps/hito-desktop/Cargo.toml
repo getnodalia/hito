@@ -21,15 +21,15 @@ hito-e2e.workspace = true
 qrcode = { version = "0.14", default-features = false }
 eframe.workspace = true
 egui.workspace = true
+nodalia-app-icon.workspace = true
 nodalia-caption.workspace = true
 nodalia-theme.workspace = true
-nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "ab812bf438e0b089d6bf0ef39e7925a4dc9f7b00", features = ["egui"] }
+nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "72971eb707c52d8ee30e0658f11269bb4a4eeef3", features = ["egui"] }
 tokio = { workspace = true, features = ["fs"] }
 serde.workspace = true
 serde_json.workspace = true
 directories.workspace = true
 chrono.workspace = true
-png.workspace = true
 rfd = "0.17"
 sys-locale = "0.3"
 tracing.workspace = true

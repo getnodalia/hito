@@ -1,0 +1,595 @@
+1 day	1 天
+21 Dec 2026	2026 年 12 月 21 日
+30 days	30 天
+7 days	7 天
+A milestone was reached	已达成里程碑
+A new colleague's first weeks.	新同事的头几周。
+A short cycle with a review at the end.	结尾有复盘的短周期。
+A task was assigned to you.	有任务分配给你。
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	令牌让其他应用（Ágora、脚本等）以你的身份运行：它能看到并更改你能访问的内容。不再需要时请撤销。
+A workspace holds your company's projects and people.	工作区包含公司的项目和成员。
+API tokens	API 令牌
+API tokens and webhooks	API 令牌和 Webhook
+API tokens cannot manage API tokens	API 令牌无法管理 API 令牌
+About Hito	关于 Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	强调色、字体、图标和窗口控件来自 Nodalia Design Language。
+Account	账户
+Acme Inc.	Acme Inc.
+Active projects	进行中的项目
+Activity	动态
+Add a blocker	添加阻塞项
+Add a task	添加任务
+Add an item	添加条目
+Add details, links or notes	添加详情、链接或备注
+Add milestone	添加里程碑
+Add task	添加任务
+Add webhook	添加 Webhook
+Address	地址
+Admin	管理员
+Agree on the first goals	确定首批目标
+Agree on the goals and the date	确定目标和日期
+Agree on what the role needs	明确该角色的需求
+An empty board.	空白看板。
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	其他成员的设备上线后会立即共享。在此之前，这里的内容无法读取或更改。
+Any assignee	任何负责人
+Any label	任何标签
+Any priority	任何优先级
+Anyone can create an account.	任何人都可以创建账户。
+Appearance	外观
+Apr	4 月
+Archived	已归档
+Archived (read-only for everyone)	已归档（所有人只读）
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	登录时除密码外，还会要求输入验证器应用中的验证码。开启后会让你的其他设备登出。
+Assign an owner to each goal	为每个目标指定负责人
+Assignee	负责人
+At least 10 characters.	至少 10 个字符。
+At {} tasks a week, the {} open ones are done around {}.	按每周 {} 项任务计算，剩余 {} 项约在 {} 完成。
+Attach files	附加文件
+Attachments ({})	附件（{}）
+Aug	8 月
+Back	返回
+Back to sign in	返回登录
+Before day one	入职前
+Beta ready	测试版就绪
+Blank project	空白项目
+Blocked	已阻塞
+Blocked by	阻塞于
+Blocked tasks	已阻塞任务
+Board	看板
+Board order	看板顺序
+Book the venue	预订场地
+Both apply the next time Hito opens.	两者都将在下次打开 Hito 时生效。
+Build	构建
+Build the first version	构建第一个版本
+Cancel	取消
+Cannot reach the server. Check the address and your connection.	无法连接服务器。请检查地址和网络连接。
+Change password	修改密码
+Changing it signs every other device out.	更改后会让其他所有设备登出。
+Check for updates…	检查更新…
+Check references	核对参考资料
+Checklist	清单
+Choose three goals	选择三个目标
+Classical key agreement (X25519): not protected against quantum computers yet.	经典密钥协商（X25519）：尚未防范量子计算机。
+Clear filters	清除筛选
+Client project	客户项目
+Client review	客户评审
+Close	关闭
+Close the task or this view	关闭任务或此视图
+Code from your authenticator app	验证器应用中的验证码
+Command	命令
+Command palette	命令面板
+Commands	命令
+Comment	评论
+Comment added	已添加评论
+Comments ({})	评论（{}）
+Compact layout	紧凑布局
+Completing the task makes the next one.	完成此任务后会生成下一个。
+Confirm the scope and budget	确认范围和预算
+Connected	已连接
+Connecting…	正在连接…
+Continue	继续
+Copied.	已复制。
+Copy	复制
+Copy code	复制代码
+Copy it now: it is shown only once.	请立即复制：仅显示一次。
+Could not save on this computer: {}	无法保存到此电脑：{}
+Could not use the file: {}	无法使用该文件：{}
+Create	创建
+Create a project first, then add its tasks.	请先创建项目，再添加任务。
+Create a workspace	创建工作区
+Create a workspace for your company, or join one with an invitation code.	为公司创建工作区，或使用邀请码加入。
+Create account	创建账户
+Create an account	创建账户
+Create invitation	创建邀请
+Create project	创建项目
+Create token	创建令牌
+Credits	致谢
+Current password	当前密码
+Daily check-ins	每日签到
+Dark	深色
+Date format	日期格式
+Days	天
+Dec	12 月
+Define the audience and the message	明确受众和信息
+Delete	删除
+Delete account	删除账户
+Delete account…	删除账户…
+Delete comment	删除评论
+Delete milestone	删除里程碑
+Delete my account	删除我的账户
+Delete task	删除任务
+Delete this milestone?	删除此里程碑？
+Delete this task?	删除此任务？
+Delete workspace	删除工作区
+Delete workspace…	删除工作区…
+Delivery	交付
+Demo	演示
+Description	描述
+Design	设计
+Design the main pages	设计主要页面
+Disconnected. Retrying in {} s.	已断开连接。{} 秒后重试。
+Display name	显示名称
+Does not repeat	不重复
+Done	已完成
+Done across projects	跨项目已完成
+Done this week	本周已完成
+Drop what is not working	放弃无效的做法
+Due date	截止日期
+Due soon	即将到期
+Edit milestone	编辑里程碑
+Encrypting and uploading…	正在加密并上传…
+Encryption failed: {}	加密失败：{}
+Estimate	估算
+Estimate (points)	估算（点数）
+Event	事件
+Every (in {})	每隔（{}）
+Every day	每天
+Every device here supports post-quantum encryption, but this project still uses the classical one.	此处的所有设备都支持抗量子加密，但此项目仍在使用经典加密。
+Every month	每月
+Every project	所有项目
+Every week	每周
+Every weekday	每个工作日
+Every year	每年
+Everything	全部
+Everything assigned to you, in every project.	所有项目中分配给你的全部内容。
+Feb	2 月
+File	文件
+Filter tasks	筛选任务
+Filter tasks by title or label	按标题或标签筛选任务
+Final changes	最终修改
+First delivery	首次交付
+First month	第一个月
+First week	第一周
+From the job post to the first day.	从发布职位到入职第一天。
+From the kickoff to the handover.	从启动会到交接。
+Go to	前往
+Goals	目标
+Goals, work and review for three months.	为期三个月的目标、工作与复盘。
+Group by	分组方式
+Guest	访客
+Guests cannot create projects. Ask an admin of the workspace.	访客无法创建项目。请联系工作区管理员。
+Guests see only the projects you add them to, and can comment there.	访客只能看到你将其添加到的项目，并可以在其中评论。
+Guests who can see this project	可以查看此项目的访客
+Handover	交接
+Hello, {}	你好，{}
+Hello, {}.	你好，{}。
+High	高
+High contrast	高对比度
+Hiring	招聘
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito 会将每次变更用密钥签名后发送到此地址。在 Ágora 中，为频道添加一个传入的 Hito Webhook，并在此粘贴其地址。
+Hold the interviews	进行面试
+Hold the one-month check-in	进行一个月的回顾
+Home	首页
+How many people may use it	允许多少人使用
+Idea	创意
+Idea, production and the weeks it runs.	创意、制作以及运行的周数。
+In progress	进行中
+In review	评审中
+Insights	洞察
+Insights appear once the project has tasks.	项目有任务后会显示洞察。
+Interface language	界面语言
+Interface size	界面大小
+Interviews	面试
+Introduce the team	介绍团队
+Invitation code	邀请码
+Invitation code (if you have one)	邀请码（如有）
+Invite people	邀请成员
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	其项目、任务和评论将对所有人删除。此操作无法撤销。
+Its tasks stay in the project, without a milestone. This cannot be undone.	其任务将保留在项目中，但不再关联里程碑。此操作无法撤销。
+Jan	1 月
+Join	加入
+Join a workspace	加入工作区
+Jul	7 月
+Jun	6 月
+Keep	保留
+Keep me signed in on this computer	在此电脑上保持登录
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	请妥善保存这些恢复代码。如果你丢失了验证器应用，每个代码可让你登录一次。仅显示这一次。
+Keyboard shortcuts	键盘快捷键
+Kickoff	启动
+Kickoff meeting	启动会议
+Labels	标签
+Language	语言
+Language and time	语言和时间
+Later	稍后
+Launch	上线
+Leave or delete	退出或删除
+Leave workspace	退出工作区
+Less room between rows and controls.	缩小行与控件之间的间距。
+Light	浅色
+List	列表
+List the pages and what each is for	列出各页面及其用途
+Live	实时
+Loading…	加载中…
+Log out	登出
+Low	低
+Main menu	主菜单
+Make new codes	生成新代码
+Mar	3 月
+Mark as done	标记为完成
+Marketing campaign	营销活动
+Maximize	最大化
+May	5 月
+Me	我
+Member	成员
+Members see every project and work on every task.	成员可以查看所有项目，并处理所有任务。
+Milestone	里程碑
+Milestone added	已添加里程碑
+Milestone changed	里程碑已更改
+Milestone deleted	里程碑已删除
+Milestone reached	已达成里程碑
+Milestones	里程碑
+Milestones mark the points that matter: a delivery, a launch, a review.	里程碑标记重要节点：交付、上线、评审。
+Minimize	最小化
+Months	个月
+My tasks	我的任务
+Name	名称
+Name saved.	名称已保存。
+New milestone	新里程碑
+New password	新密码
+New project	新项目
+New recovery codes…	新恢复代码…
+New task	新任务
+Next: “{}” is on the board.	下一项：“{}”已在看板上。
+Next: “{}”, due {}.	下一项：“{}”，截止 {}。
+No date	无日期
+No milestone	无里程碑
+No projects yet.	暂无项目。
+No projects yet. Create the first one with +.	暂无项目。点击 + 创建第一个项目。
+No projects yet. Start one from a template above.	暂无项目。从上方的模板开始一个吧。
+No projects you can see yet.	你暂时看不到任何项目。
+No task matches these filters.	没有符合这些筛选条件的任务。
+No tasks here yet.	这里还没有任务。
+Nobody	无人
+Nodalia	Nodalia
+Normal	普通
+Nothing assigned to you is open. Well done.	分配给你的任务都已完成。做得好。
+Nothing has happened here yet.	这里还没有任何动态。
+Nothing is open.	没有未完成的事项。
+Nothing matches.	没有匹配项。
+Nothing of yours is due in the next seven days.	未来七天内你没有到期事项。
+Nothing was finished in these weeks, so there is no pace to forecast from.	这些周内没有完成任何事项，因此无法据此预测进度。
+Notifications	通知
+Notifications are not available on this desktop.	此桌面环境不支持通知。
+Notifications never include a task's title or its project.	通知绝不包含任务标题或所属项目。
+Nov	11 月
+Now	现在
+Oct	10 月
+Of yours, overdue	你的已逾期事项
+Offer	报价
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	已开启。登录时会要求输入验证器应用中的验证码。剩余恢复代码：{}。
+Onboarding	入职引导
+Only owners and admins can rename the workspace.	只有所有者和管理员可以重命名工作区。
+Only people with an invitation can register.	只有持有邀请的人才能注册。
+Only the workspace's owners and admins manage webhooks.	只有工作区的所有者和管理员可以管理 Webhook。
+Open tasks	未完成任务
+Open tasks for you	你的未完成任务
+Open tasks, last 30 days	未完成任务（近 30 天）
+Open the role	打开角色
+Order the catering	预订餐饮
+Other devices	其他设备
+Overdue	已逾期
+Overdue in the workspace	工作区中已逾期
+Overview	概览
+Owner	所有者
+Panels and lists change at once, with no animation.	面板和列表会立即切换，没有动画。
+Part of Nodalia · Enterprise	Nodalia · Enterprise 的组成部分
+Password	密码
+Password changed. Other devices were signed out.	密码已修改。其他设备已登出。
+Paste the invitation code someone in the workspace sent you.	粘贴工作区成员发给你的邀请码。
+People	人员
+Pick a workspace first.	请先选择一个工作区。
+Plan	计划
+Plan, build, launch: three milestones.	规划、构建、上线：三个里程碑。
+Points left	剩余点数
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	抗量子：密钥通过 ML-KEM-768 和 X25519 协商。
+Preferences	偏好设置
+Preparation	准备
+Prepare the accounts and the desk	准备账户和工作台
+Prepare the announcement	准备公告
+Prepare the images	准备图片
+Priority	优先级
+Privacy	隐私
+Product launch	产品上线
+Production	生产
+Progress	进度
+Progress review	进度评审
+Project	项目
+Project archived	项目已归档
+Project changed	项目已更改
+Project created	项目已创建
+Project settings	项目设置
+Project templates are written in the language chosen when the project is created.	项目模板以创建项目时选择的语言编写。
+Project view	项目视图
+Projects	项目
+Publish	发布
+Quarter plan	季度计划
+Quit	退出
+Really leave	确定退出
+Really remove	确定移除
+Recent projects	最近的项目
+Recovery code	恢复代码
+Redirect the old addresses	重定向旧地址
+Reduce motion	减少动效
+Refresh	刷新
+Registration is closed on this server.	此服务器已关闭注册。
+Remove	移除
+Removes your access for good. Your comments stay, under “Deleted account”.	永久移除你的访问权限。你的评论会保留，显示为“已删除的账户”。
+Rename	重命名
+Repeat	重复
+Repeat until	重复直至
+Report an issue	报告问题
+Report the results	汇报结果
+Restore	恢复
+Retrospective	复盘
+Review progress at the halfway point	在中途评审进度
+Review the old content	复查旧内容
+Revoke	撤销
+Save	保存
+Save file	保存文件
+Save name	保存名称
+Save the open task	保存未完成的任务
+Saved {}.	已保存 {}。
+Saving…	正在保存…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	使用验证器应用（任何支持 TOTP 的应用）扫描此代码，或输入密钥。然后输入它显示的六位数字。
+Schedule the posts	安排发布内容
+Screen the applications	筛选申请
+Send	发送
+Send the invitations	发送邀请
+Send the invoice	发送发票
+Send the offer	发送报价
+Send the welcome message	发送欢迎消息
+Send this code to the people you are inviting. It is shown only once.	将此代码发送给被邀请的人。仅显示一次。
+Sep	9 月
+Server	服务器
+Set the budget	设置预算
+Set up the room	布置会议室
+Share it with the team	与团队分享
+Show older activity	显示更早的动态
+Sign in	登录
+Sign in to Hito	登录 Hito
+Sign out everywhere else. This device stays signed in.	登出其他所有位置。此设备保持登录。
+Sign out other devices	登出其他设备
+Signed in as @{}.	已以 @{} 登录。
+Signed out of your other devices.	已登出你的其他设备。
+Signed out. Sign in again.	已登出。请重新登录。
+Signing key (optional)	签名密钥（可选）
+Someone	某人
+Someone changed this task while you were editing it. It shows their version now.	你编辑时，有人修改了此任务。现在显示的是对方的版本。
+Sort	排序
+Sprint planning	迭代计划
+Sprint review	迭代评审
+Start a project	开始项目
+Start date	开始日期
+Start from	起始来源
+Start on	开始于
+Status	状态
+Stay	留下
+Stay signed in on this computer	在此电脑上保持登录
+Structure	结构
+Structure, design and launch of a site.	网站的结构、设计与上线。
+System	系统
+Task	任务
+Task added	已添加任务
+Task assigned	已分配任务
+Task changed	任务已更改
+Task completed	任务已完成
+Task deleted	任务已删除
+Task moved	任务已移动
+Task reopened	任务已重新打开
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	任务标题、描述、清单、标签、评论和里程碑名称均经过端到端加密，只有你团队的设备可以读取。服务器可以看到其余信息：项目名称、负责人、状态、优先级、日期和活动日志。
+Tasks	任务
+Tasks done per week	每周完成的任务
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	有开始或截止日期的任务会以条形图显示在这里。请在任务面板中设置日期。
+Tasks, milestones and progress for your company, on a server you run yourself.	你在自有服务器上运行的公司任务、里程碑和进度。
+Test it on a phone	在手机上测试
+Test with five customers	与五位客户一起测试
+Thank the guests	感谢访客
+That already exists.	已存在。
+That code is not valid. Check the time on this computer and try again.	验证码无效。请检查此电脑的时间，然后重试。
+That is not valid.	无效。
+That no longer exists, or you cannot see it.	已不存在，或你无权查看。
+That project is no longer available.	该项目已不可用。
+The address	地址
+The attachments	附件
+The checklist item	清单项
+The comment	评论
+The day	天
+The description	描述
+The desktop's own	桌面默认设置
+The display name	显示名称
+The label	标签
+The labels	标签
+The milestone name	里程碑名称
+The old recovery codes stop working. Enter a code from your authenticator app.	旧的恢复代码将失效。请输入验证器应用中的验证码。
+The password	密码
+The password is not right.	密码不正确。
+The project name	项目名称
+The project's description, milestones and tasks are end-to-end encrypted.	项目的描述、里程碑和任务均经过端到端加密。
+The search	搜索
+The secret	密钥
+The server address is not valid.	服务器地址无效。
+The server answered something unexpected. Is it running a compatible version of Hito?	服务器返回了意外的响应。运行的是兼容版本的 Hito 吗？
+The server failed. Try again later.	服务器出错。请稍后重试。
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	任务、清单及其评论将对所有人删除。此操作无法撤销。
+The text	文本
+The title	标题
+The token name	令牌名称
+The username	用户名
+The workspace name	工作区名称
+Theme	主题
+They join as	加入身份
+This account uses two-step verification.	此账户已启用两步验证。
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	此地址使用 http：密码以及服务器接收的所有内容都将以未加密方式传输。请仅在你自己的电脑或网络上使用。
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	此操作无法撤销。如果你是工作区的唯一所有者，请先转交或删除。
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	此设备尚未获得此项目的密钥。当有权限的团队成员打开 Hito 时，密钥会送达。
+This server does not accept new accounts.	此服务器不再接受新账户。
+This server stopped accepting post-quantum keys it accepted before.	此服务器已停止接受之前接受过的抗量子密钥。
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	此服务器已停止接受之前接受过的抗量子密钥。在修复之前，新项目将不受保护。
+This week	本周
+Time format	时间格式
+Timeline	时间线
+Title	标题
+To do	待办
+Today	今天
+Token name, e.g. Ágora	令牌名称，例如 Ágora
+Too many attempts. Wait a minute.	尝试次数过多。请等待一分钟。
+Too many requests. Wait a moment and try again.	请求过多。请稍候再试。
+Turn off	关闭
+Turn off…	关闭…
+Turn on	开启
+Turn on…	开启…
+Two-step verification	两步验证
+Two-week sprint	两周迭代
+Type a command, a project or a task	输入命令、项目或任务
+Type your username (@{}) to confirm	输入你的用户名（@{}）以确认
+Type “{}” to confirm	输入“{}”以确认
+Unassigned	未分配
+Unsaved changes	未保存的更改
+Urgent	紧急
+Use a recovery code	使用恢复代码
+Use the authenticator app	使用验证器应用
+Username	用户名
+Valid for	有效期
+Venue, guests and the day itself.	场地、嘉宾以及当天本身。
+Version {}	版本 {}
+View	视图
+Waiting for this project's keys	等待此项目的密钥
+Walk through the tools	浏览工具
+Webhooks	Webhook
+Website	网站
+Website redesign	网站重新设计
+Website relaunch	网站重新上线
+Weeks	周
+What needs doing	需要完成的事
+What reaching it means (optional)	达成目标的含义（可选）
+What this project is for (optional)	此项目的用途（可选）
+When a task is assigned to me	任务分配给我时
+When it is off, the session ends when the app closes.	关闭时，应用关闭后会话即结束。
+Where tasks stand	任务进展
+Window	窗口
+Window buttons	窗口按钮
+Without it, anyone with your password can sign in.	不启用的话，任何知道你密码的人都能登录。
+Workload	工作量
+Workspace renamed.	工作区已重命名。
+Workspace settings	工作区设置
+Workspaces	工作区
+Wrap-up	收尾
+Write a comment	撰写评论
+Write and publish the job post	撰写并发布职位描述
+Write how often it repeats as a number from 1 to 99.	请输入 1 到 99 之间的数字，表示重复的频率。
+Write the brief	撰写简报
+Write the closing summary	撰写结束总结
+Write the copy	撰写文案
+Write the date as YYYY-MM-DD.	请按 YYYY-MM-DD 格式输入日期。
+Write the estimate as a whole number.	请输入整数形式的估算值。
+You are not allowed to do that.	你无权执行此操作。
+You are the only owner. Make someone else an owner, or delete the workspace.	你是唯一的所有者。请将其他人设为所有者，或删除工作区。
+You lose access to its projects. Someone has to invite you again.	你将失去其项目的访问权限。需要有人重新邀请你。
+Your account was deleted.	你的账户已被删除。
+Your session ended. Sign in again.	你的会话已结束。请重新登录。
+a key package belongs to another device	密钥包属于另一台设备
+a key package is too large	密钥包过大
+a limit was reached; delete something first	已达到上限；请先删除一些内容
+a new group starts at epoch 0	新群组从纪元 0 开始
+an API token cannot do this; sign in with the app	API 令牌无法执行此操作；请使用应用登录
+authentication failed	认证失败
+days	天
+design, backend	设计、后端
+enter the code from your authenticator app	请输入验证器应用中的验证码
+guests can read and comment, not edit	访客可以阅读和评论，但不能编辑
+guests cannot create projects	访客无法创建项目
+it already exists	已存在
+log in to continue	请登录以继续
+months	个月
+must not be empty	不能为空
+never used	从未使用
+not a valid key package	不是有效的密钥包
+not an MLS GroupInfo	不是 MLS GroupInfo
+not an MLS message	不是 MLS 消息
+not found	未找到
+not valid base64	不是有效的 base64
+only owners and admins can change roles	只有所有者和管理员可以更改角色
+only owners and admins can rename the workspace	只有所有者和管理员可以重命名工作区
+only the workspace owner can delete it	只有工作区所有者可以删除它
+public_key is too long	public_key 过长
+register this session's device first	请先注册此会话的设备
+server initialization is not authorized or already completed	服务器初始化未获授权或已完成
+someone else changed it first; reload it and try again	其他人先修改了它；请重新加载后再试
+start again: the setup expired	请重新开始：设置已过期
+storage failure	存储失败
+that code is not valid	验证码无效
+that code is not valid; check the time on your device	验证码无效；请检查设备时间
+that username is taken	该用户名已被占用
+the assignee cannot see this project	负责人无法查看此项目
+the milestone is not in this project	该里程碑不属于此项目
+the project's encryption moved on; catch up and try again	项目的加密已更新；请同步后重试
+the server failed; see its log	服务器出错；请查看其日志
+this invitation has expired or been used up	此邀请已过期或已用完
+this key belongs to another account	此密钥属于另一个账户
+this project already has a group; join it	此项目已有群组；请加入它
+too many devices	设备过多
+too many key packages; publish fewer	密钥包过多；请减少发布数量
+too many keys in one message	单条消息中的密钥过多
+too many requests; try again shortly	请求过多；请稍后再试
+two-step verification disabled	两步验证已关闭
+two-step verification enabled	两步验证已开启
+two-step verification failed	两步验证失败
+two-step verification is already on	两步验证已经开启
+type the workspace's name exactly to confirm deleting it	请准确输入工作区名称以确认删除
+type your username exactly to confirm deleting the account	请准确输入你的用户名以确认删除账户
+unexpected kind of MLS message	MLS 消息类型不符合预期
+used {}	已使用 {}
+weeks	周
+years	年
+you are the only owner: make someone else an owner or delete the workspace	你是唯一的所有者：请将其他人设为所有者，或删除工作区
+you cannot change your own role: ask another owner, or delete the workspace	你不能更改自己的角色：请让其他所有者操作，或删除工作区
+you cannot give or take that role: only owners manage admins and owners	你不能授予或撤销该角色：只有所有者可以管理管理员和所有者
+you cannot remove this person	你无法移除此人
+you own a workspace: make someone else an owner, or delete the workspace, first	你是工作区的所有者：请先将其他人设为所有者，或删除工作区
+{} % done · {}	{}% 已完成 · {}
+{} (you)	{}（你）
+{} added a milestone	{} 添加了一个里程碑
+{} added a task	{} 添加了一项任务
+{} archived the project	{} 归档了该项目
+{} assigned a task	{} 分配了一项任务
+{} changed a milestone	{} 更改了一个里程碑
+{} changed a task	{} 更改了一项任务
+{} changed the project	{} 更改了项目
+{} commented on a task	{} 在任务中发表了评论
+{} completed a task	{} 完成了一项任务
+{} contains characters that are not allowed	{} 包含不允许的字符
+{} created the project	{} 创建了该项目
+{} days ago	{} 天前
+{} deleted a milestone	{} 删除了一个里程碑
+{} deleted a task	{} 删除了一项任务
+{} is empty	{} 为空
+{} is too long (at most {} characters)	{} 过长（最多 {} 个字符）
+{} is too short (at least {} characters)	{} 过短（至少 {} 个字符）
+{} moved a task	{} 移动了一项任务
+{} of {} done	已完成 {} / {}
+{} of {} tasks done	已完成 {} / {} 项任务
+{} overdue	{} 项已逾期
+{} pt	{} pt
+{} reopened a task	{} 重新打开了一项任务
+{} · up to {} people · until {}	{} · 最多 {} 人 · 至 {}
+Ágora #product	Ágora #product

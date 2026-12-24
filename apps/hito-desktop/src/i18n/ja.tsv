@@ -1,0 +1,595 @@
+1 day	1日
+21 Dec 2026	2026年12月21日
+30 days	30日
+7 days	7日
+A milestone was reached	マイルストーンに到達しました
+A new colleague's first weeks.	新しい同僚の最初の数週間。
+A short cycle with a review at the end.	最後にレビューを行う短いサイクル。
+A task was assigned to you.	タスクが割り当てられました。
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	トークンを使うと、別のアプリ（Ágora、スクリプトなど）があなたとして動作できます。見たり変更したりできる内容はあなたと同じです。不要になったら取り消してください。
+A workspace holds your company's projects and people.	ワークスペースには、会社のプロジェクトとメンバーが含まれます。
+API tokens	API トークン
+API tokens and webhooks	API トークンと Webhook
+API tokens cannot manage API tokens	API トークンで API トークンを管理することはできません
+About Hito	Hito について
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	アクセント、書体、アイコン、ウィンドウ操作ボタンは Nodalia Design Language によるものです。
+Account	アカウント
+Acme Inc.	Acme Inc.
+Active projects	進行中のプロジェクト
+Activity	アクティビティ
+Add a blocker	阻害要因を追加
+Add a task	タスクを追加
+Add an item	項目を追加
+Add details, links or notes	詳細、リンク、メモを追加
+Add milestone	マイルストーンを追加
+Add task	タスクを追加
+Add webhook	Webhook を追加
+Address	アドレス
+Admin	管理者
+Agree on the first goals	最初の目標について合意する
+Agree on the goals and the date	目標と日付について合意する
+Agree on what the role needs	このロールに必要なことについて合意する
+An empty board.	空のボードです。
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	別のメンバーのデバイスがオンラインになると共有されます。それまでは、ここの内容は読むことも変更することもできません。
+Any assignee	すべての担当者
+Any label	すべてのラベル
+Any priority	すべての優先度
+Anyone can create an account.	誰でもアカウントを作成できます。
+Appearance	外観
+Apr	4月
+Archived	アーカイブ済み
+Archived (read-only for everyone)	アーカイブ済み（全員が閲覧のみ）
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	サインイン時にパスワードに加えて認証アプリのコードを求めます。有効にすると、他のデバイスはサインアウトされます。
+Assign an owner to each goal	各目標に責任者を割り当てる
+Assignee	担当者
+At least 10 characters.	10 文字以上。
+At {} tasks a week, the {} open ones are done around {}.	週 {} 件のタスクでは、未完了の {} 件は {} 頃に完了します。
+Attach files	ファイルを添付
+Attachments ({})	添付ファイル（{}）
+Aug	8月
+Back	戻る
+Back to sign in	サインインに戻る
+Before day one	初日より前
+Beta ready	ベータ版の準備完了
+Blank project	空のプロジェクト
+Blocked	ブロック中
+Blocked by	ブロックしている項目
+Blocked tasks	ブロックされたタスク
+Board	ボード
+Board order	ボードの並び順
+Book the venue	会場を予約する
+Both apply the next time Hito opens.	どちらも次に Hito を開いたときに適用されます。
+Build	ビルド
+Build the first version	最初のバージョンを作る
+Cancel	キャンセル
+Cannot reach the server. Check the address and your connection.	サーバーに接続できません。アドレスと接続を確認してください。
+Change password	パスワードを変更
+Changing it signs every other device out.	変更すると、他のすべてのデバイスからサインアウトされます。
+Check for updates…	アップデートを確認…
+Check references	参照を確認
+Checklist	チェックリスト
+Choose three goals	目標を 3 つ選ぶ
+Classical key agreement (X25519): not protected against quantum computers yet.	従来の鍵合意（X25519）：まだ量子コンピューターに対しては保護されていません。
+Clear filters	フィルターをクリア
+Client project	クライアントプロジェクト
+Client review	クライアントレビュー
+Close	閉じる
+Close the task or this view	タスクまたはこの表示を閉じる
+Code from your authenticator app	認証アプリのコード
+Command	コマンド
+Command palette	コマンドパレット
+Commands	コマンド
+Comment	コメント
+Comment added	コメントを追加しました
+Comments ({})	コメント（{}）
+Compact layout	コンパクトなレイアウト
+Completing the task makes the next one.	タスクを完了すると次のタスクが始まります。
+Confirm the scope and budget	範囲と予算を確認する
+Connected	接続済み
+Connecting…	接続中…
+Continue	続行
+Copied.	コピーしました。
+Copy	コピー
+Copy code	コードをコピー
+Copy it now: it is shown only once.	今すぐコピーしてください。1 回しか表示されません。
+Could not save on this computer: {}	このコンピューターに保存できませんでした：{}
+Could not use the file: {}	ファイルを使用できませんでした：{}
+Create	作成
+Create a project first, then add its tasks.	先にプロジェクトを作成してから、タスクを追加してください。
+Create a workspace	ワークスペースを作成
+Create a workspace for your company, or join one with an invitation code.	会社用のワークスペースを作成するか、招待コードで参加してください。
+Create account	アカウントを作成
+Create an account	アカウントを作成
+Create invitation	招待を作成
+Create project	プロジェクトを作成
+Create token	トークンを作成
+Credits	クレジット
+Current password	現在のパスワード
+Daily check-ins	毎日のチェックイン
+Dark	ダーク
+Date format	日付の形式
+Days	日
+Dec	12月
+Define the audience and the message	対象読者とメッセージを定義する
+Delete	削除
+Delete account	アカウントを削除
+Delete account…	アカウントを削除…
+Delete comment	コメントを削除
+Delete milestone	マイルストーンを削除
+Delete my account	アカウントを削除
+Delete task	タスクを削除
+Delete this milestone?	このマイルストーンを削除しますか？
+Delete this task?	このタスクを削除しますか？
+Delete workspace	ワークスペースを削除
+Delete workspace…	ワークスペースを削除…
+Delivery	配信
+Demo	デモ
+Description	説明
+Design	デザイン
+Design the main pages	主要ページをデザインする
+Disconnected. Retrying in {} s.	切断されました。{} 秒後に再試行します。
+Display name	表示名
+Does not repeat	繰り返さない
+Done	完了
+Done across projects	プロジェクト横断で完了
+Done this week	今週完了
+Drop what is not working	うまくいっていないことをやめる
+Due date	期限
+Due soon	まもなく期限
+Edit milestone	マイルストーンを編集
+Encrypting and uploading…	暗号化してアップロード中…
+Encryption failed: {}	暗号化に失敗しました：{}
+Estimate	見積もり
+Estimate (points)	見積もり（ポイント）
+Event	イベント
+Every (in {})	毎（{} 単位）
+Every day	毎日
+Every device here supports post-quantum encryption, but this project still uses the classical one.	ここのすべてのデバイスは耐量子暗号に対応していますが、このプロジェクトは従来の暗号をまだ使用しています。
+Every month	毎月
+Every project	すべてのプロジェクト
+Every week	毎週
+Every weekday	毎平日
+Every year	毎年
+Everything	すべて
+Everything assigned to you, in every project.	すべてのプロジェクトで自分に割り当てられた項目。
+Feb	2月
+File	ファイル
+Filter tasks	タスクを絞り込む
+Filter tasks by title or label	タイトルまたはラベルでタスクを絞り込む
+Final changes	最終調整
+First delivery	最初の納品
+First month	最初の 1 か月
+First week	最初の 1 週間
+From the job post to the first day.	求人の掲載から初日まで。
+From the kickoff to the handover.	キックオフから引き継ぎまで。
+Go to	移動
+Goals	目標
+Goals, work and review for three months.	3 か月分の目標、作業、レビュー。
+Group by	グループ化
+Guest	ゲスト
+Guests cannot create projects. Ask an admin of the workspace.	ゲストはプロジェクトを作成できません。ワークスペースの管理者に依頼してください。
+Guests see only the projects you add them to, and can comment there.	ゲストは、追加されたプロジェクトのみを閲覧でき、そこにコメントできます。
+Guests who can see this project	このプロジェクトを閲覧できるゲスト
+Handover	引き継ぎ
+Hello, {}	こんにちは、{}
+Hello, {}.	こんにちは、{}。
+High	高
+High contrast	ハイコントラスト
+Hiring	採用
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito は変更ごとに、シークレットで署名してこのアドレスに送信します。Ágora では、チャンネルに受信用の Hito Webhook を追加し、そのアドレスをここに貼り付けてください。
+Hold the interviews	面接を実施する
+Hold the one-month check-in	1 か月のチェックインを行う
+Home	ホーム
+How many people may use it	利用できる人数
+Idea	アイデア
+Idea, production and the weeks it runs.	アイデア、制作、実施期間の週。
+In progress	進行中
+In review	レビュー中
+Insights	インサイト
+Insights appear once the project has tasks.	プロジェクトにタスクがあると、インサイトが表示されます。
+Interface language	表示言語
+Interface size	表示サイズ
+Interviews	面接
+Introduce the team	チームを紹介する
+Invitation code	招待コード
+Invitation code (if you have one)	招待コード（お持ちの場合）
+Invite people	メンバーを招待
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	そのプロジェクト、タスク、コメントは全員から削除されます。この操作は元に戻せません。
+Its tasks stay in the project, without a milestone. This cannot be undone.	そのタスクはマイルストーンなしでプロジェクトに残ります。この操作は元に戻せません。
+Jan	1月
+Join	参加
+Join a workspace	ワークスペースに参加
+Jul	7月
+Jun	6月
+Keep	保持
+Keep me signed in on this computer	このコンピューターでサインインを維持
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	このリカバリーコードは安全な場所に保管してください。認証アプリを紛失した場合、コードはそれぞれ 1 回ずつサインインに使えます。今だけ表示されます。
+Keyboard shortcuts	キーボードショートカット
+Kickoff	キックオフ
+Kickoff meeting	キックオフミーティング
+Labels	ラベル
+Language	言語
+Language and time	言語と時刻
+Later	あとで
+Launch	リリース
+Leave or delete	退出または削除
+Leave workspace	ワークスペースから退出
+Less room between rows and controls.	行と操作要素の間隔を狭めます。
+Light	ライト
+List	リスト
+List the pages and what each is for	ページと、それぞれの用途を一覧にする
+Live	ライブ
+Loading…	読み込み中…
+Log out	ログアウト
+Low	低
+Main menu	メインメニュー
+Make new codes	新しいコードを作成
+Mar	3月
+Mark as done	完了にする
+Marketing campaign	マーケティングキャンペーン
+Maximize	最大化
+May	5月
+Me	自分
+Member	メンバー
+Members see every project and work on every task.	メンバーはすべてのプロジェクトを閲覧し、すべてのタスクに取り組めます。
+Milestone	マイルストーン
+Milestone added	マイルストーンを追加しました
+Milestone changed	マイルストーンを変更しました
+Milestone deleted	マイルストーンを削除しました
+Milestone reached	マイルストーンに到達
+Milestones	マイルストーン
+Milestones mark the points that matter: a delivery, a launch, a review.	マイルストーンは、納品、リリース、レビューなど重要な節目を示します。
+Minimize	最小化
+Months	か月
+My tasks	自分のタスク
+Name	名前
+Name saved.	名前を保存しました。
+New milestone	新しいマイルストーン
+New password	新しいパスワード
+New project	新しいプロジェクト
+New recovery codes…	新しいリカバリーコード…
+New task	新しいタスク
+Next: “{}” is on the board.	次：「{}」がボードにあります。
+Next: “{}”, due {}.	次：「{}」、期限 {}。
+No date	日付なし
+No milestone	マイルストーンなし
+No projects yet.	まだプロジェクトはありません。
+No projects yet. Create the first one with +.	まだプロジェクトはありません。+ で最初のプロジェクトを作成してください。
+No projects yet. Start one from a template above.	まだプロジェクトはありません。上のテンプレートから始めてください。
+No projects you can see yet.	閲覧できるプロジェクトはまだありません。
+No task matches these filters.	この絞り込み条件に一致するタスクはありません。
+No tasks here yet.	ここにはまだタスクがありません。
+Nobody	誰もいません
+Nodalia	Nodalia
+Normal	標準
+Nothing assigned to you is open. Well done.	自分に割り当てられた未完了の項目はありません。お疲れさまでした。
+Nothing has happened here yet.	ここではまだ何も起きていません。
+Nothing is open.	未完了の項目はありません。
+Nothing matches.	一致する項目はありません。
+Nothing of yours is due in the next seven days.	今後 7 日以内に期限が来る項目はありません。
+Nothing was finished in these weeks, so there is no pace to forecast from.	この数週間で完了した項目がないため、予測の基準となるペースがありません。
+Notifications	通知
+Notifications are not available on this desktop.	このデスクトップでは通知を利用できません。
+Notifications never include a task's title or its project.	通知にタスクのタイトルやプロジェクト名が含まれることはありません。
+Nov	11月
+Now	今
+Oct	10月
+Of yours, overdue	あなたの期限切れ
+Offer	オファー
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	オン。サインイン時に認証アプリのコードを求めます。残りのリカバリーコード：{}。
+Onboarding	オンボーディング
+Only owners and admins can rename the workspace.	ワークスペース名を変更できるのはオーナーと管理者のみです。
+Only people with an invitation can register.	招待された人のみ登録できます。
+Only the workspace's owners and admins manage webhooks.	Webhook を管理できるのはワークスペースのオーナーと管理者のみです。
+Open tasks	未完了のタスク
+Open tasks for you	あなたの未完了のタスク
+Open tasks, last 30 days	未完了のタスク（過去 30 日）
+Open the role	ロールを開く
+Order the catering	ケータリングを手配する
+Other devices	他のデバイス
+Overdue	期限切れ
+Overdue in the workspace	ワークスペース内の期限切れ
+Overview	概要
+Owner	オーナー
+Panels and lists change at once, with no animation.	パネルとリストはアニメーションなしで即座に切り替わります。
+Part of Nodalia · Enterprise	Nodalia · Enterprise の一部
+Password	パスワード
+Password changed. Other devices were signed out.	パスワードを変更しました。他のデバイスからはサインアウトされました。
+Paste the invitation code someone in the workspace sent you.	ワークスペースの誰かから送られた招待コードを貼り付けてください。
+People	ユーザー
+Pick a workspace first.	先にワークスペースを選んでください。
+Plan	計画
+Plan, build, launch: three milestones.	計画、構築、リリース：3 つのマイルストーン。
+Points left	残りのポイント
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	耐量子：鍵は ML-KEM-768 と X25519 で合意されます。
+Preferences	環境設定
+Preparation	準備
+Prepare the accounts and the desk	アカウントと作業環境を準備する
+Prepare the announcement	お知らせを準備する
+Prepare the images	画像を準備する
+Priority	優先度
+Privacy	プライバシー
+Product launch	製品リリース
+Production	本番
+Progress	進捗
+Progress review	進捗レビュー
+Project	プロジェクト
+Project archived	プロジェクトをアーカイブしました
+Project changed	プロジェクトを変更しました
+Project created	プロジェクトを作成しました
+Project settings	プロジェクトの設定
+Project templates are written in the language chosen when the project is created.	プロジェクトのテンプレートは、プロジェクト作成時に選んだ言語で作成されます。
+Project view	プロジェクトビュー
+Projects	プロジェクト
+Publish	公開
+Quarter plan	四半期計画
+Quit	終了
+Really leave	本当に退出する
+Really remove	本当に削除する
+Recent projects	最近のプロジェクト
+Recovery code	リカバリーコード
+Redirect the old addresses	古いアドレスをリダイレクトする
+Reduce motion	アニメーションを減らす
+Refresh	更新
+Registration is closed on this server.	このサーバーでは登録が停止されています。
+Remove	削除
+Removes your access for good. Your comments stay, under “Deleted account”.	あなたのアクセス権を完全に削除します。コメントは「削除済みアカウント」として残ります。
+Rename	名前を変更
+Repeat	繰り返し
+Repeat until	次までの繰り返し
+Report an issue	問題を報告
+Report the results	結果を報告する
+Restore	復元
+Retrospective	ふりかえり
+Review progress at the halfway point	中間地点で進捗をレビューする
+Review the old content	古いコンテンツを確認する
+Revoke	取り消す
+Save	保存
+Save file	ファイルを保存
+Save name	名前を保存
+Save the open task	未完了のタスクを保存
+Saved {}.	{} を保存しました。
+Saving…	保存中…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	認証アプリ（TOTP に対応したアプリなら何でも可）でこのコードを読み取るか、キーを入力してください。次に、表示された 6 桁の数字を入力してください。
+Schedule the posts	投稿を予約する
+Screen the applications	応募者を選考する
+Send	送信
+Send the invitations	招待を送信する
+Send the invoice	請求書を送付する
+Send the offer	オファーを送付する
+Send the welcome message	ウェルカムメッセージを送信する
+Send this code to the people you are inviting. It is shown only once.	このコードを招待する相手に送ってください。1 回しか表示されません。
+Sep	9月
+Server	サーバー
+Set the budget	予算を設定する
+Set up the room	部屋を準備する
+Share it with the team	チームと共有する
+Show older activity	古いアクティビティを表示
+Sign in	サインイン
+Sign in to Hito	Hito にサインイン
+Sign out everywhere else. This device stays signed in.	他のすべての場所からサインアウトします。このデバイスはサインインしたままです。
+Sign out other devices	他のデバイスからサインアウト
+Signed in as @{}.	@{} としてサインイン済み。
+Signed out of your other devices.	他のデバイスからサインアウトしました。
+Signed out. Sign in again.	サインアウトしました。もう一度サインインしてください。
+Signing key (optional)	署名キー（任意）
+Someone	誰か
+Someone changed this task while you were editing it. It shows their version now.	編集中に誰かがこのタスクを変更しました。現在は相手のバージョンが表示されています。
+Sort	並べ替え
+Sprint planning	スプリント計画
+Sprint review	スプリントレビュー
+Start a project	プロジェクトを開始
+Start date	開始日
+Start from	開始元
+Start on	開始日
+Status	ステータス
+Stay	残る
+Stay signed in on this computer	このコンピューターでサインインを維持
+Structure	構成
+Structure, design and launch of a site.	サイトの構成、デザイン、リリース。
+System	システム
+Task	タスク
+Task added	タスクを追加しました
+Task assigned	タスクを割り当てました
+Task changed	タスクを変更しました
+Task completed	タスクを完了しました
+Task deleted	タスクを削除しました
+Task moved	タスクを移動しました
+Task reopened	タスクを再開しました
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	タスクのタイトル、説明、チェックリスト、ラベル、コメント、マイルストーン名はエンドツーエンドで暗号化されており、チームのデバイスだけが読めます。サーバーからは、プロジェクト名、担当者、ステータス、優先度、日付、アクティビティログなどのその他の情報が見えます。
+Tasks	タスク
+Tasks done per week	週ごとの完了タスク数
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	開始日または期限のあるタスクはバーとしてここに表示されます。タスクパネルで日付を設定してください。
+Tasks, milestones and progress for your company, on a server you run yourself.	自分で運用するサーバー上の、会社のタスク、マイルストーン、進捗。
+Test it on a phone	スマートフォンでテストする
+Test with five customers	5 人の顧客でテストする
+Thank the guests	ゲストにお礼をする
+That already exists.	すでに存在します。
+That code is not valid. Check the time on this computer and try again.	そのコードは無効です。このコンピューターの時刻を確認して、もう一度お試しください。
+That is not valid.	無効です。
+That no longer exists, or you cannot see it.	存在しないか、閲覧できません。
+That project is no longer available.	そのプロジェクトは利用できなくなりました。
+The address	アドレス
+The attachments	添付ファイル
+The checklist item	チェックリストの項目
+The comment	コメント
+The day	日
+The description	説明
+The desktop's own	デスクトップの標準
+The display name	表示名
+The label	ラベル
+The labels	ラベル
+The milestone name	マイルストーン名
+The old recovery codes stop working. Enter a code from your authenticator app.	古いリカバリーコードは使えなくなります。認証アプリのコードを入力してください。
+The password	パスワード
+The password is not right.	パスワードが正しくありません。
+The project name	プロジェクト名
+The project's description, milestones and tasks are end-to-end encrypted.	プロジェクトの説明、マイルストーン、タスクはエンドツーエンド暗号化されています。
+The search	検索
+The secret	シークレット
+The server address is not valid.	サーバーのアドレスが無効です。
+The server answered something unexpected. Is it running a compatible version of Hito?	サーバーから予期しない応答がありました。対応バージョンの Hito が動作していますか？
+The server failed. Try again later.	サーバーでエラーが発生しました。後でもう一度お試しください。
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	タスク、そのチェックリスト、コメントは全員から削除されます。この操作は元に戻せません。
+The text	テキスト
+The title	タイトル
+The token name	トークン名
+The username	ユーザー名
+The workspace name	ワークスペース名
+Theme	テーマ
+They join as	参加時のロール
+This account uses two-step verification.	このアカウントは 2 段階認証を使用しています。
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	このアドレスは http を使用しているため、パスワードとサーバーが受け取るすべての内容は暗号化されずに送信されます。自分のコンピューターまたはネットワーク内でのみ使用してください。
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	この操作は元に戻せません。ワークスペースの唯一のオーナーの場合は、先に引き継ぐか削除してください。
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	このデバイスにはまだこのプロジェクトの鍵がありません。アクセス権のあるチームメンバーが Hito を開くと届きます。
+This server does not accept new accounts.	このサーバーは新しいアカウントを受け付けていません。
+This server stopped accepting post-quantum keys it accepted before.	このサーバーは、以前受け付けていた耐量子鍵の受け付けを停止しました。
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	このサーバーは、以前受け付けていた耐量子鍵の受け付けを停止しました。修正されるまで、新しいプロジェクトは保護されません。
+This week	今週
+Time format	時刻の形式
+Timeline	タイムライン
+Title	タイトル
+To do	未着手
+Today	今日
+Token name, e.g. Ágora	トークン名（例：Ágora）
+Too many attempts. Wait a minute.	試行回数が多すぎます。1 分ほど待ってください。
+Too many requests. Wait a moment and try again.	リクエストが多すぎます。少し待ってから再試行してください。
+Turn off	オフにする
+Turn off…	オフにする…
+Turn on	オンにする
+Turn on…	オンにする…
+Two-step verification	2 段階認証
+Two-week sprint	2 週間のスプリント
+Type a command, a project or a task	コマンド、プロジェクト、タスクを入力
+Type your username (@{}) to confirm	確認のため、ユーザー名（@{}）を入力
+Type “{}” to confirm	確認のため「{}」と入力
+Unassigned	未割り当て
+Unsaved changes	未保存の変更
+Urgent	緊急
+Use a recovery code	リカバリーコードを使用
+Use the authenticator app	認証アプリを使用
+Username	ユーザー名
+Valid for	有効期間
+Venue, guests and the day itself.	会場、ゲスト、当日そのもの。
+Version {}	バージョン {}
+View	表示
+Waiting for this project's keys	このプロジェクトの鍵を待機中
+Walk through the tools	ツールを一通り確認する
+Webhooks	Webhook
+Website	ウェブサイト
+Website redesign	ウェブサイトのリデザイン
+Website relaunch	ウェブサイトの再リリース
+Weeks	週
+What needs doing	やるべきこと
+What reaching it means (optional)	到達が意味すること（任意）
+What this project is for (optional)	このプロジェクトの目的（任意）
+When a task is assigned to me	タスクが自分に割り当てられたとき
+When it is off, the session ends when the app closes.	オフの場合、アプリを閉じるとセッションが終了します。
+Where tasks stand	タスクの進行状況
+Window	ウィンドウ
+Window buttons	ウィンドウボタン
+Without it, anyone with your password can sign in.	これがないと、パスワードを知っている人は誰でもサインインできます。
+Workload	作業量
+Workspace renamed.	ワークスペース名を変更しました。
+Workspace settings	ワークスペースの設定
+Workspaces	ワークスペース
+Wrap-up	まとめ
+Write a comment	コメントを書く
+Write and publish the job post	求人を作成して公開する
+Write how often it repeats as a number from 1 to 99.	繰り返し頻度を 1 から 99 の数字で入力してください。
+Write the brief	概要を書く
+Write the closing summary	締めのまとめを書く
+Write the copy	原稿を書く
+Write the date as YYYY-MM-DD.	日付は YYYY-MM-DD の形式で入力してください。
+Write the estimate as a whole number.	見積もりは整数で入力してください。
+You are not allowed to do that.	その操作は許可されていません。
+You are the only owner. Make someone else an owner, or delete the workspace.	あなたは唯一のオーナーです。ほかの人をオーナーに設定するか、ワークスペースを削除してください。
+You lose access to its projects. Someone has to invite you again.	そのプロジェクトへのアクセス権を失います。再度招待してもらう必要があります。
+Your account was deleted.	アカウントが削除されました。
+Your session ended. Sign in again.	セッションが終了しました。もう一度サインインしてください。
+a key package belongs to another device	キーパッケージは別のデバイスのものです
+a key package is too large	キーパッケージが大きすぎます
+a limit was reached; delete something first	上限に達しました。先に何かを削除してください
+a new group starts at epoch 0	新しいグループはエポック 0 から始まります
+an API token cannot do this; sign in with the app	API トークンではこの操作はできません。アプリでサインインしてください
+authentication failed	認証に失敗しました
+days	日
+design, backend	デザイン、バックエンド
+enter the code from your authenticator app	認証アプリのコードを入力してください
+guests can read and comment, not edit	ゲストは閲覧とコメントはできますが、編集はできません
+guests cannot create projects	ゲストはプロジェクトを作成できません
+it already exists	すでに存在します
+log in to continue	続行するにはログインしてください
+months	か月
+must not be empty	空にできません
+never used	未使用
+not a valid key package	有効なキーパッケージではありません
+not an MLS GroupInfo	MLS の GroupInfo ではありません
+not an MLS message	MLS メッセージではありません
+not found	見つかりません
+not valid base64	有効な base64 ではありません
+only owners and admins can change roles	ロールを変更できるのはオーナーと管理者のみです
+only owners and admins can rename the workspace	ワークスペース名を変更できるのはオーナーと管理者のみです
+only the workspace owner can delete it	削除できるのはワークスペースのオーナーのみです
+public_key is too long	public_key が長すぎます
+register this session's device first	先にこのセッションのデバイスを登録してください
+server initialization is not authorized or already completed	サーバーの初期化は許可されていないか、すでに完了しています
+someone else changed it first; reload it and try again	先に他の人が変更しました。再読み込みして、もう一度お試しください
+start again: the setup expired	やり直してください：セットアップの有効期限が切れました
+storage failure	ストレージエラー
+that code is not valid	そのコードは無効です
+that code is not valid; check the time on your device	そのコードは無効です。デバイスの時刻を確認してください
+that username is taken	そのユーザー名はすでに使われています
+the assignee cannot see this project	担当者はこのプロジェクトを閲覧できません
+the milestone is not in this project	そのマイルストーンはこのプロジェクトにありません
+the project's encryption moved on; catch up and try again	プロジェクトの暗号化が更新されました。最新の状態に追いついてから、もう一度お試しください
+the server failed; see its log	サーバーでエラーが発生しました。ログを確認してください
+this invitation has expired or been used up	この招待は期限切れか、使用上限に達しています
+this key belongs to another account	このキーは別のアカウントのものです
+this project already has a group; join it	このプロジェクトにはすでにグループがあります。参加してください
+too many devices	デバイスが多すぎます
+too many key packages; publish fewer	キーパッケージが多すぎます。公開する数を減らしてください
+too many keys in one message	1 つのメッセージ内のキーが多すぎます
+too many requests; try again shortly	リクエストが多すぎます。しばらくしてから再試行してください
+two-step verification disabled	2 段階認証を無効にしました
+two-step verification enabled	2 段階認証を有効にしました
+two-step verification failed	2 段階認証に失敗しました
+two-step verification is already on	2 段階認証はすでに有効です
+type the workspace's name exactly to confirm deleting it	削除を確認するため、ワークスペース名を正確に入力してください
+type your username exactly to confirm deleting the account	アカウント削除を確認するため、ユーザー名を正確に入力してください
+unexpected kind of MLS message	予期しない種類の MLS メッセージです
+used {}	使用 {}
+weeks	週
+years	年
+you are the only owner: make someone else an owner or delete the workspace	あなたは唯一のオーナーです。ほかの人をオーナーに設定するか、ワークスペースを削除してください
+you cannot change your own role: ask another owner, or delete the workspace	自分のロールは変更できません。ほかのオーナーに依頼するか、ワークスペースを削除してください
+you cannot give or take that role: only owners manage admins and owners	そのロールを付与または解除することはできません。管理者とオーナーを管理できるのはオーナーのみです
+you cannot remove this person	この人を削除することはできません
+you own a workspace: make someone else an owner, or delete the workspace, first	あなたはワークスペースのオーナーです。先にほかの人をオーナーに設定するか、ワークスペースを削除してください
+{} % done · {}	{} % 完了 · {}
+{} (you)	{}（あなた）
+{} added a milestone	{} がマイルストーンを追加しました
+{} added a task	{} がタスクを追加しました
+{} archived the project	{} がプロジェクトをアーカイブしました
+{} assigned a task	{} がタスクを割り当てました
+{} changed a milestone	{} がマイルストーンを変更しました
+{} changed a task	{} がタスクを変更しました
+{} changed the project	{} がプロジェクトを変更しました
+{} commented on a task	{} がタスクにコメントしました
+{} completed a task	{} がタスクを完了しました
+{} contains characters that are not allowed	{} に使用できない文字が含まれています
+{} created the project	{} がプロジェクトを作成しました
+{} days ago	{} 日前
+{} deleted a milestone	{} がマイルストーンを削除しました
+{} deleted a task	{} がタスクを削除しました
+{} is empty	{} が空です
+{} is too long (at most {} characters)	{} が長すぎます（最大 {} 文字）
+{} is too short (at least {} characters)	{} が短すぎます（最低 {} 文字）
+{} moved a task	{} がタスクを移動しました
+{} of {} done	{} / {} 完了
+{} of {} tasks done	{} / {} 件のタスクが完了
+{} overdue	期限切れ {} 件
+{} pt	{} pt
+{} reopened a task	{} がタスクを再開しました
+{} · up to {} people · until {}	{} · 最大 {} 人 · {} まで
+Ágora #product	Ágora #product

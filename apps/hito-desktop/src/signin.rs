@@ -119,7 +119,7 @@ fn form_card(
         ent::sign_in_head(
             ui,
             look,
-            &crate::icon::texture(ui.ctx()),
+            &crate::icon::texture(ui.ctx(), 72.0),
             title,
             tr("Tasks, milestones and progress for your company, on a server you run yourself."),
         );

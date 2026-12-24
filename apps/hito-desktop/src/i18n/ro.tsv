@@ -1,0 +1,595 @@
+1 day	1 zi
+21 Dec 2026	21 dec. 2026
+30 days	30 de zile
+7 days	7 zile
+A milestone was reached	A fost atinsă o etapă
+A new colleague's first weeks.	Primele săptămâni ale unui coleg nou.
+A short cycle with a review at the end.	Un ciclu scurt, cu o revizuire la final.
+A task was assigned to you.	Ți-a fost atribuită o sarcină.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Un token permite unei alte aplicații (Ágora, un script) să acționeze în numele tău: vede și modifică ceea ce poți tu. Revocă-l când nu mai este necesar.
+A workspace holds your company's projects and people.	Un spațiu de lucru conține proiectele și oamenii companiei tale.
+API tokens	Tokenuri API
+API tokens and webhooks	Tokenuri API și webhookuri
+API tokens cannot manage API tokens	Tokenurile API nu pot gestiona tokenuri API
+About Hito	Despre Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accentul, fonturile, pictogramele și controalele ferestrei provin din Nodalia Design Language.
+Account	Cont
+Acme Inc.	Acme Inc.
+Active projects	Proiecte active
+Activity	Activitate
+Add a blocker	Adaugă un blocaj
+Add a task	Adaugă o sarcină
+Add an item	Adaugă un element
+Add details, links or notes	Adaugă detalii, linkuri sau note
+Add milestone	Adaugă etapă
+Add task	Adaugă sarcină
+Add webhook	Adaugă webhook
+Address	Adresă
+Admin	Administrator
+Agree on the first goals	Stabiliți primele obiective
+Agree on the goals and the date	Stabiliți obiectivele și data
+Agree on what the role needs	Stabiliți ce are nevoie rolul
+An empty board.	O tablă goală.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Dispozitivul altui membru le partajează de îndată ce este online. Până atunci, nimic de aici nu poate fi citit sau modificat.
+Any assignee	Orice responsabil
+Any label	Orice etichetă
+Any priority	Orice prioritate
+Anyone can create an account.	Oricine poate crea un cont.
+Appearance	Aspect
+Apr	apr.
+Archived	Arhivat
+Archived (read-only for everyone)	Arhivat (doar în citire pentru toată lumea)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Cere un cod din aplicația de autentificare la conectare, pe lângă parolă. Activarea deconectează celelalte dispozitive ale tale.
+Assign an owner to each goal	Atribuie un responsabil fiecărui obiectiv
+Assignee	Responsabil
+At least 10 characters.	Cel puțin 10 caractere.
+At {} tasks a week, the {} open ones are done around {}.	La {} sarcini pe săptămână, cele {} deschise sunt finalizate în aproximativ {}.
+Attach files	Atașează fișiere
+Attachments ({})	Atașamente ({})
+Aug	aug.
+Back	Înapoi
+Back to sign in	Înapoi la autentificare
+Before day one	Înainte de prima zi
+Beta ready	Beta gata
+Blank project	Proiect gol
+Blocked	Blocat
+Blocked by	Blocat de
+Blocked tasks	Sarcini blocate
+Board	Tablă
+Board order	Ordinea tablei
+Book the venue	Rezervă locația
+Both apply the next time Hito opens.	Ambele se aplică data următoare când se deschide Hito.
+Build	Build
+Build the first version	Construiește prima versiune
+Cancel	Anulează
+Cannot reach the server. Check the address and your connection.	Nu se poate contacta serverul. Verifică adresa și conexiunea.
+Change password	Schimbă parola
+Changing it signs every other device out.	Schimbarea ei deconectează toate celelalte dispozitive.
+Check for updates…	Verifică actualizările…
+Check references	Verifică referințele
+Checklist	Listă de verificare
+Choose three goals	Alege trei obiective
+Classical key agreement (X25519): not protected against quantum computers yet.	Schimb de chei clasic (X25519): încă nu este protejat împotriva computerelor cuantice.
+Clear filters	Șterge filtrele
+Client project	Proiect pentru client
+Client review	Revizuire de către client
+Close	Închide
+Close the task or this view	Închide sarcina sau această vizualizare
+Code from your authenticator app	Cod din aplicația de autentificare
+Command	Comandă
+Command palette	Paletă de comenzi
+Commands	Comenzi
+Comment	Comentariu
+Comment added	Comentariu adăugat
+Comments ({})	Comentarii ({})
+Compact layout	Aspect compact
+Completing the task makes the next one.	Finalizarea sarcinii o creează pe următoarea.
+Confirm the scope and budget	Confirmă domeniul și bugetul
+Connected	Conectat
+Connecting…	Se conectează…
+Continue	Continuă
+Copied.	Copiat.
+Copy	Copiază
+Copy code	Copiază codul
+Copy it now: it is shown only once.	Copiază-l acum: este afișat o singură dată.
+Could not save on this computer: {}	Nu s-a putut salva pe acest computer: {}
+Could not use the file: {}	Fișierul nu poate fi folosit: {}
+Create	Creează
+Create a project first, then add its tasks.	Creează mai întâi un proiect, apoi adaugă-i sarcinile.
+Create a workspace	Creează un spațiu de lucru
+Create a workspace for your company, or join one with an invitation code.	Creează un spațiu de lucru pentru compania ta sau alătură-te unuia cu un cod de invitație.
+Create account	Creează cont
+Create an account	Creează un cont
+Create invitation	Creează invitația
+Create project	Creează proiectul
+Create token	Creează tokenul
+Credits	Credite
+Current password	Parola actuală
+Daily check-ins	Verificări zilnice
+Dark	Întunecat
+Date format	Format dată
+Days	Zile
+Dec	dec.
+Define the audience and the message	Definește publicul și mesajul
+Delete	Șterge
+Delete account	Șterge contul
+Delete account…	Șterge contul…
+Delete comment	Șterge comentariul
+Delete milestone	Șterge etapa
+Delete my account	Șterge-mi contul
+Delete task	Șterge sarcina
+Delete this milestone?	Ștergi această etapă?
+Delete this task?	Ștergi această sarcină?
+Delete workspace	Șterge spațiul de lucru
+Delete workspace…	Șterge spațiul de lucru…
+Delivery	Livrare
+Demo	Demo
+Description	Descriere
+Design	Design
+Design the main pages	Proiectează paginile principale
+Disconnected. Retrying in {} s.	Deconectat. Reîncercare în {} s.
+Display name	Nume afișat
+Does not repeat	Nu se repetă
+Done	Gata
+Done across projects	Gata în toate proiectele
+Done this week	Gata săptămâna aceasta
+Drop what is not working	Renunță la ce nu funcționează
+Due date	Termen
+Due soon	Scadent curând
+Edit milestone	Editează etapa
+Encrypting and uploading…	Se criptează și se încarcă…
+Encryption failed: {}	Criptarea a eșuat: {}
+Estimate	Estimare
+Estimate (points)	Estimare (puncte)
+Event	Eveniment
+Every (in {})	La fiecare ({} mai târziu)
+Every day	În fiecare zi
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Toate dispozitivele de aici acceptă criptarea post-cuantică, dar acest proiect folosește încă cea clasică.
+Every month	În fiecare lună
+Every project	Fiecare proiect
+Every week	În fiecare săptămână
+Every weekday	În fiecare zi lucrătoare
+Every year	În fiecare an
+Everything	Tot
+Everything assigned to you, in every project.	Tot ce ți-a fost atribuit, în fiecare proiect.
+Feb	feb.
+File	Fișier
+Filter tasks	Filtrează sarcinile
+Filter tasks by title or label	Filtrează sarcinile după titlu sau etichetă
+Final changes	Modificări finale
+First delivery	Prima livrare
+First month	Prima lună
+First week	Prima săptămână
+From the job post to the first day.	De la anunțul postului până în prima zi.
+From the kickoff to the handover.	De la lansare până la predare.
+Go to	Mergi la
+Goals	Obiective
+Goals, work and review for three months.	Obiective, lucru și revizuire pe trei luni.
+Group by	Grupează după
+Guest	Oaspete
+Guests cannot create projects. Ask an admin of the workspace.	Oaspeții nu pot crea proiecte. Cere unui administrator al spațiului de lucru.
+Guests see only the projects you add them to, and can comment there.	Oaspeții văd doar proiectele la care îi adaugi și pot comenta acolo.
+Guests who can see this project	Oaspeți care pot vedea acest proiect
+Handover	Predare
+Hello, {}	Salut, {}
+Hello, {}.	Salut, {}.
+High	Ridicată
+High contrast	Contrast ridicat
+Hiring	Recrutare
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito trimite fiecare modificare la adresă, semnată cu un secret. În Ágora, adaugă un webhook Hito de intrare la un canal și lipește aici adresa lui.
+Hold the interviews	Organizează interviurile
+Hold the one-month check-in	Organizează verificarea de o lună
+Home	Acasă
+How many people may use it	Câte persoane îl pot folosi
+Idea	Idee
+Idea, production and the weeks it runs.	Idee, producție și săptămânile în care rulează.
+In progress	În lucru
+In review	În revizuire
+Insights	Perspective
+Insights appear once the project has tasks.	Perspectivele apar după ce proiectul are sarcini.
+Interface language	Limba interfeței
+Interface size	Dimensiunea interfeței
+Interviews	Interviuri
+Introduce the team	Prezintă echipa
+Invitation code	Cod de invitație
+Invitation code (if you have one)	Cod de invitație (dacă ai unul)
+Invite people	Invită persoane
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Proiectele, sarcinile și comentariile lui sunt șterse pentru toți. Nu poate fi anulat.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Sarcinile lui rămân în proiect, fără etapă. Nu poate fi anulat.
+Jan	ian.
+Join	Alătură-te
+Join a workspace	Alătură-te unui spațiu de lucru
+Jul	iul.
+Jun	iun.
+Keep	Păstrează
+Keep me signed in on this computer	Păstrează-mă conectat pe acest calculator
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Păstrează aceste coduri de recuperare într-un loc sigur. Fiecare te poate conecta o singură dată dacă pierzi aplicația de autentificare. Sunt afișate doar acum.
+Keyboard shortcuts	Scurtături de tastatură
+Kickoff	Lansare
+Kickoff meeting	Ședința de lansare
+Labels	Etichete
+Language	Limbă
+Language and time	Limbă și oră
+Later	Mai târziu
+Launch	Lansează
+Leave or delete	Părăsește sau șterge
+Leave workspace	Părăsește spațiul de lucru
+Less room between rows and controls.	Mai puțin spațiu între rânduri și comenzi.
+Light	Luminos
+List	Listă
+List the pages and what each is for	Enumeră paginile și rolul fiecăreia
+Live	Live
+Loading…	Se încarcă…
+Log out	Deconectare
+Low	Scăzută
+Main menu	Meniu principal
+Make new codes	Creează coduri noi
+Mar	mar.
+Mark as done	Marchează ca finalizat
+Marketing campaign	Campanie de marketing
+Maximize	Maximizează
+May	mai
+Me	Eu
+Member	Membru
+Members see every project and work on every task.	Membrii văd fiecare proiect și lucrează la fiecare sarcină.
+Milestone	Etapă
+Milestone added	Etapă adăugată
+Milestone changed	Etapă modificată
+Milestone deleted	Etapă ștearsă
+Milestone reached	Etapă atinsă
+Milestones	Etape
+Milestones mark the points that matter: a delivery, a launch, a review.	Etapele marchează punctele importante: o livrare, o lansare, o revizuire.
+Minimize	Minimizează
+Months	Luni
+My tasks	Sarcinile mele
+Name	Nume
+Name saved.	Nume salvat.
+New milestone	Etapă nouă
+New password	Parolă nouă
+New project	Proiect nou
+New recovery codes…	Coduri de recuperare noi…
+New task	Sarcină nouă
+Next: “{}” is on the board.	Urmează: „{}” este pe tablă.
+Next: “{}”, due {}.	Urmează: „{}”, termen {}.
+No date	Fără dată
+No milestone	Nicio etapă
+No projects yet.	Niciun proiect încă.
+No projects yet. Create the first one with +.	Niciun proiect încă. Creează primul cu +.
+No projects yet. Start one from a template above.	Niciun proiect încă. Începe unul dintr-un șablon de mai sus.
+No projects you can see yet.	Niciun proiect vizibil încă.
+No task matches these filters.	Nicio sarcină nu se potrivește acestor filtre.
+No tasks here yet.	Nicio sarcină aici încă.
+Nobody	Nimeni
+Nodalia	Nodalia
+Normal	Normal
+Nothing assigned to you is open. Well done.	Nu ai nicio sarcină deschisă atribuită. Bravo!
+Nothing has happened here yet.	Nu s-a întâmplat nimic aici încă.
+Nothing is open.	Nimic nu este deschis.
+Nothing matches.	Nimic nu se potrivește.
+Nothing of yours is due in the next seven days.	Nimic de-al tău nu are termen în următoarele șapte zile.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Nimic nu s-a finalizat în aceste săptămâni, deci nu există un ritm din care să se facă prognoza.
+Notifications	Notificări
+Notifications are not available on this desktop.	Notificările nu sunt disponibile pe acest desktop.
+Notifications never include a task's title or its project.	Notificările nu includ niciodată titlul unei sarcini sau proiectul ei.
+Nov	nov.
+Now	Acum
+Oct	oct.
+Of yours, overdue	Ale tale, întârziate
+Offer	Ofertă
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Activat. Conectarea cere un cod din aplicația de autentificare. Coduri de recuperare rămase: {}.
+Onboarding	Integrare în aplicație
+Only owners and admins can rename the workspace.	Doar proprietarii și administratorii pot redenumi spațiul de lucru.
+Only people with an invitation can register.	Doar persoanele cu invitație se pot înregistra.
+Only the workspace's owners and admins manage webhooks.	Doar proprietarii și administratorii spațiului de lucru gestionează webhookurile.
+Open tasks	Sarcini deschise
+Open tasks for you	Sarcini deschise pentru tine
+Open tasks, last 30 days	Sarcini deschise, ultimele 30 de zile
+Open the role	Deschide rolul
+Order the catering	Comandă catering
+Other devices	Alte dispozitive
+Overdue	Întârziat
+Overdue in the workspace	Întârziate în spațiul de lucru
+Overview	Prezentare generală
+Owner	Proprietar
+Panels and lists change at once, with no animation.	Panourile și listele se schimbă imediat, fără animație.
+Part of Nodalia · Enterprise	Parte din Nodalia · Enterprise
+Password	Parolă
+Password changed. Other devices were signed out.	Parola a fost schimbată. Celelalte dispozitive au fost deconectate.
+Paste the invitation code someone in the workspace sent you.	Lipește codul de invitație pe care ți l-a trimis cineva din spațiul de lucru.
+People	Persoane
+Pick a workspace first.	Alege mai întâi un spațiu de lucru.
+Plan	Plan
+Plan, build, launch: three milestones.	Planifică, construiește, lansează: trei etape.
+Points left	Puncte rămase
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Post-cuantic: cheile se convin cu ML-KEM-768 și X25519.
+Preferences	Preferințe
+Preparation	Pregătire
+Prepare the accounts and the desk	Pregătește conturile și biroul
+Prepare the announcement	Pregătește anunțul
+Prepare the images	Pregătește imaginile
+Priority	Prioritate
+Privacy	Confidențialitate
+Product launch	Lansare de produs
+Production	Producție
+Progress	Progres
+Progress review	Revizuirea progresului
+Project	Proiect
+Project archived	Proiect arhivat
+Project changed	Proiect modificat
+Project created	Proiect creat
+Project settings	Setările proiectului
+Project templates are written in the language chosen when the project is created.	Șabloanele de proiect sunt scrise în limba aleasă la crearea proiectului.
+Project view	Vizualizare proiect
+Projects	Proiecte
+Publish	Publică
+Quarter plan	Planul trimestrului
+Quit	Ieși
+Really leave	Chiar pleci
+Really remove	Chiar elimini
+Recent projects	Proiecte recente
+Recovery code	Cod de recuperare
+Redirect the old addresses	Redirecționează adresele vechi
+Reduce motion	Reduce animațiile
+Refresh	Reîmprospătează
+Registration is closed on this server.	Înregistrarea este închisă pe acest server.
+Remove	Elimină
+Removes your access for good. Your comments stay, under “Deleted account”.	Îți elimină definitiv accesul. Comentariile tale rămân, sub „Cont șters”.
+Rename	Redenumește
+Repeat	Repetă
+Repeat until	Repetă până la
+Report an issue	Raportează o problemă
+Report the results	Raportează rezultatele
+Restore	Restaurează
+Retrospective	Retrospectivă
+Review progress at the halfway point	Revizuiește progresul la jumătatea drumului
+Review the old content	Revizuiește conținutul vechi
+Revoke	Revocă
+Save	Salvează
+Save file	Salvează fișierul
+Save name	Salvează numele
+Save the open task	Salvează sarcina deschisă
+Saved {}.	Salvat: {}.
+Saving…	Se salvează…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Scanează acest cod cu o aplicație de autentificare (orice aplicație care suportă TOTP) sau scrie cheia. Apoi introdu cele șase cifre afișate.
+Schedule the posts	Programează postările
+Screen the applications	Selectează candidații
+Send	Trimite
+Send the invitations	Trimite invitațiile
+Send the invoice	Trimite factura
+Send the offer	Trimite oferta
+Send the welcome message	Trimite mesajul de bun venit
+Send this code to the people you are inviting. It is shown only once.	Trimite acest cod persoanelor pe care le inviți. Este afișat o singură dată.
+Sep	sept.
+Server	Server
+Set the budget	Stabilește bugetul
+Set up the room	Pregătește sala
+Share it with the team	Împărtășește-l cu echipa
+Show older activity	Arată activitatea mai veche
+Sign in	Conectare
+Sign in to Hito	Conectează-te la Hito
+Sign out everywhere else. This device stays signed in.	Deconectează-te de peste tot, în afară de acest dispozitiv, care rămâne conectat.
+Sign out other devices	Deconectează celelalte dispozitive
+Signed in as @{}.	Conectat ca @{}.
+Signed out of your other devices.	Ai fost deconectat de pe celelalte dispozitive.
+Signed out. Sign in again.	Ești deconectat. Conectează-te din nou.
+Signing key (optional)	Cheie de semnare (opțional)
+Someone	Cineva
+Someone changed this task while you were editing it. It shows their version now.	Cineva a modificat această sarcină cât ai editat-o. Acum afișează versiunea lor.
+Sort	Sortează
+Sprint planning	Planificarea sprintului
+Sprint review	Revizuirea sprintului
+Start a project	Pornește un proiect
+Start date	Data de început
+Start from	Pornește de la
+Start on	Începe la
+Status	Stare
+Stay	Rămâi
+Stay signed in on this computer	Rămâi conectat pe acest calculator
+Structure	Structură
+Structure, design and launch of a site.	Structura, designul și lansarea unui site.
+System	Sistem
+Task	Sarcină
+Task added	Sarcină adăugată
+Task assigned	Sarcină atribuită
+Task changed	Sarcină modificată
+Task completed	Sarcină finalizată
+Task deleted	Sarcină ștearsă
+Task moved	Sarcină mutată
+Task reopened	Sarcină redeschisă
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Titlurile sarcinilor, descrierile, listele de verificare, etichetele, comentariile și numele etapelor sunt criptate cap-coadă: doar dispozitivele echipei tale le pot citi. Serverul vede restul: numele proiectelor, cine este atribuit, stările, prioritățile, datele și jurnalul de activitate.
+Tasks	Sarcini
+Tasks done per week	Sarcini finalizate pe săptămână
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Sarcinile cu dată de început sau de termen apar aici ca bare. Dă-le date în panoul sarcinii.
+Tasks, milestones and progress for your company, on a server you run yourself.	Sarcinile, etapele și progresul companiei tale, pe un server pe care îl rulezi tu.
+Test it on a phone	Testează-l pe un telefon
+Test with five customers	Testează cu cinci clienți
+Thank the guests	Mulțumește oaspeților
+That already exists.	Există deja.
+That code is not valid. Check the time on this computer and try again.	Codul nu este valid. Verifică ora de pe acest calculator și încearcă din nou.
+That is not valid.	Nu este valid.
+That no longer exists, or you cannot see it.	Nu mai există sau nu o poți vedea.
+That project is no longer available.	Proiectul nu mai este disponibil.
+The address	Adresa
+The attachments	Atașamentele
+The checklist item	Elementul listei de verificare
+The comment	Comentariul
+The day	Ziua
+The description	Descrierea
+The desktop's own	Al desktopului
+The display name	Numele afișat
+The label	Eticheta
+The labels	Etichetele
+The milestone name	Numele etapei
+The old recovery codes stop working. Enter a code from your authenticator app.	Codurile de recuperare vechi nu mai funcționează. Introdu un cod din aplicația de autentificare.
+The password	Parola
+The password is not right.	Parola nu este corectă.
+The project name	Numele proiectului
+The project's description, milestones and tasks are end-to-end encrypted.	Descrierea proiectului, etapele și sarcinile sunt criptate cap-coadă.
+The search	Căutarea
+The secret	Secretul
+The server address is not valid.	Adresa serverului nu este validă.
+The server answered something unexpected. Is it running a compatible version of Hito?	Serverul a răspuns ceva neașteptat. Rulează o versiune compatibilă de Hito?
+The server failed. Try again later.	Serverul a eșuat. Încearcă din nou mai târziu.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Sarcina, lista ei de verificare și comentariile sunt șterse pentru toți. Nu poate fi anulat.
+The text	Textul
+The title	Titlul
+The token name	Numele tokenului
+The username	Numele de utilizator
+The workspace name	Numele spațiului de lucru
+Theme	Temă
+They join as	Se alătură ca
+This account uses two-step verification.	Acest cont folosește verificarea în doi pași.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Această adresă folosește http: parolele și tot ce vede serverul circulă necriptat. Folosește-o doar pe propriul calculator sau în propria rețea.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Nu poate fi anulat. Dacă ești singurul proprietar al unui spațiu de lucru, predă-l sau șterge-l mai întâi.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Acest dispozitiv nu are încă cheile acestui proiect. Ajung când un coleg cu acces deschide Hito.
+This server does not accept new accounts.	Acest server nu acceptă conturi noi.
+This server stopped accepting post-quantum keys it accepted before.	Acest server a încetat să accepte cheile post-cuantice pe care le accepta înainte.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Acest server a încetat să accepte cheile post-cuantice pe care le accepta înainte. Proiectele noi nu vor fi protejate până când nu este reparat.
+This week	Săptămâna aceasta
+Time format	Format oră
+Timeline	Cronologie
+Title	Titlu
+To do	De făcut
+Today	Azi
+Token name, e.g. Ágora	Nume token, de ex. Ágora
+Too many attempts. Wait a minute.	Prea multe încercări. Așteaptă un minut.
+Too many requests. Wait a moment and try again.	Prea multe cereri. Așteaptă puțin și încearcă din nou.
+Turn off	Oprește
+Turn off…	Oprește…
+Turn on	Pornește
+Turn on…	Pornește…
+Two-step verification	Verificare în doi pași
+Two-week sprint	Sprint de două săptămâni
+Type a command, a project or a task	Scrie o comandă, un proiect sau o sarcină
+Type your username (@{}) to confirm	Scrie numele de utilizator (@{}) pentru confirmare
+Type “{}” to confirm	Scrie „{}” pentru confirmare
+Unassigned	Neatribuit
+Unsaved changes	Modificări nesalvate
+Urgent	Urgent
+Use a recovery code	Folosește un cod de recuperare
+Use the authenticator app	Folosește aplicația de autentificare
+Username	Nume de utilizator
+Valid for	Valabil pentru
+Venue, guests and the day itself.	Locație, oaspeți și ziua în sine.
+Version {}	Versiunea {}
+View	Vizualizare
+Waiting for this project's keys	Se așteaptă cheile acestui proiect
+Walk through the tools	Parcurge uneltele
+Webhooks	Webhookuri
+Website	Site web
+Website redesign	Reproiectarea site-ului
+Website relaunch	Relansarea site-ului
+Weeks	Săptămâni
+What needs doing	Ce trebuie făcut
+What reaching it means (optional)	Ce înseamnă atingerea lui (opțional)
+What this project is for (optional)	Pentru ce este acest proiect (opțional)
+When a task is assigned to me	Când o sarcină mi se atribuie
+When it is off, the session ends when the app closes.	Când este oprită, sesiunea se încheie la închiderea aplicației.
+Where tasks stand	Cum stau sarcinile
+Window	Fereastră
+Window buttons	Butoanele ferestrei
+Without it, anyone with your password can sign in.	Fără ea, oricine cu parola ta se poate conecta.
+Workload	Volumul de lucru
+Workspace renamed.	Spațiu de lucru redenumit.
+Workspace settings	Setările spațiului de lucru
+Workspaces	Spații de lucru
+Wrap-up	Încheiere
+Write a comment	Scrie un comentariu
+Write and publish the job post	Scrie și publică anunțul postului
+Write how often it repeats as a number from 1 to 99.	Scrie cât de des se repetă ca număr de la 1 la 99.
+Write the brief	Scrie brieful
+Write the closing summary	Scrie rezumatul final
+Write the copy	Scrie textul
+Write the date as YYYY-MM-DD.	Scrie data în formatul AAAA-LL-ZZ.
+Write the estimate as a whole number.	Scrie estimarea ca număr întreg.
+You are not allowed to do that.	Nu ai voie să faci asta.
+You are the only owner. Make someone else an owner, or delete the workspace.	Ești singurul proprietar. Fă pe altcineva proprietar sau șterge spațiul de lucru.
+You lose access to its projects. Someone has to invite you again.	Pierzi accesul la proiectele lui. Cineva trebuie să te invite din nou.
+Your account was deleted.	Contul tău a fost șters.
+Your session ended. Sign in again.	Sesiunea ta s-a încheiat. Conectează-te din nou.
+a key package belongs to another device	o cheie de pachet aparține altui dispozitiv
+a key package is too large	o cheie de pachet este prea mare
+a limit was reached; delete something first	a fost atinsă o limită; șterge mai întâi ceva
+a new group starts at epoch 0	un grup nou începe la epoca 0
+an API token cannot do this; sign in with the app	un token API nu poate face asta; conectează-te cu aplicația
+authentication failed	autentificarea a eșuat
+days	zile
+design, backend	design, backend
+enter the code from your authenticator app	introdu codul din aplicația de autentificare
+guests can read and comment, not edit	oaspeții pot citi și comenta, dar nu pot edita
+guests cannot create projects	oaspeții nu pot crea proiecte
+it already exists	există deja
+log in to continue	conectează-te pentru a continua
+months	luni
+must not be empty	nu trebuie să fie gol
+never used	niciodată folosit
+not a valid key package	nu este o cheie de pachet validă
+not an MLS GroupInfo	nu este un MLS GroupInfo
+not an MLS message	nu este un mesaj MLS
+not found	nu a fost găsit
+not valid base64	base64 nevalid
+only owners and admins can change roles	doar proprietarii și administratorii pot schimba rolurile
+only owners and admins can rename the workspace	doar proprietarii și administratorii pot redenumi spațiul de lucru
+only the workspace owner can delete it	doar proprietarul spațiului de lucru îl poate șterge
+public_key is too long	public_key este prea lung
+register this session's device first	înregistrează mai întâi dispozitivul acestei sesiuni
+server initialization is not authorized or already completed	inițializarea serverului nu este autorizată sau a fost deja finalizată
+someone else changed it first; reload it and try again	altcineva l-a modificat primul; reîncarcă-l și încearcă din nou
+start again: the setup expired	începe din nou: configurarea a expirat
+storage failure	eșec de stocare
+that code is not valid	codul nu este valid
+that code is not valid; check the time on your device	codul nu este valid; verifică ora de pe dispozitiv
+that username is taken	numele de utilizator este deja luat
+the assignee cannot see this project	responsabilul nu poate vedea acest proiect
+the milestone is not in this project	etapa nu este în acest proiect
+the project's encryption moved on; catch up and try again	criptarea proiectului a avansat; actualizează-te și încearcă din nou
+the server failed; see its log	serverul a eșuat; vezi jurnalul său
+this invitation has expired or been used up	această invitație a expirat sau a fost folosită complet
+this key belongs to another account	această cheie aparține altui cont
+this project already has a group; join it	acest proiect are deja un grup; alătură-te lui
+too many devices	prea multe dispozitive
+too many key packages; publish fewer	prea multe pachete de chei; publică mai puține
+too many keys in one message	prea multe chei într-un singur mesaj
+too many requests; try again shortly	prea multe cereri; încearcă din nou în curând
+two-step verification disabled	verificarea în doi pași dezactivată
+two-step verification enabled	verificarea în doi pași activată
+two-step verification failed	verificarea în doi pași a eșuat
+two-step verification is already on	verificarea în doi pași este deja activată
+type the workspace's name exactly to confirm deleting it	scrie exact numele spațiului de lucru pentru a confirma ștergerea lui
+type your username exactly to confirm deleting the account	scrie exact numele de utilizator pentru a confirma ștergerea contului
+unexpected kind of MLS message	tip neașteptat de mesaj MLS
+used {}	folosit {}
+weeks	săptămâni
+years	ani
+you are the only owner: make someone else an owner or delete the workspace	ești singurul proprietar: fă pe altcineva proprietar sau șterge spațiul de lucru
+you cannot change your own role: ask another owner, or delete the workspace	nu îți poți schimba propriul rol: cere unui alt proprietar sau șterge spațiul de lucru
+you cannot give or take that role: only owners manage admins and owners	nu poți acorda sau lua acest rol: doar proprietarii gestionează administratorii și proprietarii
+you cannot remove this person	nu poți elimina această persoană
+you own a workspace: make someone else an owner, or delete the workspace, first	ești proprietarul unui spațiu de lucru: fă mai întâi pe altcineva proprietar sau șterge spațiul de lucru
+{} % done · {}	{} % gata · {}
+{} (you)	{} (tu)
+{} added a milestone	{} a adăugat o etapă
+{} added a task	{} a adăugat o sarcină
+{} archived the project	{} a arhivat proiectul
+{} assigned a task	{} a atribuit o sarcină
+{} changed a milestone	{} a modificat o etapă
+{} changed a task	{} a modificat o sarcină
+{} changed the project	{} a modificat proiectul
+{} commented on a task	{} a comentat o sarcină
+{} completed a task	{} a finalizat o sarcină
+{} contains characters that are not allowed	{} conține caractere care nu sunt permise
+{} created the project	{} a creat proiectul
+{} days ago	acum {} zile
+{} deleted a milestone	{} a șters o etapă
+{} deleted a task	{} a șters o sarcină
+{} is empty	{} este gol
+{} is too long (at most {} characters)	{} este prea lung (cel mult {} caractere)
+{} is too short (at least {} characters)	{} este prea scurt (cel puțin {} caractere)
+{} moved a task	{} a mutat o sarcină
+{} of {} done	{} din {} finalizate
+{} of {} tasks done	{} din {} sarcini finalizate
+{} overdue	{} întârziate
+{} pt	{} pt
+{} reopened a task	{} a redeschis o sarcină
+{} · up to {} people · until {}	{} · până la {} persoane · până la {}
+Ágora #product	Ágora #product

@@ -1,0 +1,595 @@
+1 day	1 день
+21 Dec 2026	21 груд. 2026
+30 days	30 днів
+7 days	7 днів
+A milestone was reached	Віху досягнуто
+A new colleague's first weeks.	Перші тижні нового колеги.
+A short cycle with a review at the end.	Короткий цикл із переглядом наприкінці.
+A task was assigned to you.	Вам призначено завдання.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Токен дає іншому застосунку («Ágora», скрипт) діяти від вашого імені: він бачить і змінює все, що можете ви. Відкличте його, коли він більше не потрібен.
+A workspace holds your company's projects and people.	Робочий простір містить проєкти й людей вашої компанії.
+API tokens	API-токени
+API tokens and webhooks	API-токени та вебхуки
+API tokens cannot manage API tokens	API-токенами не можна керувати через API-токени
+About Hito	Про Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Акцент, шрифти, значки та кнопки вікна походять із мови дизайну Nodalia.
+Account	Обліковий запис
+Acme Inc.	Acme Inc.
+Active projects	Активні проєкти
+Activity	Активність
+Add a blocker	Додати перешкоду
+Add a task	Додати завдання
+Add an item	Додати елемент
+Add details, links or notes	Додайте подробиці, посилання або нотатки
+Add milestone	Додати віху
+Add task	Додати завдання
+Add webhook	Додати вебхук
+Address	Адреса
+Admin	Адміністратор
+Agree on the first goals	Узгодьте перші цілі
+Agree on the goals and the date	Узгодьте цілі та строк
+Agree on what the role needs	Узгодьте, що потрібно ролі
+An empty board.	Порожня дошка.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Пристрій іншого учасника відкриє їх, щойно буде в мережі. До того часу тут нічого не можна прочитати чи змінити.
+Any assignee	Будь-який виконавець
+Any label	Будь-яка мітка
+Any priority	Будь-який пріоритет
+Anyone can create an account.	Створити обліковий запис може кожен.
+Appearance	Оформлення
+Apr	квіт.
+Archived	В архіві
+Archived (read-only for everyone)	В архіві (лише для читання для всіх)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Запитувати код із застосунку-автентифікатора під час входу, окрім пароля. Увімкнення вийде з ваших інших пристроїв.
+Assign an owner to each goal	Призначте власника кожній цілі
+Assignee	Виконавець
+At least 10 characters.	Щонайменше 10 символів.
+At {} tasks a week, the {} open ones are done around {}.	За {} завдань на тиждень відкриті {} буде закрито приблизно до {}.
+Attach files	Прикріпити файли
+Attachments ({})	Вкладення ({})
+Aug	серп.
+Back	Назад
+Back to sign in	Назад до входу
+Before day one	До першого дня
+Beta ready	Бета готова
+Blank project	Порожній проєкт
+Blocked	Заблоковано
+Blocked by	Заблоковано завданням
+Blocked tasks	Заблоковані завдання
+Board	Дошка
+Board order	Порядок на дошці
+Book the venue	Забронювати майданчик
+Both apply the next time Hito opens.	Обидва застосуються під час наступного відкриття Hito.
+Build	Збірка
+Build the first version	Зберіть першу версію
+Cancel	Скасувати
+Cannot reach the server. Check the address and your connection.	Не вдається з'єднатися з сервером. Перевірте адресу та з'єднання.
+Change password	Змінити пароль
+Changing it signs every other device out.	Зміна вийде з усіх інших пристроїв.
+Check for updates…	Перевірити оновлення…
+Check references	Перевірити посилання
+Checklist	Контрольний список
+Choose three goals	Виберіть три цілі
+Classical key agreement (X25519): not protected against quantum computers yet.	Класичний обмін ключами (X25519): поки не захищений від квантових комп'ютерів.
+Clear filters	Скинути фільтри
+Client project	Клієнтський проєкт
+Client review	Перевірка клієнтом
+Close	Закрити
+Close the task or this view	Закрити завдання або цей вигляд
+Code from your authenticator app	Код із застосунку-автентифікатора
+Command	Команда
+Command palette	Палітра команд
+Commands	Команди
+Comment	Коментар
+Comment added	Коментар додано
+Comments ({})	Коментарі ({})
+Compact layout	Компактне компонування
+Completing the task makes the next one.	Завершення завдання створює наступне.
+Confirm the scope and budget	Узгодьте обсяг і бюджет
+Connected	Під'єднано
+Connecting…	Під'єднання…
+Continue	Продовжити
+Copied.	Скопійовано.
+Copy	Копіювати
+Copy code	Копіювати код
+Copy it now: it is shown only once.	Скопіюйте зараз: показується лише раз.
+Could not save on this computer: {}	Не вдалося зберегти на цьому комп'ютері: {}
+Could not use the file: {}	Не вдалося використати файл: {}
+Create	Створити
+Create a project first, then add its tasks.	Спершу створіть проєкт, а потім додайте до нього завдання.
+Create a workspace	Створити робочий простір
+Create a workspace for your company, or join one with an invitation code.	Створіть робочий простір для своєї компанії або приєднайтеся до наявного за кодом запрошення.
+Create account	Створити обліковий запис
+Create an account	Створити обліковий запис
+Create invitation	Створити запрошення
+Create project	Створити проєкт
+Create token	Створити токен
+Credits	Подяки
+Current password	Поточний пароль
+Daily check-ins	Щоденні відмітки
+Dark	Темна
+Date format	Формат дати
+Days	Дні
+Dec	груд.
+Define the audience and the message	Визначте аудиторію та повідомлення
+Delete	Видалити
+Delete account	Видалити обліковий запис
+Delete account…	Видалити обліковий запис…
+Delete comment	Видалити коментар
+Delete milestone	Видалити віху
+Delete my account	Видалити мій обліковий запис
+Delete task	Видалити завдання
+Delete this milestone?	Видалити цю віху?
+Delete this task?	Видалити це завдання?
+Delete workspace	Видалити робочий простір
+Delete workspace…	Видалити робочий простір…
+Delivery	Доставка
+Demo	Демо
+Description	Опис
+Design	Дизайн
+Design the main pages	Спроєктуйте головні сторінки
+Disconnected. Retrying in {} s.	З'єднання втрачено. Повтор через {} с.
+Display name	Відображуване ім'я
+Does not repeat	Не повторюється
+Done	Готово
+Done across projects	Готово в усіх проєктах
+Done this week	Готово цього тижня
+Drop what is not working	Приберіть те, що не працює
+Due date	Строк
+Due soon	Незабаром строк
+Edit milestone	Редагувати віху
+Encrypting and uploading…	Шифрування й завантаження…
+Encryption failed: {}	Помилка шифрування: {}
+Estimate	Оцінка
+Estimate (points)	Оцінка (бали)
+Event	Подія
+Every (in {})	Кожні (через {})
+Every day	Щодня
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Усі пристрої тут підтримують постквантове шифрування, але цей проєкт ще використовує класичне.
+Every month	Щомісяця
+Every project	Усі проєкти
+Every week	Щотижня
+Every weekday	Щобудня
+Every year	Щороку
+Everything	Усе
+Everything assigned to you, in every project.	Усе, що призначено вам, у всіх проєктах.
+Feb	лют.
+File	Файл
+Filter tasks	Фільтрувати завдання
+Filter tasks by title or label	Фільтрувати завдання за назвою або міткою
+Final changes	Фінальні правки
+First delivery	Перша поставка
+First month	Перший місяць
+First week	Перший тиждень
+From the job post to the first day.	Від опису вакансії до першого дня.
+From the kickoff to the handover.	Від старту до передачі.
+Go to	Перейти до
+Goals	Цілі
+Goals, work and review for three months.	Цілі, робота та перегляд на три місяці.
+Group by	Групувати за
+Guest	Гість
+Guests cannot create projects. Ask an admin of the workspace.	Гості не можуть створювати проєкти. Попросіть адміністратора робочого простору.
+Guests see only the projects you add them to, and can comment there.	Гості бачать лише проєкти, до яких ви їх додасте, і можуть там коментувати.
+Guests who can see this project	Гості, які бачать цей проєкт
+Handover	Передача
+Hello, {}	Привіт, {}
+Hello, {}.	Привіт, {}.
+High	Високий
+High contrast	Висока контрастність
+Hiring	Найм
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito надсилає кожну зміну на адресу, підписану секретом. В Ágora додайте вхідний вебхук Hito до каналу й вставте його адресу сюди.
+Hold the interviews	Провести співбесіди
+Hold the one-month check-in	Провести перевірку через місяць
+Home	Головна
+How many people may use it	Скільки людей може користуватися
+Idea	Ідея
+Idea, production and the weeks it runs.	Ідея, виробництво і тижні, за які це відбувається.
+In progress	У роботі
+In review	На перевірці
+Insights	Аналітика
+Insights appear once the project has tasks.	Аналітика з'явиться, коли в проєкті будуть завдання.
+Interface language	Мова інтерфейсу
+Interface size	Розмір інтерфейсу
+Interviews	Співбесіди
+Introduce the team	Познайомити з командою
+Invitation code	Код запрошення
+Invitation code (if you have one)	Код запрошення (якщо є)
+Invite people	Запросити людей
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Його проєкти, завдання й коментарі буде видалено для всіх. Це не можна скасувати.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Його завдання залишаться в проєкті без віхи. Це не можна скасувати.
+Jan	січ.
+Join	Приєднатися
+Join a workspace	Приєднатися до робочого простору
+Jul	лип.
+Jun	черв.
+Keep	Залишити
+Keep me signed in on this computer	Залишатися ввійшовши на цьому комп'ютері
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Збережіть ці коди відновлення в надійному місці. Кожен дає змогу ввійти один раз, якщо ви втратите застосунок-автентифікатор. Вони показуються лише зараз.
+Keyboard shortcuts	Комбінації клавіш
+Kickoff	Старт
+Kickoff meeting	Зустріч на початку роботи
+Labels	Мітки
+Language	Мова
+Language and time	Мова й час
+Later	Пізніше
+Launch	Запуск
+Leave or delete	Покинути або видалити
+Leave workspace	Покинути робочий простір
+Less room between rows and controls.	Менше місця між рядками й елементами керування.
+Light	Світла
+List	Список
+List the pages and what each is for	Перелічіть сторінки й призначення кожної
+Live	Наживо
+Loading…	Завантаження…
+Log out	Вийти
+Low	Низька
+Main menu	Головне меню
+Make new codes	Створити нові коди
+Mar	бер.
+Mark as done	Позначити як виконане
+Marketing campaign	Маркетингова кампанія
+Maximize	Розгорнути
+May	трав.
+Me	Я
+Member	Учасник
+Members see every project and work on every task.	Учасники бачать усі проєкти й працюють над будь-якими завданнями.
+Milestone	Віха
+Milestone added	Віху додано
+Milestone changed	Віху змінено
+Milestone deleted	Віху видалено
+Milestone reached	Віху досягнуто
+Milestones	Віхи
+Milestones mark the points that matter: a delivery, a launch, a review.	Віхи позначають важливі точки: поставку, запуск, перегляд.
+Minimize	Згорнути
+Months	Місяці
+My tasks	Мої завдання
+Name	Ім'я
+Name saved.	Назву збережено.
+New milestone	Нова віха
+New password	Новий пароль
+New project	Новий проєкт
+New recovery codes…	Нові коди відновлення…
+New task	Нове завдання
+Next: “{}” is on the board.	Далі: «{}» на дошці.
+Next: “{}”, due {}.	Далі: «{}», строк {}.
+No date	Без дати
+No milestone	Немає віхи
+No projects yet.	Проєктів ще немає.
+No projects yet. Create the first one with +.	Проєктів ще немає. Створіть перший кнопкою +.
+No projects yet. Start one from a template above.	Проєктів ще немає. Почніть із шаблону вгорі.
+No projects you can see yet.	Ви ще не бачите жодного проєкту.
+No task matches these filters.	Жодне завдання не відповідає цим фільтрам.
+No tasks here yet.	Завдань тут ще немає.
+Nobody	Нікого
+Nodalia	Nodalia
+Normal	Звичайний
+Nothing assigned to you is open. Well done.	Нічого з призначеного вам не відкрито. Чудова робота.
+Nothing has happened here yet.	Тут ще нічого не відбувалося.
+Nothing is open.	Нічого не відкрито.
+Nothing matches.	Нічого не підходить.
+Nothing of yours is due in the next seven days.	Протягом наступних семи днів у вас нічого не спливає.
+Nothing was finished in these weeks, so there is no pace to forecast from.	За ці тижні нічого не завершено, тож темп прогнозувати ні з чого.
+Notifications	Сповіщення
+Notifications are not available on this desktop.	Сповіщення недоступні на цьому комп'ютері.
+Notifications never include a task's title or its project.	Сповіщення ніколи не містять назву завдання чи проєкту.
+Nov	лист.
+Now	Зараз
+Oct	жовт.
+Of yours, overdue	Ваші, прострочені
+Offer	Пропозиція
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Увімкнено. Вхід вимагає код із застосунку-автентифікатора. Залишилось кодів відновлення: {}.
+Onboarding	Ознайомлення
+Only owners and admins can rename the workspace.	Перейменовувати робочий простір можуть лише власники й адміністратори.
+Only people with an invitation can register.	Реєструватися можуть лише люди із запрошенням.
+Only the workspace's owners and admins manage webhooks.	Вебхуками керують лише власники й адміністратори робочого простору.
+Open tasks	Відкриті завдання
+Open tasks for you	Ваші відкриті завдання
+Open tasks, last 30 days	Відкриті завдання за останні 30 днів
+Open the role	Відкрити роль
+Order the catering	Замовити кейтеринг
+Other devices	Інші пристрої
+Overdue	Прострочено
+Overdue in the workspace	Прострочено в робочому просторі
+Overview	Огляд
+Owner	Власник
+Panels and lists change at once, with no animation.	Панелі та списки змінюються одразу, без анімації.
+Part of Nodalia · Enterprise	Частина Nodalia · Enterprise
+Password	Пароль
+Password changed. Other devices were signed out.	Пароль змінено. Інші пристрої вийшли з системи.
+Paste the invitation code someone in the workspace sent you.	Вставте код запрошення, який вам надіслав хтось із робочого простору.
+People	Люди
+Pick a workspace first.	Спершу виберіть робочий простір.
+Plan	План
+Plan, build, launch: three milestones.	План, створення, запуск: три віхи.
+Points left	Залишилось балів
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Постквантове: ключі узгоджуються через ML-KEM-768 і X25519.
+Preferences	Налаштування
+Preparation	Підготовка
+Prepare the accounts and the desk	Підготуйте облікові записи й робоче місце
+Prepare the announcement	Підготуйте оголошення
+Prepare the images	Підготуйте зображення
+Priority	Пріоритет
+Privacy	Приватність
+Product launch	Запуск продукту
+Production	Продакшн
+Progress	Прогрес
+Progress review	Перегляд прогресу
+Project	Проєкт
+Project archived	Проєкт в архіві
+Project changed	Проєкт змінено
+Project created	Проєкт створено
+Project settings	Налаштування проєкту
+Project templates are written in the language chosen when the project is created.	Шаблони проєктів написані мовою, обраною під час створення проєкту.
+Project view	Вигляд проєкту
+Projects	Проєкти
+Publish	Опублікувати
+Quarter plan	План на квартал
+Quit	Вихід
+Really leave	Справді покинути
+Really remove	Справді видалити
+Recent projects	Нещодавні проєкти
+Recovery code	Код відновлення
+Redirect the old addresses	Перенаправити старі адреси
+Reduce motion	Зменшити рух
+Refresh	Оновити
+Registration is closed on this server.	На цьому сервері реєстрацію закрито.
+Remove	Видалити
+Removes your access for good. Your comments stay, under “Deleted account”.	Назавжди забирає ваш доступ. Ваші коментарі залишаться під підписом «Видалений обліковий запис».
+Rename	Перейменувати
+Repeat	Повторювати
+Repeat until	Повторювати до
+Report an issue	Повідомити про проблему
+Report the results	Повідомити результати
+Restore	Відновити
+Retrospective	Ретроспектива
+Review progress at the halfway point	Перегляд прогресу на півдорозі
+Review the old content	Перевірити старий вміст
+Revoke	Відкликати
+Save	Зберегти
+Save file	Зберегти файл
+Save name	Зберегти назву
+Save the open task	Зберегти відкрите завдання
+Saved {}.	Збережено: {}.
+Saving…	Збереження…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Відскануйте цей код застосунком-автентифікатором (будь-яким, що підтримує TOTP), або введіть ключ. Потім введіть шість цифр, які він покаже.
+Schedule the posts	Запланувати публікації
+Screen the applications	Розглянути заявки
+Send	Надіслати
+Send the invitations	Розіслати запрошення
+Send the invoice	Надіслати рахунок
+Send the offer	Надіслати пропозицію
+Send the welcome message	Надіслати привітальне повідомлення
+Send this code to the people you are inviting. It is shown only once.	Надішліть цей код людям, яких запрошуєте. Він показується лише один раз.
+Sep	вер.
+Server	Сервер
+Set the budget	Задати бюджет
+Set up the room	Підготуйте кімнату
+Share it with the team	Поділіться з командою
+Show older activity	Показати давнішу активність
+Sign in	Увійти
+Sign in to Hito	Увійти в Hito
+Sign out everywhere else. This device stays signed in.	Вийти всюди, крім цього пристрою. Цей пристрій залишиться ввійденим.
+Sign out other devices	Вийти на інших пристроях
+Signed in as @{}.	Вхід виконано як @{}.
+Signed out of your other devices.	Ви вийшли на інших пристроях.
+Signed out. Sign in again.	Ви вийшли з системи. Увійдіть знову.
+Signing key (optional)	Ключ підпису (необов'язково)
+Someone	Хтось
+Someone changed this task while you were editing it. It shows their version now.	Хтось змінив це завдання, поки ви його редагували. Тепер показано його версію.
+Sort	Сортування
+Sprint planning	Планування спринту
+Sprint review	Огляд спринту
+Start a project	Почати проєкт
+Start date	Дата початку
+Start from	Почати з
+Start on	Почати
+Status	Статус
+Stay	Залишитися
+Stay signed in on this computer	Залишатися ввійденим на цьому комп'ютері
+Structure	Структура
+Structure, design and launch of a site.	Структура, дизайн і запуск сайту.
+System	Система
+Task	Завдання
+Task added	Завдання додано
+Task assigned	Завдання призначено
+Task changed	Завдання змінено
+Task completed	Завдання виконано
+Task deleted	Завдання видалено
+Task moved	Завдання переміщено
+Task reopened	Завдання знову відкрито
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Назви завдань, описи, контрольні списки, мітки, коментарі та назви віх захищені наскрізним шифруванням: читати їх можуть лише пристрої вашої команди. Сервер бачить решту: назви проєктів, хто призначений, статуси, пріоритети, дати й журнал активності.
+Tasks	Завдання
+Tasks done per week	Виконані завдання за тиждень
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Завдання з датою початку або строком відображаються тут смужками. Вкажіть дати в панелі завдання.
+Tasks, milestones and progress for your company, on a server you run yourself.	Завдання, віхи та прогрес вашої компанії на сервері, яким ви керуєте самі.
+Test it on a phone	Перевірте на телефоні
+Test with five customers	Перевірте з п'ятьма клієнтами
+Thank the guests	Подякуйте гостям
+That already exists.	Це вже існує.
+That code is not valid. Check the time on this computer and try again.	Цей код недійсний. Перевірте час на цьому комп'ютері й спробуйте знову.
+That is not valid.	Це недійсно.
+That no longer exists, or you cannot see it.	Цього більше немає або ви не можете це бачити.
+That project is no longer available.	Цей проєкт більше не доступний.
+The address	Адреса
+The attachments	Вкладення
+The checklist item	Пункт контрольного списку
+The comment	Коментар
+The day	День
+The description	Опис
+The desktop's own	Системний
+The display name	Відображуване ім'я
+The label	Мітка
+The labels	Мітки
+The milestone name	Назва віхи
+The old recovery codes stop working. Enter a code from your authenticator app.	Старі коди відновлення перестануть працювати. Введіть код із застосунку-автентифікатора.
+The password	Пароль
+The password is not right.	Пароль неправильний.
+The project name	Назва проєкту
+The project's description, milestones and tasks are end-to-end encrypted.	Опис проєкту, віхи й завдання захищені наскрізним шифруванням.
+The search	Пошук
+The secret	Секрет
+The server address is not valid.	Адреса сервера недійсна.
+The server answered something unexpected. Is it running a compatible version of Hito?	Сервер відповів неочікувано. Чи працює на ньому сумісна версія Hito?
+The server failed. Try again later.	Помилка сервера. Спробуйте пізніше.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Завдання, його контрольний список і коментарі буде видалено для всіх. Це не можна скасувати.
+The text	Текст
+The title	Заголовок
+The token name	Назва токена
+The username	Ім'я користувача
+The workspace name	Назва робочого простору
+Theme	Тема
+They join as	Приєднуються як
+This account uses two-step verification.	Цей обліковий запис використовує двоетапну перевірку.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Ця адреса використовує http: паролі й усе, що бачить сервер, передаються без шифрування. Використовуйте її лише на своєму комп'ютері або в своїй мережі.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Це не можна скасувати. Якщо ви єдиний власник робочого простору, спершу передайте його або видаліть.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	У цього пристрою ще немає ключів цього проєкту. Вони надійдуть, коли колега з доступом відкриє Hito.
+This server does not accept new accounts.	Цей сервер не приймає нових облікових записів.
+This server stopped accepting post-quantum keys it accepted before.	Цей сервер перестав приймати постквантові ключі, які приймав раніше.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Цей сервер перестав приймати постквантові ключі, які приймав раніше. Нові проєкти не будуть захищені, доки це не виправлять.
+This week	Цей тиждень
+Time format	Формат часу
+Timeline	Хронологія
+Title	Заголовок
+To do	До виконання
+Today	Сьогодні
+Token name, e.g. Ágora	Назва токена, наприклад Ágora
+Too many attempts. Wait a minute.	Забагато спроб. Зачекайте хвилину.
+Too many requests. Wait a moment and try again.	Забагато запитів. Зачекайте трохи й спробуйте знову.
+Turn off	Вимкнути
+Turn off…	Вимкнути…
+Turn on	Увімкнути
+Turn on…	Увімкнути…
+Two-step verification	Двоетапна перевірка
+Two-week sprint	Двотижневий спринт
+Type a command, a project or a task	Введіть команду, проєкт або завдання
+Type your username (@{}) to confirm	Введіть ім'я користувача (@{}) для підтвердження
+Type “{}” to confirm	Введіть «{}» для підтвердження
+Unassigned	Не призначено
+Unsaved changes	Незбережені зміни
+Urgent	Терміново
+Use a recovery code	Використати код відновлення
+Use the authenticator app	Використати застосунок-автентифікатор
+Username	Ім'я користувача
+Valid for	Дійсний
+Venue, guests and the day itself.	Місце проведення, гості та сам день.
+Version {}	Версія {}
+View	Вигляд
+Waiting for this project's keys	Очікування ключів цього проєкту
+Walk through the tools	Пройдіться по інструментах
+Webhooks	Вебхуки
+Website	Сайт
+Website redesign	Новий дизайн сайту
+Website relaunch	Повторний запуск сайту
+Weeks	Тижні
+What needs doing	Що треба зробити
+What reaching it means (optional)	Що означає досягнення (необов'язково)
+What this project is for (optional)	Для чого цей проєкт (необов'язково)
+When a task is assigned to me	Коли завдання призначено мені
+When it is off, the session ends when the app closes.	Якщо вимкнено, сеанс завершиться після закриття застосунку.
+Where tasks stand	Стан завдань
+Window	Вікно
+Window buttons	Кнопки вікна
+Without it, anyone with your password can sign in.	Без цього будь-хто з вашим паролем може ввійти.
+Workload	Навантаження
+Workspace renamed.	Робочий простір перейменовано.
+Workspace settings	Налаштування робочого простору
+Workspaces	Робочі простори
+Wrap-up	Завершення
+Write a comment	Написати коментар
+Write and publish the job post	Написати й опублікувати опис вакансії
+Write how often it repeats as a number from 1 to 99.	Вкажіть, як часто це повторюється, числом від 1 до 99.
+Write the brief	Написати бриф
+Write the closing summary	Написати підсумок
+Write the copy	Написати тексти
+Write the date as YYYY-MM-DD.	Вкажіть дату у форматі РРРР-ММ-ДД.
+Write the estimate as a whole number.	Вкажіть оцінку цілим числом.
+You are not allowed to do that.	Вам не дозволено це робити.
+You are the only owner. Make someone else an owner, or delete the workspace.	Ви єдиний власник. Призначте іншого власника або видаліть робочий простір.
+You lose access to its projects. Someone has to invite you again.	Ви втратите доступ до його проєктів. Комусь доведеться запросити вас знову.
+Your account was deleted.	Ваш обліковий запис видалено.
+Your session ended. Sign in again.	Ваш сеанс завершився. Увійдіть знову.
+a key package belongs to another device	пакет ключів належить іншому пристрою
+a key package is too large	пакет ключів завеликий
+a limit was reached; delete something first	досягнуто ліміт; спершу щось видаліть
+a new group starts at epoch 0	нова група починається з епохи 0
+an API token cannot do this; sign in with the app	API-токен цього не може; увійдіть через застосунок
+authentication failed	автентифікацію не пройдено
+days	днів
+design, backend	дизайн, бекенд
+enter the code from your authenticator app	введіть код із застосунку-автентифікатора
+guests can read and comment, not edit	гості можуть читати й коментувати, але не редагувати
+guests cannot create projects	гості не можуть створювати проєкти
+it already exists	уже існує
+log in to continue	увійдіть, щоб продовжити
+months	місяців
+must not be empty	не повинно бути порожнім
+never used	ніколи не використовувалося
+not a valid key package	недійсний пакет ключів
+not an MLS GroupInfo	не MLS GroupInfo
+not an MLS message	не повідомлення MLS
+not found	не знайдено
+not valid base64	недійсний base64
+only owners and admins can change roles	змінювати ролі можуть лише власники й адміністратори
+only owners and admins can rename the workspace	перейменувати робочий простір можуть лише власники й адміністратори
+only the workspace owner can delete it	видалити його може лише власник робочого простору
+public_key is too long	public_key занадто довгий
+register this session's device first	спершу зареєструйте пристрій цього сеансу
+server initialization is not authorized or already completed	ініціалізація сервера не авторизована або вже завершена
+someone else changed it first; reload it and try again	хтось уже змінив це раніше; перезавантажте й спробуйте знову
+start again: the setup expired	почніть знову: час налаштування минув
+storage failure	збій сховища
+that code is not valid	цей код недійсний
+that code is not valid; check the time on your device	цей код недійсний; перевірте час на вашому пристрої
+that username is taken	це ім'я користувача вже зайняте
+the assignee cannot see this project	призначений не може бачити цей проєкт
+the milestone is not in this project	віхи немає в цьому проєкті
+the project's encryption moved on; catch up and try again	шифрування проєкту змінилося; оновіть і спробуйте знову
+the server failed; see its log	збій сервера; дивіться журнал
+this invitation has expired or been used up	це запрошення минуло або вичерпане
+this key belongs to another account	цей ключ належить іншому обліковому запису
+this project already has a group; join it	у цього проєкту вже є група; приєднайтеся до неї
+too many devices	забагато пристроїв
+too many key packages; publish fewer	забагато пакетів ключів; публікуйте менше
+too many keys in one message	забагато ключів в одному повідомленні
+too many requests; try again shortly	забагато запитів; спробуйте трохи пізніше
+two-step verification disabled	двоетапну перевірку вимкнено
+two-step verification enabled	двоетапну перевірку увімкнено
+two-step verification failed	збій двоетапної перевірки
+two-step verification is already on	двоетапну перевірку вже увімкнено
+type the workspace's name exactly to confirm deleting it	щоб підтвердити видалення, введіть назву робочого простору точно
+type your username exactly to confirm deleting the account	щоб підтвердити видалення облікового запису, введіть ім'я користувача точно
+unexpected kind of MLS message	неочікуваний тип повідомлення MLS
+used {}	використано {}
+weeks	тижнів
+years	років
+you are the only owner: make someone else an owner or delete the workspace	ви єдиний власник: призначте іншого власника або спершу видаліть робочий простір
+you cannot change your own role: ask another owner, or delete the workspace	не можна змінити власну роль: попросіть іншого власника або видаліть робочий простір
+you cannot give or take that role: only owners manage admins and owners	не можна видати або забрати цю роль: адміністраторів і власників призначають лише власники
+you cannot remove this person	цю людину не можна видалити
+you own a workspace: make someone else an owner, or delete the workspace, first	ви володієте робочим простором: спершу призначте іншого власника або видаліть робочий простір
+{} % done · {}	{} % готово · {}
+{} (you)	{} (ви)
+{} added a milestone	{} додав(ла) віху
+{} added a task	{} додав(ла) завдання
+{} archived the project	{} заархівував(ла) проєкт
+{} assigned a task	{} призначив(ла) завдання
+{} changed a milestone	{} змінив(ла) віху
+{} changed a task	{} змінив(ла) завдання
+{} changed the project	{} змінив(ла) проєкт
+{} commented on a task	{} прокоментував(ла) завдання
+{} completed a task	{} виконав(ла) завдання
+{} contains characters that are not allowed	{} містить недопустимі символи
+{} created the project	{} створив(ла) проєкт
+{} days ago	{} дн. тому
+{} deleted a milestone	{} видалив(ла) віху
+{} deleted a task	{} видалив(ла) завдання
+{} is empty	{} порожньо
+{} is too long (at most {} characters)	{} задовгий (не більше {} символів)
+{} is too short (at least {} characters)	{} закороткий (щонайменше {} символів)
+{} moved a task	{} переніс(ла) завдання
+{} of {} done	{} з {} готово
+{} of {} tasks done	{} з {} завдань виконано
+{} overdue	{} прострочено
+{} pt	{} пт
+{} reopened a task	{} знову відкрив(ла) завдання
+{} · up to {} people · until {}	{} · до {} людей · до {}
+Ágora #product	Ágora #продукт

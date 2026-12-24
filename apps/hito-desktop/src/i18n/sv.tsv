@@ -1,0 +1,595 @@
+1 day	1 dag
+21 Dec 2026	21 dec 2026
+30 days	30 dagar
+7 days	7 dagar
+A milestone was reached	En milstolpe har nåtts
+A new colleague's first weeks.	En ny kollegas första veckor.
+A short cycle with a review at the end.	En kort cykel med en granskning i slutet.
+A task was assigned to you.	En uppgift har tilldelats dig.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	En token låter en annan app (Ágora, ett skript) agera som du: den ser och ändrar det du kan. Återkalla den när den inte längre behövs.
+A workspace holds your company's projects and people.	En arbetsyta innehåller ditt företags projekt och personer.
+API tokens	API-tokens
+API tokens and webhooks	API-tokens och webhooks
+API tokens cannot manage API tokens	API-tokens kan inte hantera API-tokens
+About Hito	Om Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accent, typsnitt, ikoner och fönsterkontroller kommer från Nodalia Design Language.
+Account	Konto
+Acme Inc.	Acme Inc.
+Active projects	Aktiva projekt
+Activity	Aktivitet
+Add a blocker	Lägg till ett hinder
+Add a task	Lägg till en uppgift
+Add an item	Lägg till ett objekt
+Add details, links or notes	Lägg till detaljer, länkar eller anteckningar
+Add milestone	Lägg till milstolpe
+Add task	Lägg till uppgift
+Add webhook	Lägg till webhook
+Address	Adress
+Admin	Administratör
+Agree on the first goals	Enas om de första målen
+Agree on the goals and the date	Enas om målen och datumet
+Agree on what the role needs	Enas om vad rollen kräver
+An empty board.	En tom tavla.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	En annan medlems enhet delar dem så snart den är online. Inget här kan läsas eller ändras förrän dess.
+Any assignee	Valfri ansvarig
+Any label	Valfri etikett
+Any priority	Valfri prioritet
+Anyone can create an account.	Vem som helst kan skapa ett konto.
+Appearance	Utseende
+Apr	apr
+Archived	Arkiverad
+Archived (read-only for everyone)	Arkiverad (skrivskyddad för alla)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Be om en kod från en autentiseringsapp när du loggar in, utöver lösenordet. Om du slår på det loggas dina andra enheter ut.
+Assign an owner to each goal	Tilldela en ägare till varje mål
+Assignee	Ansvarig
+At least 10 characters.	Minst 10 tecken.
+At {} tasks a week, the {} open ones are done around {}.	Med {} uppgifter i veckan är de {} öppna klara runt {}.
+Attach files	Bifoga filer
+Attachments ({})	Bilagor ({})
+Aug	aug
+Back	Tillbaka
+Back to sign in	Tillbaka till inloggning
+Before day one	Före första dagen
+Beta ready	Beta klar
+Blank project	Tomt projekt
+Blocked	Blockerad
+Blocked by	Blockerad av
+Blocked tasks	Blockerade uppgifter
+Board	Tavla
+Board order	Tavelordning
+Book the venue	Boka lokalen
+Both apply the next time Hito opens.	Båda gäller nästa gång Hito öppnas.
+Build	Bygg
+Build the first version	Bygg första versionen
+Cancel	Avbryt
+Cannot reach the server. Check the address and your connection.	Kan inte nå servern. Kontrollera adressen och din anslutning.
+Change password	Byt lösenord
+Changing it signs every other device out.	Om du ändrar det loggas alla andra enheter ut.
+Check for updates…	Sök efter uppdateringar…
+Check references	Kontrollera referenser
+Checklist	Checklista
+Choose three goals	Välj tre mål
+Classical key agreement (X25519): not protected against quantum computers yet.	Klassisk nyckelutbyte (X25519): ännu inte skyddad mot kvantdatorer.
+Clear filters	Rensa filter
+Client project	Kundprojekt
+Client review	Kundgranskning
+Close	Stäng
+Close the task or this view	Stäng uppgiften eller den här vyn
+Code from your authenticator app	Kod från din autentiseringsapp
+Command	Kommando
+Command palette	Kommandopalett
+Commands	Kommandon
+Comment	Kommentar
+Comment added	Kommentar tillagd
+Comments ({})	Kommentarer ({})
+Compact layout	Kompakt layout
+Completing the task makes the next one.	När uppgiften är klar skapas nästa.
+Confirm the scope and budget	Bekräfta omfattning och budget
+Connected	Ansluten
+Connecting…	Ansluter…
+Continue	Fortsätt
+Copied.	Kopierat.
+Copy	Kopiera
+Copy code	Kopiera kod
+Copy it now: it is shown only once.	Kopiera den nu: den visas bara en gång.
+Could not save on this computer: {}	Kunde inte spara på den här datorn: {}
+Could not use the file: {}	Kunde inte använda filen: {}
+Create	Skapa
+Create a project first, then add its tasks.	Skapa först ett projekt och lägg sedan till dess uppgifter.
+Create a workspace	Skapa en arbetsyta
+Create a workspace for your company, or join one with an invitation code.	Skapa en arbetsyta för ditt företag, eller gå med i en med en inbjudningskod.
+Create account	Skapa konto
+Create an account	Skapa ett konto
+Create invitation	Skapa inbjudan
+Create project	Skapa projekt
+Create token	Skapa token
+Credits	Medverkande
+Current password	Nuvarande lösenord
+Daily check-ins	Dagliga avstämningar
+Dark	Mörk
+Date format	Datumformat
+Days	Dagar
+Dec	dec
+Define the audience and the message	Definiera målgruppen och budskapet
+Delete	Ta bort
+Delete account	Ta bort konto
+Delete account…	Ta bort konto…
+Delete comment	Ta bort kommentar
+Delete milestone	Ta bort milstolpe
+Delete my account	Ta bort mitt konto
+Delete task	Ta bort uppgift
+Delete this milestone?	Ta bort den här milstolpen?
+Delete this task?	Ta bort den här uppgiften?
+Delete workspace	Ta bort arbetsyta
+Delete workspace…	Ta bort arbetsyta…
+Delivery	Leverans
+Demo	Demo
+Description	Beskrivning
+Design	Design
+Design the main pages	Designa huvudsidorna
+Disconnected. Retrying in {} s.	Frånkopplad. Försöker igen om {} s.
+Display name	Visningsnamn
+Does not repeat	Upprepas inte
+Done	Klar
+Done across projects	Klara i projekt
+Done this week	Klara den här veckan
+Drop what is not working	Släpp det som inte fungerar
+Due date	Förfallodatum
+Due soon	Förfaller snart
+Edit milestone	Redigera milstolpe
+Encrypting and uploading…	Krypterar och laddar upp…
+Encryption failed: {}	Krypteringen misslyckades: {}
+Estimate	Uppskattning
+Estimate (points)	Uppskattning (poäng)
+Event	Händelse
+Every (in {})	Varje (om {})
+Every day	Varje dag
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Alla enheter här stödjer kvantssäker kryptering, men det här projektet använder fortfarande det klassiska.
+Every month	Varje månad
+Every project	Varje projekt
+Every week	Varje vecka
+Every weekday	Varje vardag
+Every year	Varje år
+Everything	Allt
+Everything assigned to you, in every project.	Allt som är tilldelat dig, i alla projekt.
+Feb	feb
+File	Arkiv
+Filter tasks	Filtrera uppgifter
+Filter tasks by title or label	Filtrera uppgifter efter titel eller etikett
+Final changes	Slutliga ändringar
+First delivery	Första leverans
+First month	Första månaden
+First week	Första veckan
+From the job post to the first day.	Från jobbannonsen till första dagen.
+From the kickoff to the handover.	Från kickoffen till överlämningen.
+Go to	Gå till
+Goals	Mål
+Goals, work and review for three months.	Mål, arbete och granskning under tre månader.
+Group by	Gruppera efter
+Guest	Gäst
+Guests cannot create projects. Ask an admin of the workspace.	Gäster kan inte skapa projekt. Be en administratör för arbetsytan.
+Guests see only the projects you add them to, and can comment there.	Gäster ser bara de projekt du lägger till dem i och kan kommentera där.
+Guests who can see this project	Gäster som kan se det här projektet
+Handover	Överlämning
+Hello, {}	Hej, {}
+Hello, {}.	Hej, {}.
+High	Hög
+High contrast	Hög kontrast
+Hiring	Rekrytering
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito skickar varje ändring till adressen, signerad med en hemlighet. I Ágora lägger du till en inkommande Hito-webhook till en kanal och klistrar in dess adress här.
+Hold the interviews	Håll intervjuerna
+Hold the one-month check-in	Håll uppföljningen efter en månad
+Home	Start
+How many people may use it	Hur många personer som får använda den
+Idea	Idé
+Idea, production and the weeks it runs.	Idé, produktion och veckorna den pågår.
+In progress	Pågår
+In review	Granskas
+Insights	Insikter
+Insights appear once the project has tasks.	Insikter visas när projektet har uppgifter.
+Interface language	Gränssnittsspråk
+Interface size	Gränssnittsstorlek
+Interviews	Intervjuer
+Introduce the team	Presentera teamet
+Invitation code	Inbjudningskod
+Invitation code (if you have one)	Inbjudningskod (om du har en)
+Invite people	Bjud in personer
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Dess projekt, uppgifter och kommentarer tas bort för alla. Det här kan inte ångras.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Dess uppgifter ligger kvar i projektet, utan milstolpe. Det här kan inte ångras.
+Jan	jan
+Join	Gå med
+Join a workspace	Gå med i en arbetsyta
+Jul	jul
+Jun	jun
+Keep	Behåll
+Keep me signed in on this computer	Håll mig inloggad på den här datorn
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Förvara de här återställningskoderna säkert. Var och en loggar in dig en gång om du tappar bort din autentiseringsapp. De visas bara nu.
+Keyboard shortcuts	Kortkommandon
+Kickoff	Kickoff
+Kickoff meeting	Kickoff-möte
+Labels	Etiketter
+Language	Språk
+Language and time	Språk och tid
+Later	Senare
+Launch	Lansering
+Leave or delete	Lämna eller ta bort
+Leave workspace	Lämna arbetsyta
+Less room between rows and controls.	Mindre utrymme mellan rader och kontroller.
+Light	Ljus
+List	Lista
+List the pages and what each is for	Lista sidorna och vad var och en är till för
+Live	Live
+Loading…	Läser in…
+Log out	Logga ut
+Low	Låg
+Main menu	Huvudmeny
+Make new codes	Skapa nya koder
+Mar	mars
+Mark as done	Markera som klar
+Marketing campaign	Marknadsföringskampanj
+Maximize	Maximera
+May	maj
+Me	Jag
+Member	Medlem
+Members see every project and work on every task.	Medlemmar ser alla projekt och arbetar med alla uppgifter.
+Milestone	Milstolpe
+Milestone added	Milstolpe tillagd
+Milestone changed	Milstolpe ändrad
+Milestone deleted	Milstolpe borttagen
+Milestone reached	Milstolpe nådd
+Milestones	Milstolpar
+Milestones mark the points that matter: a delivery, a launch, a review.	Milstolpar markerar de viktiga punkterna: en leverans, en lansering, en granskning.
+Minimize	Minimera
+Months	Månader
+My tasks	Mina uppgifter
+Name	Namn
+Name saved.	Namnet sparat.
+New milestone	Ny milstolpe
+New password	Nytt lösenord
+New project	Nytt projekt
+New recovery codes…	Nya återställningskoder…
+New task	Ny uppgift
+Next: “{}” is on the board.	Nästa: “{}” finns på tavlan.
+Next: “{}”, due {}.	Nästa: “{}”, förfaller {}.
+No date	Inget datum
+No milestone	Ingen milstolpe
+No projects yet.	Inga projekt än.
+No projects yet. Create the first one with +.	Inga projekt än. Skapa det första med +.
+No projects yet. Start one from a template above.	Inga projekt än. Starta ett från en mall ovan.
+No projects you can see yet.	Inga projekt du kan se än.
+No task matches these filters.	Inga uppgifter matchar de här filtren.
+No tasks here yet.	Inga uppgifter här än.
+Nobody	Ingen
+Nodalia	Nodalia
+Normal	Normal
+Nothing assigned to you is open. Well done.	Inget som är tilldelat dig är öppet. Bra jobbat.
+Nothing has happened here yet.	Inget har hänt här än.
+Nothing is open.	Inget är öppet.
+Nothing matches.	Inget matchar.
+Nothing of yours is due in the next seven days.	Inget av ditt förfaller de kommande sju dagarna.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Inget blev klart under de här veckorna, så det finns ingen takt att prognostisera från.
+Notifications	Aviseringar
+Notifications are not available on this desktop.	Aviseringar är inte tillgängliga på den här datorn.
+Notifications never include a task's title or its project.	Aviseringar innehåller aldrig en uppgifts titel eller dess projekt.
+Nov	nov
+Now	Nu
+Oct	okt
+Of yours, overdue	Dina, försenade
+Offer	Erbjudande
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	På. Inloggning kräver en kod från din autentiseringsapp. Återstående återställningskoder: {}.
+Onboarding	Introduktion
+Only owners and admins can rename the workspace.	Endast ägare och administratörer kan byta namn på arbetsytan.
+Only people with an invitation can register.	Endast personer med en inbjudan kan registrera sig.
+Only the workspace's owners and admins manage webhooks.	Endast arbetsytans ägare och administratörer hanterar webhooks.
+Open tasks	Öppna uppgifter
+Open tasks for you	Öppna uppgifter för dig
+Open tasks, last 30 days	Öppna uppgifter, senaste 30 dagarna
+Open the role	Öppna rollen
+Order the catering	Beställ catering
+Other devices	Andra enheter
+Overdue	Försenad
+Overdue in the workspace	Försenade i arbetsytan
+Overview	Översikt
+Owner	Ägare
+Panels and lists change at once, with no animation.	Paneler och listor ändras direkt, utan animering.
+Part of Nodalia · Enterprise	En del av Nodalia · Enterprise
+Password	Lösenord
+Password changed. Other devices were signed out.	Lösenordet har ändrats. Andra enheter har loggats ut.
+Paste the invitation code someone in the workspace sent you.	Klistra in inbjudningskoden som någon i arbetsytan skickade till dig.
+People	Personer
+Pick a workspace first.	Välj en arbetsyta först.
+Plan	Plan
+Plan, build, launch: three milestones.	Planera, bygg, lansera: tre milstolpar.
+Points left	Poäng kvar
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Kvantsäker: nycklar överenskoms med ML-KEM-768 och X25519.
+Preferences	Inställningar
+Preparation	Förberedelse
+Prepare the accounts and the desk	Förbered konton och skrivbordet
+Prepare the announcement	Förbered meddelandet
+Prepare the images	Förbered bilderna
+Priority	Prioritet
+Privacy	Integritet
+Product launch	Produktlansering
+Production	Produktion
+Progress	Framsteg
+Progress review	Framstegsgranskning
+Project	Projekt
+Project archived	Projektet arkiverat
+Project changed	Projektet ändrat
+Project created	Projektet skapat
+Project settings	Projektinställningar
+Project templates are written in the language chosen when the project is created.	Projektmallar skrivs på språket som valdes när projektet skapades.
+Project view	Projektvy
+Projects	Projekt
+Publish	Publicera
+Quarter plan	Kvartalsplan
+Quit	Avsluta
+Really leave	Lämna verkligen
+Really remove	Ta bort verkligen
+Recent projects	Senaste projekten
+Recovery code	Återställningskod
+Redirect the old addresses	Omdirigera de gamla adresserna
+Reduce motion	Minska rörelse
+Refresh	Uppdatera
+Registration is closed on this server.	Registreringen är stängd på den här servern.
+Remove	Ta bort
+Removes your access for good. Your comments stay, under “Deleted account”.	Tar bort din åtkomst för gott. Dina kommentarer finns kvar under ”Borttaget konto”.
+Rename	Byt namn
+Repeat	Upprepa
+Repeat until	Upprepa tills
+Report an issue	Rapportera ett problem
+Report the results	Rapportera resultaten
+Restore	Återställ
+Retrospective	Retrospektiv
+Review progress at the halfway point	Granska framstegen vid halvvägs
+Review the old content	Granska det gamla innehållet
+Revoke	Återkalla
+Save	Spara
+Save file	Spara fil
+Save name	Spara namn
+Save the open task	Spara den öppna uppgiften
+Saved {}.	Sparat {}.
+Saving…	Sparar…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skanna den här koden med en autentiseringsapp (valfri app som stöder TOTP), eller skriv av nyckeln. Ange sedan de sex siffror den visar.
+Schedule the posts	Schemalägg inläggen
+Screen the applications	Granska ansökningarna
+Send	Skicka
+Send the invitations	Skicka inbjudningarna
+Send the invoice	Skicka fakturan
+Send the offer	Skicka erbjudandet
+Send the welcome message	Skicka välkomstmeddelandet
+Send this code to the people you are inviting. It is shown only once.	Skicka den här koden till personerna du bjuder in. Den visas bara en gång.
+Sep	sep
+Server	Server
+Set the budget	Sätt budgeten
+Set up the room	Ställ i ordning rummet
+Share it with the team	Dela det med teamet
+Show older activity	Visa äldre aktivitet
+Sign in	Logga in
+Sign in to Hito	Logga in i Hito
+Sign out everywhere else. This device stays signed in.	Logga ut överallt annars. Den här enheten förblir inloggad.
+Sign out other devices	Logga ut andra enheter
+Signed in as @{}.	Inloggad som @{}.
+Signed out of your other devices.	Utloggad från dina andra enheter.
+Signed out. Sign in again.	Utloggad. Logga in igen.
+Signing key (optional)	Signeringsnyckel (valfri)
+Someone	Någon
+Someone changed this task while you were editing it. It shows their version now.	Någon ändrade den här uppgiften medan du redigerade den. Den visar nu deras version.
+Sort	Sortera
+Sprint planning	Sprintplanering
+Sprint review	Sprintgranskning
+Start a project	Starta ett projekt
+Start date	Startdatum
+Start from	Börja från
+Start on	Börja den
+Status	Status
+Stay	Stanna
+Stay signed in on this computer	Håll mig inloggad på den här datorn
+Structure	Struktur
+Structure, design and launch of a site.	Struktur, design och lansering av en webbplats.
+System	System
+Task	Uppgift
+Task added	Uppgift tillagd
+Task assigned	Uppgift tilldelad
+Task changed	Uppgift ändrad
+Task completed	Uppgift slutförd
+Task deleted	Uppgift borttagen
+Task moved	Uppgift flyttad
+Task reopened	Uppgift öppnad igen
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Uppgiftstitlar, beskrivningar, checklistor, etiketter, kommentarer och milstolpsnamn är krypterade från början till slut: bara ditt teams enheter kan läsa dem. Servern ser resten: projektnamn, vem som är tilldelad, statusar, prioriteter, datum och aktivitetsloggen.
+Tasks	Uppgifter
+Tasks done per week	Uppgifter klara per vecka
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Uppgifter med start- eller förfallodatum visas här som staplar. Ange datum i uppgiftspanelen.
+Tasks, milestones and progress for your company, on a server you run yourself.	Uppgifter, milstolpar och framsteg för ditt företag, på en server som du kör själv.
+Test it on a phone	Testa på en telefon
+Test with five customers	Testa med fem kunder
+Thank the guests	Tacka gästerna
+That already exists.	Det finns redan.
+That code is not valid. Check the time on this computer and try again.	Den koden är inte giltig. Kontrollera tiden på den här datorn och försök igen.
+That is not valid.	Det är inte giltigt.
+That no longer exists, or you cannot see it.	Det finns inte längre, eller så kan du inte se det.
+That project is no longer available.	Projektet är inte längre tillgängligt.
+The address	Adressen
+The attachments	Bilagorna
+The checklist item	Checklistobjektet
+The comment	Kommentaren
+The day	Dagen
+The description	Beskrivningen
+The desktop's own	Skrivbordets egen
+The display name	Visningsnamnet
+The label	Etiketten
+The labels	Etiketterna
+The milestone name	Milstolpens namn
+The old recovery codes stop working. Enter a code from your authenticator app.	De gamla återställningskoderna slutar fungera. Ange en kod från din autentiseringsapp.
+The password	Lösenordet
+The password is not right.	Lösenordet är inte rätt.
+The project name	Projektnamnet
+The project's description, milestones and tasks are end-to-end encrypted.	Projektets beskrivning, milstolpar och uppgifter är krypterade från början till slut.
+The search	Sökningen
+The secret	Hemligheten
+The server address is not valid.	Serveradressen är inte giltig.
+The server answered something unexpected. Is it running a compatible version of Hito?	Servern svarade med något oväntat. Kör den en kompatibel version av Hito?
+The server failed. Try again later.	Servern misslyckades. Försök igen senare.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Uppgiften, dess checklista och dess kommentarer tas bort för alla. Det här kan inte ångras.
+The text	Texten
+The title	Titeln
+The token name	Tokennamnet
+The username	Användarnamnet
+The workspace name	Arbetsytans namn
+Theme	Tema
+They join as	De går med som
+This account uses two-step verification.	Det här kontot använder tvåstegsverifiering.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Den här adressen använder http: lösenord och allt som servern ser skickas okrypterat. Använd den bara på din egen dator eller ditt eget nätverk.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Det här kan inte ångras. Om du är enda ägare till en arbetsyta, överlåt den eller ta bort den först.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Den här enheten har inte det här projektets nycklar än. De kommer när en medarbetare med åtkomst öppnar Hito.
+This server does not accept new accounts.	Den här servern tar inte emot nya konton.
+This server stopped accepting post-quantum keys it accepted before.	Den här servern har slutat acceptera kvantsäkra nycklar som den tidigare accepterade.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Den här servern har slutat acceptera kvantsäkra nycklar som den tidigare accepterade. Nya projekt skyddas inte förrän det är åtgärdat.
+This week	Den här veckan
+Time format	Tidsformat
+Timeline	Tidslinje
+Title	Titel
+To do	Att göra
+Today	Idag
+Token name, e.g. Ágora	Tokennamn, t.ex. Ágora
+Too many attempts. Wait a minute.	För många försök. Vänta en minut.
+Too many requests. Wait a moment and try again.	För många förfrågningar. Vänta en stund och försök igen.
+Turn off	Stäng av
+Turn off…	Stäng av…
+Turn on	Slå på
+Turn on…	Slå på…
+Two-step verification	Tvåstegsverifiering
+Two-week sprint	Tvåveckors sprint
+Type a command, a project or a task	Skriv ett kommando, ett projekt eller en uppgift
+Type your username (@{}) to confirm	Skriv ditt användarnamn (@{}) för att bekräfta
+Type “{}” to confirm	Skriv “{}” för att bekräfta
+Unassigned	Ej tilldelad
+Unsaved changes	Osparade ändringar
+Urgent	Brådskande
+Use a recovery code	Använd en återställningskod
+Use the authenticator app	Använd autentiseringsappen
+Username	Användarnamn
+Valid for	Giltig i
+Venue, guests and the day itself.	Lokalen, gästerna och dagen själv.
+Version {}	Version {}
+View	Vy
+Waiting for this project's keys	Väntar på det här projektets nycklar
+Walk through the tools	Gå igenom verktygen
+Webhooks	Webhooks
+Website	Webbplats
+Website redesign	Ny design av webbplats
+Website relaunch	Ny lansering av webbplats
+Weeks	Veckor
+What needs doing	Vad som behöver göras
+What reaching it means (optional)	Vad det innebär att nå det (valfritt)
+What this project is for (optional)	Vad det här projektet är till för (valfritt)
+When a task is assigned to me	När en uppgift tilldelas mig
+When it is off, the session ends when the app closes.	När den är av avslutas sessionen när appen stängs.
+Where tasks stand	Var uppgifterna står
+Window	Fönster
+Window buttons	Fönsterknappar
+Without it, anyone with your password can sign in.	Utan den kan vem som helst med ditt lösenord logga in.
+Workload	Arbetsbelastning
+Workspace renamed.	Arbetsytan har bytt namn.
+Workspace settings	Inställningar för arbetsytan
+Workspaces	Arbetsytor
+Wrap-up	Avslutning
+Write a comment	Skriv en kommentar
+Write and publish the job post	Skriv och publicera jobbannonsen
+Write how often it repeats as a number from 1 to 99.	Skriv hur ofta den upprepas som ett tal från 1 till 99.
+Write the brief	Skriv briefen
+Write the closing summary	Skriv den avslutande sammanfattningen
+Write the copy	Skriv texten
+Write the date as YYYY-MM-DD.	Skriv datumet som ÅÅÅÅ-MM-DD.
+Write the estimate as a whole number.	Skriv uppskattningen som ett heltal.
+You are not allowed to do that.	Du får inte göra det.
+You are the only owner. Make someone else an owner, or delete the workspace.	Du är den enda ägaren. Gör någon annan till ägare, eller ta bort arbetsytan.
+You lose access to its projects. Someone has to invite you again.	Du förlorar åtkomsten till dess projekt. Någon måste bjuda in dig igen.
+Your account was deleted.	Ditt konto togs bort.
+Your session ended. Sign in again.	Din session avslutades. Logga in igen.
+a key package belongs to another device	ett nyckelpaket tillhör en annan enhet
+a key package is too large	ett nyckelpaket är för stort
+a limit was reached; delete something first	en gräns har nåtts; ta bort något först
+a new group starts at epoch 0	en ny grupp startar vid epok 0
+an API token cannot do this; sign in with the app	en API-token kan inte göra detta; logga in med appen
+authentication failed	autentiseringen misslyckades
+days	dagar
+design, backend	design, backend
+enter the code from your authenticator app	ange koden från din autentiseringsapp
+guests can read and comment, not edit	gäster kan läsa och kommentera, inte redigera
+guests cannot create projects	gäster kan inte skapa projekt
+it already exists	det finns redan
+log in to continue	logga in för att fortsätta
+months	månader
+must not be empty	får inte vara tomt
+never used	aldrig använd
+not a valid key package	inte ett giltigt nyckelpaket
+not an MLS GroupInfo	inte en MLS GroupInfo
+not an MLS message	inte ett MLS-meddelande
+not found	hittades inte
+not valid base64	inte giltig base64
+only owners and admins can change roles	endast ägare och administratörer kan ändra roller
+only owners and admins can rename the workspace	endast ägare och administratörer kan byta namn på arbetsytan
+only the workspace owner can delete it	endast arbetsytans ägare kan ta bort den
+public_key is too long	public_key är för lång
+register this session's device first	registrera den här sessionens enhet först
+server initialization is not authorized or already completed	serverinitieringen är inte godkänd eller redan slutförd
+someone else changed it first; reload it and try again	någon annan ändrade det först; ladda om och försök igen
+start again: the setup expired	börja om: installationen har gått ut
+storage failure	lagringsfel
+that code is not valid	den koden är inte giltig
+that code is not valid; check the time on your device	den koden är inte giltig; kontrollera tiden på din enhet
+that username is taken	användarnamnet är upptaget
+the assignee cannot see this project	den ansvarige kan inte se det här projektet
+the milestone is not in this project	milstolpen finns inte i det här projektet
+the project's encryption moved on; catch up and try again	projektets kryptering har gått vidare; kom ikapp och försök igen
+the server failed; see its log	servern misslyckades; se dess logg
+this invitation has expired or been used up	inbjudan har gått ut eller använts upp
+this key belongs to another account	den här nyckeln tillhör ett annat konto
+this project already has a group; join it	det här projektet har redan en grupp; gå med i den
+too many devices	för många enheter
+too many key packages; publish fewer	för många nyckelpaket; publicera färre
+too many keys in one message	för många nycklar i ett meddelande
+too many requests; try again shortly	för många förfrågningar; försök igen om en stund
+two-step verification disabled	tvåstegsverifiering avstängd
+two-step verification enabled	tvåstegsverifiering påslagen
+two-step verification failed	tvåstegsverifiering misslyckades
+two-step verification is already on	tvåstegsverifiering är redan på
+type the workspace's name exactly to confirm deleting it	skriv arbetsytans namn exakt för att bekräfta borttagningen
+type your username exactly to confirm deleting the account	skriv ditt användarnamn exakt för att bekräfta borttagningen av kontot
+unexpected kind of MLS message	oväntad typ av MLS-meddelande
+used {}	använd {}
+weeks	veckor
+years	år
+you are the only owner: make someone else an owner or delete the workspace	du är enda ägaren: gör någon annan till ägare eller ta bort arbetsytan
+you cannot change your own role: ask another owner, or delete the workspace	du kan inte ändra din egen roll: be en annan ägare, eller ta bort arbetsytan
+you cannot give or take that role: only owners manage admins and owners	du kan inte ge eller ta den rollen: endast ägare hanterar administratörer och ägare
+you cannot remove this person	du kan inte ta bort den här personen
+you own a workspace: make someone else an owner, or delete the workspace, first	du äger en arbetsyta: gör någon annan till ägare, eller ta först bort arbetsytan
+{} % done · {}	{} % klart · {}
+{} (you)	{} (du)
+{} added a milestone	{} lade till en milstolpe
+{} added a task	{} lade till en uppgift
+{} archived the project	{} arkiverade projektet
+{} assigned a task	{} tilldelade en uppgift
+{} changed a milestone	{} ändrade en milstolpe
+{} changed a task	{} ändrade en uppgift
+{} changed the project	{} ändrade projektet
+{} commented on a task	{} kommenterade en uppgift
+{} completed a task	{} slutförde en uppgift
+{} contains characters that are not allowed	{} innehåller tecken som inte är tillåtna
+{} created the project	{} skapade projektet
+{} days ago	{} dagar sedan
+{} deleted a milestone	{} tog bort en milstolpe
+{} deleted a task	{} tog bort en uppgift
+{} is empty	{} är tom
+{} is too long (at most {} characters)	{} är för lång (högst {} tecken)
+{} is too short (at least {} characters)	{} är för kort (minst {} tecken)
+{} moved a task	{} flyttade en uppgift
+{} of {} done	{} av {} klara
+{} of {} tasks done	{} av {} uppgifter klara
+{} overdue	{} förfallen
+{} pt	{} st
+{} reopened a task	{} öppnade en uppgift igen
+{} · up to {} people · until {}	{} · upp till {} personer · till {}
+Ágora #product	Ágora #product

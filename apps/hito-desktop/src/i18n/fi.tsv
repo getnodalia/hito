@@ -1,0 +1,595 @@
+1 day	1 päivä
+21 Dec 2026	21. jouluk. 2026
+30 days	30 päivää
+7 days	7 päivää
+A milestone was reached	Virstanpylväs saavutettiin
+A new colleague's first weeks.	Uuden kollegan ensimmäiset viikot.
+A short cycle with a review at the end.	Lyhyt jakso, jonka lopussa on tarkistus.
+A task was assigned to you.	Sinulle on määritetty tehtävä.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Tunnus antaa toisen sovelluksen (Ágora, komentosarja) toimia puolestasi: se näkee ja muuttaa sitä, mitä sinäkin voit. Peruuta se, kun sitä ei enää tarvita.
+A workspace holds your company's projects and people.	Työtila sisältää yrityksesi projektit ja ihmiset.
+API tokens	API-tunnukset
+API tokens and webhooks	API-tunnukset ja webhookit
+API tokens cannot manage API tokens	API-tunnuksilla ei voi hallita API-tunnuksia
+About Hito	Tietoja Hitosta
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Korostusväri, kirjasintyypit, kuvakkeet ja ikkunan painikkeet ovat Nodalia Design Languagesta.
+Account	Tili
+Acme Inc.	Acme Inc.
+Active projects	Aktiiviset projektit
+Activity	Toiminta
+Add a blocker	Lisää este
+Add a task	Lisää tehtävä
+Add an item	Lisää kohde
+Add details, links or notes	Lisää tiedot, linkit tai muistiinpanot
+Add milestone	Lisää virstanpylväs
+Add task	Lisää tehtävä
+Add webhook	Lisää webhook
+Address	Osoite
+Admin	Ylläpitäjä
+Agree on the first goals	Sopikaa ensimmäiset tavoitteet
+Agree on the goals and the date	Sopikaa tavoitteet ja päivämäärä
+Agree on what the role needs	Sopikaa, mitä rooli vaatii
+An empty board.	Tyhjä taulu.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Toisen jäsenen laite jakaa ne heti, kun se on verkossa. Mitään täällä ei voi lukea tai muuttaa siihen asti.
+Any assignee	Kuka tahansa vastuuhenkilö
+Any label	Mikä tahansa tunniste
+Any priority	Mikä tahansa prioriteetti
+Anyone can create an account.	Kuka tahansa voi luoda tilin.
+Appearance	Ulkoasu
+Apr	huhtik.
+Archived	Arkistoitu
+Archived (read-only for everyone)	Arkistoitu (vain luku kaikille)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Pyydä salasanan lisäksi koodi todennussovelluksesta kirjautuessa. Tämän käyttöönotto kirjaa muut laitteesi ulos.
+Assign an owner to each goal	Määritä jokaiselle tavoitteelle omistaja
+Assignee	Vastuuhenkilö
+At least 10 characters.	Vähintään 10 merkkiä.
+At {} tasks a week, the {} open ones are done around {}.	Viikossa {} tehtävää, avoimet {} valmistuvat noin {} kohdalla.
+Attach files	Liitä tiedostoja
+Attachments ({})	Liitteet ({})
+Aug	elok.
+Back	Takaisin
+Back to sign in	Takaisin kirjautumiseen
+Before day one	Ennen ensimmäistä päivää
+Beta ready	Beta valmis
+Blank project	Tyhjä projekti
+Blocked	Estetty
+Blocked by	Estää
+Blocked tasks	Estetyt tehtävät
+Board	Taulu
+Board order	Taulun järjestys
+Book the venue	Varaa tila
+Both apply the next time Hito opens.	Molemmat tulevat voimaan, kun Hito avataan seuraavan kerran.
+Build	Rakenna
+Build the first version	Rakenna ensimmäinen versio
+Cancel	Peruuta
+Cannot reach the server. Check the address and your connection.	Palvelimeen ei saada yhteyttä. Tarkista osoite ja yhteys.
+Change password	Vaihda salasana
+Changing it signs every other device out.	Muuttaminen kirjaa kaikki muut laitteesi ulos.
+Check for updates…	Tarkista päivitykset…
+Check references	Tarkista viitteet
+Checklist	Tarkistuslista
+Choose three goals	Valitse kolme tavoitetta
+Classical key agreement (X25519): not protected against quantum computers yet.	Klassinen avainsopimus (X25519): ei vielä suojattu kvanttitietokoneita vastaan.
+Clear filters	Tyhjennä suodattimet
+Client project	Asiakasprojekti
+Client review	Asiakkaan tarkistus
+Close	Sulje
+Close the task or this view	Sulje tehtävä tai tämä näkymä
+Code from your authenticator app	Koodi todennussovelluksestasi
+Command	Komento
+Command palette	Komentopaletti
+Commands	Komennot
+Comment	Kommentti
+Comment added	Kommentti lisätty
+Comments ({})	Kommentit ({})
+Compact layout	Tiivis asettelu
+Completing the task makes the next one.	Kun tehtävä valmistuu, seuraava syntyy.
+Confirm the scope and budget	Vahvista laajuus ja budjetti
+Connected	Yhdistetty
+Connecting…	Yhdistetään…
+Continue	Jatka
+Copied.	Kopioitu.
+Copy	Kopioi
+Copy code	Kopioi koodi
+Copy it now: it is shown only once.	Kopioi se nyt: sitä näytetään vain kerran.
+Could not save on this computer: {}	Tätä ei voitu tallentaa tälle tietokoneelle: {}
+Could not use the file: {}	Tiedostoa ei voitu käyttää: {}
+Create	Luo
+Create a project first, then add its tasks.	Luo ensin projekti ja lisää sitten sen tehtävät.
+Create a workspace	Luo työtila
+Create a workspace for your company, or join one with an invitation code.	Luo työtila yrityksellesi tai liity kutsukoodilla olemassa olevaan.
+Create account	Luo tili
+Create an account	Luo tili
+Create invitation	Luo kutsu
+Create project	Luo projekti
+Create token	Luo tunnus
+Credits	Tekijät
+Current password	Nykyinen salasana
+Daily check-ins	Päivittäiset tarkistukset
+Dark	Tumma
+Date format	Päivämäärämuoto
+Days	Päivää
+Dec	jouluk.
+Define the audience and the message	Määritä kohderyhmä ja viesti
+Delete	Poista
+Delete account	Poista tili
+Delete account…	Poista tili…
+Delete comment	Poista kommentti
+Delete milestone	Poista virstanpylväs
+Delete my account	Poista tilini
+Delete task	Poista tehtävä
+Delete this milestone?	Poistetaanko tämä virstanpylväs?
+Delete this task?	Poistetaanko tämä tehtävä?
+Delete workspace	Poista työtila
+Delete workspace…	Poista työtila…
+Delivery	Toimitus
+Demo	Demo
+Description	Kuvaus
+Design	Suunnittelu
+Design the main pages	Suunnittele pääsivut
+Disconnected. Retrying in {} s.	Yhteys katkesi. Yritetään uudelleen {} s kuluttua.
+Display name	Näyttönimi
+Does not repeat	Ei toistu
+Done	Valmis
+Done across projects	Valmiit eri projekteissa
+Done this week	Valmiit tällä viikolla
+Drop what is not working	Pudota pois se, mikä ei toimi
+Due date	Eräpäivä
+Due soon	Erääntyy pian
+Edit milestone	Muokkaa virstanpylvästä
+Encrypting and uploading…	Salataan ja ladataan…
+Encryption failed: {}	Salaus epäonnistui: {}
+Estimate	Arvio
+Estimate (points)	Arvio (pisteet)
+Event	Tapahtuma
+Every (in {})	Joka ({} välein)
+Every day	Joka päivä
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Kaikki tämän laitteet tukevat kvanttiturvallista salausta, mutta tämä projekti käyttää yhä klassista.
+Every month	Joka kuukausi
+Every project	Jokainen projekti
+Every week	Joka viikko
+Every weekday	Joka arkipäivä
+Every year	Joka vuosi
+Everything	Kaikki
+Everything assigned to you, in every project.	Kaikki sinulle määritetty kaikissa projekteissa.
+Feb	helmik.
+File	Tiedosto
+Filter tasks	Suodata tehtävät
+Filter tasks by title or label	Suodata tehtävät otsikon tai tunnisteen mukaan
+Final changes	Viimeiset muutokset
+First delivery	Ensimmäinen toimitus
+First month	Ensimmäinen kuukausi
+First week	Ensimmäinen viikko
+From the job post to the first day.	Työpaikkailmoituksesta ensimmäiseen päivään.
+From the kickoff to the handover.	Aloituspalaverista luovutukseen.
+Go to	Siirry
+Goals	Tavoitteet
+Goals, work and review for three months.	Tavoitteet, työ ja tarkistus kolmelle kuukaudelle.
+Group by	Ryhmittele
+Guest	Vieras
+Guests cannot create projects. Ask an admin of the workspace.	Vieraat eivät voi luoda projekteja. Pyydä työtilan ylläpitäjältä.
+Guests see only the projects you add them to, and can comment there.	Vieraat näkevät vain projektit, joihin lisäät heidät, ja voivat kommentoida niissä.
+Guests who can see this project	Vieraat, jotka näkevät tämän projektin
+Handover	Luovutus
+Hello, {}	Hei, {}
+Hello, {}.	Hei, {}.
+High	Korkea
+High contrast	Korkea kontrasti
+Hiring	Rekrytointi
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito lähettää jokaisen muutoksen osoitteeseen salaisuudella allekirjoitettuna. Lisää Ágorassa kanavaan saapuva Hito-webhook ja liitä sen osoite tähän.
+Hold the interviews	Pidä haastattelut
+Hold the one-month check-in	Pidä yhden kuukauden seuranta
+Home	Koti
+How many people may use it	Kuinka monen ihmisen on voitava käyttää sitä
+Idea	Idea
+Idea, production and the weeks it runs.	Idea, tuotanto ja viikot, joina se kestää.
+In progress	Käynnissä
+In review	Tarkistettavana
+Insights	Oivallukset
+Insights appear once the project has tasks.	Oivallukset näkyvät, kun projektissa on tehtäviä.
+Interface language	Käyttöliittymän kieli
+Interface size	Käyttöliittymän koko
+Interviews	Haastattelut
+Introduce the team	Esittele tiimi
+Invitation code	Kutsukoodi
+Invitation code (if you have one)	Kutsukoodi (jos sinulla on)
+Invite people	Kutsu ihmisiä
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Sen projektit, tehtävät ja kommentit poistetaan kaikilta. Tätä ei voi perua.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Sen tehtävät jäävät projektiin ilman virstanpylvästä. Tätä ei voi perua.
+Jan	tammik.
+Join	Liity
+Join a workspace	Liity työtilaan
+Jul	heinäk.
+Jun	kesäk.
+Keep	Säilytä
+Keep me signed in on this computer	Pidä minut kirjautuneena tällä tietokoneella
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Säilytä nämä palautuskoodit turvallisessa paikassa. Jokainen kirjaa sinut sisään kerran, jos menetät todennussovelluksesi. Niitä näytetään vain nyt.
+Keyboard shortcuts	Pikanäppäimet
+Kickoff	Aloitus
+Kickoff meeting	Aloituspalaveri
+Labels	Tunnisteet
+Language	Kieli
+Language and time	Kieli ja aika
+Later	Myöhemmin
+Launch	Julkaisu
+Leave or delete	Poistu tai poista
+Leave workspace	Poistu työtilasta
+Less room between rows and controls.	Vähemmän tilaa rivien ja säätimien välillä.
+Light	Vaalea
+List	Luettelo
+List the pages and what each is for	Luettele sivut ja mihin kukin on tarkoitettu
+Live	Suora
+Loading…	Ladataan…
+Log out	Kirjaudu ulos
+Low	Matala
+Main menu	Päävalikko
+Make new codes	Luo uudet koodit
+Mar	maalisk.
+Mark as done	Merkitse valmiiksi
+Marketing campaign	Markkinointikampanja
+Maximize	Suurenna
+May	toukok.
+Me	Minä
+Member	Jäsen
+Members see every project and work on every task.	Jäsenet näkevät kaikki projektit ja työskentelevät kaikkien tehtävien parissa.
+Milestone	Virstanpylväs
+Milestone added	Virstanpylväs lisätty
+Milestone changed	Virstanpylväs muutettu
+Milestone deleted	Virstanpylväs poistettu
+Milestone reached	Virstanpylväs saavutettu
+Milestones	Virstanpylväät
+Milestones mark the points that matter: a delivery, a launch, a review.	Virstanpylväät merkitsevät tärkeät kohdat: toimituksen, julkaisun, tarkistuksen.
+Minimize	Pienennä
+Months	Kuukautta
+My tasks	Omat tehtävät
+Name	Nimi
+Name saved.	Nimi tallennettu.
+New milestone	Uusi virstanpylväs
+New password	Uusi salasana
+New project	Uusi projekti
+New recovery codes…	Uudet palautuskoodit…
+New task	Uusi tehtävä
+Next: “{}” is on the board.	Seuraava: “{}” on taululla.
+Next: “{}”, due {}.	Seuraava: “{}”, eräpäivä {}.
+No date	Ei päivämäärää
+No milestone	Ei virstanpylvästä
+No projects yet.	Ei projekteja vielä.
+No projects yet. Create the first one with +.	Ei projekteja vielä. Luo ensimmäinen painamalla +.
+No projects yet. Start one from a template above.	Ei projekteja vielä. Aloita yksi yllä olevasta mallipohjasta.
+No projects you can see yet.	Ei vielä projekteja, jotka näkyisivät sinulle.
+No task matches these filters.	Mikään tehtävä ei täsmää näihin suodattimiin.
+No tasks here yet.	Ei tehtäviä täällä vielä.
+Nobody	Ei kukaan
+Nodalia	Nodalia
+Normal	Normaali
+Nothing assigned to you is open. Well done.	Sinulle määritettyjä avoimia tehtäviä ei ole. Hyvä työ.
+Nothing has happened here yet.	Täällä ei ole vielä tapahtunut mitään.
+Nothing is open.	Mikään ei ole avoinna.
+Nothing matches.	Mikään ei täsmää.
+Nothing of yours is due in the next seven days.	Mikään sinun tehtäväsi ei erää seuraavien seitsemän päivän aikana.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Näinä viikkoina ei valmistunut mitään, joten ennusteelle ei ole vauhtia.
+Notifications	Ilmoitukset
+Notifications are not available on this desktop.	Ilmoitukset eivät ole käytettävissä tällä työpöydällä.
+Notifications never include a task's title or its project.	Ilmoituksissa ei koskaan ole tehtävän otsikkoa tai sen projektia.
+Nov	marrask.
+Now	Nyt
+Oct	lokak.
+Of yours, overdue	Omat, myöhässä
+Offer	Tarjous
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Päällä. Kirjautuminen vaatii koodin todennussovelluksestasi. Palautuskoodeja jäljellä: {}.
+Onboarding	Perehdytys
+Only owners and admins can rename the workspace.	Vain omistajat ja ylläpitäjät voivat nimetä työtilan uudelleen.
+Only people with an invitation can register.	Vain kutsun saaneet voivat rekisteröityä.
+Only the workspace's owners and admins manage webhooks.	Vain työtilan omistajat ja ylläpitäjät hallitsevat webhookeja.
+Open tasks	Avoimet tehtävät
+Open tasks for you	Sinulle avoimet tehtävät
+Open tasks, last 30 days	Avoimet tehtävät, viimeiset 30 päivää
+Open the role	Avaa rooli
+Order the catering	Tilaa catering
+Other devices	Muut laitteet
+Overdue	Myöhässä
+Overdue in the workspace	Myöhässä työtilassa
+Overview	Yleiskatsaus
+Owner	Omistaja
+Panels and lists change at once, with no animation.	Paneelit ja luettelot muuttuvat heti ilman animaatiota.
+Part of Nodalia · Enterprise	Osa Nodaliaa · Enterprise
+Password	Salasana
+Password changed. Other devices were signed out.	Salasana vaihdettu. Muut laitteet kirjattiin ulos.
+Paste the invitation code someone in the workspace sent you.	Liitä kutsukoodi, jonka joku työtilassa lähetti sinulle.
+People	Ihmiset
+Pick a workspace first.	Valitse ensin työtila.
+Plan	Suunnitelma
+Plan, build, launch: three milestones.	Suunnittele, rakenna, julkaise: kolme virstanpylvästä.
+Points left	Pisteitä jäljellä
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Kvanttikestävä: avaimet sovitaan ML-KEM-768- ja X25519-algoritmeilla.
+Preferences	Asetukset
+Preparation	Valmistelu
+Prepare the accounts and the desk	Valmistele tilit ja työpöytä
+Prepare the announcement	Valmistele ilmoitus
+Prepare the images	Valmistele kuvat
+Priority	Prioriteetti
+Privacy	Yksityisyys
+Product launch	Tuotelanseeraus
+Production	Tuotanto
+Progress	Edistyminen
+Progress review	Edistymisen tarkistus
+Project	Projekti
+Project archived	Projekti arkistoitu
+Project changed	Projekti muutettu
+Project created	Projekti luotu
+Project settings	Projektin asetukset
+Project templates are written in the language chosen when the project is created.	Projektimallit kirjoitetaan kielellä, joka valittiin projektia luotaessa.
+Project view	Projektinäkymä
+Projects	Projektit
+Publish	Julkaise
+Quarter plan	Neljännesvuosisuunnitelma
+Quit	Lopeta
+Really leave	Poistu todella
+Really remove	Poista todella
+Recent projects	Viimeisimmät projektit
+Recovery code	Palautuskoodi
+Redirect the old addresses	Ohjaa vanhat osoitteet uudelleen
+Reduce motion	Vähennä liikettä
+Refresh	Päivitä
+Registration is closed on this server.	Rekisteröityminen on suljettu tällä palvelimella.
+Remove	Poista
+Removes your access for good. Your comments stay, under “Deleted account”.	Poistaa käyttöoikeutesi pysyvästi. Kommentit jäävät näkyviin kohdassa ”Poistettu tili”.
+Rename	Nimeä uudelleen
+Repeat	Toista
+Repeat until	Toista kunnes
+Report an issue	Ilmoita ongelmasta
+Report the results	Raportoi tulokset
+Restore	Palauta
+Retrospective	Retrospektiivi
+Review progress at the halfway point	Tarkista edistyminen puolivälissä
+Review the old content	Tarkista vanha sisältö
+Revoke	Peruuta
+Save	Tallenna
+Save file	Tallenna tiedosto
+Save name	Tallenna nimi
+Save the open task	Tallenna avoin tehtävä
+Saved {}.	Tallennettu {}.
+Saving…	Tallennetaan…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skannaa tämä koodi todennussovelluksella (mikä tahansa TOTP-tukea tukeva sovellus) tai kirjoita avain. Anna sitten sen näyttämät kuusi numeroa.
+Schedule the posts	Ajasta julkaisut
+Screen the applications	Seulo hakemukset
+Send	Lähetä
+Send the invitations	Lähetä kutsut
+Send the invoice	Lähetä lasku
+Send the offer	Lähetä tarjous
+Send the welcome message	Lähetä tervetulotoivotus
+Send this code to the people you are inviting. It is shown only once.	Lähetä tämä koodi kutsumillesi ihmisille. Sitä näytetään vain kerran.
+Sep	syysk.
+Server	Palvelin
+Set the budget	Aseta budjetti
+Set up the room	Järjestä tila
+Share it with the team	Jaa se tiimin kanssa
+Show older activity	Näytä vanhempaa toimintaa
+Sign in	Kirjaudu sisään
+Sign in to Hito	Kirjaudu sisään Hitoon
+Sign out everywhere else. This device stays signed in.	Kirjaa ulos kaikki muut. Tämä laite pysyy kirjautuneena.
+Sign out other devices	Kirjaa muut laitteet ulos
+Signed in as @{}.	Kirjautunut sisään käyttäjänä @{}.
+Signed out of your other devices.	Kirjauduttu ulos muista laitteistasi.
+Signed out. Sign in again.	Kirjauduttu ulos. Kirjaudu uudelleen sisään.
+Signing key (optional)	Allekirjoitusavain (valinnainen)
+Someone	Joku
+Someone changed this task while you were editing it. It shows their version now.	Joku muutti tätä tehtävää, kun muokkasit sitä. Nyt näkyy heidän versionsa.
+Sort	Lajittele
+Sprint planning	Sprintin suunnittelu
+Sprint review	Sprintin tarkistus
+Start a project	Aloita projekti
+Start date	Aloituspäivä
+Start from	Aloita alkaen
+Start on	Aloita
+Status	Tila
+Stay	Pysy
+Stay signed in on this computer	Pysy kirjautuneena tällä tietokoneella
+Structure	Rakenne
+Structure, design and launch of a site.	Sivuston rakenne, suunnittelu ja julkaisu.
+System	Järjestelmä
+Task	Tehtävä
+Task added	Tehtävä lisätty
+Task assigned	Tehtävä määritetty
+Task changed	Tehtävä muutettu
+Task completed	Tehtävä valmistui
+Task deleted	Tehtävä poistettu
+Task moved	Tehtävä siirretty
+Task reopened	Tehtävä avattu uudelleen
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Tehtävien otsikot, kuvaukset, tarkistuslistat, tunnisteet, kommentit ja virstanpylväiden nimet on salattu päästä päähän: vain tiimisi laitteet voivat lukea ne. Palvelin näkee loput: projektien nimet, vastuuhenkilöt, tilat, prioriteetit, päivämäärät ja toimintalokin.
+Tasks	Tehtävät
+Tasks done per week	Tehtäviä valmiina viikossa
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Aloitus- tai eräpäivän sisältävät tehtävät näkyvät täällä palkkeina. Anna niille päivämäärät tehtäväpaneelissa.
+Tasks, milestones and progress for your company, on a server you run yourself.	Yrityksesi tehtävät, virstanpylväät ja edistyminen palvelimella, jota ajat itse.
+Test it on a phone	Kokeile puhelimella
+Test with five customers	Testaa viidellä asiakkaalla
+Thank the guests	Kiitä vieraita
+That already exists.	Se on jo olemassa.
+That code is not valid. Check the time on this computer and try again.	Koodi ei kelpaa. Tarkista tämän tietokoneen kellonaika ja yritä uudelleen.
+That is not valid.	Se ei kelpaa.
+That no longer exists, or you cannot see it.	Sitä ei enää ole tai et voi nähdä sitä.
+That project is no longer available.	Projekti ei ole enää saatavilla.
+The address	Osoite
+The attachments	Liitteet
+The checklist item	Tarkistuslistan kohta
+The comment	Kommentti
+The day	Päivä
+The description	Kuvaus
+The desktop's own	Työpöydän oma
+The display name	Näyttönimi
+The label	Tunniste
+The labels	Tunnisteet
+The milestone name	Virstanpylvään nimi
+The old recovery codes stop working. Enter a code from your authenticator app.	Vanhat palautuskoodit lakkaavat toimimasta. Anna koodi todennussovelluksestasi.
+The password	Salasana
+The password is not right.	Salasana ei ole oikein.
+The project name	Projektin nimi
+The project's description, milestones and tasks are end-to-end encrypted.	Projektin kuvaus, virstanpylväät ja tehtävät on salattu päästä päähän.
+The search	Haku
+The secret	Salaisuus
+The server address is not valid.	Palvelimen osoite ei kelpaa.
+The server answered something unexpected. Is it running a compatible version of Hito?	Palvelin vastasi jotain odottamatonta. Käykö siinä Hito-yhteensopiva versio?
+The server failed. Try again later.	Palvelin epäonnistui. Yritä myöhemmin uudelleen.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Tehtävä, sen tarkistuslista ja kommentit poistetaan kaikilta. Tätä ei voi perua.
+The text	Teksti
+The title	Otsikko
+The token name	Tunnuksen nimi
+The username	Käyttäjätunnus
+The workspace name	Työtilan nimi
+Theme	Teema
+They join as	He liittyvät nimellä
+This account uses two-step verification.	Tässä tilissä on kaksivaiheinen vahvistus.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Tämä osoite käyttää http-protokollaa: salasanat ja kaikki palvelimen näkemä kulkevat salaamattomina. Käytä sitä vain omalla tietokoneellasi tai verkossasi.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Tätä ei voi perua. Jos olet työtilan ainoa omistaja, siirrä omistajuus tai poista työtila ensin.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Tällä laitteella ei ole vielä tämän projektin avaimia. Ne saapuvat, kun käyttöoikeuden omaava tiimiläinen avaa Hitoon.
+This server does not accept new accounts.	Tämä palvelin ei hyväksy uusia tilejä.
+This server stopped accepting post-quantum keys it accepted before.	Tämä palvelin lopetti aiemmin hyväksymiensä kvanttikestävien avainten hyväksymisen.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Tämä palvelin lopetti aiemmin hyväksymiensä kvanttikestävien avainten hyväksymisen. Uusia projekteja ei suojata, ennen kuin ongelma korjataan.
+This week	Tämä viikko
+Time format	Aikamuoto
+Timeline	Aikajana
+Title	Otsikko
+To do	Tehtävät
+Today	Tänään
+Token name, e.g. Ágora	Tunnuksen nimi, esim. Ágora
+Too many attempts. Wait a minute.	Liian monta yritystä. Odota minuutti.
+Too many requests. Wait a moment and try again.	Liian monta pyyntöä. Odota hetki ja yritä uudelleen.
+Turn off	Sammuta
+Turn off…	Sammuta…
+Turn on	Käynnistä
+Turn on…	Käynnistä…
+Two-step verification	Kaksivaiheinen vahvistus
+Two-week sprint	Kahden viikon sprintti
+Type a command, a project or a task	Kirjoita komento, projekti tai tehtävä
+Type your username (@{}) to confirm	Vahvista kirjoittamalla käyttäjätunnuksesi (@{})
+Type “{}” to confirm	Vahvista kirjoittamalla “{}”
+Unassigned	Ei vastuuhenkilöä
+Unsaved changes	Tallentamattomia muutoksia
+Urgent	Kiireellinen
+Use a recovery code	Käytä palautuskoodia
+Use the authenticator app	Käytä todennussovellusta
+Username	Käyttäjätunnus
+Valid for	Voimassa
+Venue, guests and the day itself.	Tila, vieraat ja itse päivä.
+Version {}	Versio {}
+View	Näkymä
+Waiting for this project's keys	Odotetaan tämän projektin avaimia
+Walk through the tools	Käy työkalut läpi
+Webhooks	Webhookit
+Website	Verkkosivusto
+Website redesign	Verkkosivuston uudistus
+Website relaunch	Verkkosivuston uudelleenjulkaisu
+Weeks	Viikkoa
+What needs doing	Mitä pitää tehdä
+What reaching it means (optional)	Mitä sen saavuttaminen tarkoittaa (valinnainen)
+What this project is for (optional)	Mihin tämä projekti on (valinnainen)
+When a task is assigned to me	Kun tehtävä määritetään minulle
+When it is off, the session ends when the app closes.	Kun tämä on pois päältä, istunto päättyy sovelluksen sulkeutuessa.
+Where tasks stand	Missä tehtävät ovat
+Window	Ikkuna
+Window buttons	Ikkunan painikkeet
+Without it, anyone with your password can sign in.	Ilman sitä kuka tahansa salasanasi tuntija voi kirjautua sisään.
+Workload	Työmäärä
+Workspace renamed.	Työtilan nimi vaihdettu.
+Workspace settings	Työtilan asetukset
+Workspaces	Työtilat
+Wrap-up	Yhteenveto
+Write a comment	Kirjoita kommentti
+Write and publish the job post	Kirjoita ja julkaise työpaikkailmoitus
+Write how often it repeats as a number from 1 to 99.	Kirjoita, kuinka usein se toistuu, numerona 1–99.
+Write the brief	Kirjoita tiivistelmä
+Write the closing summary	Kirjoita loppuyhteenveto
+Write the copy	Kirjoita teksti
+Write the date as YYYY-MM-DD.	Kirjoita päivämäärä muodossa VVVV-KK-PP.
+Write the estimate as a whole number.	Kirjoita arvio kokonaislukuna.
+You are not allowed to do that.	Et saa tehdä sitä.
+You are the only owner. Make someone else an owner, or delete the workspace.	Olet ainoa omistaja. Tee joku toinen omistajaksi tai poista työtila.
+You lose access to its projects. Someone has to invite you again.	Menetät pääsyn sen projekteihin. Joku täytyy kutsua sinut uudelleen.
+Your account was deleted.	Tilisi poistettiin.
+Your session ended. Sign in again.	Istuntosi päättyi. Kirjaudu uudelleen sisään.
+a key package belongs to another device	avainpaketti kuuluu toiselle laitteelle
+a key package is too large	avainpaketti on liian suuri
+a limit was reached; delete something first	raja on saavutettu; poista ensin jotakin
+a new group starts at epoch 0	uusi ryhmä alkaa epookista 0
+an API token cannot do this; sign in with the app	API-tunnus ei voi tehdä tätä; kirjaudu sisään sovelluksella
+authentication failed	todennus epäonnistui
+days	päivää
+design, backend	design, backend
+enter the code from your authenticator app	anna koodi todennussovelluksestasi
+guests can read and comment, not edit	vieraat voivat lukea ja kommentoida, mutta eivät muokata
+guests cannot create projects	vieraat eivät voi luoda projekteja
+it already exists	se on jo olemassa
+log in to continue	kirjaudu sisään jatkaaksesi
+months	kuukautta
+must not be empty	ei saa olla tyhjä
+never used	ei koskaan käytetty
+not a valid key package	ei kelpaava avainpaketti
+not an MLS GroupInfo	ei MLS GroupInfo
+not an MLS message	ei MLS-viesti
+not found	ei löytynyt
+not valid base64	ei kelpaava base64
+only owners and admins can change roles	vain omistajat ja ylläpitäjät voivat muuttaa rooleja
+only owners and admins can rename the workspace	vain omistajat ja ylläpitäjät voivat nimetä työtilan uudelleen
+only the workspace owner can delete it	vain työtilan omistaja voi poistaa sen
+public_key is too long	public_key on liian pitkä
+register this session's device first	rekisteröi tämän istunnon laite ensin
+server initialization is not authorized or already completed	palvelimen alustus ei ole valtuutettu tai on jo suoritettu
+someone else changed it first; reload it and try again	joku muu muutti sitä ensin; lataa uudelleen ja yritä uudelleen
+start again: the setup expired	aloita alusta: asetus vanhentui
+storage failure	tallennusvirhe
+that code is not valid	tuo koodi ei kelpaa
+that code is not valid; check the time on your device	tuo koodi ei kelpaa; tarkista laitteesi kellonaika
+that username is taken	tuo käyttäjätunnus on varattu
+the assignee cannot see this project	vastuuhenkilö ei näe tätä projektia
+the milestone is not in this project	virstanpylväs ei kuulu tähän projektiin
+the project's encryption moved on; catch up and try again	projektin salaus on edennyt; päivitä ja yritä uudelleen
+the server failed; see its log	palvelin epäonnistui; katso sen loki
+this invitation has expired or been used up	tämä kutsu on vanhentunut tai käytetty loppuun
+this key belongs to another account	tämä avain kuuluu toiselle tilille
+this project already has a group; join it	tällä projektilla on jo ryhmä; liity siihen
+too many devices	liian monta laitetta
+too many key packages; publish fewer	liian monta avainpakettia; julkaise vähemmän
+too many keys in one message	liian monta avainta yhdessä viestissä
+too many requests; try again shortly	liian monta pyyntöä; yritä kohta uudelleen
+two-step verification disabled	kaksivaiheinen vahvistus poistettu käytöstä
+two-step verification enabled	kaksivaiheinen vahvistus otettu käyttöön
+two-step verification failed	kaksivaiheinen vahvistus epäonnistui
+two-step verification is already on	kaksivaiheinen vahvistus on jo päällä
+type the workspace's name exactly to confirm deleting it	kirjoita työtilan nimi tarkalleen vahvistaaksesi poiston
+type your username exactly to confirm deleting the account	kirjoita käyttäjätunnuksesi tarkalleen vahvistaaksesi tilin poiston
+unexpected kind of MLS message	odottamaton MLS-viestin tyyppi
+used {}	käytetty {}
+weeks	viikkoa
+years	vuotta
+you are the only owner: make someone else an owner or delete the workspace	olet ainoa omistaja: tee joku toinen omistajaksi tai poista työtila
+you cannot change your own role: ask another owner, or delete the workspace	et voi muuttaa omaa rooliasi: pyydä toista omistajaa tai poista työtila
+you cannot give or take that role: only owners manage admins and owners	et voi antaa tai ottaa tuota roolia: vain omistajat hallitsevat ylläpitäjiä ja omistajia
+you cannot remove this person	et voi poistaa tätä henkilöä
+you own a workspace: make someone else an owner, or delete the workspace, first	omistat työtilan: tee ensin joku toinen omistajaksi tai poista työtila
+{} % done · {}	{} % valmis · {}
+{} (you)	{} (sinä)
+{} added a milestone	{} lisäsi virstanpylvään
+{} added a task	{} lisäsi tehtävän
+{} archived the project	{} arkistoi projektin
+{} assigned a task	{} määritti tehtävän
+{} changed a milestone	{} muutti virstanpylvästä
+{} changed a task	{} muutti tehtävää
+{} changed the project	{} muutti projektia
+{} commented on a task	{} kommentoi tehtävää
+{} completed a task	{} merkitsi tehtävän valmiiksi
+{} contains characters that are not allowed	{} sisältää kiellettyjä merkkejä
+{} created the project	{} loi projektin
+{} days ago	{} päivää sitten
+{} deleted a milestone	{} poisti virstanpylvään
+{} deleted a task	{} poisti tehtävän
+{} is empty	{} on tyhjä
+{} is too long (at most {} characters)	{} on liian pitkä (enintään {} merkkiä)
+{} is too short (at least {} characters)	{} on liian lyhyt (vähintään {} merkkiä)
+{} moved a task	{} siirsi tehtävää
+{} of {} done	{} / {} valmis
+{} of {} tasks done	{} / {} tehtävää valmis
+{} overdue	{} myöhässä
+{} pt	{} pt
+{} reopened a task	{} avasi tehtävän uudelleen
+{} · up to {} people · until {}	{} · enintään {} henkilöä · {} asti
+Ágora #product	Ágora #product

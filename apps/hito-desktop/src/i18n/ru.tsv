@@ -1,0 +1,595 @@
+1 day	1 день
+21 Dec 2026	21 дек. 2026
+30 days	30 дней
+7 days	7 дней
+A milestone was reached	Веха достигнута
+A new colleague's first weeks.	Первые недели нового коллеги.
+A short cycle with a review at the end.	Короткий цикл с проверкой в конце.
+A task was assigned to you.	Вам назначена задача.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Токен позволяет другому приложению («Ágora», скрипт) действовать от вашего имени: оно видит и меняет всё, что можете вы. Отзовите его, когда он больше не нужен.
+A workspace holds your company's projects and people.	Рабочее пространство содержит проекты и людей вашей компании.
+API tokens	API-токены
+API tokens and webhooks	API-токены и вебхуки
+API tokens cannot manage API tokens	API-токенами нельзя управлять с помощью API-токенов
+About Hito	О Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Акцент, шрифты, значки и кнопки окна берутся из языка дизайна Nodalia.
+Account	Учетная запись
+Acme Inc.	Acme Inc.
+Active projects	Активные проекты
+Activity	Активность
+Add a blocker	Добавить блокировку
+Add a task	Добавить задачу
+Add an item	Добавить элемент
+Add details, links or notes	Добавьте подробности, ссылки или заметки
+Add milestone	Добавить веху
+Add task	Добавить задачу
+Add webhook	Добавить вебхук
+Address	Адрес
+Admin	Администратор
+Agree on the first goals	Согласуйте первые цели
+Agree on the goals and the date	Согласуйте цели и срок
+Agree on what the role needs	Согласуйте, что нужно роли
+An empty board.	Пустая доска.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Устройство другого участника откроет их, как только будет в сети. До этого здесь ничего нельзя прочитать или изменить.
+Any assignee	Любой исполнитель
+Any label	Любая метка
+Any priority	Любой приоритет
+Anyone can create an account.	Создать учетную запись может любой.
+Appearance	Оформление
+Apr	апр.
+Archived	В архиве
+Archived (read-only for everyone)	В архиве (только для чтения для всех)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Запрашивать код из приложения-аутентификатора при входе, помимо пароля. Включение выйдет из остальных ваших устройств.
+Assign an owner to each goal	Назначьте владельца каждой цели
+Assignee	Исполнитель
+At least 10 characters.	Не менее 10 символов.
+At {} tasks a week, the {} open ones are done around {}.	При {} задачах в неделю открытые {} будут закрыты примерно к {}.
+Attach files	Прикрепить файлы
+Attachments ({})	Вложения ({})
+Aug	авг.
+Back	Назад
+Back to sign in	Назад ко входу
+Before day one	До первого дня
+Beta ready	Бета готова
+Blank project	Пустой проект
+Blocked	Заблокировано
+Blocked by	Заблокировано задачей
+Blocked tasks	Заблокированные задачи
+Board	Доска
+Board order	Порядок на доске
+Book the venue	Забронировать площадку
+Both apply the next time Hito opens.	Оба применятся при следующем открытии Hito.
+Build	Сборка
+Build the first version	Соберите первую версию
+Cancel	Отмена
+Cannot reach the server. Check the address and your connection.	Не удалось связаться с сервером. Проверьте адрес и подключение.
+Change password	Сменить пароль
+Changing it signs every other device out.	Изменение выйдет из всех остальных устройств.
+Check for updates…	Проверить обновления…
+Check references	Проверить ссылки
+Checklist	Чек-лист
+Choose three goals	Выберите три цели
+Classical key agreement (X25519): not protected against quantum computers yet.	Классический обмен ключами (X25519): пока не защищён от квантовых компьютеров.
+Clear filters	Сбросить фильтры
+Client project	Клиентский проект
+Client review	Проверка клиентом
+Close	Закрыть
+Close the task or this view	Закрыть задачу или этот вид
+Code from your authenticator app	Код из приложения-аутентификатора
+Command	Команда
+Command palette	Палитра команд
+Commands	Команды
+Comment	Комментарий
+Comment added	Комментарий добавлен
+Comments ({})	Комментарии ({})
+Compact layout	Компактная раскладка
+Completing the task makes the next one.	Завершение задачи создаёт следующую.
+Confirm the scope and budget	Согласуйте объём и бюджет
+Connected	Подключено
+Connecting…	Подключение…
+Continue	Продолжить
+Copied.	Скопировано.
+Copy	Копировать
+Copy code	Копировать код
+Copy it now: it is shown only once.	Скопируйте сейчас: показывается только один раз.
+Could not save on this computer: {}	Не удалось сохранить на этом компьютере: {}
+Could not use the file: {}	Не удалось использовать файл: {}
+Create	Создать
+Create a project first, then add its tasks.	Сначала создайте проект, потом добавьте в него задачи.
+Create a workspace	Создать рабочее пространство
+Create a workspace for your company, or join one with an invitation code.	Создайте рабочее пространство для своей компании или присоединитесь к существующему по коду приглашения.
+Create account	Создать учетную запись
+Create an account	Создать учетную запись
+Create invitation	Создать приглашение
+Create project	Создать проект
+Create token	Создать токен
+Credits	Благодарности
+Current password	Текущий пароль
+Daily check-ins	Ежедневные отметки
+Dark	Темная
+Date format	Формат даты
+Days	Дни
+Dec	дек.
+Define the audience and the message	Определите аудиторию и сообщение
+Delete	Удалить
+Delete account	Удалить учетную запись
+Delete account…	Удалить учетную запись…
+Delete comment	Удалить комментарий
+Delete milestone	Удалить веху
+Delete my account	Удалить мою учетную запись
+Delete task	Удалить задачу
+Delete this milestone?	Удалить эту веху?
+Delete this task?	Удалить эту задачу?
+Delete workspace	Удалить рабочее пространство
+Delete workspace…	Удалить рабочее пространство…
+Delivery	Доставка
+Demo	Демо
+Description	Описание
+Design	Дизайн
+Design the main pages	Спроектируйте основные страницы
+Disconnected. Retrying in {} s.	Соединение потеряно. Повтор через {} с.
+Display name	Отображаемое имя
+Does not repeat	Не повторяется
+Done	Готово
+Done across projects	Готово во всех проектах
+Done this week	Готово на этой неделе
+Drop what is not working	Уберите то, что не работает
+Due date	Срок
+Due soon	Скоро срок
+Edit milestone	Изменить веху
+Encrypting and uploading…	Шифрование и загрузка…
+Encryption failed: {}	Ошибка шифрования: {}
+Estimate	Оценка
+Estimate (points)	Оценка (баллы)
+Event	Событие
+Every (in {})	Каждые (через {})
+Every day	Каждый день
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Все устройства здесь поддерживают постквантовое шифрование, но этот проект всё ещё использует классическое.
+Every month	Каждый месяц
+Every project	Все проекты
+Every week	Каждую неделю
+Every weekday	Каждый рабочий день
+Every year	Каждый год
+Everything	Всё
+Everything assigned to you, in every project.	Всё, назначенное вам, во всех проектах.
+Feb	февр.
+File	Файл
+Filter tasks	Фильтровать задачи
+Filter tasks by title or label	Фильтровать задачи по названию или метке
+Final changes	Финальные правки
+First delivery	Первая поставка
+First month	Первый месяц
+First week	Первая неделя
+From the job post to the first day.	От описания вакансии до первого дня.
+From the kickoff to the handover.	От старта до передачи.
+Go to	Перейти к
+Goals	Цели
+Goals, work and review for three months.	Цели, работа и проверка на три месяца.
+Group by	Группировать по
+Guest	Гость
+Guests cannot create projects. Ask an admin of the workspace.	Гости не могут создавать проекты. Попросите администратора рабочего пространства.
+Guests see only the projects you add them to, and can comment there.	Гости видят только проекты, в которые вы их добавили, и могут там комментировать.
+Guests who can see this project	Гости, которые видят этот проект
+Handover	Передача
+Hello, {}	Здравствуйте, {}
+Hello, {}.	Здравствуйте, {}.
+High	Высокий
+High contrast	Высокая контрастность
+Hiring	Найм
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito отправляет каждое изменение на адрес, подписанный секретом. В Ágora добавьте входящий вебхук Hito в канал и вставьте его адрес сюда.
+Hold the interviews	Провести собеседования
+Hold the one-month check-in	Провести проверку через месяц
+Home	Главная
+How many people may use it	Сколько человек может пользоваться
+Idea	Идея
+Idea, production and the weeks it runs.	Идея, производство и недели работы над ней.
+In progress	В работе
+In review	На проверке
+Insights	Аналитика
+Insights appear once the project has tasks.	Аналитика появится, когда в проекте будут задачи.
+Interface language	Язык интерфейса
+Interface size	Размер интерфейса
+Interviews	Собеседования
+Introduce the team	Познакомить с командой
+Invitation code	Код приглашения
+Invitation code (if you have one)	Код приглашения (если есть)
+Invite people	Пригласить людей
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Его проекты, задачи и комментарии будут удалены для всех. Это нельзя отменить.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Его задачи останутся в проекте без вехи. Это нельзя отменить.
+Jan	янв.
+Join	Присоединиться
+Join a workspace	Присоединиться к рабочему пространству
+Jul	июл.
+Jun	июн.
+Keep	Оставить
+Keep me signed in on this computer	Оставаться в системе на этом компьютере
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Сохраните эти коды восстановления в надёжном месте. Каждый позволяет войти один раз, если вы потеряете приложение-аутентификатор. Они показываются только сейчас.
+Keyboard shortcuts	Сочетания клавиш
+Kickoff	Старт
+Kickoff meeting	Встреча в начале работы
+Labels	Метки
+Language	Язык
+Language and time	Язык и время
+Later	Позже
+Launch	Запуск
+Leave or delete	Покинуть или удалить
+Leave workspace	Покинуть рабочее пространство
+Less room between rows and controls.	Меньше места между строками и элементами управления.
+Light	Светлая
+List	Список
+List the pages and what each is for	Перечислите страницы и назначение каждой
+Live	Вживую
+Loading…	Загрузка…
+Log out	Выйти
+Low	Низкий
+Main menu	Главное меню
+Make new codes	Создать новые коды
+Mar	мар.
+Mark as done	Отметить как выполненное
+Marketing campaign	Маркетинговая кампания
+Maximize	Развернуть
+May	мая
+Me	Я
+Member	Участник
+Members see every project and work on every task.	Участники видят все проекты и работают над любыми задачами.
+Milestone	Веха
+Milestone added	Веха добавлена
+Milestone changed	Веха изменена
+Milestone deleted	Веха удалена
+Milestone reached	Веха достигнута
+Milestones	Вехи
+Milestones mark the points that matter: a delivery, a launch, a review.	Вехи отмечают важные точки: поставку, запуск, проверку.
+Minimize	Свернуть
+Months	Месяцы
+My tasks	Мои задачи
+Name	Имя
+Name saved.	Название сохранено.
+New milestone	Новая веха
+New password	Новый пароль
+New project	Новый проект
+New recovery codes…	Новые коды восстановления…
+New task	Новая задача
+Next: “{}” is on the board.	Далее: «{}» на доске.
+Next: “{}”, due {}.	Далее: «{}», срок {}.
+No date	Без даты
+No milestone	Нет вехи
+No projects yet.	Проектов пока нет.
+No projects yet. Create the first one with +.	Проектов пока нет. Создайте первый кнопкой +.
+No projects yet. Start one from a template above.	Проектов пока нет. Начните с шаблона выше.
+No projects you can see yet.	Вы пока не видите ни одного проекта.
+No task matches these filters.	Ни одна задача не подходит под эти фильтры.
+No tasks here yet.	Задач здесь пока нет.
+Nobody	Никого
+Nodalia	Nodalia
+Normal	Обычный
+Nothing assigned to you is open. Well done.	Ничего из назначенного вам не открыто. Отлично.
+Nothing has happened here yet.	Здесь пока ничего не происходило.
+Nothing is open.	Ничего не открыто.
+Nothing matches.	Ничего не подходит.
+Nothing of yours is due in the next seven days.	В ближайшие семь дней ничего из ваших дел не просрочивается.
+Nothing was finished in these weeks, so there is no pace to forecast from.	За эти недели ничего не завершено, поэтому темп не из чего прогнозировать.
+Notifications	Уведомления
+Notifications are not available on this desktop.	Уведомления недоступны на этом компьютере.
+Notifications never include a task's title or its project.	Уведомления никогда не содержат название задачи или проекта.
+Nov	нояб.
+Now	Сейчас
+Oct	окт.
+Of yours, overdue	Ваши, просроченные
+Offer	Предложение
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Включено. Вход требует код из приложения-аутентификатора. Осталось кодов восстановления: {}.
+Onboarding	Знакомство
+Only owners and admins can rename the workspace.	Переименовать рабочее пространство могут только владельцы и администраторы.
+Only people with an invitation can register.	Регистрироваться могут только люди с приглашением.
+Only the workspace's owners and admins manage webhooks.	Вебхуками управляют только владельцы и администраторы рабочего пространства.
+Open tasks	Открытые задачи
+Open tasks for you	Ваши открытые задачи
+Open tasks, last 30 days	Открытые задачи за последние 30 дней
+Open the role	Открыть роль
+Order the catering	Заказать кейтеринг
+Other devices	Другие устройства
+Overdue	Просрочено
+Overdue in the workspace	Просрочено в рабочем пространстве
+Overview	Обзор
+Owner	Владелец
+Panels and lists change at once, with no animation.	Панели и списки меняются сразу, без анимации.
+Part of Nodalia · Enterprise	Часть Nodalia · Enterprise
+Password	Пароль
+Password changed. Other devices were signed out.	Пароль изменён. Другие устройства вышли из системы.
+Paste the invitation code someone in the workspace sent you.	Вставьте код приглашения, который вам прислал кто-то из рабочего пространства.
+People	Люди
+Pick a workspace first.	Сначала выберите рабочее пространство.
+Plan	План
+Plan, build, launch: three milestones.	План, создание, запуск: три вехи.
+Points left	Осталось баллов
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Постквантовая схема: ключи согласуются через ML-KEM-768 и X25519.
+Preferences	Настройки
+Preparation	Подготовка
+Prepare the accounts and the desk	Подготовьте учетные записи и рабочее место
+Prepare the announcement	Подготовьте объявление
+Prepare the images	Подготовьте изображения
+Priority	Приоритет
+Privacy	Конфиденциальность
+Product launch	Запуск продукта
+Production	Продакшн
+Progress	Прогресс
+Progress review	Проверка прогресса
+Project	Проект
+Project archived	Проект в архиве
+Project changed	Проект изменён
+Project created	Проект создан
+Project settings	Настройки проекта
+Project templates are written in the language chosen when the project is created.	Шаблоны проектов написаны на языке, выбранном при создании проекта.
+Project view	Вид проекта
+Projects	Проекты
+Publish	Опубликовать
+Quarter plan	План на квартал
+Quit	Выход
+Really leave	Действительно покинуть
+Really remove	Действительно удалить
+Recent projects	Недавние проекты
+Recovery code	Код восстановления
+Redirect the old addresses	Перенаправить старые адреса
+Reduce motion	Уменьшить анимацию
+Refresh	Обновить
+Registration is closed on this server.	На этом сервере регистрация закрыта.
+Remove	Удалить
+Removes your access for good. Your comments stay, under “Deleted account”.	Навсегда отнимает ваш доступ. Ваши комментарии останутся под подписью «Удалённая учетная запись».
+Rename	Переименовать
+Repeat	Повторять
+Repeat until	Повторять до
+Report an issue	Сообщить о проблеме
+Report the results	Сообщить результаты
+Restore	Восстановить
+Retrospective	Ретроспектива
+Review progress at the halfway point	Проверка прогресса на полпути
+Review the old content	Проверить старое содержимое
+Revoke	Отозвать
+Save	Сохранить
+Save file	Сохранить файл
+Save name	Сохранить название
+Save the open task	Сохранить открытую задачу
+Saved {}.	Сохранено: {}.
+Saving…	Сохранение…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Отсканируйте этот код приложением-аутентификатором (любым, поддерживающим TOTP) или введите ключ. Затем введите шесть цифр, которые он покажет.
+Schedule the posts	Запланировать публикации
+Screen the applications	Отобрать заявки
+Send	Отправить
+Send the invitations	Разослать приглашения
+Send the invoice	Отправить счёт
+Send the offer	Отправить предложение
+Send the welcome message	Отправить приветственное сообщение
+Send this code to the people you are inviting. It is shown only once.	Отправьте этот код приглашаемым людям. Он показывается только один раз.
+Sep	сент.
+Server	Сервер
+Set the budget	Задать бюджет
+Set up the room	Подготовьте комнату
+Share it with the team	Поделитесь с командой
+Show older activity	Показать более раннюю активность
+Sign in	Войти
+Sign in to Hito	Войти в Hito
+Sign out everywhere else. This device stays signed in.	Выйти везде, кроме этого устройства. Это устройство останется в системе.
+Sign out other devices	Выйти на других устройствах
+Signed in as @{}.	Вход выполнен как @{}.
+Signed out of your other devices.	Вы вышли на других устройствах.
+Signed out. Sign in again.	Вы вышли из системы. Войдите снова.
+Signing key (optional)	Ключ подписи (необязательно)
+Someone	Кто-то
+Someone changed this task while you were editing it. It shows their version now.	Кто-то изменил эту задачу, пока вы её редактировали. Сейчас показана его версия.
+Sort	Сортировка
+Sprint planning	Планирование спринта
+Sprint review	Обзор спринта
+Start a project	Начать проект
+Start date	Дата начала
+Start from	Начать с
+Start on	Начать
+Status	Статус
+Stay	Остаться
+Stay signed in on this computer	Оставаться в системе на этом компьютере
+Structure	Структура
+Structure, design and launch of a site.	Структура, дизайн и запуск сайта.
+System	Система
+Task	Задача
+Task added	Задача добавлена
+Task assigned	Задача назначена
+Task changed	Задача изменена
+Task completed	Задача выполнена
+Task deleted	Задача удалена
+Task moved	Задача перемещена
+Task reopened	Задача снова открыта
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Названия задач, описания, чек-листы, метки, комментарии и названия вех защищены сквозным шифрованием: читать их могут только устройства вашей команды. Сервер видит остальное: названия проектов, кто назначен, статусы, приоритеты, даты и журнал активности.
+Tasks	Задачи
+Tasks done per week	Выполненные задачи за неделю
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Задачи с датой начала или срока отображаются здесь полосками. Укажите даты в панели задачи.
+Tasks, milestones and progress for your company, on a server you run yourself.	Задачи, вехи и прогресс вашей компании на сервере, которым вы управляете сами.
+Test it on a phone	Проверьте на телефоне
+Test with five customers	Проверьте на пяти клиентах
+Thank the guests	Поблагодарите гостей
+That already exists.	Это уже существует.
+That code is not valid. Check the time on this computer and try again.	Этот код недействителен. Проверьте время на этом компьютере и попробуйте снова.
+That is not valid.	Это недопустимо.
+That no longer exists, or you cannot see it.	Этого больше нет или вы не можете его видеть.
+That project is no longer available.	Этот проект больше не доступен.
+The address	Адрес
+The attachments	Вложения
+The checklist item	Пункт чек-листа
+The comment	Комментарий
+The day	День
+The description	Описание
+The desktop's own	Системный
+The display name	Отображаемое имя
+The label	Метка
+The labels	Метки
+The milestone name	Название вехи
+The old recovery codes stop working. Enter a code from your authenticator app.	Старые коды восстановления перестанут работать. Введите код из приложения-аутентификатора.
+The password	Пароль
+The password is not right.	Пароль неверный.
+The project name	Название проекта
+The project's description, milestones and tasks are end-to-end encrypted.	Описание проекта, вехи и задачи защищены сквозным шифрованием.
+The search	Поиск
+The secret	Секрет
+The server address is not valid.	Адрес сервера недопустим.
+The server answered something unexpected. Is it running a compatible version of Hito?	Сервер ответил неожиданно. Работает ли на нём совместимая версия Hito?
+The server failed. Try again later.	Ошибка сервера. Попробуйте позже.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Задача, её чек-лист и комментарии будут удалены для всех. Это нельзя отменить.
+The text	Текст
+The title	Заголовок
+The token name	Название токена
+The username	Имя пользователя
+The workspace name	Название рабочего пространства
+Theme	Тема
+They join as	Присоединяются как
+This account uses two-step verification.	У этой учетной записи включена двухэтапная проверка.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Этот адрес использует http: пароли и всё, что видит сервер, передаются без шифрования. Используйте его только на своём компьютере или в своей сети.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Это нельзя отменить. Если вы единственный владелец рабочего пространства, сначала передайте его или удалите.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	У этого устройства пока нет ключей этого проекта. Они придут, когда коллега с доступом откроет Hito.
+This server does not accept new accounts.	Этот сервер не принимает новые учетные записи.
+This server stopped accepting post-quantum keys it accepted before.	Этот сервер перестал принимать постквантовые ключи, которые принимал раньше.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Этот сервер перестал принимать постквантовые ключи, которые принимал раньше. Новые проекты не будут защищены, пока это не исправят.
+This week	Эта неделя
+Time format	Формат времени
+Timeline	Хронология
+Title	Заголовок
+To do	К выполнению
+Today	Сегодня
+Token name, e.g. Ágora	Название токена, например Ágora
+Too many attempts. Wait a minute.	Слишком много попыток. Подождите минуту.
+Too many requests. Wait a moment and try again.	Слишком много запросов. Подождите немного и попробуйте снова.
+Turn off	Выключить
+Turn off…	Выключить…
+Turn on	Включить
+Turn on…	Включить…
+Two-step verification	Двухэтапная проверка
+Two-week sprint	Двухнедельный спринт
+Type a command, a project or a task	Введите команду, проект или задачу
+Type your username (@{}) to confirm	Введите имя пользователя (@{}) для подтверждения
+Type “{}” to confirm	Введите «{}» для подтверждения
+Unassigned	Не назначено
+Unsaved changes	Несохранённые изменения
+Urgent	Срочно
+Use a recovery code	Использовать код восстановления
+Use the authenticator app	Использовать приложение-аутентификатор
+Username	Имя пользователя
+Valid for	Действует
+Venue, guests and the day itself.	Площадка, гости и сам день.
+Version {}	Версия {}
+View	Вид
+Waiting for this project's keys	Ожидание ключей этого проекта
+Walk through the tools	Пройдитесь по инструментам
+Webhooks	Вебхуки
+Website	Сайт
+Website redesign	Новый дизайн сайта
+Website relaunch	Повторный запуск сайта
+Weeks	Недели
+What needs doing	Что нужно сделать
+What reaching it means (optional)	Что значит достижение (необязательно)
+What this project is for (optional)	Для чего этот проект (необязательно)
+When a task is assigned to me	Когда задача назначена мне
+When it is off, the session ends when the app closes.	Если выключено, сеанс завершится при закрытии приложения.
+Where tasks stand	Где стоят задачи
+Window	Окно
+Window buttons	Кнопки окна
+Without it, anyone with your password can sign in.	Без него любой, кто знает ваш пароль, сможет войти.
+Workload	Нагрузка
+Workspace renamed.	Рабочее пространство переименовано.
+Workspace settings	Настройки рабочего пространства
+Workspaces	Рабочие пространства
+Wrap-up	Завершение
+Write a comment	Написать комментарий
+Write and publish the job post	Написать и опубликовать описание вакансии
+Write how often it repeats as a number from 1 to 99.	Укажите, как часто это повторяется, числом от 1 до 99.
+Write the brief	Написать бриф
+Write the closing summary	Написать итоговое резюме
+Write the copy	Написать текст
+Write the date as YYYY-MM-DD.	Укажите дату в формате ГГГГ-ММ-ДД.
+Write the estimate as a whole number.	Укажите оценку целым числом.
+You are not allowed to do that.	Вам нельзя этого делать.
+You are the only owner. Make someone else an owner, or delete the workspace.	Вы единственный владелец. Назначьте другого владельца или удалите рабочее пространство.
+You lose access to its projects. Someone has to invite you again.	Вы потеряете доступ к его проектам. Кому-то придётся пригласить вас снова.
+Your account was deleted.	Ваша учетная запись удалена.
+Your session ended. Sign in again.	Ваш сеанс завершился. Войдите снова.
+a key package belongs to another device	пакет ключей принадлежит другому устройству
+a key package is too large	пакет ключей слишком большой
+a limit was reached; delete something first	достигнут предел; сначала что-нибудь удалите
+a new group starts at epoch 0	новая группа начинается с эпохи 0
+an API token cannot do this; sign in with the app	токен API не может этого сделать; войдите через приложение
+authentication failed	ошибка аутентификации
+days	дней
+design, backend	дизайн, бэкенд
+enter the code from your authenticator app	введите код из приложения-аутентификатора
+guests can read and comment, not edit	гости могут читать и комментировать, но не редактировать
+guests cannot create projects	гости не могут создавать проекты
+it already exists	уже существует
+log in to continue	войдите, чтобы продолжить
+months	месяцев
+must not be empty	не должно быть пустым
+never used	никогда не использовалось
+not a valid key package	недопустимый пакет ключей
+not an MLS GroupInfo	не MLS GroupInfo
+not an MLS message	не сообщение MLS
+not found	не найдено
+not valid base64	недопустимый base64
+only owners and admins can change roles	менять роли могут только владельцы и администраторы
+only owners and admins can rename the workspace	переименовать рабочее пространство могут только владельцы и администраторы
+only the workspace owner can delete it	удалить его может только владелец рабочего пространства
+public_key is too long	public_key слишком длинный
+register this session's device first	сначала зарегистрируйте устройство этого сеанса
+server initialization is not authorized or already completed	инициализация сервера не авторизована или уже завершена
+someone else changed it first; reload it and try again	кто-то уже изменил это раньше; перезагрузите и попробуйте снова
+start again: the setup expired	начните заново: время настройки истекло
+storage failure	сбой хранилища
+that code is not valid	этот код недействителен
+that code is not valid; check the time on your device	этот код недействителен; проверьте время на вашем устройстве
+that username is taken	это имя пользователя занято
+the assignee cannot see this project	назначенный не может видеть этот проект
+the milestone is not in this project	веха не входит в этот проект
+the project's encryption moved on; catch up and try again	шифрование проекта изменилось; обновитесь и попробуйте снова
+the server failed; see its log	ошибка сервера; смотрите журнал
+this invitation has expired or been used up	это приглашение истекло или исчерпано
+this key belongs to another account	этот ключ принадлежит другой учетной записи
+this project already has a group; join it	у этого проекта уже есть группа; присоединитесь к ней
+too many devices	слишком много устройств
+too many key packages; publish fewer	слишком много пакетов ключей; публикуйте меньше
+too many keys in one message	слишком много ключей в одном сообщении
+too many requests; try again shortly	слишком много запросов; попробуйте чуть позже
+two-step verification disabled	двухэтапная проверка отключена
+two-step verification enabled	двухэтапная проверка включена
+two-step verification failed	ошибка двухэтапной проверки
+two-step verification is already on	двухэтапная проверка уже включена
+type the workspace's name exactly to confirm deleting it	чтобы подтвердить удаление, введите название рабочего пространства точно
+type your username exactly to confirm deleting the account	чтобы подтвердить удаление учетной записи, введите имя пользователя точно
+unexpected kind of MLS message	неожиданный тип сообщения MLS
+used {}	использовано {}
+weeks	недель
+years	лет
+you are the only owner: make someone else an owner or delete the workspace	вы единственный владелец: назначьте другого владельца или сначала удалите рабочее пространство
+you cannot change your own role: ask another owner, or delete the workspace	нельзя менять собственную роль: попросите другого владельца или удалите рабочее пространство
+you cannot give or take that role: only owners manage admins and owners	нельзя выдать или забрать эту роль: администраторов и владельцев назначают только владельцы
+you cannot remove this person	этого участника нельзя удалить
+you own a workspace: make someone else an owner, or delete the workspace, first	вы владеете рабочим пространством: сначала назначьте другого владельца или удалите рабочее пространство
+{} % done · {}	{} % готово · {}
+{} (you)	{} (вы)
+{} added a milestone	{} добавил(а) веху
+{} added a task	{} добавил(а) задачу
+{} archived the project	{} отправил(а) проект в архив
+{} assigned a task	{} назначил(а) задачу
+{} changed a milestone	{} изменил(а) веху
+{} changed a task	{} изменил(а) задачу
+{} changed the project	{} изменил(а) проект
+{} commented on a task	{} прокомментировал(а) задачу
+{} completed a task	{} выполнил(а) задачу
+{} contains characters that are not allowed	{} содержит недопустимые символы
+{} created the project	{} создал(а) проект
+{} days ago	{} дн. назад
+{} deleted a milestone	{} удалил(а) веху
+{} deleted a task	{} удалил(а) задачу
+{} is empty	{} пусто
+{} is too long (at most {} characters)	{} слишком длинно (не более {} символов)
+{} is too short (at least {} characters)	{} слишком коротко (не менее {} символов)
+{} moved a task	{} переместил(а) задачу
+{} of {} done	{} из {} готово
+{} of {} tasks done	{} из {} задач выполнено
+{} overdue	{} просрочено
+{} pt	{} пт
+{} reopened a task	{} снова открыл(а) задачу
+{} · up to {} people · until {}	{} · до {} человек · до {}
+Ágora #product	Ágora #продукт

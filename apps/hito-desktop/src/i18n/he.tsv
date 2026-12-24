@@ -1,0 +1,595 @@
+1 day	יום אחד
+21 Dec 2026	21 בדצמ׳ 2026
+30 days	30 ימים
+7 days	7 ימים
+A milestone was reached	הגיע אבן דרך
+A new colleague's first weeks.	השבועות הראשונים של עמית חדש.
+A short cycle with a review at the end.	מחזור קצר עם סקירה בסוף.
+A task was assigned to you.	משימה הוקצתה לך.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	אסימון מאפשר ליישום אחר (Ágora, סקריפט) לפעול בשמך: הוא רואה ומשנה מה שאתה יכול. בטל אותו כשאינו נחוץ עוד.
+A workspace holds your company's projects and people.	סביבת עבודה מכילה את הפרויקטים והאנשים של החברה שלך.
+API tokens	אסימוני API
+API tokens and webhooks	אסימוני API ו-webhooks
+API tokens cannot manage API tokens	אסימוני API אינם יכולים לנהל אסימוני API
+About Hito	אודות Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	צבע הדגשה, גופנים, סמלים ובקרי החלון מגיעים משפת העיצוב של Nodalia.
+Account	חשבון
+Acme Inc.	Acme Inc.
+Active projects	פרויקטים פעילים
+Activity	פעילות
+Add a blocker	הוסף חסם
+Add a task	הוסף משימה
+Add an item	הוסף פריט
+Add details, links or notes	הוסף פרטים, קישורים או הערות
+Add milestone	הוסף אבן דרך
+Add task	הוסף משימה
+Add webhook	הוסף webhook
+Address	כתובת
+Admin	מנהל
+Agree on the first goals	הסכימו על המטרות הראשונות
+Agree on the goals and the date	הסכימו על המטרות והתאריך
+Agree on what the role needs	הסכימו על מה שהתפקיד דורש
+An empty board.	לוח ריק.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	המכשיר של חבר אחר ישתף אותם ברגע שיהיה מחובר. עד אז אי אפשר לקרוא או לשנות כאן דבר.
+Any assignee	כל אחראי
+Any label	כל תווית
+Any priority	כל עדיפות
+Anyone can create an account.	כל אחד יכול ליצור חשבון.
+Appearance	מראה
+Apr	אפר׳
+Archived	בארכיון
+Archived (read-only for everyone)	בארכיון (לקריאה בלבד לכולם)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	בקש קוד מאפליקציית אימות בעת הכניסה, בנוסף לסיסמה. הפעלתה מנתקת את שאר המכשירים שלך.
+Assign an owner to each goal	הקצה בעלים לכל מטרה
+Assignee	אחראי
+At least 10 characters.	לפחות 10 תווים.
+At {} tasks a week, the {} open ones are done around {}.	בקצב של {} משימות בשבוע, {} הפתוחות יסתיימו בערך ב-{}.
+Attach files	צרף קבצים
+Attachments ({})	קבצים מצורפים ({})
+Aug	אוג׳
+Back	חזרה
+Back to sign in	חזרה להתחברות
+Before day one	לפני היום הראשון
+Beta ready	מוכן לבטא
+Blank project	פרויקט ריק
+Blocked	חסום
+Blocked by	חסום על ידי
+Blocked tasks	משימות חסומות
+Board	לוח
+Board order	סדר הלוח
+Book the venue	הזמן את המקום
+Both apply the next time Hito opens.	שניהם יחולו בפעם הבאה ש-Hito ייפתח.
+Build	בנייה
+Build the first version	בנה את הגרסה הראשונה
+Cancel	ביטול
+Cannot reach the server. Check the address and your connection.	לא ניתן להגיע לשרת. בדוק את הכתובת ואת החיבור שלך.
+Change password	שנה סיסמה
+Changing it signs every other device out.	שינוי זה מנתק את כל שאר המכשירים שלך.
+Check for updates…	בדוק עדכונים…
+Check references	בדוק הפניות
+Checklist	רשימת בדיקה
+Choose three goals	בחר שלוש מטרות
+Classical key agreement (X25519): not protected against quantum computers yet.	הסכמה מסורתית על מפתחות (X25519): עדיין לא מוגנת מפני מחשבים קוונטיים.
+Clear filters	נקה מסננים
+Client project	פרויקט לקוח
+Client review	בדיקת לקוח
+Close	סגור
+Close the task or this view	סגור את המשימה או את התצוגה הזו
+Code from your authenticator app	קוד מאפליקציית האימות
+Command	פקודה
+Command palette	לוח פקודות
+Commands	פקודות
+Comment	תגובה
+Comment added	התגובה נוספה
+Comments ({})	תגובות ({})
+Compact layout	פריסה קומפקטית
+Completing the task makes the next one.	השלמת המשימה יוצרת את הבאה.
+Confirm the scope and budget	אשר את ההיקף והתקציב
+Connected	מחובר
+Connecting…	מתחבר…
+Continue	המשך
+Copied.	הועתק.
+Copy	העתק
+Copy code	העתק קוד
+Copy it now: it is shown only once.	העתק עכשיו: הוא מוצג רק פעם אחת.
+Could not save on this computer: {}	לא ניתן לשמור במחשב הזה: {}
+Could not use the file: {}	לא ניתן להשתמש בקובץ: {}
+Create	צור
+Create a project first, then add its tasks.	צור קודם פרויקט ואז הוסף לו משימות.
+Create a workspace	צור סביבת עבודה
+Create a workspace for your company, or join one with an invitation code.	צור סביבת עבודה לחברה שלך, או הצטרף לאחת באמצעות קוד הזמנה.
+Create account	צור חשבון
+Create an account	צור חשבון
+Create invitation	צור הזמנה
+Create project	צור פרויקט
+Create token	צור אסימון
+Credits	קרדיטים
+Current password	סיסמה נוכחית
+Daily check-ins	צ׳ק-אין יומי
+Dark	כהה
+Date format	פורמט תאריך
+Days	ימים
+Dec	דצמ׳
+Define the audience and the message	הגדר את הקהל ואת ההודעה
+Delete	מחק
+Delete account	מחק חשבון
+Delete account…	מחק חשבון…
+Delete comment	מחק תגובה
+Delete milestone	מחק אבן דרך
+Delete my account	מחק את החשבון שלי
+Delete task	מחק משימה
+Delete this milestone?	למחוק את אבן הדרך הזו?
+Delete this task?	למחוק את המשימה הזו?
+Delete workspace	מחק סביבת עבודה
+Delete workspace…	מחק סביבת עבודה…
+Delivery	מסירה
+Demo	הדגמה
+Description	תיאור
+Design	עיצוב
+Design the main pages	עצב את הדפים הראשיים
+Disconnected. Retrying in {} s.	התנתקת. מנסה שוב בעוד {} שנ׳.
+Display name	שם תצוגה
+Does not repeat	לא חוזר
+Done	בוצע
+Done across projects	הושלם בכל הפרויקטים
+Done this week	הושלם השבוע
+Drop what is not working	זרוק את מה שלא עובד
+Due date	תאריך יעד
+Due soon	בקרוב
+Edit milestone	ערוך אבן דרך
+Encrypting and uploading…	מצפין ומעלה…
+Encryption failed: {}	ההצפנה נכשלה: {}
+Estimate	הערכה
+Estimate (points)	הערכה (נקודות)
+Event	אירוע
+Every (in {})	כל (ב-{})
+Every day	כל יום
+Every device here supports post-quantum encryption, but this project still uses the classical one.	כל מכשיר כאן תומך בהצפנה פוסט-קוונטית, אבל הפרויקט הזה עדיין משתמש בהצפנה הקלאסית.
+Every month	כל חודש
+Every project	כל פרויקט
+Every week	כל שבוע
+Every weekday	כל יום חול
+Every year	כל שנה
+Everything	הכול
+Everything assigned to you, in every project.	כל מה שהוקצה לך, בכל פרויקט.
+Feb	פבר׳
+File	קובץ
+Filter tasks	סנן משימות
+Filter tasks by title or label	סנן משימות לפי כותרת או תווית
+Final changes	שינויים סופיים
+First delivery	משלוח ראשון
+First month	החודש הראשון
+First week	השבוע הראשון
+From the job post to the first day.	ממודעת המשרה ועד היום הראשון.
+From the kickoff to the handover.	מהפתיחה ועד המסירה.
+Go to	עבור אל
+Goals	מטרות
+Goals, work and review for three months.	מטרות, עבודה וסקירה לשלושה חודשים.
+Group by	קבץ לפי
+Guest	אורח
+Guests cannot create projects. Ask an admin of the workspace.	לאורחים אין הרשאה ליצור פרויקטים. בקש זאת ממנהל סביבת העבודה.
+Guests see only the projects you add them to, and can comment there.	אורחים רואים רק את הפרויקטים שאתה מוסיף אותם אליהם, ויכולים להגיב שם.
+Guests who can see this project	אורחים שיכולים לראות את הפרויקט הזה
+Handover	מסירה
+Hello, {}	שלום, {}
+Hello, {}.	שלום, {}.
+High	גבוהה
+High contrast	ניגודיות גבוהה
+Hiring	גיוס
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito שולח כל שינוי לכתובת, חתום בסוד. ב-Ágora, הוסף webhook נכנס של Hito לערוץ והדבק כאן את הכתובת שלו.
+Hold the interviews	קיים את הראיונות
+Hold the one-month check-in	קיים את הבדיקה החודשית
+Home	בית
+How many people may use it	כמה אנשים רשאים להשתמש בו
+Idea	רעיון
+Idea, production and the weeks it runs.	רעיון, הפקה והשבועות שהיא נמשכת.
+In progress	בתהליך
+In review	בבדיקה
+Insights	תובנות
+Insights appear once the project has tasks.	התובנות מופיעות כשלפרויקט יש משימות.
+Interface language	שפת ממשק
+Interface size	גודל ממשק
+Interviews	ראיונות
+Introduce the team	הצג את הצוות
+Invitation code	קוד הזמנה
+Invitation code (if you have one)	קוד הזמנה (אם יש לך)
+Invite people	הזמן אנשים
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	הפרויקטים, המשימות וההערות שלה נמחקים לכולם. לא ניתן לבטל פעולה זו.
+Its tasks stay in the project, without a milestone. This cannot be undone.	המשימות שלה נשארות בפרויקט, בלי אבן דרך. לא ניתן לבטל פעולה זו.
+Jan	ינו׳
+Join	הצטרף
+Join a workspace	הצטרף לסביבת עבודה
+Jul	יול׳
+Jun	יונ׳
+Keep	שמור
+Keep me signed in on this computer	שמור אותי מחובר במחשב הזה
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	שמור את קודי השחזור האלה במקום בטוח. כל אחד מהם מכניס אותך פעם אחת אם תאבד את אפליקציית האימות. הם מוצגים רק עכשיו.
+Keyboard shortcuts	קיצורי מקלדת
+Kickoff	פתיחה
+Kickoff meeting	פגישת פתיחה
+Labels	תוויות
+Language	שפה
+Language and time	שפה וזמן
+Later	מאוחר יותר
+Launch	השקה
+Leave or delete	עזוב או מחק
+Leave workspace	עזוב סביבת עבודה
+Less room between rows and controls.	פחות מקום בין שורות לפקדים.
+Light	בהיר
+List	רשימה
+List the pages and what each is for	פרט את הדפים ואת המטרה של כל אחד
+Live	חי
+Loading…	טוען…
+Log out	התנתק
+Low	נמוכה
+Main menu	תפריט ראשי
+Make new codes	צור קודים חדשים
+Mar	מרץ
+Mark as done	סמן כבוצע
+Marketing campaign	קמפיין שיווק
+Maximize	הגדל
+May	מאי
+Me	אני
+Member	חבר
+Members see every project and work on every task.	חברים רואים כל פרויקט ועובדים על כל משימה.
+Milestone	אבן דרך
+Milestone added	אבן דרך נוספה
+Milestone changed	אבן דרך שונתה
+Milestone deleted	אבן דרך נמחקה
+Milestone reached	הגעה לאבן דרך
+Milestones	אבני דרך
+Milestones mark the points that matter: a delivery, a launch, a review.	אבני דרך מסמנות את הנקודות החשובות: מסירה, השקה, סקירה.
+Minimize	מזער
+Months	חודשים
+My tasks	המשימות שלי
+Name	שם
+Name saved.	השם נשמר.
+New milestone	אבן דרך חדשה
+New password	סיסמה חדשה
+New project	פרויקט חדש
+New recovery codes…	קודי שחזור חדשים…
+New task	משימה חדשה
+Next: “{}” is on the board.	הבא: “{}” נמצאת בלוח.
+Next: “{}”, due {}.	הבא: “{}”, תאריך יעד {}.
+No date	ללא תאריך
+No milestone	ללא אבן דרך
+No projects yet.	עדיין אין פרויקטים.
+No projects yet. Create the first one with +.	עדיין אין פרויקטים. צור את הראשון עם +.
+No projects yet. Start one from a template above.	עדיין אין פרויקטים. התחל אחד מתבנית שלמעלה.
+No projects you can see yet.	עדיין אין פרויקטים שאתה יכול לראות.
+No task matches these filters.	אף משימה לא תואמת למסננים האלה.
+No tasks here yet.	עדיין אין משימות כאן.
+Nobody	אף אחד
+Nodalia	Nodalia
+Normal	רגיל
+Nothing assigned to you is open. Well done.	שום דבר שהוקצה לך אינו פתוח. כל הכבוד.
+Nothing has happened here yet.	עדיין לא קרה כאן דבר.
+Nothing is open.	שום דבר אינו פתוח.
+Nothing matches.	שום דבר לא תואם.
+Nothing of yours is due in the next seven days.	שום דבר שלך לא מועד בשבעת הימים הבאים.
+Nothing was finished in these weeks, so there is no pace to forecast from.	בשבועות האלה לא הושלם דבר, ולכן אין קצב שממנו אפשר לחזות.
+Notifications	התראות
+Notifications are not available on this desktop.	התראות אינן זמינות בשולחן עבודה הזה.
+Notifications never include a task's title or its project.	התראות לעולם אינן כוללות את כותרת המשימה או את הפרויקט שלה.
+Nov	נוב׳
+Now	עכשיו
+Oct	אוק׳
+Of yours, overdue	של פתוחות שלך, באיחור
+Offer	הצעה
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	מופעל. ההתחברות דורשת קוד מאפליקציית האימות שלך. קודי שחזור שנותרו: {}.
+Onboarding	היכרות ראשונית
+Only owners and admins can rename the workspace.	רק הבעלים והמנהלים יכולים לשנות את שם סביבת העבודה.
+Only people with an invitation can register.	רק אנשים עם הזמנה יכולים להירשם.
+Only the workspace's owners and admins manage webhooks.	רק הבעלים והמנהלים של סביבת העבודה מנהלים webhooks.
+Open tasks	משימות פתוחות
+Open tasks for you	משימות פתוחות עבורך
+Open tasks, last 30 days	משימות פתוחות, 30 הימים האחרונים
+Open the role	פתח את התפקיד
+Order the catering	הזמן קייטרינג
+Other devices	מכשירים אחרים
+Overdue	באיחור
+Overdue in the workspace	באיחור בסביבת העבודה
+Overview	סקירה כללית
+Owner	בעלים
+Panels and lists change at once, with no animation.	לוחות ורשימות משתנים מיד, ללא אנימציה.
+Part of Nodalia · Enterprise	חלק מ-Nodalia · Enterprise
+Password	סיסמה
+Password changed. Other devices were signed out.	הסיסמה שונתה. מכשירים אחרים נותקו.
+Paste the invitation code someone in the workspace sent you.	הדבק את קוד ההזמנה ששלח לך מישהו בסביבת העבודה.
+People	אנשים
+Pick a workspace first.	בחר קודם סביבת עבודה.
+Plan	תוכנית
+Plan, build, launch: three milestones.	תוכנית, בנייה, השקה: שלוש אבני דרך.
+Points left	נקודות שנותרו
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	פוסט-קוונטי: המפתחות מוסכמים באמצעות ML-KEM-768 ו-X25519.
+Preferences	העדפות
+Preparation	הכנה
+Prepare the accounts and the desk	הכן את החשבונות והשולחן
+Prepare the announcement	הכן את ההכרזה
+Prepare the images	הכן את התמונות
+Priority	עדיפות
+Privacy	פרטיות
+Product launch	השקת מוצר
+Production	ייצור
+Progress	התקדמות
+Progress review	סקירת התקדמות
+Project	פרויקט
+Project archived	הפרויקט אורכב
+Project changed	הפרויקט השתנה
+Project created	הפרויקט נוצר
+Project settings	הגדרות הפרויקט
+Project templates are written in the language chosen when the project is created.	תבניות פרויקט נכתבות בשפה שנבחרה בעת יצירת הפרויקט.
+Project view	תצוגת פרויקט
+Projects	פרויקטים
+Publish	פרסם
+Quarter plan	תוכנית הרבעון
+Quit	צא
+Really leave	כן, עזוב באמת
+Really remove	כן, הסר באמת
+Recent projects	פרויקטים אחרונים
+Recovery code	קוד שחזור
+Redirect the old addresses	הפנה את הכתובות הישנות
+Reduce motion	הפחת תנועה
+Refresh	רענן
+Registration is closed on this server.	ההרשמה סגורה בשרת הזה.
+Remove	הסר
+Removes your access for good. Your comments stay, under “Deleted account”.	מסיר את הגישה שלך לצמיתות. התגובות שלך נשארות, תחת „חשבון שנמחק”.
+Rename	שנה שם
+Repeat	חזרה
+Repeat until	חזור עד
+Report an issue	דווח על בעיה
+Report the results	דווח על התוצאות
+Restore	שחזר
+Retrospective	רטרוספקטיבה
+Review progress at the halfway point	סקור את ההתקדמות בנקודת האמצע
+Review the old content	בדוק את התוכן הישן
+Revoke	בטל
+Save	שמור
+Save file	שמור קובץ
+Save name	שמור שם
+Save the open task	שמור את המשימה הפתוחה
+Saved {}.	נשמר {}.
+Saving…	שומר…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	סרוק את הקוד הזה באפליקציית אימות (כל אפליקציה התומכת ב-TOTP), או הקלד את המפתח. ואז הזן את שש הספרות שהיא מציגה.
+Schedule the posts	תזמן את הפרסומים
+Screen the applications	סנן את המועמדויות
+Send	שלח
+Send the invitations	שלח את ההזמנות
+Send the invoice	שלח את החשבונית
+Send the offer	שלח את ההצעה
+Send the welcome message	שלח את הודעת הברכה
+Send this code to the people you are inviting. It is shown only once.	שלח את הקוד הזה לאנשים שאתה מזמין. הוא מוצג רק פעם אחת.
+Sep	ספט׳
+Server	שרת
+Set the budget	קבע את התקציב
+Set up the room	הכן את החדר
+Share it with the team	שתף עם הצוות
+Show older activity	הצג פעילות ישנה יותר
+Sign in	התחבר
+Sign in to Hito	התחבר ל-Hito
+Sign out everywhere else. This device stays signed in.	התנתק מכל מקום אחר. המכשיר הזה נשאר מחובר.
+Sign out other devices	נתק מכשירים אחרים
+Signed in as @{}.	מחובר בתור @{}.
+Signed out of your other devices.	נותקת ממכשיריך האחרים.
+Signed out. Sign in again.	נותקת. התחבר שוב.
+Signing key (optional)	מפתח חתימה (אופציונלי)
+Someone	מישהו
+Someone changed this task while you were editing it. It shows their version now.	מישהו שינה את המשימה הזו בזמן שערכת אותה. היא מציגה כעת את הגרסה שלו.
+Sort	מיין
+Sprint planning	תכנון ספרינט
+Sprint review	סקירת ספרינט
+Start a project	התחל פרויקט
+Start date	תאריך התחלה
+Start from	התחל מ-
+Start on	התחל ב-
+Status	סטטוס
+Stay	הישאר
+Stay signed in on this computer	הישאר מחובר במחשב הזה
+Structure	מבנה
+Structure, design and launch of a site.	מבנה, עיצוב והשקה של אתר.
+System	מערכת
+Task	משימה
+Task added	משימה נוספה
+Task assigned	משימה הוקצתה
+Task changed	משימה שונתה
+Task completed	משימה הושלמה
+Task deleted	משימה נמחקה
+Task moved	משימה הועברה
+Task reopened	משימה נפתחה מחדש
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	כותרות משימות, תיאורים, רשימות בדיקה, תוויות, תגובות ושמות אבני דרך מוצפנים מקצה לקצה: רק המכשירים של הצוות שלך יכולים לקרוא אותם. השרת רואה את השאר: שמות פרויקטים, מי מוקצה, סטטוסים, עדיפויות, תאריכים ויומן הפעילות.
+Tasks	משימות
+Tasks done per week	משימות שהושלמו בשבוע
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	משימות עם תאריך התחלה או יעד מופיעות כאן כפסים. הענק להן תאריכים בחלונית המשימה.
+Tasks, milestones and progress for your company, on a server you run yourself.	משימות, אבני דרך והתקדמות לחברה שלך, על שרת שאתה מפעיל בעצמך.
+Test it on a phone	בדוק בטלפון
+Test with five customers	בדוק עם חמישה לקוחות
+Thank the guests	הודה לאורחים
+That already exists.	זה כבר קיים.
+That code is not valid. Check the time on this computer and try again.	הקוד הזה אינו תקף. בדוק את השעה במחשב הזה ונסה שוב.
+That is not valid.	זה אינו תקף.
+That no longer exists, or you cannot see it.	זה כבר לא קיים, או שאינך יכול לראות אותו.
+That project is no longer available.	הפרויקט הזה כבר אינו זמין.
+The address	הכתובת
+The attachments	הקבצים המצורפים
+The checklist item	פריט ברשימת הבדיקה
+The comment	התגובה
+The day	היום
+The description	התיאור
+The desktop's own	הגדרה של שולחן העבודה עצמו
+The display name	שם התצוגה
+The label	התווית
+The labels	התוויות
+The milestone name	שם אבן הדרך
+The old recovery codes stop working. Enter a code from your authenticator app.	קודי השחזור הישנים מפסיקים לעבוד. הזן קוד מאפליקציית האימות שלך.
+The password	הסיסמה
+The password is not right.	הסיסמה אינה נכונה.
+The project name	שם הפרויקט
+The project's description, milestones and tasks are end-to-end encrypted.	התיאור, אבני הדרך והמשימות של הפרויקט מוצפנים מקצה לקצה.
+The search	החיפוש
+The secret	הסוד
+The server address is not valid.	כתובת השרת אינה תקינה.
+The server answered something unexpected. Is it running a compatible version of Hito?	השרת ענה משהו בלתי צפוי. האם הוא מריץ גרסה תואמת של Hito?
+The server failed. Try again later.	השרת נכשל. נסה שוב מאוחר יותר.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	המשימה, רשימת הבדיקה וההערות שלה נמחקות לכולם. לא ניתן לבטל פעולה זו.
+The text	טקסט
+The title	כותרת
+The token name	שם האסימון
+The username	שם משתמש
+The workspace name	שם סביבת העבודה
+Theme	ערכת נושא
+They join as	מצטרפים בתור
+This account uses two-step verification.	לחשבון הזה יש אימות דו-שלבי.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	כתובת זו משתמשת ב-http: הסיסמאות וכל מה שהשרת רואה עוברים ללא הצפנה. השתמש בה רק במחשב או ברשת שלך.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	לא ניתן לבטל פעולה זו. אם אתה הבעלים היחיד של סביבת עבודה, מסור אותה או מחק אותה קודם.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	למכשיר הזה אין עדיין את המפתחות של הפרויקט הזה. הם מגיעים כשעמית עם גישה פותח את Hito.
+This server does not accept new accounts.	השרת הזה אינו מקבל חשבונות חדשים.
+This server stopped accepting post-quantum keys it accepted before.	השרת הפסיק לקבל מפתחות פוסט-קוונטיים שקיבל בעבר.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	השרת הפסיק לקבל מפתחות פוסט-קוונטיים שקיבל בעבר. פרויקטים חדשים לא יהיו מוגנים עד שהבעיה תתוקן.
+This week	השבוע
+Time format	פורמט שעה
+Timeline	ציר זמן
+Title	כותרת
+To do	לביצוע
+Today	היום
+Token name, e.g. Ágora	שם האסימון, למשל Ágora
+Too many attempts. Wait a minute.	יותר מדי ניסיונות. המתן דקה.
+Too many requests. Wait a moment and try again.	יותר מדי בקשות. המתן רגע ונסה שוב.
+Turn off	כבה
+Turn off…	כבה…
+Turn on	הפעל
+Turn on…	הפעל…
+Two-step verification	אימות דו-שלבי
+Two-week sprint	ספרינט של שבועיים
+Type a command, a project or a task	הקלד פקודה, פרויקט או משימה
+Type your username (@{}) to confirm	הקלד את שם המשתמש שלך (@{}) לאישור
+Type “{}” to confirm	הקלד „{}” לאישור
+Unassigned	לא מוקצה
+Unsaved changes	שינויים שלא נשמרו
+Urgent	דחוף
+Use a recovery code	השתמש בקוד שחזור
+Use the authenticator app	השתמש באפליקציית האימות
+Username	שם משתמש
+Valid for	תקף ל-
+Venue, guests and the day itself.	המקום, האורחים ויום האירוע עצמו.
+Version {}	גרסה {}
+View	תצוגה
+Waiting for this project's keys	ממתין למפתחות של הפרויקט הזה
+Walk through the tools	עבור על הכלים
+Webhooks	Webhooks
+Website	אתר
+Website redesign	עיצוב מחדש של אתר
+Website relaunch	השקה מחדש של אתר
+Weeks	שבועות
+What needs doing	מה צריך לעשות
+What reaching it means (optional)	מה משמעות ההגעה אליו (אופציונלי)
+What this project is for (optional)	למה הפרויקט הזה מיועד (אופציונלי)
+When a task is assigned to me	כשמשימה מוקצית לי
+When it is off, the session ends when the app closes.	כשזה כבוי, ההפעלה מסתיימת כשהאפליקציה נסגרת.
+Where tasks stand	איפה המשימות עומדות
+Window	חלון
+Window buttons	כפתורי חלון
+Without it, anyone with your password can sign in.	בלעדיו, כל מי שיודע את הסיסמה שלך יכול להתחבר.
+Workload	עומס עבודה
+Workspace renamed.	סביבת העבודה שונתה שם.
+Workspace settings	הגדרות סביבת העבודה
+Workspaces	סביבות עבודה
+Wrap-up	סיכום
+Write a comment	כתוב תגובה
+Write and publish the job post	כתוב ופרסם את מודעת המשרה
+Write how often it repeats as a number from 1 to 99.	כתוב כמה פעמים זה חוזר, כמספר מ-1 עד 99.
+Write the brief	כתוב את התדריך
+Write the closing summary	כתוב את הסיכום הסופי
+Write the copy	כתוב את הטקסט
+Write the date as YYYY-MM-DD.	כתוב את התאריך בפורמט YYYY-MM-DD.
+Write the estimate as a whole number.	כתוב את ההערכה כמספר שלם.
+You are not allowed to do that.	אין לך הרשאה לעשות את זה.
+You are the only owner. Make someone else an owner, or delete the workspace.	אתה הבעלים היחיד. מנה בעלים אחר, או מחק את סביבת העבודה.
+You lose access to its projects. Someone has to invite you again.	תאבד את הגישה לפרויקטים שלה. מישהו יצטרך להזמין אותך שוב.
+Your account was deleted.	החשבון שלך נמחק.
+Your session ended. Sign in again.	ההפעלה שלך הסתיימה. התחבר שוב.
+a key package belongs to another device	חבילת מפתחות השייכת למכשיר אחר
+a key package is too large	חבילת המפתחות גדולה מדי
+a limit was reached; delete something first	הגעת למגבלה; מחק משהו קודם
+a new group starts at epoch 0	קבוצה חדשה מתחילה בתקופה 0
+an API token cannot do this; sign in with the app	אסימון API אינו יכול לעשות זאת; התחבר דרך היישום
+authentication failed	האימות נכשל
+days	ימים
+design, backend	עיצוב, צד שרת
+enter the code from your authenticator app	הזן את הקוד מאפליקציית האימות
+guests can read and comment, not edit	אורחים יכולים לקרוא ולהגיב, לא לערוך
+guests cannot create projects	אורחים אינם יכולים ליצור פרויקטים
+it already exists	זה כבר קיים
+log in to continue	התחבר כדי להמשיך
+months	חודשים
+must not be empty	אסור שיהיה ריק
+never used	מעולם לא שימש
+not a valid key package	לא חבילת מפתחות תקינה
+not an MLS GroupInfo	לא MLS GroupInfo
+not an MLS message	לא הודעת MLS
+not found	לא נמצא
+not valid base64	לא base64 תקין
+only owners and admins can change roles	רק בעלים ומנהלים יכולים לשנות תפקידים
+only owners and admins can rename the workspace	רק בעלים ומנהלים יכולים לשנות את שם סביבת העבודה
+only the workspace owner can delete it	רק הבעלים של סביבת העבודה יכול למחוק אותה
+public_key is too long	public_key ארוך מדי
+register this session's device first	רשום קודם את המכשיר של ההפעלה הזו
+server initialization is not authorized or already completed	אתחול השרת אינו מורשה או שכבר הושלם
+someone else changed it first; reload it and try again	מישהו אחר שינה את זה קודם; טען מחדש ונסה שוב
+start again: the setup expired	התחל מחדש: ההגדרה פגה
+storage failure	כשל באחסון
+that code is not valid	הקוד הזה אינו תקף
+that code is not valid; check the time on your device	הקוד הזה אינו תקף; בדוק את השעה במכשיר שלך
+that username is taken	שם המשתמש הזה תפוס
+the assignee cannot see this project	הממונה לא יכול לראות את הפרויקט הזה
+the milestone is not in this project	אבן הדרך אינה בפרויקט הזה
+the project's encryption moved on; catch up and try again	ההצפנה של הפרויקט השתנתה; עדכן ונסה שוב
+the server failed; see its log	השרת נכשל; ראה את היומן שלו
+this invitation has expired or been used up	ההזמנה הזו פגה או נוצלה במלואה
+this key belongs to another account	המפתח הזה שייך לחשבון אחר
+this project already has a group; join it	לפרויקט הזה כבר יש קבוצה; הצטרף אליה
+too many devices	יותר מדי מכשירים
+too many key packages; publish fewer	יותר מדי חבילות מפתחות; פרסם פחות
+too many keys in one message	יותר מדי מפתחות בהודעה אחת
+too many requests; try again shortly	יותר מדי בקשות; נסה שוב בעוד רגע
+two-step verification disabled	אימות דו-שלבי כבוי
+two-step verification enabled	אימות דו-שלבי מופעל
+two-step verification failed	אימות דו-שלבי נכשל
+two-step verification is already on	אימות דו-שלבי כבר מופעל
+type the workspace's name exactly to confirm deleting it	הקלד את שם סביבת העבודה בדיוק כדי לאשר את המחיקה
+type your username exactly to confirm deleting the account	הקלד את שם המשתמש שלך בדיוק כדי לאשר את מחיקת החשבון
+unexpected kind of MLS message	סוג בלתי צפוי של הודעת MLS
+used {}	נוצל {}
+weeks	שבועות
+years	שנים
+you are the only owner: make someone else an owner or delete the workspace	אתה הבעלים היחיד: מנה בעלים אחר או מחק את סביבת העבודה
+you cannot change your own role: ask another owner, or delete the workspace	אינך יכול לשנות את התפקיד של עצמך: בקש זאת מבעלים אחר, או מחק את סביבת העבודה
+you cannot give or take that role: only owners manage admins and owners	אינך יכול לתת או לקחת את התפקיד הזה: רק בעלים מנהלים בעלים ומנהלים
+you cannot remove this person	אינך יכול להסיר את האדם הזה
+you own a workspace: make someone else an owner, or delete the workspace, first	אתה הבעלים של סביבת עבודה: מנה תחילה בעלים אחר, או מחק את סביבת העבודה
+{} % done · {}	{} % הושלם · {}
+{} (you)	{} (אתה)
+{} added a milestone	{} הוסיף אבן דרך
+{} added a task	{} הוסיף משימה
+{} archived the project	{} העביר את הפרויקט לארכיון
+{} assigned a task	{} הקצה משימה
+{} changed a milestone	{} שינה אבן דרך
+{} changed a task	{} שינה משימה
+{} changed the project	{} שינה את הפרויקט
+{} commented on a task	{} הגיב על משימה
+{} completed a task	{} השלים משימה
+{} contains characters that are not allowed	{} מכיל תווים שאינם מותרים
+{} created the project	{} יצר את הפרויקט
+{} days ago	לפני {} ימים
+{} deleted a milestone	{} מחק אבן דרך
+{} deleted a task	{} מחק משימה
+{} is empty	{} ריק
+{} is too long (at most {} characters)	{} ארוך מדי (לכל היותר {} תווים)
+{} is too short (at least {} characters)	{} קצר מדי (לפחות {} תווים)
+{} moved a task	{} העביר משימה
+{} of {} done	{} מתוך {} הושלמו
+{} of {} tasks done	{} מתוך {} משימות הושלמו
+{} overdue	{} באיחור
+{} pt	{} נק׳
+{} reopened a task	{} פתח מחדש משימה
+{} · up to {} people · until {}	{} · עד {} אנשים · עד {}
+Ágora #product	Ágora #product

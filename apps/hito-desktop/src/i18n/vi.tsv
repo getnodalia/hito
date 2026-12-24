@@ -1,0 +1,595 @@
+1 day	1 ngày
+21 Dec 2026	21 thg 12, 2026
+30 days	30 ngày
+7 days	7 ngày
+A milestone was reached	Đã đạt một cột mốc
+A new colleague's first weeks.	Những tuần đầu tiên của một đồng nghiệp mới.
+A short cycle with a review at the end.	Một chu kỳ ngắn có đánh giá ở cuối.
+A task was assigned to you.	Một nhiệm vụ đã được giao cho bạn.
+A token lets another app (Ágora, a script) act as you: it sees and changes what you can. Revoke it when it is no longer needed.	Mã thông báo cho phép một ứng dụng khác (Ágora, một tập lệnh) hoạt động thay bạn: nó thấy và thay đổi những gì bạn có thể. Thu hồi khi không còn cần nữa.
+A workspace holds your company's projects and people.	Một không gian làm việc chứa các dự án và con người của công ty bạn.
+API tokens	Mã thông báo API
+API tokens and webhooks	Mã thông báo API và webhook
+API tokens cannot manage API tokens	Mã thông báo API không thể quản lý mã thông báo API
+About Hito	Giới thiệu về Hito
+Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Màu nhấn, phông chữ, biểu tượng và nút điều khiển cửa sổ đến từ Nodalia Design Language.
+Account	Tài khoản
+Acme Inc.	Acme Inc.
+Active projects	Dự án đang hoạt động
+Activity	Hoạt động
+Add a blocker	Thêm trở ngại
+Add a task	Thêm nhiệm vụ
+Add an item	Thêm mục
+Add details, links or notes	Thêm chi tiết, liên kết hoặc ghi chú
+Add milestone	Thêm cột mốc
+Add task	Thêm nhiệm vụ
+Add webhook	Thêm webhook
+Address	Địa chỉ
+Admin	Quản trị viên
+Agree on the first goals	Thống nhất các mục tiêu đầu tiên
+Agree on the goals and the date	Thống nhất các mục tiêu và ngày
+Agree on what the role needs	Thống nhất vai trò cần những gì
+An empty board.	Bảng trống.
+Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Thiết bị của thành viên khác sẽ chia sẻ chúng ngay khi trực tuyến. Cho đến lúc đó, không ai có thể đọc hoặc thay đổi nội dung ở đây.
+Any assignee	Bất kỳ người được giao
+Any label	Bất kỳ nhãn nào
+Any priority	Bất kỳ mức ưu tiên nào
+Anyone can create an account.	Bất kỳ ai cũng có thể tạo tài khoản.
+Appearance	Giao diện
+Apr	thg 4
+Archived	Đã lưu trữ
+Archived (read-only for everyone)	Đã lưu trữ (chỉ đọc đối với mọi người)
+Ask for a code from an authenticator app when signing in, as well as the password. Turning it on signs your other devices out.	Yêu cầu mã từ ứng dụng xác thực khi đăng nhập, ngoài mật khẩu. Bật tính năng này sẽ đăng xuất các thiết bị khác của bạn.
+Assign an owner to each goal	Gán một người phụ trách cho mỗi mục tiêu
+Assignee	Người được giao
+At least 10 characters.	Ít nhất 10 ký tự.
+At {} tasks a week, the {} open ones are done around {}.	Với {} nhiệm vụ mỗi tuần, {} nhiệm vụ đang mở sẽ hoàn thành trong khoảng {}.
+Attach files	Đính kèm tệp
+Attachments ({})	Tệp đính kèm ({})
+Aug	thg 8
+Back	Quay lại
+Back to sign in	Quay lại đăng nhập
+Before day one	Trước ngày đầu tiên
+Beta ready	Bản beta đã sẵn sàng
+Blank project	Dự án trống
+Blocked	Bị chặn
+Blocked by	Bị chặn bởi
+Blocked tasks	Nhiệm vụ bị chặn
+Board	Bảng
+Board order	Thứ tự bảng
+Book the venue	Đặt địa điểm
+Both apply the next time Hito opens.	Cả hai sẽ áp dụng lần Hito mở tiếp theo.
+Build	Build
+Build the first version	Xây dựng phiên bản đầu tiên
+Cancel	Hủy
+Cannot reach the server. Check the address and your connection.	Không thể kết nối tới máy chủ. Hãy kiểm tra địa chỉ và kết nối của bạn.
+Change password	Đổi mật khẩu
+Changing it signs every other device out.	Thay đổi điều này sẽ đăng xuất mọi thiết bị khác.
+Check for updates…	Kiểm tra cập nhật…
+Check references	Kiểm tra tài liệu tham khảo
+Checklist	Danh sách kiểm tra
+Choose three goals	Chọn ba mục tiêu
+Classical key agreement (X25519): not protected against quantum computers yet.	Thỏa thuận khóa cổ điển (X25519): chưa được bảo vệ trước máy tính lượng tử.
+Clear filters	Xóa bộ lọc
+Client project	Dự án khách hàng
+Client review	Đánh giá của khách hàng
+Close	Đóng
+Close the task or this view	Đóng nhiệm vụ hoặc chế độ xem này
+Code from your authenticator app	Mã từ ứng dụng xác thực của bạn
+Command	Lệnh
+Command palette	Bảng lệnh
+Commands	Lệnh
+Comment	Bình luận
+Comment added	Đã thêm bình luận
+Comments ({})	Bình luận ({})
+Compact layout	Bố cục gọn
+Completing the task makes the next one.	Hoàn thành nhiệm vụ sẽ tạo ra nhiệm vụ tiếp theo.
+Confirm the scope and budget	Xác nhận phạm vi và ngân sách
+Connected	Đã kết nối
+Connecting…	Đang kết nối…
+Continue	Tiếp tục
+Copied.	Đã sao chép.
+Copy	Sao chép
+Copy code	Sao chép mã
+Copy it now: it is shown only once.	Sao chép ngay: mã chỉ hiển thị một lần.
+Could not save on this computer: {}	Không thể lưu trên máy tính này: {}
+Could not use the file: {}	Không thể sử dụng tệp: {}
+Create	Tạo
+Create a project first, then add its tasks.	Hãy tạo dự án trước, sau đó thêm các nhiệm vụ của nó.
+Create a workspace	Tạo không gian làm việc
+Create a workspace for your company, or join one with an invitation code.	Tạo không gian làm việc cho công ty của bạn, hoặc tham gia một không gian làm việc bằng mã mời.
+Create account	Tạo tài khoản
+Create an account	Tạo tài khoản
+Create invitation	Tạo lời mời
+Create project	Tạo dự án
+Create token	Tạo mã thông báo
+Credits	Ghi nhận
+Current password	Mật khẩu hiện tại
+Daily check-ins	Điểm danh hằng ngày
+Dark	Tối
+Date format	Định dạng ngày
+Days	Ngày
+Dec	thg 12
+Define the audience and the message	Xác định đối tượng và thông điệp
+Delete	Xóa
+Delete account	Xóa tài khoản
+Delete account…	Xóa tài khoản…
+Delete comment	Xóa bình luận
+Delete milestone	Xóa cột mốc
+Delete my account	Xóa tài khoản của tôi
+Delete task	Xóa nhiệm vụ
+Delete this milestone?	Xóa cột mốc này?
+Delete this task?	Xóa nhiệm vụ này?
+Delete workspace	Xóa không gian làm việc
+Delete workspace…	Xóa không gian làm việc…
+Delivery	Giao hàng
+Demo	Demo
+Description	Mô tả
+Design	Thiết kế
+Design the main pages	Thiết kế các trang chính
+Disconnected. Retrying in {} s.	Mất kết nối. Thử lại sau {} giây.
+Display name	Tên hiển thị
+Does not repeat	Không lặp lại
+Done	Xong
+Done across projects	Đã xong trong tất cả dự án
+Done this week	Đã xong tuần này
+Drop what is not working	Bỏ những gì không hiệu quả
+Due date	Hạn chót
+Due soon	Sắp đến hạn
+Edit milestone	Sửa cột mốc
+Encrypting and uploading…	Đang mã hóa và tải lên…
+Encryption failed: {}	Mã hóa thất bại: {}
+Estimate	Ước lượng
+Estimate (points)	Ước lượng (điểm)
+Event	Sự kiện
+Every (in {})	Mỗi ({} nữa)
+Every day	Mỗi ngày
+Every device here supports post-quantum encryption, but this project still uses the classical one.	Mọi thiết bị ở đây đều hỗ trợ mã hóa hậu lượng tử, nhưng dự án này vẫn dùng mã hóa cổ điển.
+Every month	Mỗi tháng
+Every project	Mọi dự án
+Every week	Mỗi tuần
+Every weekday	Mỗi ngày trong tuần
+Every year	Mỗi năm
+Everything	Tất cả
+Everything assigned to you, in every project.	Mọi thứ được giao cho bạn, trong mọi dự án.
+Feb	thg 2
+File	Tệp
+Filter tasks	Lọc nhiệm vụ
+Filter tasks by title or label	Lọc nhiệm vụ theo tiêu đề hoặc nhãn
+Final changes	Thay đổi cuối cùng
+First delivery	Lần giao đầu tiên
+First month	Tháng đầu tiên
+First week	Tuần đầu tiên
+From the job post to the first day.	Từ bản đăng tuyển đến ngày đầu tiên.
+From the kickoff to the handover.	Từ buổi khởi động đến bàn giao.
+Go to	Đi tới
+Goals	Mục tiêu
+Goals, work and review for three months.	Mục tiêu, công việc và đánh giá trong ba tháng.
+Group by	Nhóm theo
+Guest	Khách
+Guests cannot create projects. Ask an admin of the workspace.	Khách không thể tạo dự án. Hãy hỏi quản trị viên của không gian làm việc.
+Guests see only the projects you add them to, and can comment there.	Khách chỉ thấy các dự án mà bạn thêm họ vào, và có thể bình luận ở đó.
+Guests who can see this project	Khách có thể xem dự án này
+Handover	Bàn giao
+Hello, {}	Xin chào, {}
+Hello, {}.	Xin chào, {}.
+High	Cao
+High contrast	Độ tương phản cao
+Hiring	Tuyển dụng
+Hito posts each change to the address, signed with a secret. In Ágora, add an incoming Hito webhook to a channel and paste its address here.	Hito gửi mọi thay đổi tới địa chỉ, có chữ ký bằng một bí mật. Trong Ágora, hãy thêm một webhook Hito đến vào một kênh và dán địa chỉ của nó vào đây.
+Hold the interviews	Tổ chức các buổi phỏng vấn
+Hold the one-month check-in	Tổ chức buổi kiểm tra sau một tháng
+Home	Trang chủ
+How many people may use it	Bao nhiêu người có thể dùng
+Idea	Ý tưởng
+Idea, production and the weeks it runs.	Ý tưởng, sản xuất và các tuần triển khai.
+In progress	Đang thực hiện
+In review	Đang đánh giá
+Insights	Thông tin chi tiết
+Insights appear once the project has tasks.	Thông tin chi tiết xuất hiện khi dự án có nhiệm vụ.
+Interface language	Ngôn ngữ giao diện
+Interface size	Kích thước giao diện
+Interviews	Phỏng vấn
+Introduce the team	Giới thiệu nhóm
+Invitation code	Mã mời
+Invitation code (if you have one)	Mã mời (nếu có)
+Invite people	Mời mọi người
+Its projects, tasks and comments are deleted for everyone. This cannot be undone.	Các dự án, nhiệm vụ và bình luận của nó sẽ bị xóa với mọi người. Không thể hoàn tác.
+Its tasks stay in the project, without a milestone. This cannot be undone.	Các nhiệm vụ của nó vẫn ở trong dự án, không có cột mốc. Không thể hoàn tác.
+Jan	thg 1
+Join	Tham gia
+Join a workspace	Tham gia một không gian làm việc
+Jul	thg 7
+Jun	thg 6
+Keep	Giữ lại
+Keep me signed in on this computer	Giữ tôi đăng nhập trên máy tính này
+Keep these recovery codes somewhere safe. Each one signs you in once if you lose your authenticator app. They are shown only now.	Hãy giữ các mã khôi phục này ở nơi an toàn. Mỗi mã cho phép bạn đăng nhập một lần nếu mất ứng dụng xác thực. Chúng chỉ hiển thị lúc này.
+Keyboard shortcuts	Phím tắt
+Kickoff	Khởi động
+Kickoff meeting	Cuộc họp khởi động
+Labels	Nhãn
+Language	Ngôn ngữ
+Language and time	Ngôn ngữ và thời gian
+Later	Để sau
+Launch	Ra mắt
+Leave or delete	Rời đi hoặc xóa
+Leave workspace	Rời không gian làm việc
+Less room between rows and controls.	Ít khoảng cách hơn giữa các hàng và nút điều khiển.
+Light	Sáng
+List	Danh sách
+List the pages and what each is for	Liệt kê các trang và mục đích của từng trang
+Live	Trực tiếp
+Loading…	Đang tải…
+Log out	Đăng xuất
+Low	Thấp
+Main menu	Menu chính
+Make new codes	Tạo mã mới
+Mar	thg 3
+Mark as done	Đánh dấu đã xong
+Marketing campaign	Chiến dịch tiếp thị
+Maximize	Phóng to
+May	thg 5
+Me	Tôi
+Member	Thành viên
+Members see every project and work on every task.	Thành viên thấy mọi dự án và có thể làm mọi nhiệm vụ.
+Milestone	Cột mốc
+Milestone added	Đã thêm cột mốc
+Milestone changed	Đã thay đổi cột mốc
+Milestone deleted	Đã xóa cột mốc
+Milestone reached	Đã đạt cột mốc
+Milestones	Các cột mốc
+Milestones mark the points that matter: a delivery, a launch, a review.	Cột mốc đánh dấu những điểm quan trọng: một lần giao, một lần ra mắt, một lần đánh giá.
+Minimize	Thu nhỏ
+Months	Tháng
+My tasks	Nhiệm vụ của tôi
+Name	Tên
+Name saved.	Đã lưu tên.
+New milestone	Cột mốc mới
+New password	Mật khẩu mới
+New project	Dự án mới
+New recovery codes…	Mã khôi phục mới…
+New task	Nhiệm vụ mới
+Next: “{}” is on the board.	Tiếp theo: “{}” đã có trên bảng.
+Next: “{}”, due {}.	Tiếp theo: “{}”, hạn {}.
+No date	Không có ngày
+No milestone	Không có cột mốc
+No projects yet.	Chưa có dự án nào.
+No projects yet. Create the first one with +.	Chưa có dự án nào. Hãy tạo dự án đầu tiên bằng nút +.
+No projects yet. Start one from a template above.	Chưa có dự án nào. Hãy bắt đầu từ một mẫu ở trên.
+No projects you can see yet.	Chưa có dự án nào bạn có thể xem.
+No task matches these filters.	Không có nhiệm vụ nào khớp với bộ lọc này.
+No tasks here yet.	Chưa có nhiệm vụ nào ở đây.
+Nobody	Không ai
+Nodalia	Nodalia
+Normal	Bình thường
+Nothing assigned to you is open. Well done.	Không có nhiệm vụ nào được giao cho bạn đang mở. Làm tốt lắm!
+Nothing has happened here yet.	Chưa có gì xảy ra ở đây.
+Nothing is open.	Không có gì đang mở.
+Nothing matches.	Không có gì khớp.
+Nothing of yours is due in the next seven days.	Không có việc nào của bạn đến hạn trong bảy ngày tới.
+Nothing was finished in these weeks, so there is no pace to forecast from.	Không có gì hoàn thành trong những tuần này, nên không có nhịp độ để dự báo.
+Notifications	Thông báo
+Notifications are not available on this desktop.	Thông báo không khả dụng trên máy tính này.
+Notifications never include a task's title or its project.	Thông báo không bao giờ bao gồm tiêu đề nhiệm vụ hoặc dự án của nó.
+Nov	thg 11
+Now	Bây giờ
+Oct	thg 10
+Of yours, overdue	Của bạn, quá hạn
+Offer	Đề nghị
+On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Đang bật. Đăng nhập sẽ yêu cầu mã từ ứng dụng xác thực. Mã khôi phục còn lại: {}.
+Onboarding	Làm quen
+Only owners and admins can rename the workspace.	Chỉ chủ sở hữu và quản trị viên mới có thể đổi tên không gian làm việc.
+Only people with an invitation can register.	Chỉ những người có lời mời mới có thể đăng ký.
+Only the workspace's owners and admins manage webhooks.	Chỉ chủ sở hữu và quản trị viên của không gian làm việc mới quản lý webhook.
+Open tasks	Nhiệm vụ đang mở
+Open tasks for you	Nhiệm vụ đang mở của bạn
+Open tasks, last 30 days	Nhiệm vụ đang mở, 30 ngày qua
+Open the role	Mở vai trò
+Order the catering	Đặt tiệc phục vụ
+Other devices	Thiết bị khác
+Overdue	Quá hạn
+Overdue in the workspace	Quá hạn trong không gian làm việc
+Overview	Tổng quan
+Owner	Chủ sở hữu
+Panels and lists change at once, with no animation.	Bảng điều khiển và danh sách thay đổi ngay lập tức, không có hiệu ứng chuyển động.
+Part of Nodalia · Enterprise	Thuộc Nodalia · Enterprise
+Password	Mật khẩu
+Password changed. Other devices were signed out.	Đã đổi mật khẩu. Các thiết bị khác đã bị đăng xuất.
+Paste the invitation code someone in the workspace sent you.	Dán mã mời mà ai đó trong không gian làm việc đã gửi cho bạn.
+People	Mọi người
+Pick a workspace first.	Hãy chọn một không gian làm việc trước.
+Plan	Kế hoạch
+Plan, build, launch: three milestones.	Lên kế hoạch, xây dựng, ra mắt: ba cột mốc.
+Points left	Điểm còn lại
+Post-quantum: keys are agreed with ML-KEM-768 and X25519.	Hậu lượng tử: các khóa được thỏa thuận bằng ML-KEM-768 và X25519.
+Preferences	Tùy chọn
+Preparation	Chuẩn bị
+Prepare the accounts and the desk	Chuẩn bị tài khoản và bàn làm việc
+Prepare the announcement	Chuẩn bị thông báo
+Prepare the images	Chuẩn bị hình ảnh
+Priority	Mức ưu tiên
+Privacy	Quyền riêng tư
+Product launch	Ra mắt sản phẩm
+Production	Sản xuất
+Progress	Tiến độ
+Progress review	Đánh giá tiến độ
+Project	Dự án
+Project archived	Dự án đã được lưu trữ
+Project changed	Dự án đã thay đổi
+Project created	Dự án đã được tạo
+Project settings	Cài đặt dự án
+Project templates are written in the language chosen when the project is created.	Các mẫu dự án được viết bằng ngôn ngữ đã chọn khi tạo dự án.
+Project view	Chế độ xem dự án
+Projects	Dự án
+Publish	Xuất bản
+Quarter plan	Kế hoạch quý
+Quit	Thoát
+Really leave	Thật sự rời đi
+Really remove	Thật sự xóa
+Recent projects	Dự án gần đây
+Recovery code	Mã khôi phục
+Redirect the old addresses	Chuyển hướng các địa chỉ cũ
+Reduce motion	Giảm chuyển động
+Refresh	Làm mới
+Registration is closed on this server.	Đăng ký đã bị đóng trên máy chủ này.
+Remove	Gỡ bỏ
+Removes your access for good. Your comments stay, under “Deleted account”.	Gỡ quyền truy cập của bạn vĩnh viễn. Bình luận của bạn vẫn còn, dưới “Tài khoản đã xóa”.
+Rename	Đổi tên
+Repeat	Lặp lại
+Repeat until	Lặp lại đến khi
+Report an issue	Báo cáo sự cố
+Report the results	Báo cáo kết quả
+Restore	Khôi phục
+Retrospective	Hồi cố
+Review progress at the halfway point	Đánh giá tiến độ ở giữa chặng
+Review the old content	Xem lại nội dung cũ
+Revoke	Thu hồi
+Save	Lưu
+Save file	Lưu tệp
+Save name	Lưu tên
+Save the open task	Lưu nhiệm vụ đang mở
+Saved {}.	Đã lưu {}.
+Saving…	Đang lưu…
+Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Quét mã này bằng ứng dụng xác thực (bất kỳ ứng dụng nào hỗ trợ TOTP), hoặc nhập khóa. Sau đó nhập sáu chữ số hiển thị.
+Schedule the posts	Lên lịch các bài đăng
+Screen the applications	Sàng lọc hồ sơ ứng tuyển
+Send	Gửi
+Send the invitations	Gửi lời mời
+Send the invoice	Gửi hóa đơn
+Send the offer	Gửi đề nghị
+Send the welcome message	Gửi tin nhắn chào mừng
+Send this code to the people you are inviting. It is shown only once.	Gửi mã này cho những người bạn mời. Mã chỉ hiển thị một lần.
+Sep	thg 9
+Server	Máy chủ
+Set the budget	Đặt ngân sách
+Set up the room	Chuẩn bị phòng
+Share it with the team	Chia sẻ với nhóm
+Show older activity	Hiện hoạt động cũ hơn
+Sign in	Đăng nhập
+Sign in to Hito	Đăng nhập vào Hito
+Sign out everywhere else. This device stays signed in.	Đăng xuất khỏi mọi nơi khác. Thiết bị này vẫn đăng nhập.
+Sign out other devices	Đăng xuất các thiết bị khác
+Signed in as @{}.	Đã đăng nhập với @{}.
+Signed out of your other devices.	Bạn đã đăng xuất khỏi các thiết bị khác.
+Signed out. Sign in again.	Đã đăng xuất. Hãy đăng nhập lại.
+Signing key (optional)	Khóa ký (không bắt buộc)
+Someone	Ai đó
+Someone changed this task while you were editing it. It shows their version now.	Ai đó đã thay đổi nhiệm vụ này trong khi bạn đang chỉnh sửa. Bây giờ hiển thị phiên bản của họ.
+Sort	Sắp xếp
+Sprint planning	Lập kế hoạch sprint
+Sprint review	Đánh giá sprint
+Start a project	Bắt đầu dự án
+Start date	Ngày bắt đầu
+Start from	Bắt đầu từ
+Start on	Bắt đầu vào
+Status	Trạng thái
+Stay	Ở lại
+Stay signed in on this computer	Giữ đăng nhập trên máy tính này
+Structure	Cấu trúc
+Structure, design and launch of a site.	Cấu trúc, thiết kế và ra mắt một trang web.
+System	Hệ thống
+Task	Nhiệm vụ
+Task added	Đã thêm nhiệm vụ
+Task assigned	Đã giao nhiệm vụ
+Task changed	Đã thay đổi nhiệm vụ
+Task completed	Đã hoàn thành nhiệm vụ
+Task deleted	Đã xóa nhiệm vụ
+Task moved	Đã di chuyển nhiệm vụ
+Task reopened	Đã mở lại nhiệm vụ
+Task titles, descriptions, checklists, labels, comments and milestone names are end-to-end encrypted: only your team's devices can read them. The server sees the rest: project names, who is assigned, statuses, priorities, dates and the activity log.	Tiêu đề nhiệm vụ, mô tả, danh sách kiểm tra, nhãn, bình luận và tên cột mốc được mã hóa đầu cuối: chỉ thiết bị của nhóm bạn mới đọc được. Máy chủ thấy phần còn lại: tên dự án, ai được giao, trạng thái, mức ưu tiên, ngày tháng và nhật ký hoạt động.
+Tasks	Nhiệm vụ
+Tasks done per week	Nhiệm vụ hoàn thành mỗi tuần
+Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Các nhiệm vụ có ngày bắt đầu hoặc hạn chót sẽ hiển thị ở đây dưới dạng thanh. Hãy đặt ngày trong bảng nhiệm vụ.
+Tasks, milestones and progress for your company, on a server you run yourself.	Nhiệm vụ, cột mốc và tiến độ của công ty bạn, trên một máy chủ do bạn tự vận hành.
+Test it on a phone	Thử trên điện thoại
+Test with five customers	Thử với năm khách hàng
+Thank the guests	Cảm ơn khách mời
+That already exists.	Điều đó đã tồn tại.
+That code is not valid. Check the time on this computer and try again.	Mã đó không hợp lệ. Hãy kiểm tra thời gian trên máy tính này rồi thử lại.
+That is not valid.	Điều đó không hợp lệ.
+That no longer exists, or you cannot see it.	Điều đó không còn tồn tại, hoặc bạn không thể xem.
+That project is no longer available.	Dự án đó không còn khả dụng.
+The address	Địa chỉ
+The attachments	Các tệp đính kèm
+The checklist item	Mục danh sách kiểm tra
+The comment	Bình luận
+The day	Ngày
+The description	Mô tả
+The desktop's own	Của máy tính
+The display name	Tên hiển thị
+The label	Nhãn
+The labels	Các nhãn
+The milestone name	Tên cột mốc
+The old recovery codes stop working. Enter a code from your authenticator app.	Các mã khôi phục cũ sẽ không còn hoạt động. Nhập một mã từ ứng dụng xác thực của bạn.
+The password	Mật khẩu
+The password is not right.	Mật khẩu không đúng.
+The project name	Tên dự án
+The project's description, milestones and tasks are end-to-end encrypted.	Mô tả, cột mốc và nhiệm vụ của dự án được mã hóa đầu cuối.
+The search	Tìm kiếm
+The secret	Bí mật
+The server address is not valid.	Địa chỉ máy chủ không hợp lệ.
+The server answered something unexpected. Is it running a compatible version of Hito?	Máy chủ trả về một phản hồi không mong đợi. Có phải máy chủ đang chạy phiên bản Hito tương thích không?
+The server failed. Try again later.	Máy chủ gặp lỗi. Hãy thử lại sau.
+The task, its checklist and its comments are deleted for everyone. This cannot be undone.	Nhiệm vụ, danh sách kiểm tra và bình luận của nó sẽ bị xóa với mọi người. Không thể hoàn tác.
+The text	Văn bản
+The title	Tiêu đề
+The token name	Tên mã thông báo
+The username	Tên người dùng
+The workspace name	Tên không gian làm việc
+Theme	Giao diện
+They join as	Tham gia với tư cách
+This account uses two-step verification.	Tài khoản này đang dùng xác minh hai bước.
+This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Địa chỉ này dùng http: mật khẩu và mọi thứ máy chủ nhìn thấy đều được truyền không mã hóa. Chỉ dùng trên máy tính hoặc mạng của riêng bạn.
+This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Không thể hoàn tác. Nếu bạn là chủ sở hữu duy nhất của một không gian làm việc, hãy chuyển giao hoặc xóa nó trước.
+This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Thiết bị này chưa có khóa của dự án này. Khóa sẽ đến khi một đồng đội có quyền truy cập mở Hito.
+This server does not accept new accounts.	Máy chủ này không chấp nhận tài khoản mới.
+This server stopped accepting post-quantum keys it accepted before.	Máy chủ này đã ngừng chấp nhận các khóa hậu lượng tử mà trước đây nó từng chấp nhận.
+This server stopped accepting post-quantum keys it accepted before. New projects will not be protected until it is fixed.	Máy chủ này đã ngừng chấp nhận các khóa hậu lượng tử mà trước đây nó từng chấp nhận. Các dự án mới sẽ không được bảo vệ cho đến khi được sửa.
+This week	Tuần này
+Time format	Định dạng giờ
+Timeline	Dòng thời gian
+Title	Tiêu đề
+To do	Cần làm
+Today	Hôm nay
+Token name, e.g. Ágora	Tên mã thông báo, ví dụ Ágora
+Too many attempts. Wait a minute.	Quá nhiều lần thử. Hãy đợi một phút.
+Too many requests. Wait a moment and try again.	Quá nhiều yêu cầu. Hãy đợi một lát rồi thử lại.
+Turn off	Tắt
+Turn off…	Tắt…
+Turn on	Bật
+Turn on…	Bật…
+Two-step verification	Xác minh hai bước
+Two-week sprint	Sprint hai tuần
+Type a command, a project or a task	Gõ một lệnh, dự án hoặc nhiệm vụ
+Type your username (@{}) to confirm	Nhập tên người dùng của bạn (@{}) để xác nhận
+Type “{}” to confirm	Nhập “{}” để xác nhận
+Unassigned	Chưa giao
+Unsaved changes	Thay đổi chưa lưu
+Urgent	Khẩn cấp
+Use a recovery code	Dùng mã khôi phục
+Use the authenticator app	Dùng ứng dụng xác thực
+Username	Tên người dùng
+Valid for	Có hiệu lực trong
+Venue, guests and the day itself.	Địa điểm, khách mời và chính ngày đó.
+Version {}	Phiên bản {}
+View	Xem
+Waiting for this project's keys	Đang chờ khóa của dự án này
+Walk through the tools	Xem qua các công cụ
+Webhooks	Webhook
+Website	Trang web
+Website redesign	Thiết kế lại trang web
+Website relaunch	Ra mắt lại trang web
+Weeks	Tuần
+What needs doing	Những việc cần làm
+What reaching it means (optional)	Đạt được điều này có nghĩa là gì (không bắt buộc)
+What this project is for (optional)	Dự án này dùng để làm gì (không bắt buộc)
+When a task is assigned to me	Khi một nhiệm vụ được giao cho tôi
+When it is off, the session ends when the app closes.	Khi tắt, phiên sẽ kết thúc khi ứng dụng đóng.
+Where tasks stand	Tình trạng các nhiệm vụ
+Window	Cửa sổ
+Window buttons	Các nút cửa sổ
+Without it, anyone with your password can sign in.	Nếu không, bất kỳ ai có mật khẩu của bạn đều có thể đăng nhập.
+Workload	Khối lượng công việc
+Workspace renamed.	Đã đổi tên không gian làm việc.
+Workspace settings	Cài đặt không gian làm việc
+Workspaces	Không gian làm việc
+Wrap-up	Kết thúc
+Write a comment	Viết bình luận
+Write and publish the job post	Viết và đăng bản đăng tuyển
+Write how often it repeats as a number from 1 to 99.	Viết tần suất lặp lại dưới dạng số từ 1 đến 99.
+Write the brief	Viết bản tóm tắt
+Write the closing summary	Viết tổng kết cuối
+Write the copy	Viết nội dung
+Write the date as YYYY-MM-DD.	Viết ngày theo định dạng NNNN-TT-NN.
+Write the estimate as a whole number.	Viết ước lượng dưới dạng số nguyên.
+You are not allowed to do that.	Bạn không được phép làm điều đó.
+You are the only owner. Make someone else an owner, or delete the workspace.	Bạn là chủ sở hữu duy nhất. Hãy đặt người khác làm chủ sở hữu, hoặc xóa không gian làm việc.
+You lose access to its projects. Someone has to invite you again.	Bạn sẽ mất quyền truy cập vào các dự án của họ. Ai đó phải mời lại bạn.
+Your account was deleted.	Tài khoản của bạn đã bị xóa.
+Your session ended. Sign in again.	Phiên của bạn đã kết thúc. Hãy đăng nhập lại.
+a key package belongs to another device	một gói khóa thuộc về thiết bị khác
+a key package is too large	gói khóa quá lớn
+a limit was reached; delete something first	đã đạt giới hạn; hãy xóa bớt trước
+a new group starts at epoch 0	một nhóm mới bắt đầu ở epoch 0
+an API token cannot do this; sign in with the app	mã thông báo API không thể làm việc này; hãy đăng nhập bằng ứng dụng
+authentication failed	xác thực thất bại
+days	ngày
+design, backend	thiết kế, backend
+enter the code from your authenticator app	nhập mã từ ứng dụng xác thực của bạn
+guests can read and comment, not edit	khách có thể đọc và bình luận, không thể chỉnh sửa
+guests cannot create projects	khách không thể tạo dự án
+it already exists	đã tồn tại
+log in to continue	đăng nhập để tiếp tục
+months	tháng
+must not be empty	không được để trống
+never used	chưa từng dùng
+not a valid key package	không phải gói khóa hợp lệ
+not an MLS GroupInfo	không phải MLS GroupInfo
+not an MLS message	không phải tin nhắn MLS
+not found	không tìm thấy
+not valid base64	base64 không hợp lệ
+only owners and admins can change roles	chỉ chủ sở hữu và quản trị viên mới có thể thay đổi vai trò
+only owners and admins can rename the workspace	chỉ chủ sở hữu và quản trị viên mới có thể đổi tên không gian làm việc
+only the workspace owner can delete it	chỉ chủ sở hữu không gian làm việc mới có thể xóa
+public_key is too long	public_key quá dài
+register this session's device first	hãy đăng ký thiết bị của phiên này trước
+server initialization is not authorized or already completed	khởi tạo máy chủ không được phép hoặc đã hoàn tất
+someone else changed it first; reload it and try again	người khác đã thay đổi trước; hãy tải lại và thử lại
+start again: the setup expired	bắt đầu lại: phần thiết lập đã hết hạn
+storage failure	lỗi lưu trữ
+that code is not valid	mã đó không hợp lệ
+that code is not valid; check the time on your device	mã đó không hợp lệ; hãy kiểm tra thời gian trên thiết bị
+that username is taken	tên người dùng đó đã có người dùng
+the assignee cannot see this project	người được giao không thể xem dự án này
+the milestone is not in this project	cột mốc không thuộc dự án này
+the project's encryption moved on; catch up and try again	mã hóa của dự án đã thay đổi; hãy cập nhật và thử lại
+the server failed; see its log	máy chủ gặp lỗi; hãy xem nhật ký
+this invitation has expired or been used up	lời mời này đã hết hạn hoặc đã dùng hết lượt
+this key belongs to another account	khóa này thuộc tài khoản khác
+this project already has a group; join it	dự án này đã có nhóm; hãy tham gia
+too many devices	quá nhiều thiết bị
+too many key packages; publish fewer	quá nhiều gói khóa; hãy công bố ít hơn
+too many keys in one message	quá nhiều khóa trong một tin nhắn
+too many requests; try again shortly	quá nhiều yêu cầu; hãy thử lại sau ít phút
+two-step verification disabled	xác minh hai bước đã tắt
+two-step verification enabled	xác minh hai bước đã bật
+two-step verification failed	xác minh hai bước thất bại
+two-step verification is already on	xác minh hai bước đã được bật
+type the workspace's name exactly to confirm deleting it	hãy nhập đúng tên không gian làm việc để xác nhận xóa
+type your username exactly to confirm deleting the account	hãy nhập đúng tên người dùng để xác nhận xóa tài khoản
+unexpected kind of MLS message	loại tin nhắn MLS không mong đợi
+used {}	đã dùng {}
+weeks	tuần
+years	năm
+you are the only owner: make someone else an owner or delete the workspace	bạn là chủ sở hữu duy nhất: hãy đặt người khác làm chủ sở hữu hoặc xóa không gian làm việc
+you cannot change your own role: ask another owner, or delete the workspace	bạn không thể đổi vai trò của chính mình: hãy nhờ chủ sở hữu khác hoặc xóa không gian làm việc
+you cannot give or take that role: only owners manage admins and owners	bạn không thể cấp hoặc gỡ vai trò đó: chỉ chủ sở hữu mới quản lý quản trị viên và chủ sở hữu
+you cannot remove this person	bạn không thể xóa người này
+you own a workspace: make someone else an owner, or delete the workspace, first	bạn là chủ sở hữu của một không gian làm việc: hãy đặt người khác làm chủ sở hữu hoặc xóa không gian làm việc trước
+{} % done · {}	{} % hoàn thành · {}
+{} (you)	{} (bạn)
+{} added a milestone	{} đã thêm một cột mốc
+{} added a task	{} đã thêm một nhiệm vụ
+{} archived the project	{} đã lưu trữ dự án
+{} assigned a task	{} đã giao một nhiệm vụ
+{} changed a milestone	{} đã thay đổi một cột mốc
+{} changed a task	{} đã thay đổi một nhiệm vụ
+{} changed the project	{} đã thay đổi dự án
+{} commented on a task	{} đã bình luận một nhiệm vụ
+{} completed a task	{} đã hoàn thành một nhiệm vụ
+{} contains characters that are not allowed	{} chứa ký tự không được phép
+{} created the project	{} đã tạo dự án
+{} days ago	{} ngày trước
+{} deleted a milestone	{} đã xóa một cột mốc
+{} deleted a task	{} đã xóa một nhiệm vụ
+{} is empty	{} trống
+{} is too long (at most {} characters)	{} quá dài (tối đa {} ký tự)
+{} is too short (at least {} characters)	{} quá ngắn (tối thiểu {} ký tự)
+{} moved a task	{} đã di chuyển một nhiệm vụ
+{} of {} done	{} trên {} đã xong
+{} of {} tasks done	{} trên {} nhiệm vụ đã xong
+{} overdue	{} quá hạn
+{} pt	{} pt
+{} reopened a task	{} đã mở lại một nhiệm vụ
+{} · up to {} people · until {}	{} · tối đa {} người · đến {}
+Ágora #product	Ágora #product

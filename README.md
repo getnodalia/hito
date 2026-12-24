@@ -142,8 +142,8 @@ tasks as you.
   that POST every change, signed with HMAC-SHA256, to an address such as an Ágora channel. A
   webhook carries only what the server already sees, never task text.
 - **Desktop app**: Nodalia Design (Enterprise suite) with a Home page and dialogs for Preferences,
-  shortcuts and About; light, dark and high-contrast themes, reduced motion, keyboard shortcuts, Spanish and
-  English, the global menu over D-Bus on Linux, NDL window controls on Linux and native ones on
+  shortcuts and About; light, dark and high-contrast themes, reduced motion, keyboard shortcuts, 30
+  languages, the global menu over D-Bus on Linux, NDL window controls on Linux and native ones on
   macOS and Windows.
 
 Not yet: time tracking, notifications on
@@ -253,8 +253,8 @@ and what is still moving to Nodalia Design is in [`NODALIA_MIGRATION.md`](NODALI
 ## App icon
 
 Lillian Moller Gilbreth, the engineer who studied how work is done and planned so that people could
-do it better. The drawing is made after a Smithsonian Institution photograph with no known
-restrictions. Sources, sizes and licence are in
+do it better. The icon is an original drawing by Nodalia; Preferences offers two more.
+Sizes and licence are in
 [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## The Nodalia suite
