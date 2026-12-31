@@ -23,6 +23,8 @@ pub fn show(ui: &mut Ui, main: &mut Main, look: &Look, _now: f64, actions: &mut 
     let mut full = ui.max_rect().shrink2(vec2(20.0, 16.0));
     full.max.x -= 14.0;
     ui.scope_builder(UiBuilder::new().max_rect(full), |ui| {
+        // The floating scroll bar goes in the margin kept for it, not over the cards.
+        ui.spacing_mut().scroll.bar_outer_margin = -8.0;
         if main.model.current_workspace().is_none() {
             no_workspace(ui, look, actions);
             return;
