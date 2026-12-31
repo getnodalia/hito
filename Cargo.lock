@@ -2213,7 +2213,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 
 [[package]]
 name = "hito-client"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "base64 0.22.1",
  "chacha20poly1305",
@@ -2234,7 +2234,7 @@ dependencies = [
 
 [[package]]
 name = "hito-core"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -2242,7 +2242,7 @@ dependencies = [
 
 [[package]]
 name = "hito-desktop"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "chrono",
  "directories",
@@ -2271,7 +2271,7 @@ dependencies = [
 
 [[package]]
 name = "hito-e2e"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "base64 0.22.1",
  "chacha20poly1305",
@@ -2288,7 +2288,7 @@ dependencies = [
 
 [[package]]
 name = "hito-protocol"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "hito-core",
  "serde",
@@ -2297,7 +2297,7 @@ dependencies = [
 
 [[package]]
 name = "hito-server"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "aes",
  "aes-gcm",
@@ -2331,7 +2331,7 @@ dependencies = [
 
 [[package]]
 name = "hito-storage"
-version = "0.16.0"
+version = "0.16.1"
 dependencies = [
  "hito-core",
  "hito-protocol",
