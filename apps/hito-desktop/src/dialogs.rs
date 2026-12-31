@@ -15,7 +15,6 @@ use crate::app::{Action, Main};
 use crate::dates;
 use crate::i18n::{tr, trf};
 use crate::pages::{priority_name, status_name};
-use crate::settings::Settings;
 use crate::templates::Kind;
 
 /// The integrations dialog: this person's API tokens and the workspace's webhooks.
@@ -179,19 +178,16 @@ impl Dialog {
             | Dialog::Workspace(_)
             | Dialog::Account(_) => 520.0,
             Dialog::Palette { .. } => 560.0,
-            Dialog::Preferences => crate::prefs::WIDTH,
             _ => 400.0,
         }
     }
 }
 
-pub fn show(
-    ctx: &egui::Context,
-    main: &mut Main,
-    settings: &mut Settings,
-    look: &Look,
-    actions: &mut Vec<Action>,
-) {
+pub fn show(ctx: &egui::Context, main: &mut Main, look: &Look, actions: &mut Vec<Action>) {
+    // Settings are a page of the window, drawn by `settings_page`.
+    if crate::settings_page::open(main) {
+        return;
+    }
     let Some(mut dialog) = main.dialog.take() else {
         return;
     };
@@ -222,24 +218,19 @@ pub fn show(
                 });
             });
             ui.add_space(12.0);
-            // Preferences has a size of its own and scrolls inside it.
-            if matches!(dialog, Dialog::Preferences) {
-                body(ui, main, settings, look, &mut dialog, actions, &mut close);
-            } else {
-                let max_height = (ctx.content_rect().height() - 160.0).max(160.0);
-                // egui sizes the scroller from the previous frame and can come up a few points short,
-                // which clips the last row, so ask for the height the content had.
-                let key = Id::unique("dialog-body-height");
-                let known: f32 = ctx.data(|d| d.get_temp(key)).unwrap_or(0.0);
-                let out = egui::ScrollArea::vertical()
-                    .id_salt("dialog-body")
-                    .max_height(max_height)
-                    .min_scrolled_height(known.min(max_height))
-                    .show(ui, |ui| {
-                        body(ui, main, settings, look, &mut dialog, actions, &mut close)
-                    });
-                ctx.data_mut(|d| d.insert_temp(key, out.content_size.y));
-            }
+            let max_height = (ctx.content_rect().height() - 160.0).max(160.0);
+            // egui sizes the scroller from the previous frame and can come up a few points short,
+            // which clips the last row, so ask for the height the content had.
+            let key = Id::unique("dialog-body-height");
+            let known: f32 = ctx.data(|d| d.get_temp(key)).unwrap_or(0.0);
+            let out = egui::ScrollArea::vertical()
+                .id_salt("dialog-body")
+                .max_height(max_height)
+                .min_scrolled_height(known.min(max_height))
+                .show(ui, |ui| {
+                    body(ui, main, look, &mut dialog, actions, &mut close)
+                });
+            ctx.data_mut(|d| d.insert_temp(key, out.content_size.y));
         });
     if response.should_close() {
         close = true;
@@ -397,10 +388,9 @@ fn enter(ui: &Ui, response: &egui::Response) -> bool {
 
 // --- The dialogs -------------------------------------------------------------------------------
 
-fn body(
+pub(crate) fn body(
     ui: &mut Ui,
     main: &Main,
-    settings: &mut Settings,
     look: &Look,
     dialog: &mut Dialog,
     actions: &mut Vec<Action>,
@@ -605,7 +595,8 @@ fn body(
             actions,
             close,
         ),
-        Dialog::Preferences => crate::prefs::show(ui, settings, look, actions),
+        // Drawn by `settings_page`, one pane at a time.
+        Dialog::Preferences => {}
         Dialog::Shortcuts => shortcuts(ui, look),
         Dialog::About => about(ui, look),
         Dialog::Palette { query, selected } => {

@@ -246,11 +246,19 @@ pub struct Main {
     pub comment: String,
     /// Unsent titles in each column's "Add a task" field.
     pub quick_add: HashMap<(ProjectId, Status), String>,
+    /// The board and timeline show their filters.
+    pub filters_open: bool,
     pub search: String,
     pub focus_search: bool,
     /// Narrowing and ordering of the open project's tasks.
     pub filters: crate::filters::Filters,
     pub dialog: Option<Dialog>,
+    /// The page of Preferences on screen.
+    pub pane: &'static str,
+    /// The projects list on the overview shows the archived ones too.
+    pub all_projects: bool,
+    /// The project opened last, where "Projects" on the rail goes back to.
+    pub last_project: Option<ProjectId>,
     pub backstage: Option<Backstage>,
     /// The card being dragged on the board.
     pub drag: Option<TaskId>,
@@ -379,6 +387,8 @@ pub enum Action {
     Refresh,
     Dialog(Dialog),
     CloseDialog,
+    ShowPane(&'static str),
+    AllProjects(bool),
     Backstage(Option<Backstage>),
     NewTaskDialog,
     Logout,
@@ -689,10 +699,14 @@ impl App {
             editor: None,
             comment: String::new(),
             quick_add: HashMap::new(),
+            filters_open: false,
             search: String::new(),
             focus_search: false,
             filters: crate::filters::Filters::default(),
             dialog: None,
+            pane: "appearance",
+            all_projects: false,
+            last_project: None,
             backstage: None,
             drag: None,
             loading: HashSet::new(),
@@ -926,6 +940,9 @@ impl Main {
                 let (list, opened) = result?;
                 self.model.absorb(opened);
                 self.model.set_projects(ws, list);
+                if self.model.workspace == Some(ws) {
+                    self.load_dashboard(net);
+                }
             }
             Reply::Members(ws, result) => self.model.set_members(ws, result?),
             Reply::Board(id, result) => {
@@ -1272,8 +1289,19 @@ impl Main {
         if let Some(ws) = self.model.workspace {
             self.load_projects(net, ws);
         }
-        if let Page::Project(id) = self.page {
-            self.load_board(net, id);
+        match self.page {
+            Page::Project(id) => self.load_board(net, id),
+            Page::MyTasks => {}
+            // Across projects, what is on screen comes from every board.
+            Page::Overview | Page::Agenda | Page::Activity | Page::Overdue | Page::Unassigned => {
+                let loaded: Vec<ProjectId> = crate::summary::active(&self.model)
+                    .map(|p| p.id)
+                    .filter(|id| self.model.board(*id).is_some())
+                    .collect();
+                for id in loaded {
+                    self.load_board(net, id);
+                }
+            }
         }
         self.load_my_tasks(net);
     }
@@ -1356,6 +1384,7 @@ impl Main {
         self.page = std::mem::replace(&mut self.start_page, Page::Overview);
         self.task = None;
         self.editor = None;
+        self.last_project = None;
         self.load_projects(net, ws);
         self.load_members(net, ws);
     }
@@ -1381,7 +1410,27 @@ impl Main {
                 }
             }
             Page::MyTasks => self.load_my_tasks(net),
-            Page::Overview => {}
+            Page::Overview | Page::Agenda | Page::Activity | Page::Overdue | Page::Unassigned => {
+                self.load_dashboard(net);
+            }
+        }
+        if let Page::Project(id) = page {
+            self.last_project = Some(id);
+        }
+    }
+
+    /// The pages across projects need their boards: load the ones not here yet.
+    fn load_dashboard(&mut self, net: &Net) {
+        if matches!(self.page, Page::Project(_) | Page::MyTasks) {
+            return;
+        }
+        let missing: Vec<ProjectId> = crate::summary::active(&self.model)
+            .take(crate::summary::BOARDS)
+            .map(|p| p.id)
+            .filter(|id| self.model.board(*id).is_none())
+            .collect();
+        for id in missing {
+            self.load_board(net, id);
         }
     }
 
@@ -1873,6 +1922,11 @@ impl Main {
             Action::Refresh => self.catch_up(net),
             Action::Dialog(dialog) => self.dialog = Some(dialog),
             Action::CloseDialog => self.dialog = None,
+            Action::ShowPane(pane) => {
+                self.pane = pane;
+                self.dialog = Some(Dialog::Preferences);
+            }
+            Action::AllProjects(all) => self.all_projects = all,
             Action::Backstage(page) => self.backstage = page,
             Action::Logout
             | Action::Quit

@@ -15,6 +15,7 @@ About Hito	אודות Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	צבע הדגשה, גופנים, סמלים ובקרי החלון מגיעים משפת העיצוב של Nodalia.
 Account	חשבון
 Acme Inc.	Acme Inc.
+Active	פעילים
 Active projects	פרויקטים פעילים
 Activity	פעילות
 Add a blocker	הוסף חסם
@@ -26,9 +27,11 @@ Add task	הוסף משימה
 Add webhook	הוסף webhook
 Address	כתובת
 Admin	מנהל
+Agenda	סדר יום
 Agree on the first goals	הסכימו על המטרות הראשונות
 Agree on the goals and the date	הסכימו על המטרות והתאריך
 Agree on what the role needs	הסכימו על מה שהתפקיד דורש
+All	הכול
 An empty board.	לוח ריק.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	המכשיר של חבר אחר ישתף אותם ברגע שיהיה מחובר. עד אז אי אפשר לקרוא או לשנות כאן דבר.
 Any assignee	כל אחראי
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	הקצה בעלים לכל מטרה
 Assignee	אחראי
 At least 10 characters.	לפחות 10 תווים.
+At risk	בסיכון
 At {} tasks a week, the {} open ones are done around {}.	בקצב של {} משימות בשבוע, {} הפתוחות יסתיימו בערך ב-{}.
 Attach files	צרף קבצים
 Attachments ({})	קבצים מצורפים ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	התנתקת. מנסה שוב בעוד {} שנ׳
 Display name	שם תצוגה
 Does not repeat	לא חוזר
 Done	בוצע
-Done across projects	הושלם בכל הפרויקטים
 Done this week	הושלם השבוע
 Drop what is not working	זרוק את מה שלא עובד
 Due date	תאריך יעד
 Due soon	בקרוב
+Due this week: {}	לביצוע השבוע: {}
 Edit milestone	ערוך אבן דרך
 Encrypting and uploading…	מצפין ומעלה…
 Encryption failed: {}	ההצפנה נכשלה: {}
@@ -146,6 +150,7 @@ Every (in {})	כל (ב-{})
 Every day	כל יום
 Every device here supports post-quantum encryption, but this project still uses the classical one.	כל מכשיר כאן תומך בהצפנה פוסט-קוונטית, אבל הפרויקט הזה עדיין משתמש בהצפנה הקלאסית.
 Every month	כל חודש
+Every open task has someone.	לכל משימה פתוחה יש אחראי.
 Every project	כל פרויקט
 Every week	כל שבוע
 Every weekday	כל יום חול
@@ -154,6 +159,7 @@ Everything	הכול
 Everything assigned to you, in every project.	כל מה שהוקצה לך, בכל פרויקט.
 Feb	פבר׳
 File	קובץ
+Filter	סינון
 Filter tasks	סנן משימות
 Filter tasks by title or label	סנן משימות לפי כותרת או תווית
 Final changes	שינויים סופיים
@@ -162,6 +168,7 @@ First month	החודש הראשון
 First week	השבוע הראשון
 From the job post to the first day.	ממודעת המשרה ועד היום הראשון.
 From the kickoff to the handover.	מהפתיחה ועד המסירה.
+General	כללי
 Go to	עבור אל
 Goals	מטרות
 Goals, work and review for three months.	מטרות, עבודה וסקירה לשלושה חודשים.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	קיים את הראיונות
 Hold the one-month check-in	קיים את הבדיקה החודשית
 Home	בית
+How Hito looks on this computer.	איך Hito נראה במחשב הזה.
 How many people may use it	כמה אנשים רשאים להשתמש בו
+How other services read and hear about your projects.	איך שירותים אחרים קוראים את הפרויקטים שלך ומקבלים התראות.
 Idea	רעיון
 Idea, production and the weeks it runs.	רעיון, הפקה והשבועות שהיא נמשכת.
 In progress	בתהליך
@@ -238,6 +247,7 @@ Milestone changed	אבן דרך שונתה
 Milestone deleted	אבן דרך נמחקה
 Milestone reached	הגעה לאבן דרך
 Milestones	אבני דרך
+Milestones and tasks of every project, by date.	אבני דרך ומשימות של כל הפרויקטים, לפי תאריך.
 Milestones mark the points that matter: a delivery, a launch, a review.	אבני דרך מסמנות את הנקודות החשובות: מסירה, השקה, סקירה.
 Minimize	מזער
 Months	חודשים
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	הבא: “{}” נמצאת בלוח.
 Next: “{}”, due {}.	הבא: “{}”, תאריך יעד {}.
 No date	ללא תאריך
 No milestone	ללא אבן דרך
+No milestone with a date is waiting.	אין אבן דרך עם תאריך שממתינה.
 No projects yet.	עדיין אין פרויקטים.
 No projects yet. Create the first one with +.	עדיין אין פרויקטים. צור את הראשון עם +.
 No projects yet. Start one from a template above.	עדיין אין פרויקטים. התחל אחד מתבנית שלמעלה.
@@ -263,10 +274,12 @@ Nobody	אף אחד
 Nodalia	Nodalia
 Normal	רגיל
 Nothing assigned to you is open. Well done.	שום דבר שהוקצה לך אינו פתוח. כל הכבוד.
+Nothing has a date yet.	עדיין אין שום דבר עם תאריך.
 Nothing has happened here yet.	עדיין לא קרה כאן דבר.
+Nothing is due in the next two weeks.	אין מועד שחל בשבועיים הקרובים.
 Nothing is open.	שום דבר אינו פתוח.
+Nothing is overdue.	אין איחורים.
 Nothing matches.	שום דבר לא תואם.
-Nothing of yours is due in the next seven days.	שום דבר שלך לא מועד בשבעת הימים הבאים.
 Nothing was finished in these weeks, so there is no pace to forecast from.	בשבועות האלה לא הושלם דבר, ולכן אין קצב שממנו אפשר לחזות.
 Notifications	התראות
 Notifications are not available on this desktop.	התראות אינן זמינות בשולחן עבודה הזה.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	התראות לעול
 Nov	נוב׳
 Now	עכשיו
 Oct	אוק׳
-Of yours, overdue	של פתוחות שלך, באיחור
 Offer	הצעה
+On track	לפי התוכנית
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	מופעל. ההתחברות דורשת קוד מאפליקציית האימות שלך. קודי שחזור שנותרו: {}.
 Onboarding	היכרות ראשונית
 Only owners and admins can rename the workspace.	רק הבעלים והמנהלים יכולים לשנות את שם סביבת העבודה.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	רק אנשים עם הזמנה י�
 Only the workspace's owners and admins manage webhooks.	רק הבעלים והמנהלים של סביבת העבודה מנהלים webhooks.
 Open tasks	משימות פתוחות
 Open tasks for you	משימות פתוחות עבורך
+Open tasks nobody has, in every project.	משימות פתוחות ללא אחראי, בכל הפרויקטים.
+Open tasks past their date, in every project.	משימות פתוחות שעבר מועדן, בכל הפרויקטים.
 Open tasks, last 30 days	משימות פתוחות, 30 הימים האחרונים
 Open the role	פתח את התפקיד
 Order the catering	הזמן קייטרינג
 Other devices	מכשירים אחרים
 Overdue	באיחור
-Overdue in the workspace	באיחור בסביבת העבודה
+Overdue: {}	באיחור: {}
 Overview	סקירה כללית
 Owner	בעלים
 Panels and lists change at once, with no animation.	לוחות ורשימות משתנים מיד, ללא אנימציה.
@@ -311,6 +326,7 @@ Priority	עדיפות
 Privacy	פרטיות
 Product launch	השקת מוצר
 Production	ייצור
+Profile and security	פרופיל ואבטחה
 Progress	התקדמות
 Progress review	סקירת התקדמות
 Project	פרויקט
@@ -348,11 +364,13 @@ Save	שמור
 Save file	שמור קובץ
 Save name	שמור שם
 Save the open task	שמור את המשימה הפתוחה
+Saved views	תצוגות שמורות
 Saved {}.	נשמר {}.
 Saving…	שומר…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	סרוק את הקוד הזה באפליקציית אימות (כל אפליקציה התומכת ב-TOTP), או הקלד את המפתח. ואז הזן את שש הספרות שהיא מציגה.
 Schedule the posts	תזמן את הפרסומים
 Screen the applications	סנן את המועמדויות
+See all	הצג הכול
 Send	שלח
 Send the invitations	שלח את ההזמנות
 Send the invoice	שלח את החשבונית
@@ -363,12 +381,14 @@ Sep	ספט׳
 Server	שרת
 Set the budget	קבע את התקציב
 Set up the room	הכן את החדר
+Settings	הגדרות
 Share it with the team	שתף עם הצוות
 Show older activity	הצג פעילות ישנה יותר
 Sign in	התחבר
 Sign in to Hito	התחבר ל-Hito
 Sign out everywhere else. This device stays signed in.	התנתק מכל מקום אחר. המכשיר הזה נשאר מחובר.
 Sign out other devices	נתק מכשירים אחרים
+Sign-in	כניסה
 Signed in as @{}.	מחובר בתור @{}.
 Signed out of your other devices.	נותקת ממכשיריך האחרים.
 Signed out. Sign in again.	נותקת. התחבר שוב.
@@ -401,6 +421,7 @@ Tasks	משימות
 Tasks done per week	משימות שהושלמו בשבוע
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	משימות עם תאריך התחלה או יעד מופיעות כאן כפסים. הענק להן תאריכים בחלונית המשימה.
 Tasks, milestones and progress for your company, on a server you run yourself.	משימות, אבני דרך והתקדמות לחברה שלך, על שרת שאתה מפעיל בעצמך.
+Team workload	עומס הצוות
 Test it on a phone	בדוק בטלפון
 Test with five customers	בדוק עם חמישה לקוחות
 Thank the guests	הודה לאורחים
@@ -419,6 +440,7 @@ The desktop's own	הגדרה של שולחן העבודה עצמו
 The display name	שם התצוגה
 The label	התווית
 The labels	התוויות
+The language of the interface, and how times and dates are written.	שפת הממשק ואופן כתיבת שעות ותאריכים.
 The milestone name	שם אבן הדרך
 The old recovery codes stop working. Enter a code from your authenticator app.	קודי השחזור הישנים מפסיקים לעבוד. הזן קוד מאפליקציית האימות שלך.
 The password	הסיסמה
@@ -436,11 +458,13 @@ The title	כותרת
 The token name	שם האסימון
 The username	שם משתמש
 The workspace name	שם סביבת העבודה
+The workspace's name and the people in it.	שם סביבת העבודה והאנשים בה.
 Theme	ערכת נושא
 They join as	מצטרפים בתור
 This account uses two-step verification.	לחשבון הזה יש אימות דו-שלבי.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	כתובת זו משתמשת ב-http: הסיסמאות וכל מה שהשרת רואה עוברים ללא הצפנה. השתמש בה רק במחשב או ברשת שלך.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	לא ניתן לבטל פעולה זו. אם אתה הבעלים היחיד של סביבת עבודה, מסור אותה או מחק אותה קודם.
+This computer	המחשב הזה
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	למכשיר הזה אין עדיין את המפתחות של הפרויקט הזה. הם מגיעים כשעמית עם גישה פותח את Hito.
 This server does not accept new accounts.	השרת הזה אינו מקבל חשבונות חדשים.
 This server stopped accepting post-quantum keys it accepted before.	השרת הפסיק לקבל מפתחות פוסט-קוונטיים שקיבל בעבר.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	הקלד את שם המשתמש שלך (@{})
 Type “{}” to confirm	הקלד „{}” לאישור
 Unassigned	לא מוקצה
 Unsaved changes	שינויים שלא נשמרו
+Upcoming milestones	אבני דרך קרובות
 Urgent	דחוף
 Use a recovery code	השתמש בקוד שחזור
 Use the authenticator app	השתמש באפליקציית האימות
@@ -480,16 +505,20 @@ Website	אתר
 Website redesign	עיצוב מחדש של אתר
 Website relaunch	השקה מחדש של אתר
 Weeks	שבועות
+What happened lately in every project.	מה קרה לאחרונה בכל הפרויקטים.
 What needs doing	מה צריך לעשות
 What reaching it means (optional)	מה משמעות ההגעה אליו (אופציונלי)
 What this project is for (optional)	למה הפרויקט הזה מיועד (אופציונלי)
+What you see when Hito opens.	מה רואים כש־Hito נפתח.
 When a task is assigned to me	כשמשימה מוקצית לי
 When it is off, the session ends when the app closes.	כשזה כבוי, ההפעלה מסתיימת כשהאפליקציה נסגרת.
+When this computer tells you about your work.	מתי המחשב הזה מעדכן אותך על העבודה.
 Where tasks stand	איפה המשימות עומדות
 Window	חלון
 Window buttons	כפתורי חלון
 Without it, anyone with your password can sign in.	בלעדיו, כל מי שיודע את הסיסמה שלך יכול להתחבר.
 Workload	עומס עבודה
+Workspace	סביבת עבודה
 Workspace renamed.	סביבת העבודה שונתה שם.
 Workspace settings	הגדרות סביבת העבודה
 Workspaces	סביבות עבודה
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	כתוב את ההערכה כמספר של
 You are not allowed to do that.	אין לך הרשאה לעשות את זה.
 You are the only owner. Make someone else an owner, or delete the workspace.	אתה הבעלים היחיד. מנה בעלים אחר, או מחק את סביבת העבודה.
 You lose access to its projects. Someone has to invite you again.	תאבד את הגישה לפרויקטים שלה. מישהו יצטרך להזמין אותך שוב.
+Your account	החשבון שלך
 Your account was deleted.	החשבון שלך נמחק.
+Your name, password, second factor and devices.	שם, סיסמה, גורם שני ומכשירים.
 Your session ended. Sign in again.	ההפעלה שלך הסתיימה. התחבר שוב.
+Your session on this computer.	ההפעלה שלך במחשב הזה.
 a key package belongs to another device	חבילת מפתחות השייכת למכשיר אחר
 a key package is too large	חבילת המפתחות גדולה מדי
 a limit was reached; delete something first	הגעת למגבלה; מחק משהו קודם
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} העביר משימה
 {} of {} done	{} מתוך {} הושלמו
 {} of {} tasks done	{} מתוך {} משימות הושלמו
-{} overdue	{} באיחור
 {} pt	{} נק׳
 {} reopened a task	{} פתח מחדש משימה
 {} · up to {} people · until {}	{} · עד {} אנשים · עד {}

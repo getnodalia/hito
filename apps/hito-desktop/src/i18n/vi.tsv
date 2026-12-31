@@ -15,6 +15,7 @@ About Hito	Giới thiệu về Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Màu nhấn, phông chữ, biểu tượng và nút điều khiển cửa sổ đến từ Nodalia Design Language.
 Account	Tài khoản
 Acme Inc.	Acme Inc.
+Active	Đang hoạt động
 Active projects	Dự án đang hoạt động
 Activity	Hoạt động
 Add a blocker	Thêm trở ngại
@@ -26,9 +27,11 @@ Add task	Thêm nhiệm vụ
 Add webhook	Thêm webhook
 Address	Địa chỉ
 Admin	Quản trị viên
+Agenda	Lịch trình
 Agree on the first goals	Thống nhất các mục tiêu đầu tiên
 Agree on the goals and the date	Thống nhất các mục tiêu và ngày
 Agree on what the role needs	Thống nhất vai trò cần những gì
+All	Tất cả
 An empty board.	Bảng trống.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Thiết bị của thành viên khác sẽ chia sẻ chúng ngay khi trực tuyến. Cho đến lúc đó, không ai có thể đọc hoặc thay đổi nội dung ở đây.
 Any assignee	Bất kỳ người được giao
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Gán một người phụ trách cho mỗi mục tiêu
 Assignee	Người được giao
 At least 10 characters.	Ít nhất 10 ký tự.
+At risk	Có rủi ro
 At {} tasks a week, the {} open ones are done around {}.	Với {} nhiệm vụ mỗi tuần, {} nhiệm vụ đang mở sẽ hoàn thành trong khoảng {}.
 Attach files	Đính kèm tệp
 Attachments ({})	Tệp đính kèm ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Mất kết nối. Thử lại sau {} giây.
 Display name	Tên hiển thị
 Does not repeat	Không lặp lại
 Done	Xong
-Done across projects	Đã xong trong tất cả dự án
 Done this week	Đã xong tuần này
 Drop what is not working	Bỏ những gì không hiệu quả
 Due date	Hạn chót
 Due soon	Sắp đến hạn
+Due this week: {}	Đến hạn trong tuần này: {}
 Edit milestone	Sửa cột mốc
 Encrypting and uploading…	Đang mã hóa và tải lên…
 Encryption failed: {}	Mã hóa thất bại: {}
@@ -146,6 +150,7 @@ Every (in {})	Mỗi ({} nữa)
 Every day	Mỗi ngày
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Mọi thiết bị ở đây đều hỗ trợ mã hóa hậu lượng tử, nhưng dự án này vẫn dùng mã hóa cổ điển.
 Every month	Mỗi tháng
+Every open task has someone.	Mọi công việc đang mở đều có người phụ trách.
 Every project	Mọi dự án
 Every week	Mỗi tuần
 Every weekday	Mỗi ngày trong tuần
@@ -154,6 +159,7 @@ Everything	Tất cả
 Everything assigned to you, in every project.	Mọi thứ được giao cho bạn, trong mọi dự án.
 Feb	thg 2
 File	Tệp
+Filter	Lọc
 Filter tasks	Lọc nhiệm vụ
 Filter tasks by title or label	Lọc nhiệm vụ theo tiêu đề hoặc nhãn
 Final changes	Thay đổi cuối cùng
@@ -162,6 +168,7 @@ First month	Tháng đầu tiên
 First week	Tuần đầu tiên
 From the job post to the first day.	Từ bản đăng tuyển đến ngày đầu tiên.
 From the kickoff to the handover.	Từ buổi khởi động đến bàn giao.
+General	Chung
 Go to	Đi tới
 Goals	Mục tiêu
 Goals, work and review for three months.	Mục tiêu, công việc và đánh giá trong ba tháng.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Tổ chức các buổi phỏng vấn
 Hold the one-month check-in	Tổ chức buổi kiểm tra sau một tháng
 Home	Trang chủ
+How Hito looks on this computer.	Giao diện Hito trên máy tính này.
 How many people may use it	Bao nhiêu người có thể dùng
+How other services read and hear about your projects.	Cách các dịch vụ khác đọc dự án của bạn và nhận thông báo.
 Idea	Ý tưởng
 Idea, production and the weeks it runs.	Ý tưởng, sản xuất và các tuần triển khai.
 In progress	Đang thực hiện
@@ -238,6 +247,7 @@ Milestone changed	Đã thay đổi cột mốc
 Milestone deleted	Đã xóa cột mốc
 Milestone reached	Đã đạt cột mốc
 Milestones	Các cột mốc
+Milestones and tasks of every project, by date.	Cột mốc và công việc của mọi dự án, theo ngày.
 Milestones mark the points that matter: a delivery, a launch, a review.	Cột mốc đánh dấu những điểm quan trọng: một lần giao, một lần ra mắt, một lần đánh giá.
 Minimize	Thu nhỏ
 Months	Tháng
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Tiếp theo: “{}” đã có trên bảng.
 Next: “{}”, due {}.	Tiếp theo: “{}”, hạn {}.
 No date	Không có ngày
 No milestone	Không có cột mốc
+No milestone with a date is waiting.	Không có cột mốc có ngày nào đang chờ.
 No projects yet.	Chưa có dự án nào.
 No projects yet. Create the first one with +.	Chưa có dự án nào. Hãy tạo dự án đầu tiên bằng nút +.
 No projects yet. Start one from a template above.	Chưa có dự án nào. Hãy bắt đầu từ một mẫu ở trên.
@@ -263,10 +274,12 @@ Nobody	Không ai
 Nodalia	Nodalia
 Normal	Bình thường
 Nothing assigned to you is open. Well done.	Không có nhiệm vụ nào được giao cho bạn đang mở. Làm tốt lắm!
+Nothing has a date yet.	Chưa có gì có ngày.
 Nothing has happened here yet.	Chưa có gì xảy ra ở đây.
+Nothing is due in the next two weeks.	Không có gì đến hạn trong hai tuần tới.
 Nothing is open.	Không có gì đang mở.
+Nothing is overdue.	Không có gì quá hạn.
 Nothing matches.	Không có gì khớp.
-Nothing of yours is due in the next seven days.	Không có việc nào của bạn đến hạn trong bảy ngày tới.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Không có gì hoàn thành trong những tuần này, nên không có nhịp độ để dự báo.
 Notifications	Thông báo
 Notifications are not available on this desktop.	Thông báo không khả dụng trên máy tính này.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Thông báo không ba
 Nov	thg 11
 Now	Bây giờ
 Oct	thg 10
-Of yours, overdue	Của bạn, quá hạn
 Offer	Đề nghị
+On track	Đúng tiến độ
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Đang bật. Đăng nhập sẽ yêu cầu mã từ ứng dụng xác thực. Mã khôi phục còn lại: {}.
 Onboarding	Làm quen
 Only owners and admins can rename the workspace.	Chỉ chủ sở hữu và quản trị viên mới có thể đổi tên không gian làm việc.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Chỉ những người có lời m�
 Only the workspace's owners and admins manage webhooks.	Chỉ chủ sở hữu và quản trị viên của không gian làm việc mới quản lý webhook.
 Open tasks	Nhiệm vụ đang mở
 Open tasks for you	Nhiệm vụ đang mở của bạn
+Open tasks nobody has, in every project.	Công việc đang mở chưa có người phụ trách, trong mọi dự án.
+Open tasks past their date, in every project.	Công việc đang mở đã quá ngày, trong mọi dự án.
 Open tasks, last 30 days	Nhiệm vụ đang mở, 30 ngày qua
 Open the role	Mở vai trò
 Order the catering	Đặt tiệc phục vụ
 Other devices	Thiết bị khác
 Overdue	Quá hạn
-Overdue in the workspace	Quá hạn trong không gian làm việc
+Overdue: {}	Quá hạn: {}
 Overview	Tổng quan
 Owner	Chủ sở hữu
 Panels and lists change at once, with no animation.	Bảng điều khiển và danh sách thay đổi ngay lập tức, không có hiệu ứng chuyển động.
@@ -311,6 +326,7 @@ Priority	Mức ưu tiên
 Privacy	Quyền riêng tư
 Product launch	Ra mắt sản phẩm
 Production	Sản xuất
+Profile and security	Hồ sơ và bảo mật
 Progress	Tiến độ
 Progress review	Đánh giá tiến độ
 Project	Dự án
@@ -348,11 +364,13 @@ Save	Lưu
 Save file	Lưu tệp
 Save name	Lưu tên
 Save the open task	Lưu nhiệm vụ đang mở
+Saved views	Chế độ xem đã lưu
 Saved {}.	Đã lưu {}.
 Saving…	Đang lưu…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Quét mã này bằng ứng dụng xác thực (bất kỳ ứng dụng nào hỗ trợ TOTP), hoặc nhập khóa. Sau đó nhập sáu chữ số hiển thị.
 Schedule the posts	Lên lịch các bài đăng
 Screen the applications	Sàng lọc hồ sơ ứng tuyển
+See all	Xem tất cả
 Send	Gửi
 Send the invitations	Gửi lời mời
 Send the invoice	Gửi hóa đơn
@@ -363,12 +381,14 @@ Sep	thg 9
 Server	Máy chủ
 Set the budget	Đặt ngân sách
 Set up the room	Chuẩn bị phòng
+Settings	Cài đặt
 Share it with the team	Chia sẻ với nhóm
 Show older activity	Hiện hoạt động cũ hơn
 Sign in	Đăng nhập
 Sign in to Hito	Đăng nhập vào Hito
 Sign out everywhere else. This device stays signed in.	Đăng xuất khỏi mọi nơi khác. Thiết bị này vẫn đăng nhập.
 Sign out other devices	Đăng xuất các thiết bị khác
+Sign-in	Đăng nhập
 Signed in as @{}.	Đã đăng nhập với @{}.
 Signed out of your other devices.	Bạn đã đăng xuất khỏi các thiết bị khác.
 Signed out. Sign in again.	Đã đăng xuất. Hãy đăng nhập lại.
@@ -401,6 +421,7 @@ Tasks	Nhiệm vụ
 Tasks done per week	Nhiệm vụ hoàn thành mỗi tuần
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Các nhiệm vụ có ngày bắt đầu hoặc hạn chót sẽ hiển thị ở đây dưới dạng thanh. Hãy đặt ngày trong bảng nhiệm vụ.
 Tasks, milestones and progress for your company, on a server you run yourself.	Nhiệm vụ, cột mốc và tiến độ của công ty bạn, trên một máy chủ do bạn tự vận hành.
+Team workload	Khối lượng công việc của nhóm
 Test it on a phone	Thử trên điện thoại
 Test with five customers	Thử với năm khách hàng
 Thank the guests	Cảm ơn khách mời
@@ -419,6 +440,7 @@ The desktop's own	Của máy tính
 The display name	Tên hiển thị
 The label	Nhãn
 The labels	Các nhãn
+The language of the interface, and how times and dates are written.	Ngôn ngữ giao diện và cách viết giờ, ngày.
 The milestone name	Tên cột mốc
 The old recovery codes stop working. Enter a code from your authenticator app.	Các mã khôi phục cũ sẽ không còn hoạt động. Nhập một mã từ ứng dụng xác thực của bạn.
 The password	Mật khẩu
@@ -436,11 +458,13 @@ The title	Tiêu đề
 The token name	Tên mã thông báo
 The username	Tên người dùng
 The workspace name	Tên không gian làm việc
+The workspace's name and the people in it.	Tên không gian làm việc và những người trong đó.
 Theme	Giao diện
 They join as	Tham gia với tư cách
 This account uses two-step verification.	Tài khoản này đang dùng xác minh hai bước.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Địa chỉ này dùng http: mật khẩu và mọi thứ máy chủ nhìn thấy đều được truyền không mã hóa. Chỉ dùng trên máy tính hoặc mạng của riêng bạn.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Không thể hoàn tác. Nếu bạn là chủ sở hữu duy nhất của một không gian làm việc, hãy chuyển giao hoặc xóa nó trước.
+This computer	Máy tính này
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Thiết bị này chưa có khóa của dự án này. Khóa sẽ đến khi một đồng đội có quyền truy cập mở Hito.
 This server does not accept new accounts.	Máy chủ này không chấp nhận tài khoản mới.
 This server stopped accepting post-quantum keys it accepted before.	Máy chủ này đã ngừng chấp nhận các khóa hậu lượng tử mà trước đây nó từng chấp nhận.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Nhập tên người dùng của bạn (@{})
 Type “{}” to confirm	Nhập “{}” để xác nhận
 Unassigned	Chưa giao
 Unsaved changes	Thay đổi chưa lưu
+Upcoming milestones	Cột mốc sắp tới
 Urgent	Khẩn cấp
 Use a recovery code	Dùng mã khôi phục
 Use the authenticator app	Dùng ứng dụng xác thực
@@ -480,16 +505,20 @@ Website	Trang web
 Website redesign	Thiết kế lại trang web
 Website relaunch	Ra mắt lại trang web
 Weeks	Tuần
+What happened lately in every project.	Những gì vừa diễn ra trong mọi dự án.
 What needs doing	Những việc cần làm
 What reaching it means (optional)	Đạt được điều này có nghĩa là gì (không bắt buộc)
 What this project is for (optional)	Dự án này dùng để làm gì (không bắt buộc)
+What you see when Hito opens.	Những gì bạn thấy khi mở Hito.
 When a task is assigned to me	Khi một nhiệm vụ được giao cho tôi
 When it is off, the session ends when the app closes.	Khi tắt, phiên sẽ kết thúc khi ứng dụng đóng.
+When this computer tells you about your work.	Khi nào máy tính này báo cho bạn về công việc.
 Where tasks stand	Tình trạng các nhiệm vụ
 Window	Cửa sổ
 Window buttons	Các nút cửa sổ
 Without it, anyone with your password can sign in.	Nếu không, bất kỳ ai có mật khẩu của bạn đều có thể đăng nhập.
 Workload	Khối lượng công việc
+Workspace	Không gian làm việc
 Workspace renamed.	Đã đổi tên không gian làm việc.
 Workspace settings	Cài đặt không gian làm việc
 Workspaces	Không gian làm việc
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Viết ước lượng dưới dạng số
 You are not allowed to do that.	Bạn không được phép làm điều đó.
 You are the only owner. Make someone else an owner, or delete the workspace.	Bạn là chủ sở hữu duy nhất. Hãy đặt người khác làm chủ sở hữu, hoặc xóa không gian làm việc.
 You lose access to its projects. Someone has to invite you again.	Bạn sẽ mất quyền truy cập vào các dự án của họ. Ai đó phải mời lại bạn.
+Your account	Tài khoản của bạn
 Your account was deleted.	Tài khoản của bạn đã bị xóa.
+Your name, password, second factor and devices.	Tên, mật khẩu, yếu tố thứ hai và thiết bị.
 Your session ended. Sign in again.	Phiên của bạn đã kết thúc. Hãy đăng nhập lại.
+Your session on this computer.	Phiên của bạn trên máy tính này.
 a key package belongs to another device	một gói khóa thuộc về thiết bị khác
 a key package is too large	gói khóa quá lớn
 a limit was reached; delete something first	đã đạt giới hạn; hãy xóa bớt trước
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} đã di chuyển một nhiệm vụ
 {} of {} done	{} trên {} đã xong
 {} of {} tasks done	{} trên {} nhiệm vụ đã xong
-{} overdue	{} quá hạn
 {} pt	{} pt
 {} reopened a task	{} đã mở lại một nhiệm vụ
 {} · up to {} people · until {}	{} · tối đa {} người · đến {}

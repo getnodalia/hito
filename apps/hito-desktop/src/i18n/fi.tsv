@@ -15,6 +15,7 @@ About Hito	Tietoja Hitosta
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Korostusväri, kirjasintyypit, kuvakkeet ja ikkunan painikkeet ovat Nodalia Design Languagesta.
 Account	Tili
 Acme Inc.	Acme Inc.
+Active	Aktiiviset
 Active projects	Aktiiviset projektit
 Activity	Toiminta
 Add a blocker	Lisää este
@@ -26,9 +27,11 @@ Add task	Lisää tehtävä
 Add webhook	Lisää webhook
 Address	Osoite
 Admin	Ylläpitäjä
+Agenda	Agenda
 Agree on the first goals	Sopikaa ensimmäiset tavoitteet
 Agree on the goals and the date	Sopikaa tavoitteet ja päivämäärä
 Agree on what the role needs	Sopikaa, mitä rooli vaatii
+All	Kaikki
 An empty board.	Tyhjä taulu.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Toisen jäsenen laite jakaa ne heti, kun se on verkossa. Mitään täällä ei voi lukea tai muuttaa siihen asti.
 Any assignee	Kuka tahansa vastuuhenkilö
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Määritä jokaiselle tavoitteelle omistaja
 Assignee	Vastuuhenkilö
 At least 10 characters.	Vähintään 10 merkkiä.
+At risk	Vaarassa
 At {} tasks a week, the {} open ones are done around {}.	Viikossa {} tehtävää, avoimet {} valmistuvat noin {} kohdalla.
 Attach files	Liitä tiedostoja
 Attachments ({})	Liitteet ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Yhteys katkesi. Yritetään uudelleen {} s kulut
 Display name	Näyttönimi
 Does not repeat	Ei toistu
 Done	Valmis
-Done across projects	Valmiit eri projekteissa
 Done this week	Valmiit tällä viikolla
 Drop what is not working	Pudota pois se, mikä ei toimi
 Due date	Eräpäivä
 Due soon	Erääntyy pian
+Due this week: {}	Erääntyy tällä viikolla: {}
 Edit milestone	Muokkaa virstanpylvästä
 Encrypting and uploading…	Salataan ja ladataan…
 Encryption failed: {}	Salaus epäonnistui: {}
@@ -146,6 +150,7 @@ Every (in {})	Joka ({} välein)
 Every day	Joka päivä
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Kaikki tämän laitteet tukevat kvanttiturvallista salausta, mutta tämä projekti käyttää yhä klassista.
 Every month	Joka kuukausi
+Every open task has someone.	Jokaisella avoimella tehtävällä on tekijä.
 Every project	Jokainen projekti
 Every week	Joka viikko
 Every weekday	Joka arkipäivä
@@ -154,6 +159,7 @@ Everything	Kaikki
 Everything assigned to you, in every project.	Kaikki sinulle määritetty kaikissa projekteissa.
 Feb	helmik.
 File	Tiedosto
+Filter	Suodata
 Filter tasks	Suodata tehtävät
 Filter tasks by title or label	Suodata tehtävät otsikon tai tunnisteen mukaan
 Final changes	Viimeiset muutokset
@@ -162,6 +168,7 @@ First month	Ensimmäinen kuukausi
 First week	Ensimmäinen viikko
 From the job post to the first day.	Työpaikkailmoituksesta ensimmäiseen päivään.
 From the kickoff to the handover.	Aloituspalaverista luovutukseen.
+General	Yleiset
 Go to	Siirry
 Goals	Tavoitteet
 Goals, work and review for three months.	Tavoitteet, työ ja tarkistus kolmelle kuukaudelle.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Pidä haastattelut
 Hold the one-month check-in	Pidä yhden kuukauden seuranta
 Home	Koti
+How Hito looks on this computer.	Miltä Hito näyttää tällä tietokoneella.
 How many people may use it	Kuinka monen ihmisen on voitava käyttää sitä
+How other services read and hear about your projects.	Miten muut palvelut lukevat projektejasi ja saavat ilmoituksia.
 Idea	Idea
 Idea, production and the weeks it runs.	Idea, tuotanto ja viikot, joina se kestää.
 In progress	Käynnissä
@@ -238,6 +247,7 @@ Milestone changed	Virstanpylväs muutettu
 Milestone deleted	Virstanpylväs poistettu
 Milestone reached	Virstanpylväs saavutettu
 Milestones	Virstanpylväät
+Milestones and tasks of every project, by date.	Kaikkien projektien välitavoitteet ja tehtävät päivämäärän mukaan.
 Milestones mark the points that matter: a delivery, a launch, a review.	Virstanpylväät merkitsevät tärkeät kohdat: toimituksen, julkaisun, tarkistuksen.
 Minimize	Pienennä
 Months	Kuukautta
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Seuraava: “{}” on taululla.
 Next: “{}”, due {}.	Seuraava: “{}”, eräpäivä {}.
 No date	Ei päivämäärää
 No milestone	Ei virstanpylvästä
+No milestone with a date is waiting.	Yhtään päivättyä välitavoitetta ei ole odottamassa.
 No projects yet.	Ei projekteja vielä.
 No projects yet. Create the first one with +.	Ei projekteja vielä. Luo ensimmäinen painamalla +.
 No projects yet. Start one from a template above.	Ei projekteja vielä. Aloita yksi yllä olevasta mallipohjasta.
@@ -263,10 +274,12 @@ Nobody	Ei kukaan
 Nodalia	Nodalia
 Normal	Normaali
 Nothing assigned to you is open. Well done.	Sinulle määritettyjä avoimia tehtäviä ei ole. Hyvä työ.
+Nothing has a date yet.	Millään ei vielä ole päivämäärää.
 Nothing has happened here yet.	Täällä ei ole vielä tapahtunut mitään.
+Nothing is due in the next two weeks.	Mitään ei eräänny kahden seuraavan viikon aikana.
 Nothing is open.	Mikään ei ole avoinna.
+Nothing is overdue.	Mitään ei ole myöhässä.
 Nothing matches.	Mikään ei täsmää.
-Nothing of yours is due in the next seven days.	Mikään sinun tehtäväsi ei erää seuraavien seitsemän päivän aikana.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Näinä viikkoina ei valmistunut mitään, joten ennusteelle ei ole vauhtia.
 Notifications	Ilmoitukset
 Notifications are not available on this desktop.	Ilmoitukset eivät ole käytettävissä tällä työpöydällä.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Ilmoituksissa ei kosk
 Nov	marrask.
 Now	Nyt
 Oct	lokak.
-Of yours, overdue	Omat, myöhässä
 Offer	Tarjous
+On track	Aikataulussa
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Päällä. Kirjautuminen vaatii koodin todennussovelluksestasi. Palautuskoodeja jäljellä: {}.
 Onboarding	Perehdytys
 Only owners and admins can rename the workspace.	Vain omistajat ja ylläpitäjät voivat nimetä työtilan uudelleen.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Vain kutsun saaneet voivat rekister
 Only the workspace's owners and admins manage webhooks.	Vain työtilan omistajat ja ylläpitäjät hallitsevat webhookeja.
 Open tasks	Avoimet tehtävät
 Open tasks for you	Sinulle avoimet tehtävät
+Open tasks nobody has, in every project.	Avoimet tehtävät ilman tekijää kaikissa projekteissa.
+Open tasks past their date, in every project.	Määräajan ylittäneet avoimet tehtävät kaikissa projekteissa.
 Open tasks, last 30 days	Avoimet tehtävät, viimeiset 30 päivää
 Open the role	Avaa rooli
 Order the catering	Tilaa catering
 Other devices	Muut laitteet
 Overdue	Myöhässä
-Overdue in the workspace	Myöhässä työtilassa
+Overdue: {}	Myöhässä: {}
 Overview	Yleiskatsaus
 Owner	Omistaja
 Panels and lists change at once, with no animation.	Paneelit ja luettelot muuttuvat heti ilman animaatiota.
@@ -311,6 +326,7 @@ Priority	Prioriteetti
 Privacy	Yksityisyys
 Product launch	Tuotelanseeraus
 Production	Tuotanto
+Profile and security	Profiili ja turvallisuus
 Progress	Edistyminen
 Progress review	Edistymisen tarkistus
 Project	Projekti
@@ -348,11 +364,13 @@ Save	Tallenna
 Save file	Tallenna tiedosto
 Save name	Tallenna nimi
 Save the open task	Tallenna avoin tehtävä
+Saved views	Tallennetut näkymät
 Saved {}.	Tallennettu {}.
 Saving…	Tallennetaan…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skannaa tämä koodi todennussovelluksella (mikä tahansa TOTP-tukea tukeva sovellus) tai kirjoita avain. Anna sitten sen näyttämät kuusi numeroa.
 Schedule the posts	Ajasta julkaisut
 Screen the applications	Seulo hakemukset
+See all	Näytä kaikki
 Send	Lähetä
 Send the invitations	Lähetä kutsut
 Send the invoice	Lähetä lasku
@@ -363,12 +381,14 @@ Sep	syysk.
 Server	Palvelin
 Set the budget	Aseta budjetti
 Set up the room	Järjestä tila
+Settings	Asetukset
 Share it with the team	Jaa se tiimin kanssa
 Show older activity	Näytä vanhempaa toimintaa
 Sign in	Kirjaudu sisään
 Sign in to Hito	Kirjaudu sisään Hitoon
 Sign out everywhere else. This device stays signed in.	Kirjaa ulos kaikki muut. Tämä laite pysyy kirjautuneena.
 Sign out other devices	Kirjaa muut laitteet ulos
+Sign-in	Kirjautuminen
 Signed in as @{}.	Kirjautunut sisään käyttäjänä @{}.
 Signed out of your other devices.	Kirjauduttu ulos muista laitteistasi.
 Signed out. Sign in again.	Kirjauduttu ulos. Kirjaudu uudelleen sisään.
@@ -401,6 +421,7 @@ Tasks	Tehtävät
 Tasks done per week	Tehtäviä valmiina viikossa
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Aloitus- tai eräpäivän sisältävät tehtävät näkyvät täällä palkkeina. Anna niille päivämäärät tehtäväpaneelissa.
 Tasks, milestones and progress for your company, on a server you run yourself.	Yrityksesi tehtävät, virstanpylväät ja edistyminen palvelimella, jota ajat itse.
+Team workload	Tiimin työmäärä
 Test it on a phone	Kokeile puhelimella
 Test with five customers	Testaa viidellä asiakkaalla
 Thank the guests	Kiitä vieraita
@@ -419,6 +440,7 @@ The desktop's own	Työpöydän oma
 The display name	Näyttönimi
 The label	Tunniste
 The labels	Tunnisteet
+The language of the interface, and how times and dates are written.	Käyttöliittymän kieli sekä kellonaikojen ja päivämäärien muoto.
 The milestone name	Virstanpylvään nimi
 The old recovery codes stop working. Enter a code from your authenticator app.	Vanhat palautuskoodit lakkaavat toimimasta. Anna koodi todennussovelluksestasi.
 The password	Salasana
@@ -436,11 +458,13 @@ The title	Otsikko
 The token name	Tunnuksen nimi
 The username	Käyttäjätunnus
 The workspace name	Työtilan nimi
+The workspace's name and the people in it.	Työtilan nimi ja sen jäsenet.
 Theme	Teema
 They join as	He liittyvät nimellä
 This account uses two-step verification.	Tässä tilissä on kaksivaiheinen vahvistus.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Tämä osoite käyttää http-protokollaa: salasanat ja kaikki palvelimen näkemä kulkevat salaamattomina. Käytä sitä vain omalla tietokoneellasi tai verkossasi.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Tätä ei voi perua. Jos olet työtilan ainoa omistaja, siirrä omistajuus tai poista työtila ensin.
+This computer	Tämä tietokone
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Tällä laitteella ei ole vielä tämän projektin avaimia. Ne saapuvat, kun käyttöoikeuden omaava tiimiläinen avaa Hitoon.
 This server does not accept new accounts.	Tämä palvelin ei hyväksy uusia tilejä.
 This server stopped accepting post-quantum keys it accepted before.	Tämä palvelin lopetti aiemmin hyväksymiensä kvanttikestävien avainten hyväksymisen.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Vahvista kirjoittamalla käyttäjätunnukses
 Type “{}” to confirm	Vahvista kirjoittamalla “{}”
 Unassigned	Ei vastuuhenkilöä
 Unsaved changes	Tallentamattomia muutoksia
+Upcoming milestones	Tulevat välitavoitteet
 Urgent	Kiireellinen
 Use a recovery code	Käytä palautuskoodia
 Use the authenticator app	Käytä todennussovellusta
@@ -480,16 +505,20 @@ Website	Verkkosivusto
 Website redesign	Verkkosivuston uudistus
 Website relaunch	Verkkosivuston uudelleenjulkaisu
 Weeks	Viikkoa
+What happened lately in every project.	Mitä kaikissa projekteissa on tapahtunut viime aikoina.
 What needs doing	Mitä pitää tehdä
 What reaching it means (optional)	Mitä sen saavuttaminen tarkoittaa (valinnainen)
 What this project is for (optional)	Mihin tämä projekti on (valinnainen)
+What you see when Hito opens.	Mitä näet, kun Hito avautuu.
 When a task is assigned to me	Kun tehtävä määritetään minulle
 When it is off, the session ends when the app closes.	Kun tämä on pois päältä, istunto päättyy sovelluksen sulkeutuessa.
+When this computer tells you about your work.	Milloin tämä tietokone kertoo työstäsi.
 Where tasks stand	Missä tehtävät ovat
 Window	Ikkuna
 Window buttons	Ikkunan painikkeet
 Without it, anyone with your password can sign in.	Ilman sitä kuka tahansa salasanasi tuntija voi kirjautua sisään.
 Workload	Työmäärä
+Workspace	Työtila
 Workspace renamed.	Työtilan nimi vaihdettu.
 Workspace settings	Työtilan asetukset
 Workspaces	Työtilat
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Kirjoita arvio kokonaislukuna.
 You are not allowed to do that.	Et saa tehdä sitä.
 You are the only owner. Make someone else an owner, or delete the workspace.	Olet ainoa omistaja. Tee joku toinen omistajaksi tai poista työtila.
 You lose access to its projects. Someone has to invite you again.	Menetät pääsyn sen projekteihin. Joku täytyy kutsua sinut uudelleen.
+Your account	Tilisi
 Your account was deleted.	Tilisi poistettiin.
+Your name, password, second factor and devices.	Nimi, salasana, toinen tunnistustekijä ja laitteet.
 Your session ended. Sign in again.	Istuntosi päättyi. Kirjaudu uudelleen sisään.
+Your session on this computer.	Istuntosi tällä tietokoneella.
 a key package belongs to another device	avainpaketti kuuluu toiselle laitteelle
 a key package is too large	avainpaketti on liian suuri
 a limit was reached; delete something first	raja on saavutettu; poista ensin jotakin
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} siirsi tehtävää
 {} of {} done	{} / {} valmis
 {} of {} tasks done	{} / {} tehtävää valmis
-{} overdue	{} myöhässä
 {} pt	{} pt
 {} reopened a task	{} avasi tehtävän uudelleen
 {} · up to {} people · until {}	{} · enintään {} henkilöä · {} asti

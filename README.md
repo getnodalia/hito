@@ -127,8 +127,10 @@ tasks as you.
 - **Views**: board, list (grouped by status, assignee, priority or milestone, sorted by what you
   choose, with the points of each group), milestones, a **timeline** (Gantt) with dependency
   arrows, **insights** (burndown, velocity and a forecast, workload per person), activity,
-  **My tasks** across every project, and an **Overview** with open and overdue tasks and each
-  project's progress. Filter any of them by assignee, priority, label, overdue or blocked.
+  **My tasks** across every project, **Home** with each project's health and progress, what is due
+  soon, upcoming milestones and the team's open work, an **Agenda** of milestones and dated tasks,
+  and the recent **activity**. Filter a project's board, list or timeline by assignee, priority,
+  label, overdue or blocked.
 - **Command palette** (Ctrl+K): run a command, jump to a project or open a task by typing a few
   words of its title.
 - **Recurring tasks**: a task can repeat every day, weekday, week, month or year (every 2 weeks,
@@ -141,8 +143,8 @@ tasks as you.
 - **Integrations**: personal API tokens (`hito_pat_…`) for scripts and other apps, and webhooks
   that POST every change, signed with HMAC-SHA256, to an address such as an Ágora channel. A
   webhook carries only what the server already sees, never task text.
-- **Desktop app**: Nodalia Design (Enterprise suite) with a Home page and dialogs for Preferences,
-  shortcuts and About; light, dark and high-contrast themes, reduced motion, keyboard shortcuts, 30
+- **Desktop app**: Nodalia Design (Enterprise suite) with a section rail, a full-window Settings
+  page, dialogs for shortcuts and About; light, dark and high-contrast themes, reduced motion, keyboard shortcuts, 30
   languages, the global menu over D-Bus on Linux, NDL window controls on Linux and native ones on
   macOS and Windows.
 

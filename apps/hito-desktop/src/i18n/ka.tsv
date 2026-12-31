@@ -15,6 +15,7 @@ About Hito	Hito-ს შესახებ
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	აქცენტის ფერი, შრიფტები, ხატულები და ფანჯრის კონტროლები მოდის Nodalia-ს დიზაინის ენიდან.
 Account	ანგარიში
 Acme Inc.	Acme Inc.
+Active	აქტიური
 Active projects	აქტიური პროექტები
 Activity	აქტივობა
 Add a blocker	ბლოკერის დამატება
@@ -26,9 +27,11 @@ Add task	დავალების დამატება
 Add webhook	webhook-ის დამატება
 Address	მისამართი
 Admin	ადმინისტრატორი
+Agenda	განრიგი
 Agree on the first goals	შეთანხმდით პირველ მიზნებზე
 Agree on the goals and the date	შეთანხმდით მიზნებსა და თარიღზე
 Agree on what the role needs	შეთანხმდით, რა სჭირდება როლს
+All	ყველა
 An empty board.	ცარიელი დაფა.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	სხვა წევრის მოწყობილობა მათ გაუზიარებს, როგორც კი ონლაინ იქნება. სანამ ეს არ მოხდება, აქ ვერაფერს ვერ წაიკითხავთ და ვერ შეცვლით.
 Any assignee	ნებისმიერი პასუხისმგებელი
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	მიანიჭეთ მფლობელი თითოეულ მიზანს
 Assignee	პასუხისმგებელი
 At least 10 characters.	მინიმუმ 10 სიმბოლო.
+At risk	რისკის ქვეშ
 At {} tasks a week, the {} open ones are done around {}.	კვირაში {} დავალების ტემპით, {} ღია დავალება დასრულდება დაახლოებით {}-ისთვის.
 Attach files	ფაილების მიმაგრება
 Attachments ({})	დანართები ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	გათიშულია. ხელახლ�
 Display name	ნაჩვენები სახელი
 Does not repeat	არ მეორდება
 Done	მზადაა
-Done across projects	დასრულებული პროექტებში
 Done this week	დასრულებული ამ კვირაში
 Drop what is not working	ჩააგდეთ ის, რაც არ მუშაობს
 Due date	ვადა
 Due soon	მალე ამოიწურება
+Due this week: {}	ვადა ამ კვირაში: {}
 Edit milestone	საფეხურის რედაქტირება
 Encrypting and uploading…	მიმდინარეობს დაშიფვრა და ატვირთვა…
 Encryption failed: {}	დაშიფვრა ვერ მოხერხდა: {}
@@ -146,6 +150,7 @@ Every (in {})	ყოველი (-ში {})
 Every day	ყოველდღე
 Every device here supports post-quantum encryption, but this project still uses the classical one.	ამ მოწყობილობებიდან ყველა მხარს უჭერს პოსტ-კვანტურ დაშიფვრას, მაგრამ ეს პროექტი ჯერ კიდევ კლასიკურს იყენებს.
 Every month	ყოველ თვე
+Every open task has someone.	ყველა ღია ამოცანას შემსრულებელი ჰყავს.
 Every project	ყოველი პროექტი
 Every week	ყოველ კვირას
 Every weekday	ყოველ სამუშაო დღეს
@@ -154,6 +159,7 @@ Everything	ყველაფერი
 Everything assigned to you, in every project.	ყველაფერი, რაც თქვენ გენიჭებათ, ყველა პროექტში.
 Feb	თებ
 File	ფაილი
+Filter	ფილტრი
 Filter tasks	დავალებების ფილტრი
 Filter tasks by title or label	დავალებების გაფილტვრა სათაურით ან ეტიკეტით
 Final changes	საბოლოო ცვლილებები
@@ -162,6 +168,7 @@ First month	პირველი თვე
 First week	პირველი კვირა
 From the job post to the first day.	სამუშაო განცხადებიდან პირველ დღემდე.
 From the kickoff to the handover.	დასაწყისიდან მიწოდებამდე.
+General	ზოგადი
 Go to	გადასვლა
 Goals	მიზნები
 Goals, work and review for three months.	მიზნები, სამუშაო და მიმოხილვა სამი თვისთვის.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	ჩაატარეთ ინტერვიუები
 Hold the one-month check-in	ჩაატარეთ ერთთვიანი შემოწმება
 Home	მთავარი
+How Hito looks on this computer.	როგორ გამოიყურება Hito ამ კომპიუტერზე.
 How many people may use it	რამდენ ადამიანს შეუძლია მისი გამოყენება
+How other services read and hear about your projects.	როგორ კითხულობენ სხვა სერვისები თქვენს პროექტებს და იღებენ შეტყობინებებს.
 Idea	იდეა
 Idea, production and the weeks it runs.	იდეა, წარმოება და კვირები, რომლის განმავლობაშიც ის გრძელდება.
 In progress	მიმდინარე
@@ -238,6 +247,7 @@ Milestone changed	საფეხური შეიცვალა
 Milestone deleted	საფეხური წაიშალა
 Milestone reached	საფეხურს მიაღწია
 Milestones	საფეხურები
+Milestones and tasks of every project, by date.	ყველა პროექტის ეტაპები და ამოცანები თარიღის მიხედვით.
 Milestones mark the points that matter: a delivery, a launch, a review.	საფეხურები აღნიშნავს მნიშვნელოვან წერტილებს: მიწოდებას, გაშვებას, მიმოხილვას.
 Minimize	ჩაკეცვა
 Months	თვეები
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	შემდეგი: “{}” დაფაზ�
 Next: “{}”, due {}.	შემდეგი: “{}”, ვადა {}.
 No date	თარიღის გარეშე
 No milestone	საფეხურის გარეშე
+No milestone with a date is waiting.	თარიღიანი ეტაპი არ ელოდება.
 No projects yet.	ჯერ პროექტები არ არის.
 No projects yet. Create the first one with +.	ჯერ პროექტები არ არის. შექმენით პირველი + ღილაკით.
 No projects yet. Start one from a template above.	ჯერ პროექტები არ არის. დაიწყეთ ერთი ზემოთ მოცემული შაბლონიდან.
@@ -263,10 +274,12 @@ Nobody	არავინ
 Nodalia	Nodalia
 Normal	ჩვეულებრივი
 Nothing assigned to you is open. Well done.	თქვენთვის მინიჭებული არაფერი ღია არ არის. კარგი საქმე.
+Nothing has a date yet.	ჯერ არაფერს აქვს თარიღი.
 Nothing has happened here yet.	აქ ჯერ არაფერი მომხდარა.
+Nothing is due in the next two weeks.	მომდევნო ორ კვირაში ვადა არაფერს გასდის.
 Nothing is open.	ღია არაფერია.
+Nothing is overdue.	ვადაგადაცილებული არაფერია.
 Nothing matches.	არაფერი შეესაბამება.
-Nothing of yours is due in the next seven days.	თქვენი არაფერი არ იწურება მომდევნო შვიდ დღეში.
 Nothing was finished in these weeks, so there is no pace to forecast from.	ამ კვირებში არაფერი დასრულებულა, ამიტომ პროგნოზისთვის ტემპი არ არის.
 Notifications	შეტყობინებები
 Notifications are not available on this desktop.	შეტყობინებები ამ დესკტოპზე მიუწვდომელია.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	შეტყობი
 Nov	ნოე
 Now	ახლა
 Oct	ოქტ
-Of yours, overdue	თქვენი, ვადაგადაცილებული
 Offer	შემოთავაზება
+On track	გეგმის მიხედვით
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	ჩართულია. სისტემაში შესვლისას საჭიროა კოდი ავთენტიფიკატორის აპიდან. დარჩენილი აღდგენის კოდები: {}.
 Onboarding	ადაპტაცია
 Only owners and admins can rename the workspace.	მხოლოდ მფლობელებსა და ადმინისტრატორებს შეუძლიათ სამუშაო სივრცის სახელის შეცვლა.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	მხოლოდ მოწვე�
 Only the workspace's owners and admins manage webhooks.	მხოლოდ სამუშაო სივრცის მფლობელები და ადმინისტრატორები მართავენ webhook-ებს.
 Open tasks	ღია დავალებები
 Open tasks for you	თქვენთვის ღია დავალებები
+Open tasks nobody has, in every project.	შემსრულებლის გარეშე ღია ამოცანები ყველა პროექტში.
+Open tasks past their date, in every project.	ვადაგასული ღია ამოცანები ყველა პროექტში.
 Open tasks, last 30 days	ღია დავალებები, ბოლო 30 დღე
 Open the role	გახსენით როლი
 Order the catering	შეუკვეთეთ კეიტერინგი
 Other devices	სხვა მოწყობილობები
 Overdue	ვადაგადაცილებული
-Overdue in the workspace	ვადაგადაცილებული სამუშაო სივრცეში
+Overdue: {}	ვადაგადაცილებული: {}
 Overview	მიმოხილვა
 Owner	მფლობელი
 Panels and lists change at once, with no animation.	პანელები და სიები მაშინვე იცვლება, ანიმაციის გარეშე.
@@ -311,6 +326,7 @@ Priority	პრიორიტეტი
 Privacy	კონფიდენციალურობა
 Product launch	პროდუქტის გაშვება
 Production	წარმოება
+Profile and security	პროფილი და უსაფრთხოება
 Progress	პროგრესი
 Progress review	პროგრესის მიმოხილვა
 Project	პროექტი
@@ -348,11 +364,13 @@ Save	შენახვა
 Save file	ფაილის შენახვა
 Save name	სახელის შენახვა
 Save the open task	ღია დავალების შენახვა
+Saved views	შენახული ხედები
 Saved {}.	შენახულია: {}.
 Saving…	ინახება…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	ამ კოდის ავთენტიფიკატორის აპით (ნებისმიერი TOTP-მხარდამჭერი აპი) დასკანირება, ან გასაღების აკრეფა. შემდეგ შეიყვანეთ ის ექვსი ციფრი, რომელსაც ის აჩვენებს.
 Schedule the posts	პოსტების დაგეგმვა
 Screen the applications	განაცხადების გადახედვა
+See all	ყველას ნახვა
 Send	გაგზავნა
 Send the invitations	მოწვევების გაგზავნა
 Send the invoice	ინვოისის გაგზავნა
@@ -363,12 +381,14 @@ Sep	სექ
 Server	სერვერი
 Set the budget	ბიუჯეტის დაყენება
 Set up the room	ოთახის მომზადება
+Settings	პარამეტრები
 Share it with the team	გაუზიარეთ გუნდს
 Show older activity	ძველი აქტივობის ჩვენება
 Sign in	სისტემაში შესვლა
 Sign in to Hito	სისტემაში შესვლა Hito-ში
 Sign out everywhere else. This device stays signed in.	გამოდით ყველგან სხვაგან. ეს მოწყობილობა სისტემაში დარჩება.
 Sign out other devices	სხვა მოწყობილობებიდან გამოსვლა
+Sign-in	შესვლა
 Signed in as @{}.	სისტემაში შესული როგორც @{}.
 Signed out of your other devices.	თქვენ სხვა მოწყობილობებიდან გახვედრებული ხართ.
 Signed out. Sign in again.	სისტემიდან გამოხვედით. შედით ხელახლა.
@@ -401,6 +421,7 @@ Tasks	დავალებები
 Tasks done per week	კვირაში შესრულებული დავალებები
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	საწყისი ან ვადის მქონე დავალებები აქ ზოლების სახით გამოჩნდება. დაუყენეთ მათ თარიღები დავალების პანელში.
 Tasks, milestones and progress for your company, on a server you run yourself.	დავალებები, საფეხურები და პროგრესი თქვენი კომპანიისთვის, სერვერზე, რომელსაც თავად მართავთ.
+Team workload	გუნდის დატვირთვა
 Test it on a phone	გამოცადეთ ტელეფონზე
 Test with five customers	გამოცადეთ ხუთ მომხმარებელთან
 Thank the guests	გაუმადლეთ სტუმრებს
@@ -419,6 +440,7 @@ The desktop's own	სამუშაო მაგიდის საკუთა
 The display name	ნაჩვენები სახელი
 The label	ეტიკეტი
 The labels	ეტიკეტები
+The language of the interface, and how times and dates are written.	ინტერფეისის ენა და დროისა და თარიღის ჩაწერა.
 The milestone name	საფეხურის სახელი
 The old recovery codes stop working. Enter a code from your authenticator app.	ძველი აღდგენის კოდები აღარ იმუშავებს. შეიყვანეთ კოდი თქვენი ავთენტიფიკატორის აპიდან.
 The password	პაროლი
@@ -436,11 +458,13 @@ The title	სათაური
 The token name	ტოკენის სახელი
 The username	მომხმარებლის სახელი
 The workspace name	სამუშაო სივრცის სახელი
+The workspace's name and the people in it.	სამუშაო სივრცის სახელი და მისი წევრები.
 Theme	თემა
 They join as	შემოუერთდებიან როგორც
 This account uses two-step verification.	ამ ანგარიშზე ჩართულია ორსაფეხურიანი დადასტურება.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	ეს მისამართი იყენებს http:-ს: პაროლები და ყველაფერი, რასაც სერვერი ხედავს, დაუშიფრავად მოძრაობს. გამოიყენეთ მხოლოდ თქვენს კომპიუტერზე ან ქსელში.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	ამის გაუქმება შეუძლებელია. თუ თქვენ ხართ სამუშაო სივრცის ერთადერთი მფლობელი, ჯერ გადაეცით ან წაშალეთ იგი.
+This computer	ეს კომპიუტერი
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	ამ მოწყობილობას ჯერ არ აქვს ამ პროექტის გასაღებები. ისინი მოდის, როცა უფლების მქონე თანამშრომელი Hito-ს გახსნის.
 This server does not accept new accounts.	ეს სერვერი ახალ ანგარიშებს არ იღებს.
 This server stopped accepting post-quantum keys it accepted before.	ეს სერვერი შეწყვიტა პოსტ-კვანტური გასაღებების მიღება, რომლებსაც ადრე იღებდა.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	ჩაწერეთ თქვენი მ
 Type “{}” to confirm	ჩაწერეთ „{}“ დასადასტურებლად
 Unassigned	არ არის მინიჭებული
 Unsaved changes	შეუნახავი ცვლილებები
+Upcoming milestones	მომავალი ეტაპები
 Urgent	სასწრაფო
 Use a recovery code	აღდგენის კოდის გამოყენება
 Use the authenticator app	ავთენტიფიკატორის აპის გამოყენება
@@ -480,16 +505,20 @@ Website	ვებსაიტი
 Website redesign	ვებსაიტის ხელახალი დიზაინი
 Website relaunch	ვებსაიტის ხელახალი გაშვება
 Weeks	კვირები
+What happened lately in every project.	რა მოხდა ბოლო დროს ყველა პროექტში.
 What needs doing	რა უნდა გაკეთდეს
 What reaching it means (optional)	რას ნიშნავს მასთან მიღწევა (არასავალდებულო)
 What this project is for (optional)	რისთვისაა ეს პროექტი (არასავალდებულო)
+What you see when Hito opens.	რას ხედავთ Hito-ს გახსნისას.
 When a task is assigned to me	როცა დავალება მე მენიჭება
 When it is off, the session ends when the app closes.	როცა გამორთულია, სესია მთავრდება აპლიკაციის დახურვისას.
+When this computer tells you about your work.	როდის გატყობინებთ ეს კომპიუტერი სამუშაოს შესახებ.
 Where tasks stand	სად დგას დავალებები
 Window	ფანჯარა
 Window buttons	ფანჯრის ღილაკები
 Without it, anyone with your password can sign in.	მისი გარეშე, ვისაც თქვენი პაროლი იცით, შეძლებს სისტემაში შესვლას.
 Workload	სამუშაო დატვირთვა
+Workspace	სამუშაო სივრცე
 Workspace renamed.	სამუშაო სივრცის სახელი შეიცვალა.
 Workspace settings	სამუშაო სივრცის პარამეტრები
 Workspaces	სამუშაო სივრცეები
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	შეფასების ჩაწე�
 You are not allowed to do that.	ამის გაკეთება არ გაქვთ უფლება.
 You are the only owner. Make someone else an owner, or delete the workspace.	თქვენ ერთადერთი მფლობელი ხართ. დანიშნეთ სხვა მფლობელი ან წაშალეთ სამუშაო სივრცე.
 You lose access to its projects. Someone has to invite you again.	დაკარგავთ წვდომას მის პროექტებზე. ვიღაცამ თქვენ ისევ უნდა მოგიწვიოთ.
+Your account	თქვენი ანგარიში
 Your account was deleted.	თქვენი ანგარიში წაიშალა.
+Your name, password, second factor and devices.	სახელი, პაროლი, მეორე ფაქტორი და მოწყობილობები.
 Your session ended. Sign in again.	თქვენი სესია დასრულდა. შედით ხელახლა.
+Your session on this computer.	თქვენი სესია ამ კომპიუტერზე.
 a key package belongs to another device	გასაღების ჯგუფი სხვა მოწყობილობას ეკუთვნის
 a key package is too large	გასაღების ჯგუფი ძალიან დიდია
 a limit was reached; delete something first	ლიმიტს მიაღწიეთ; ჯერ რამე წაშალეთ
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{}-მა დავალება გადაიტანა
 {} of {} done	{} შესრულებულია {}-დან
 {} of {} tasks done	{} დავალება შესრულებულია {}-დან
-{} overdue	{} ვადაგადაცილებული
 {} pt	{} ქულა
 {} reopened a task	{}-მა დავალება ხელახლა გახსნა
 {} · up to {} people · until {}	{} · {} ადამიანამდე · {}-მდე

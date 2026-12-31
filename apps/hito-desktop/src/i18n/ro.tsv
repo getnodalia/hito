@@ -15,6 +15,7 @@ About Hito	Despre Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accentul, fonturile, pictogramele și controalele ferestrei provin din Nodalia Design Language.
 Account	Cont
 Acme Inc.	Acme Inc.
+Active	Active
 Active projects	Proiecte active
 Activity	Activitate
 Add a blocker	Adaugă un blocaj
@@ -26,9 +27,11 @@ Add task	Adaugă sarcină
 Add webhook	Adaugă webhook
 Address	Adresă
 Admin	Administrator
+Agenda	Agendă
 Agree on the first goals	Stabiliți primele obiective
 Agree on the goals and the date	Stabiliți obiectivele și data
 Agree on what the role needs	Stabiliți ce are nevoie rolul
+All	Toate
 An empty board.	O tablă goală.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Dispozitivul altui membru le partajează de îndată ce este online. Până atunci, nimic de aici nu poate fi citit sau modificat.
 Any assignee	Orice responsabil
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Atribuie un responsabil fiecărui obiectiv
 Assignee	Responsabil
 At least 10 characters.	Cel puțin 10 caractere.
+At risk	În pericol
 At {} tasks a week, the {} open ones are done around {}.	La {} sarcini pe săptămână, cele {} deschise sunt finalizate în aproximativ {}.
 Attach files	Atașează fișiere
 Attachments ({})	Atașamente ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Deconectat. Reîncercare în {} s.
 Display name	Nume afișat
 Does not repeat	Nu se repetă
 Done	Gata
-Done across projects	Gata în toate proiectele
 Done this week	Gata săptămâna aceasta
 Drop what is not working	Renunță la ce nu funcționează
 Due date	Termen
 Due soon	Scadent curând
+Due this week: {}	Scadente săptămâna aceasta: {}
 Edit milestone	Editează etapa
 Encrypting and uploading…	Se criptează și se încarcă…
 Encryption failed: {}	Criptarea a eșuat: {}
@@ -146,6 +150,7 @@ Every (in {})	La fiecare ({} mai târziu)
 Every day	În fiecare zi
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Toate dispozitivele de aici acceptă criptarea post-cuantică, dar acest proiect folosește încă cea clasică.
 Every month	În fiecare lună
+Every open task has someone.	Fiecare sarcină deschisă are un responsabil.
 Every project	Fiecare proiect
 Every week	În fiecare săptămână
 Every weekday	În fiecare zi lucrătoare
@@ -154,6 +159,7 @@ Everything	Tot
 Everything assigned to you, in every project.	Tot ce ți-a fost atribuit, în fiecare proiect.
 Feb	feb.
 File	Fișier
+Filter	Filtrează
 Filter tasks	Filtrează sarcinile
 Filter tasks by title or label	Filtrează sarcinile după titlu sau etichetă
 Final changes	Modificări finale
@@ -162,6 +168,7 @@ First month	Prima lună
 First week	Prima săptămână
 From the job post to the first day.	De la anunțul postului până în prima zi.
 From the kickoff to the handover.	De la lansare până la predare.
+General	General
 Go to	Mergi la
 Goals	Obiective
 Goals, work and review for three months.	Obiective, lucru și revizuire pe trei luni.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Organizează interviurile
 Hold the one-month check-in	Organizează verificarea de o lună
 Home	Acasă
+How Hito looks on this computer.	Cum arată Hito pe acest computer.
 How many people may use it	Câte persoane îl pot folosi
+How other services read and hear about your projects.	Cum citesc alte servicii proiectele tale și primesc notificări.
 Idea	Idee
 Idea, production and the weeks it runs.	Idee, producție și săptămânile în care rulează.
 In progress	În lucru
@@ -238,6 +247,7 @@ Milestone changed	Etapă modificată
 Milestone deleted	Etapă ștearsă
 Milestone reached	Etapă atinsă
 Milestones	Etape
+Milestones and tasks of every project, by date.	Jaloanele și sarcinile tuturor proiectelor, după dată.
 Milestones mark the points that matter: a delivery, a launch, a review.	Etapele marchează punctele importante: o livrare, o lansare, o revizuire.
 Minimize	Minimizează
 Months	Luni
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Urmează: „{}” este pe tablă.
 Next: “{}”, due {}.	Urmează: „{}”, termen {}.
 No date	Fără dată
 No milestone	Nicio etapă
+No milestone with a date is waiting.	Niciun jalon cu dată nu este în așteptare.
 No projects yet.	Niciun proiect încă.
 No projects yet. Create the first one with +.	Niciun proiect încă. Creează primul cu +.
 No projects yet. Start one from a template above.	Niciun proiect încă. Începe unul dintr-un șablon de mai sus.
@@ -263,10 +274,12 @@ Nobody	Nimeni
 Nodalia	Nodalia
 Normal	Normal
 Nothing assigned to you is open. Well done.	Nu ai nicio sarcină deschisă atribuită. Bravo!
+Nothing has a date yet.	Nimic nu are încă o dată.
 Nothing has happened here yet.	Nu s-a întâmplat nimic aici încă.
+Nothing is due in the next two weeks.	Nimic nu este scadent în următoarele două săptămâni.
 Nothing is open.	Nimic nu este deschis.
+Nothing is overdue.	Nimic nu este întârziat.
 Nothing matches.	Nimic nu se potrivește.
-Nothing of yours is due in the next seven days.	Nimic de-al tău nu are termen în următoarele șapte zile.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Nimic nu s-a finalizat în aceste săptămâni, deci nu există un ritm din care să se facă prognoza.
 Notifications	Notificări
 Notifications are not available on this desktop.	Notificările nu sunt disponibile pe acest desktop.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Notificările nu incl
 Nov	nov.
 Now	Acum
 Oct	oct.
-Of yours, overdue	Ale tale, întârziate
 Offer	Ofertă
+On track	În grafic
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Activat. Conectarea cere un cod din aplicația de autentificare. Coduri de recuperare rămase: {}.
 Onboarding	Integrare în aplicație
 Only owners and admins can rename the workspace.	Doar proprietarii și administratorii pot redenumi spațiul de lucru.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Doar persoanele cu invitație se po
 Only the workspace's owners and admins manage webhooks.	Doar proprietarii și administratorii spațiului de lucru gestionează webhookurile.
 Open tasks	Sarcini deschise
 Open tasks for you	Sarcini deschise pentru tine
+Open tasks nobody has, in every project.	Sarcini deschise fără responsabil, în toate proiectele.
+Open tasks past their date, in every project.	Sarcini deschise cu termenul depășit, în toate proiectele.
 Open tasks, last 30 days	Sarcini deschise, ultimele 30 de zile
 Open the role	Deschide rolul
 Order the catering	Comandă catering
 Other devices	Alte dispozitive
 Overdue	Întârziat
-Overdue in the workspace	Întârziate în spațiul de lucru
+Overdue: {}	Întârziate: {}
 Overview	Prezentare generală
 Owner	Proprietar
 Panels and lists change at once, with no animation.	Panourile și listele se schimbă imediat, fără animație.
@@ -311,6 +326,7 @@ Priority	Prioritate
 Privacy	Confidențialitate
 Product launch	Lansare de produs
 Production	Producție
+Profile and security	Profil și securitate
 Progress	Progres
 Progress review	Revizuirea progresului
 Project	Proiect
@@ -348,11 +364,13 @@ Save	Salvează
 Save file	Salvează fișierul
 Save name	Salvează numele
 Save the open task	Salvează sarcina deschisă
+Saved views	Vizualizări salvate
 Saved {}.	Salvat: {}.
 Saving…	Se salvează…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Scanează acest cod cu o aplicație de autentificare (orice aplicație care suportă TOTP) sau scrie cheia. Apoi introdu cele șase cifre afișate.
 Schedule the posts	Programează postările
 Screen the applications	Selectează candidații
+See all	Vezi tot
 Send	Trimite
 Send the invitations	Trimite invitațiile
 Send the invoice	Trimite factura
@@ -363,12 +381,14 @@ Sep	sept.
 Server	Server
 Set the budget	Stabilește bugetul
 Set up the room	Pregătește sala
+Settings	Setări
 Share it with the team	Împărtășește-l cu echipa
 Show older activity	Arată activitatea mai veche
 Sign in	Conectare
 Sign in to Hito	Conectează-te la Hito
 Sign out everywhere else. This device stays signed in.	Deconectează-te de peste tot, în afară de acest dispozitiv, care rămâne conectat.
 Sign out other devices	Deconectează celelalte dispozitive
+Sign-in	Autentificare
 Signed in as @{}.	Conectat ca @{}.
 Signed out of your other devices.	Ai fost deconectat de pe celelalte dispozitive.
 Signed out. Sign in again.	Ești deconectat. Conectează-te din nou.
@@ -401,6 +421,7 @@ Tasks	Sarcini
 Tasks done per week	Sarcini finalizate pe săptămână
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Sarcinile cu dată de început sau de termen apar aici ca bare. Dă-le date în panoul sarcinii.
 Tasks, milestones and progress for your company, on a server you run yourself.	Sarcinile, etapele și progresul companiei tale, pe un server pe care îl rulezi tu.
+Team workload	Încărcarea echipei
 Test it on a phone	Testează-l pe un telefon
 Test with five customers	Testează cu cinci clienți
 Thank the guests	Mulțumește oaspeților
@@ -419,6 +440,7 @@ The desktop's own	Al desktopului
 The display name	Numele afișat
 The label	Eticheta
 The labels	Etichetele
+The language of the interface, and how times and dates are written.	Limba interfeței și modul în care se scriu orele și datele.
 The milestone name	Numele etapei
 The old recovery codes stop working. Enter a code from your authenticator app.	Codurile de recuperare vechi nu mai funcționează. Introdu un cod din aplicația de autentificare.
 The password	Parola
@@ -436,11 +458,13 @@ The title	Titlul
 The token name	Numele tokenului
 The username	Numele de utilizator
 The workspace name	Numele spațiului de lucru
+The workspace's name and the people in it.	Numele spațiului de lucru și persoanele din el.
 Theme	Temă
 They join as	Se alătură ca
 This account uses two-step verification.	Acest cont folosește verificarea în doi pași.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Această adresă folosește http: parolele și tot ce vede serverul circulă necriptat. Folosește-o doar pe propriul calculator sau în propria rețea.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Nu poate fi anulat. Dacă ești singurul proprietar al unui spațiu de lucru, predă-l sau șterge-l mai întâi.
+This computer	Acest computer
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Acest dispozitiv nu are încă cheile acestui proiect. Ajung când un coleg cu acces deschide Hito.
 This server does not accept new accounts.	Acest server nu acceptă conturi noi.
 This server stopped accepting post-quantum keys it accepted before.	Acest server a încetat să accepte cheile post-cuantice pe care le accepta înainte.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Scrie numele de utilizator (@{}) pentru conf
 Type “{}” to confirm	Scrie „{}” pentru confirmare
 Unassigned	Neatribuit
 Unsaved changes	Modificări nesalvate
+Upcoming milestones	Jaloane apropiate
 Urgent	Urgent
 Use a recovery code	Folosește un cod de recuperare
 Use the authenticator app	Folosește aplicația de autentificare
@@ -480,16 +505,20 @@ Website	Site web
 Website redesign	Reproiectarea site-ului
 Website relaunch	Relansarea site-ului
 Weeks	Săptămâni
+What happened lately in every project.	Ce s-a întâmplat recent în toate proiectele.
 What needs doing	Ce trebuie făcut
 What reaching it means (optional)	Ce înseamnă atingerea lui (opțional)
 What this project is for (optional)	Pentru ce este acest proiect (opțional)
+What you see when Hito opens.	Ce vezi când se deschide Hito.
 When a task is assigned to me	Când o sarcină mi se atribuie
 When it is off, the session ends when the app closes.	Când este oprită, sesiunea se încheie la închiderea aplicației.
+When this computer tells you about your work.	Când te anunță acest computer despre munca ta.
 Where tasks stand	Cum stau sarcinile
 Window	Fereastră
 Window buttons	Butoanele ferestrei
 Without it, anyone with your password can sign in.	Fără ea, oricine cu parola ta se poate conecta.
 Workload	Volumul de lucru
+Workspace	Spațiu de lucru
 Workspace renamed.	Spațiu de lucru redenumit.
 Workspace settings	Setările spațiului de lucru
 Workspaces	Spații de lucru
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Scrie estimarea ca număr întreg.
 You are not allowed to do that.	Nu ai voie să faci asta.
 You are the only owner. Make someone else an owner, or delete the workspace.	Ești singurul proprietar. Fă pe altcineva proprietar sau șterge spațiul de lucru.
 You lose access to its projects. Someone has to invite you again.	Pierzi accesul la proiectele lui. Cineva trebuie să te invite din nou.
+Your account	Contul tău
 Your account was deleted.	Contul tău a fost șters.
+Your name, password, second factor and devices.	Nume, parolă, al doilea factor și dispozitive.
 Your session ended. Sign in again.	Sesiunea ta s-a încheiat. Conectează-te din nou.
+Your session on this computer.	Sesiunea ta pe acest computer.
 a key package belongs to another device	o cheie de pachet aparține altui dispozitiv
 a key package is too large	o cheie de pachet este prea mare
 a limit was reached; delete something first	a fost atinsă o limită; șterge mai întâi ceva
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} a mutat o sarcină
 {} of {} done	{} din {} finalizate
 {} of {} tasks done	{} din {} sarcini finalizate
-{} overdue	{} întârziate
 {} pt	{} pt
 {} reopened a task	{} a redeschis o sarcină
 {} · up to {} people · until {}	{} · până la {} persoane · până la {}

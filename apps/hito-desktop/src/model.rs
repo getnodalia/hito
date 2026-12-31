@@ -45,6 +45,13 @@ pub enum Page {
     Overview,
     MyTasks,
     Project(ProjectId),
+    /// Dates ahead: tasks and milestones of every project.
+    Agenda,
+    /// What happened lately in every project.
+    Activity,
+    /// Saved views over every project.
+    Overdue,
+    Unassigned,
 }
 
 /// The views of one project.
