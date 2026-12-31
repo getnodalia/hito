@@ -1173,7 +1173,7 @@ mod tests {
             for piece in body.split(marker).skip(1) {
                 if let Some(end) = piece.find('"') {
                     let english = &piece[..end];
-                    if lookup(english).is_none() {
+                    if !SPANISH.iter().any(|(en, _)| *en == english) {
                         missing.push(english.to_owned());
                     }
                 }

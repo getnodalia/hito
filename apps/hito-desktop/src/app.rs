@@ -444,11 +444,17 @@ fn project_tab(view: settings::ProjectView) -> Tab {
     }
 }
 
+/// The interface's fonts: Nodalia Arco (Arco Mono for code), with egui's own behind them for the
+/// signs they lack.
+fn fonts() -> egui::FontDefinitions {
+    let mut fonts = egui::FontDefinitions::default();
+    nodalia_arco::install!(egui, fonts, UI);
+    fonts
+}
+
 impl App {
     pub fn new(cc: &eframe::CreationContext<'_>) -> std::io::Result<App> {
-        let mut fonts = egui::FontDefinitions::default();
-        nodalia_arco::install!(egui, fonts, UI);
-        cc.egui_ctx.set_fonts(fonts);
+        cc.egui_ctx.set_fonts(fonts());
         let dir = settings::dir();
         let settings = Settings::load(dir.as_deref());
         i18n::set(settings.language.unwrap_or_else(i18n::Lang::system));
@@ -2065,5 +2071,21 @@ mod recurrence_tests {
         }
         assert!(recurrence_of(Some(Repeat::Daily), "1", "tomorrow").is_err());
         assert!(recurrence_of(Some(Repeat::Daily), "1", "2026-02-30").is_err());
+    }
+}
+
+#[cfg(test)]
+mod font_tests {
+    #[test]
+    fn the_interface_is_drawn_in_nodalia_arco() {
+        let fonts = super::fonts();
+        for (family, face) in [
+            (egui::FontFamily::Proportional, nodalia_arco::UI[0]),
+            (egui::FontFamily::Monospace, nodalia_arco::MONO),
+        ] {
+            let stack = &fonts.families[&family];
+            assert_eq!(fonts.font_data[&stack[0]].bytes(), face);
+            assert!(stack.len() > 1, "egui's faces stay behind: {stack:?}");
+        }
     }
 }
