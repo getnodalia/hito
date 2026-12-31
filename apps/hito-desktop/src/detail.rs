@@ -1,7 +1,7 @@
 //! The task panel: every field of the open task, saved together, its checklist and its
 //! comments. A task this device cannot open yet is shown read-only until the keys arrive.
 
-use egui::{RichText, Ui};
+use egui::{Align, Layout, RichText, Ui};
 use hito_core::roles::can_delete_comment;
 use std::collections::HashMap;
 
@@ -429,26 +429,14 @@ fn comments(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>
                 .show(ui, |ui| {
                     ui.vertical(|ui| {
                         ui.set_width(ui.available_width());
-                        ui.horizontal(|ui| {
-                            ui.label(
-                                RichText::new(&c.author.display_name)
-                                    .strong()
-                                    .color(color(p.text_primary)),
-                            );
-                            ui.label(
-                                RichText::new(dates::when(c.created_at))
-                                    .size(font_size::SMALL)
-                                    .color(color(p.text_secondary)),
-                            );
-                            if role.is_some_and(|r| can_delete_comment(me, c.author.id, r)) {
-                                crate::widgets::trailing(ui, |ui| {
-                                    let label = tr("Delete comment");
-                                    if icon_button(ui, look, "delete", label, false).clicked() {
-                                        actions.push(Action::DeleteComment(c.id));
-                                    }
-                                });
-                            }
-                        });
+                        let deletable =
+                            role.is_some_and(|r| can_delete_comment(me, c.author.id, r));
+                        let when = dates::when(c.created_at);
+                        let (_, delete) =
+                            comment_head(ui, look, &c.author.display_name, &when, deletable);
+                        if delete.is_some_and(|d| d.clicked()) {
+                            actions.push(Action::DeleteComment(c.id));
+                        }
                         let text = main.model.comment_text.get(&c.id);
                         let ink = if text.is_some() {
                             p.text_primary
@@ -481,6 +469,38 @@ fn comments(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>
             actions.push(Action::PostComment);
         }
     });
+}
+
+/// Who wrote a comment and when, with its delete button. Returns where the text and the button went.
+fn comment_head(
+    ui: &mut Ui,
+    look: &Look,
+    name: &str,
+    when: &str,
+    deletable: bool,
+) -> (egui::Rect, Option<egui::Response>) {
+    let p = &look.palette;
+    ui.horizontal(|ui| {
+        // The button takes its place first, so the text never runs under it.
+        ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
+            let delete =
+                deletable.then(|| icon_button(ui, look, "delete", tr("Delete comment"), false));
+            // Name over date: the panel is too narrow to hold both on one line.
+            let text = ui.with_layout(Layout::top_down(Align::LEFT), |ui| {
+                ui.spacing_mut().item_spacing.y = 0.0;
+                let author = RichText::new(name).strong().color(color(p.text_primary));
+                ui.add(egui::Label::new(author).truncate());
+                ui.label(
+                    RichText::new(when)
+                        .size(font_size::SMALL)
+                        .color(color(p.text_secondary)),
+                );
+            });
+            (text.response.rect, delete)
+        })
+        .inner
+    })
+    .inner
 }
 
 /// What a task can wait for: the project's other tasks by title, the title of every task a
@@ -579,4 +599,31 @@ fn prop(ui: &mut Ui, look: &Look, name: &str, control: impl FnOnce(&mut Ui)) {
         );
         control(ui);
     });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_long_comment_header_stays_clear_of_its_delete_button() {
+        let look = Look::new(*nodalia_theme::Mode::Dark.palette());
+        let ctx = egui::Context::default();
+        let mut placed = None;
+        for _ in 0..3 {
+            let mut output = ctx.run_ui(egui::RawInput::default(), |ui| {
+                ui.scope(|ui| {
+                    // The width a comment has inside the task panel.
+                    ui.set_width(240.0);
+                    let name = "Marta Iglesias de la Fuente";
+                    placed = Some(comment_head(ui, &look, name, "31 Dec 2026, 16:07", true));
+                });
+            });
+            output.textures_delta.clear();
+        }
+        let (text, delete) = placed.unwrap();
+        let delete = delete.unwrap().rect;
+        assert!(!text.intersects(delete), "{text:?} overlaps {delete:?}");
+        assert!(delete.right() - text.left() <= 241.0, "{text:?} {delete:?}");
+    }
 }

@@ -77,48 +77,35 @@ pub fn show(
         .id_salt(("insights", project.0))
         .auto_shrink([false, false])
         .show(ui, |ui| {
-            // Figures.
-            ui.horizontal_wrapped(|ui| {
-                ui.spacing_mut().item_spacing = vec2(10.0, 10.0);
-                let w = ((width - 40.0) / 5.0).clamp(140.0, 260.0);
-                figure(ui, look, w, &open.len().to_string(), tr("Open tasks"), None);
-                figure(
-                    ui,
-                    look,
-                    w,
-                    &overdue.to_string(),
-                    tr("Overdue"),
-                    (overdue > 0).then_some(color(look.palette.status_danger_fg)),
-                );
-                figure(
-                    ui,
-                    look,
-                    w,
-                    &blocked.to_string(),
-                    tr("Blocked tasks"),
-                    (blocked > 0).then_some(color(look.palette.status_warning_fg)),
-                );
-                figure(
-                    ui,
-                    look,
-                    w,
-                    &if points_total > 0 {
-                        format!("{points_left} / {points_total}")
-                    } else {
-                        "–".to_string()
-                    },
-                    tr("Points left"),
-                    None,
-                );
-                figure(
-                    ui,
-                    look,
-                    w,
-                    &done_this_week.to_string(),
-                    tr("Done this week"),
-                    Some(color(look.palette.status_success_fg)),
-                );
-            });
+            let points = if points_total > 0 {
+                format!("{points_left} / {points_total}")
+            } else {
+                "–".to_string()
+            };
+            let p = &look.palette;
+            figures(
+                ui,
+                look,
+                &[
+                    (open.len().to_string(), tr("Open tasks"), None),
+                    (
+                        overdue.to_string(),
+                        tr("Overdue"),
+                        (overdue > 0).then_some(color(p.status_danger_fg)),
+                    ),
+                    (
+                        blocked.to_string(),
+                        tr("Blocked tasks"),
+                        (blocked > 0).then_some(color(p.status_warning_fg)),
+                    ),
+                    (points, tr("Points left"), None),
+                    (
+                        done_this_week.to_string(),
+                        tr("Done this week"),
+                        Some(color(p.status_success_fg)),
+                    ),
+                ],
+            );
             ui.add_space(14.0);
 
             let half = ((width - 10.0) / 2.0).max(280.0);
@@ -152,6 +139,28 @@ pub fn show(
             });
             ui.add_space(12.0);
         });
+}
+
+/// The figures at the top, in as many equal columns as fit the page.
+fn figures(ui: &mut Ui, look: &Look, list: &[(String, &str, Option<Color32>)]) -> Rect {
+    const GAP: f32 = 10.0;
+    const LEAST: f32 = 132.0;
+    let width = ui.available_width();
+    let fit = ((width + GAP) / (LEAST + GAP)).floor() as usize;
+    let columns = fit.clamp(1, list.len().max(1));
+    let each = (width - GAP * (columns - 1) as f32) / columns as f32;
+    ui.vertical(|ui| {
+        ui.spacing_mut().item_spacing = vec2(GAP, GAP);
+        for row in list.chunks(columns) {
+            ui.horizontal(|ui| {
+                for (value, label, tint) in row {
+                    figure(ui, look, each, value, label, *tint);
+                }
+            });
+        }
+    })
+    .response
+    .rect
 }
 
 fn figure(ui: &mut Ui, look: &Look, width: f32, value: &str, label: &str, tint: Option<Color32>) {
@@ -456,5 +465,32 @@ fn standing(ui: &mut Ui, look: &Look, tasks: &[&Task]) {
                 );
             });
         });
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_figures_stay_inside_a_narrow_page() {
+        let look = Look::new(*nodalia_theme::Mode::Dark.palette());
+        let ctx = egui::Context::default();
+        for width in [380.0, 560.0, 762.0, 1200.0] {
+            let mut used = 0.0;
+            for _ in 0..3 {
+                let mut output = ctx.run_ui(egui::RawInput::default(), |ui| {
+                    ui.scope(|ui| {
+                        ui.set_width(width);
+                        let list = ["8", "1", "4", "33 / 43", "2"]
+                            .map(|v| (v.to_string(), "Blocked tasks", None));
+                        used = figures(ui, &look, &list).width();
+                    });
+                });
+                output.textures_delta.clear();
+            }
+            assert!(used <= width + 0.5, "{used} wider than {width}");
+            assert!(used >= width - 12.0, "{used} leaves a gap in {width}");
+        }
     }
 }
