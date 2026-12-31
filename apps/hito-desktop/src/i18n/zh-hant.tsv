@@ -15,6 +15,7 @@ About Hito	關於 Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	強調色、字型、圖示和視窗控制項來自 Nodalia Design Language。
 Account	帳號
 Acme Inc.	Acme Inc.
+Active	進行中
 Active projects	進行中的專案
 Activity	活動
 Add a blocker	新增阻礙項目
@@ -26,9 +27,11 @@ Add task	新增任務
 Add webhook	新增 Webhook
 Address	位址
 Admin	管理員
+Agenda	行程
 Agree on the first goals	確定首批目標
 Agree on the goals and the date	確定目標和日期
 Agree on what the role needs	確認此角色的需求
+All	全部
 An empty board.	空白看板。
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	其他成員的裝置上線後會立即分享。在此之前，這裡的內容無法讀取或變更。
 Any assignee	任何負責人
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	為每個目標指定負責人
 Assignee	負責人
 At least 10 characters.	至少 10 個字元。
+At risk	有風險
 At {} tasks a week, the {} open ones are done around {}.	依每週 {} 項任務計算，剩下的 {} 項約在 {} 完成。
 Attach files	附加檔案
 Attachments ({})	附件（{}）
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	已中斷連線。{} 秒後重試。
 Display name	顯示名稱
 Does not repeat	不重複
 Done	完成
-Done across projects	跨專案完成
 Done this week	本週完成
 Drop what is not working	停止無效的做法
 Due date	截止日期
 Due soon	即將到期
+Due this week: {}	本週到期：{}
 Edit milestone	編輯里程碑
 Encrypting and uploading…	正在加密並上傳…
 Encryption failed: {}	加密失敗：{}
@@ -146,6 +150,7 @@ Every (in {})	每隔（{}）
 Every day	每天
 Every device here supports post-quantum encryption, but this project still uses the classical one.	此處的所有裝置都支援抗量子加密，但此專案仍在使用傳統加密。
 Every month	每月
+Every open task has someone.	每個未完成的任務都有負責人。
 Every project	所有專案
 Every week	每週
 Every weekday	每個工作日
@@ -154,6 +159,7 @@ Everything	全部
 Everything assigned to you, in every project.	所有專案中指派給你的全部內容。
 Feb	2 月
 File	檔案
+Filter	篩選
 Filter tasks	篩選任務
 Filter tasks by title or label	依標題或標籤篩選任務
 Final changes	最終修改
@@ -162,6 +168,7 @@ First month	第一個月
 First week	第一週
 From the job post to the first day.	從發布職缺到入職第一天。
 From the kickoff to the handover.	從啟動會議到交接。
+General	一般
 Go to	前往
 Goals	目標
 Goals, work and review for three months.	為期三個月的目標、工作與檢討。
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	進行面試
 Hold the one-month check-in	進行一個月的回顧
 Home	首頁
+How Hito looks on this computer.	Hito 在這台電腦上的外觀。
 How many people may use it	允許多少人使用
+How other services read and hear about your projects.	其他服務如何讀取你的專案並接收通知。
 Idea	創意
 Idea, production and the weeks it runs.	創意、製作以及執行的週數。
 In progress	進行中
@@ -238,6 +247,7 @@ Milestone changed	里程碑已變更
 Milestone deleted	里程碑已刪除
 Milestone reached	已達成里程碑
 Milestones	里程碑
+Milestones and tasks of every project, by date.	所有專案的里程碑和任務，依日期排列。
 Milestones mark the points that matter: a delivery, a launch, a review.	里程碑標記重要的節點：交付、上線、審查。
 Minimize	最小化
 Months	個月
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	下一項：「{}」已在看板上。
 Next: “{}”, due {}.	下一項：「{}」，截止 {}。
 No date	無日期
 No milestone	無里程碑
+No milestone with a date is waiting.	沒有帶日期的待完成里程碑。
 No projects yet.	目前沒有專案。
 No projects yet. Create the first one with +.	目前沒有專案。點選 + 建立第一個專案。
 No projects yet. Start one from a template above.	目前沒有專案。從上方的範本開始一個吧。
@@ -263,10 +274,12 @@ Nobody	無人
 Nodalia	Nodalia
 Normal	一般
 Nothing assigned to you is open. Well done.	指派給你的任務都已完成。做得好。
+Nothing has a date yet.	還沒有任何帶日期的項目。
 Nothing has happened here yet.	這裡還沒有任何活動。
+Nothing is due in the next two weeks.	未來兩週內沒有到期的項目。
 Nothing is open.	沒有未完成的項目。
+Nothing is overdue.	沒有逾期項目。
 Nothing matches.	沒有符合的項目。
-Nothing of yours is due in the next seven days.	未來七天內你沒有到期的項目。
 Nothing was finished in these weeks, so there is no pace to forecast from.	這些週內沒有完成任何項目，因此無法依此預測進度。
 Notifications	通知
 Notifications are not available on this desktop.	此桌面環境不支援通知。
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	通知絕不包含任
 Nov	11 月
 Now	現在
 Oct	10 月
-Of yours, overdue	你的逾期項目
 Offer	報價
+On track	進度正常
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	已開啟。登入時會要求輸入驗證器應用程式中的驗證碼。剩餘復原碼：{}。
 Onboarding	入職引導
 Only owners and admins can rename the workspace.	只有擁有者和管理員可以重新命名工作區。
@@ -283,12 +296,14 @@ Only people with an invitation can register.	只有持有邀請的人才能註�
 Only the workspace's owners and admins manage webhooks.	只有工作區的擁有者和管理員可以管理 Webhook。
 Open tasks	未完成的任務
 Open tasks for you	你的未完成任務
+Open tasks nobody has, in every project.	所有專案中無人負責的未完成任務。
+Open tasks past their date, in every project.	所有專案中已過期的未完成任務。
 Open tasks, last 30 days	未完成的任務（近 30 天）
 Open the role	開啟角色
 Order the catering	預訂餐飲
 Other devices	其他裝置
 Overdue	已逾期
-Overdue in the workspace	工作區中已逾期
+Overdue: {}	逾期：{}
 Overview	總覽
 Owner	擁有者
 Panels and lists change at once, with no animation.	面板和清單會立即切換，沒有動畫。
@@ -311,6 +326,7 @@ Priority	優先順序
 Privacy	隱私
 Product launch	產品上線
 Production	正式環境
+Profile and security	個人資料與安全
 Progress	進度
 Progress review	進度審查
 Project	專案
@@ -348,11 +364,13 @@ Save	儲存
 Save file	儲存檔案
 Save name	儲存名稱
 Save the open task	儲存未完成的任務
+Saved views	已儲存的檢視
 Saved {}.	已儲存 {}。
 Saving…	儲存中…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	使用驗證器應用程式（任何支援 TOTP 的應用程式）掃描此代碼，或輸入金鑰。然後輸入它顯示的六位數字。
 Schedule the posts	排程貼文
 Screen the applications	篩選申請
+See all	檢視全部
 Send	傳送
 Send the invitations	傳送邀請
 Send the invoice	傳送發票
@@ -363,12 +381,14 @@ Sep	9 月
 Server	伺服器
 Set the budget	設定預算
 Set up the room	布置會議室
+Settings	設定
 Share it with the team	與團隊分享
 Show older activity	顯示較早的活動
 Sign in	登入
 Sign in to Hito	登入 Hito
 Sign out everywhere else. This device stays signed in.	登出其他所有位置。此裝置保持登入。
 Sign out other devices	登出其他裝置
+Sign-in	登入
 Signed in as @{}.	已以 @{} 登入。
 Signed out of your other devices.	已登出你的其他裝置。
 Signed out. Sign in again.	已登出。請重新登入。
@@ -401,6 +421,7 @@ Tasks	任務
 Tasks done per week	每週完成的任務
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	有開始或截止日期的任務會以長條圖顯示在這裡。請在任務面板中設定日期。
 Tasks, milestones and progress for your company, on a server you run yourself.	你在自己的伺服器上執行的公司任務、里程碑和進度。
+Team workload	團隊工作量
 Test it on a phone	在手機上測試
 Test with five customers	與五位客戶一起測試
 Thank the guests	感謝訪客
@@ -419,6 +440,7 @@ The desktop's own	桌面預設設定
 The display name	顯示名稱
 The label	標籤
 The labels	標籤
+The language of the interface, and how times and dates are written.	介面語言以及時間和日期的寫法。
 The milestone name	里程碑名稱
 The old recovery codes stop working. Enter a code from your authenticator app.	舊的復原碼將失效。請輸入驗證器應用程式中的驗證碼。
 The password	密碼
@@ -436,11 +458,13 @@ The title	標題
 The token name	權杖名稱
 The username	使用者名稱
 The workspace name	工作區名稱
+The workspace's name and the people in it.	工作區名稱及其成員。
 Theme	主題
 They join as	加入身分
 This account uses two-step verification.	此帳號已啟用兩步驟驗證。
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	此位址使用 http：密碼以及伺服器接收的所有內容都會以未加密方式傳輸。請只在你自己的電腦或網路上使用。
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	此操作無法復原。如果你是工作區的唯一擁有者，請先移交或刪除。
+This computer	這台電腦
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	此裝置尚未取得此專案的金鑰。當有權限的團隊成員開啟 Hito 時，金鑰就會送達。
 This server does not accept new accounts.	此伺服器不再接受新帳號。
 This server stopped accepting post-quantum keys it accepted before.	此伺服器已停止接受先前接受過的抗量子金鑰。
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	輸入你的使用者名稱（@{}）以確�
 Type “{}” to confirm	輸入「{}」以確認
 Unassigned	未指派
 Unsaved changes	未儲存的變更
+Upcoming milestones	即將到來的里程碑
 Urgent	緊急
 Use a recovery code	使用復原碼
 Use the authenticator app	使用驗證器應用程式
@@ -480,16 +505,20 @@ Website	網站
 Website redesign	網站重新設計
 Website relaunch	網站重新上線
 Weeks	週
+What happened lately in every project.	所有專案最近發生的事。
 What needs doing	需要完成的事
 What reaching it means (optional)	達成目標的意義（選填）
 What this project is for (optional)	此專案的用途（選填）
+What you see when Hito opens.	開啟 Hito 時看到的內容。
 When a task is assigned to me	任務指派給我時
 When it is off, the session ends when the app closes.	關閉時，應用程式關閉後工作階段即結束。
+When this computer tells you about your work.	這台電腦何時通知你工作事項。
 Where tasks stand	任務進展
 Window	視窗
 Window buttons	視窗按鈕
 Without it, anyone with your password can sign in.	不啟用的話，任何知道你密碼的人都能登入。
 Workload	工作量
+Workspace	工作區
 Workspace renamed.	工作區已重新命名。
 Workspace settings	工作區設定
 Workspaces	工作區
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	請以整數輸入預估值。
 You are not allowed to do that.	你沒有權限執行此操作。
 You are the only owner. Make someone else an owner, or delete the workspace.	你是唯一的擁有者。請將其他人設為擁有者，或刪除工作區。
 You lose access to its projects. Someone has to invite you again.	你將失去其專案的存取權限。需要有人重新邀請你。
+Your account	你的帳號
 Your account was deleted.	你的帳號已被刪除。
+Your name, password, second factor and devices.	姓名、密碼、第二因素和裝置。
 Your session ended. Sign in again.	你的工作階段已結束。請重新登入。
+Your session on this computer.	你在這台電腦上的工作階段。
 a key package belongs to another device	金鑰套件屬於另一台裝置
 a key package is too large	金鑰套件過大
 a limit was reached; delete something first	已達上限；請先刪除一些內容
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} 移動了一項任務
 {} of {} done	已完成 {} / {}
 {} of {} tasks done	已完成 {} / {} 項任務
-{} overdue	{} 項已逾期
 {} pt	{} pt
 {} reopened a task	{} 重新開啟了一項任務
 {} · up to {} people · until {}	{} · 最多 {} 人 · 至 {}

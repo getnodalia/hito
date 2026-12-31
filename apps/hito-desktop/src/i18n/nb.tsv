@@ -15,6 +15,7 @@ About Hito	Om Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Aksent, skrifttyper, ikoner og vindusknapper kommer fra Nodalia Design Language.
 Account	Konto
 Acme Inc.	Acme Inc.
+Active	Aktive
 Active projects	Aktive prosjekter
 Activity	Aktivitet
 Add a blocker	Legg til en blokkering
@@ -26,9 +27,11 @@ Add task	Legg til oppgave
 Add webhook	Legg til webhook
 Address	Adresse
 Admin	Administrator
+Agenda	Agenda
 Agree on the first goals	Bli enige om de første målene
 Agree on the goals and the date	Bli enige om målene og datoen
 Agree on what the role needs	Bli enige om hva rollen krever
+All	Alle
 An empty board.	En tom tavle.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Et annet medlems enhet deler dem så snart den er på nett. Ingenting her kan leses eller endres før da.
 Any assignee	Alle ansvarlige
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Tildel en eier til hvert mål
 Assignee	Ansvarlig
 At least 10 characters.	Minst 10 tegn.
+At risk	Utsatt
 At {} tasks a week, the {} open ones are done around {}.	Med {} oppgaver i uken er de {} åpne ferdige rundt {}.
 Attach files	Legg ved filer
 Attachments ({})	Vedlegg ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Frakoblet. Prøver igjen om {} s.
 Display name	Visningsnavn
 Does not repeat	Gjentas ikke
 Done	Ferdig
-Done across projects	Ferdige på tvers av prosjekter
 Done this week	Ferdige denne uken
 Drop what is not working	Slipp det som ikke fungerer
 Due date	Forfallsdato
 Due soon	Forfaller snart
+Due this week: {}	Forfaller denne uken: {}
 Edit milestone	Rediger milepæl
 Encrypting and uploading…	Krypterer og laster opp…
 Encryption failed: {}	Kryptering mislyktes: {}
@@ -146,6 +150,7 @@ Every (in {})	Hver (om {})
 Every day	Hver dag
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Alle enheter her støtter post-kvantekryptering, men dette prosjektet bruker fortsatt den klassiske.
 Every month	Hver måned
+Every open task has someone.	Alle åpne oppgaver har en ansvarlig.
 Every project	Hvert prosjekt
 Every week	Hver uke
 Every weekday	Hver ukedag
@@ -154,6 +159,7 @@ Everything	Alt
 Everything assigned to you, in every project.	Alt som er tildelt deg, i alle prosjekter.
 Feb	feb.
 File	Fil
+Filter	Filtrer
 Filter tasks	Filtrer oppgaver
 Filter tasks by title or label	Filtrer oppgaver etter tittel eller etikett
 Final changes	Siste endringer
@@ -162,6 +168,7 @@ First month	Første måned
 First week	Første uke
 From the job post to the first day.	Fra stillingsannonsen til første dag.
 From the kickoff to the handover.	Fra oppstartsmøtet til overleveringen.
+General	Generelt
 Go to	Gå til
 Goals	Mål
 Goals, work and review for three months.	Mål, arbeid og gjennomgang for tre måneder.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Hold intervjuene
 Hold the one-month check-in	Hold oppfølgingen etter én måned
 Home	Hjem
+How Hito looks on this computer.	Slik ser Hito ut på denne datamaskinen.
 How many people may use it	Hvor mange som kan bruke den
+How other services read and hear about your projects.	Slik leser andre tjenester prosjektene dine og får varsler.
 Idea	Idé
 Idea, production and the weeks it runs.	Idé, produksjon og ukene den går.
 In progress	Pågår
@@ -238,6 +247,7 @@ Milestone changed	Milepæl endret
 Milestone deleted	Milepæl slettet
 Milestone reached	Milepæl nådd
 Milestones	Milepæler
+Milestones and tasks of every project, by date.	Milepæler og oppgaver i alle prosjekter, etter dato.
 Milestones mark the points that matter: a delivery, a launch, a review.	Milepæler markerer de viktige punktene: en leveranse, en lansering, en gjennomgang.
 Minimize	Minimer
 Months	Måneder
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Neste: “{}” er på tavlen.
 Next: “{}”, due {}.	Neste: “{}”, forfaller {}.
 No date	Ingen dato
 No milestone	Ingen milepæl
+No milestone with a date is waiting.	Ingen milepæl med dato venter.
 No projects yet.	Ingen prosjekter ennå.
 No projects yet. Create the first one with +.	Ingen prosjekter ennå. Opprett det første med +.
 No projects yet. Start one from a template above.	Ingen prosjekter ennå. Start et fra en mal over.
@@ -263,10 +274,12 @@ Nobody	Ingen
 Nodalia	Nodalia
 Normal	Normal
 Nothing assigned to you is open. Well done.	Ingenting som er tildelt deg, er åpent. Godt jobbet.
+Nothing has a date yet.	Ingenting har en dato ennå.
 Nothing has happened here yet.	Ingenting har skjedd her ennå.
+Nothing is due in the next two weeks.	Ingenting forfaller de neste to ukene.
 Nothing is open.	Ingenting er åpent.
+Nothing is overdue.	Ingenting er forsinket.
 Nothing matches.	Ingenting samsvarer.
-Nothing of yours is due in the next seven days.	Ingenting av ditt forfaller de neste syv dagene.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Ingenting ble ferdig i disse ukene, så det finnes ingen tempo å prognosere ut fra.
 Notifications	Varsler
 Notifications are not available on this desktop.	Varsler er ikke tilgjengelige på dette skrivebordet.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Varsler inneholder al
 Nov	nov.
 Now	Nå
 Oct	okt.
-Of yours, overdue	Dine, forfalt
 Offer	Tilbud
+On track	I rute
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	På. Innlogging krever en kode fra autentiseringsappen din. Gjenopprettingskoder igjen: {}.
 Onboarding	Introduksjon
 Only owners and admins can rename the workspace.	Bare eiere og administratorer kan gi arbeidsområdet nytt navn.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Bare personer med en invitasjon kan
 Only the workspace's owners and admins manage webhooks.	Bare eierne og administratorene i arbeidsområdet administrerer webhooks.
 Open tasks	Åpne oppgaver
 Open tasks for you	Åpne oppgaver for deg
+Open tasks nobody has, in every project.	Åpne oppgaver uten ansvarlig, i alle prosjekter.
+Open tasks past their date, in every project.	Åpne oppgaver etter fristen, i alle prosjekter.
 Open tasks, last 30 days	Åpne oppgaver, siste 30 dager
 Open the role	Åpne rollen
 Order the catering	Bestill catering
 Other devices	Andre enheter
 Overdue	Forfalt
-Overdue in the workspace	Forfalt i arbeidsområdet
+Overdue: {}	Forsinket: {}
 Overview	Oversikt
 Owner	Eier
 Panels and lists change at once, with no animation.	Paneler og lister endres med en gang, uten animasjon.
@@ -311,6 +326,7 @@ Priority	Prioritet
 Privacy	Personvern
 Product launch	Produktlansering
 Production	Produksjon
+Profile and security	Profil og sikkerhet
 Progress	Fremdrift
 Progress review	Fremdriftsgjennomgang
 Project	Prosjekt
@@ -348,11 +364,13 @@ Save	Lagre
 Save file	Lagre fil
 Save name	Lagre navn
 Save the open task	Lagre den åpne oppgaven
+Saved views	Lagrede visninger
 Saved {}.	Lagret {}.
 Saving…	Lagrer…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skann denne koden med en autentiseringsapp (en hvilken som helst app som støtter TOTP), eller skriv av nøkkelen. Skriv deretter inn de seks sifrene den viser.
 Schedule the posts	Planlegg innleggene
 Screen the applications	Gå gjennom søknadene
+See all	Vis alle
 Send	Send
 Send the invitations	Send invitasjonene
 Send the invoice	Send fakturaen
@@ -363,12 +381,14 @@ Sep	sep.
 Server	Server
 Set the budget	Sett budsjettet
 Set up the room	Sett opp rommet
+Settings	Innstillinger
 Share it with the team	Del det med teamet
 Show older activity	Vis eldre aktivitet
 Sign in	Logg inn
 Sign in to Hito	Logg inn i Hito
 Sign out everywhere else. This device stays signed in.	Logg ut overalt annet. Denne enheten forblir innlogget.
 Sign out other devices	Logg ut andre enheter
+Sign-in	Pålogging
 Signed in as @{}.	Innlogget som @{}.
 Signed out of your other devices.	Logget ut av de andre enhetene dine.
 Signed out. Sign in again.	Logget ut. Logg inn igjen.
@@ -401,6 +421,7 @@ Tasks	Oppgaver
 Tasks done per week	Oppgaver ferdige per uke
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Oppgaver med start- eller forfallsdato vises her som søyler. Oppgi datoer i oppgavepanelet.
 Tasks, milestones and progress for your company, on a server you run yourself.	Oppgaver, milepæler og fremdrift for bedriften din, på en server du kjører selv.
+Team workload	Arbeidsmengde i teamet
 Test it on a phone	Test på en telefon
 Test with five customers	Test med fem kunder
 Thank the guests	Takk gjestene
@@ -419,6 +440,7 @@ The desktop's own	Skrivebordets egen
 The display name	Visningsnavnet
 The label	Etiketten
 The labels	Etikettene
+The language of the interface, and how times and dates are written.	Språket i grensesnittet og hvordan klokkeslett og datoer skrives.
 The milestone name	Navnet på milepælen
 The old recovery codes stop working. Enter a code from your authenticator app.	De gamle gjenopprettingskodene slutter å virke. Skriv inn en kode fra autentiseringsappen din.
 The password	Passordet
@@ -436,11 +458,13 @@ The title	Tittelen
 The token name	Tokennavnet
 The username	Brukernavnet
 The workspace name	Navnet på arbeidsområdet
+The workspace's name and the people in it.	Navnet på arbeidsområdet og folkene i det.
 Theme	Tema
 They join as	De blir med som
 This account uses two-step verification.	Denne kontoen bruker tofaktorautentisering.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Denne adressen bruker http: passord, og alt serveren ser, sendes ukryptert. Bruk den bare på din egen datamaskin eller ditt eget nettverk.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Dette kan ikke angres. Hvis du er eneste eier av et arbeidsområde, må du overlevere det eller slette det først.
+This computer	Denne datamaskinen
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Denne enheten har ikke dette prosjektets nøkler ennå. De kommer når en kollega med tilgang åpner Hito.
 This server does not accept new accounts.	Denne serveren tar ikke imot nye kontoer.
 This server stopped accepting post-quantum keys it accepted before.	Denne serveren har sluttet å akseptere post-kvantenøkler den tidligere aksepterte.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Skriv brukernavnet ditt (@{}) for å bekreft
 Type “{}” to confirm	Skriv “{}” for å bekrefte
 Unassigned	Ikke tildelt
 Unsaved changes	Ulagrede endringer
+Upcoming milestones	Kommende milepæler
 Urgent	Haster
 Use a recovery code	Bruk en gjenopprettingskode
 Use the authenticator app	Bruk autentiseringsappen
@@ -480,16 +505,20 @@ Website	Nettsted
 Website redesign	Ny design av nettsted
 Website relaunch	Ny lansering av nettsted
 Weeks	Uker
+What happened lately in every project.	Det som har skjedd nylig i alle prosjekter.
 What needs doing	Hva som må gjøres
 What reaching it means (optional)	Hva det betyr å nå det (valgfritt)
 What this project is for (optional)	Hva dette prosjektet er til for (valgfritt)
+What you see when Hito opens.	Det du ser når Hito åpnes.
 When a task is assigned to me	Når en oppgave tildeles meg
 When it is off, the session ends when the app closes.	Når den er av, avsluttes økten når appen lukkes.
+When this computer tells you about your work.	Når denne datamaskinen varsler deg om arbeidet ditt.
 Where tasks stand	Hvor oppgavene står
 Window	Vindu
 Window buttons	Vindusknapper
 Without it, anyone with your password can sign in.	Uten den kan alle med passordet ditt logge inn.
 Workload	Arbeidsmengde
+Workspace	Arbeidsområde
 Workspace renamed.	Arbeidsområdet fikk nytt navn.
 Workspace settings	Innstillinger for arbeidsområdet
 Workspaces	Arbeidsområder
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Skriv estimatet som et heltall.
 You are not allowed to do that.	Du har ikke lov til å gjøre det.
 You are the only owner. Make someone else an owner, or delete the workspace.	Du er eneste eier. Gjør noen andre til eier, eller slett arbeidsområdet.
 You lose access to its projects. Someone has to invite you again.	Du mister tilgangen til prosjektene. Noen må invitere deg igjen.
+Your account	Kontoen din
 Your account was deleted.	Kontoen din ble slettet.
+Your name, password, second factor and devices.	Navn, passord, andrefaktor og enheter.
 Your session ended. Sign in again.	Økten din er avsluttet. Logg inn igjen.
+Your session on this computer.	Økten din på denne datamaskinen.
 a key package belongs to another device	en nøkkelpakke tilhører en annen enhet
 a key package is too large	en nøkkelpakke er for stor
 a limit was reached; delete something first	en grense er nådd; slett noe først
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} flyttet en oppgave
 {} of {} done	{} av {} ferdig
 {} of {} tasks done	{} av {} oppgaver ferdige
-{} overdue	{} forfalt
 {} pt	{} pt
 {} reopened a task	{} gjenåpnet en oppgave
 {} · up to {} people · until {}	{} · opptil {} personer · til {}

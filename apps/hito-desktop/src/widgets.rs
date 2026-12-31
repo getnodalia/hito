@@ -64,3 +64,23 @@ pub fn bar(ui: &mut egui::Ui, look: &Look, progress: Progress) {
         painter.rect_filled(done, egui::CornerRadius::same(4), fill);
     }
 }
+
+/// A small icon and its figure as one item, so a wrapping row never splits them.
+pub fn fact(ui: &mut egui::Ui, look: &Look, name: &str, text: &str) {
+    let ink = color(look.palette.text_secondary);
+    let font = egui::FontId::proportional(nodalia_theme::font_size::SMALL);
+    let galley = ui.painter().layout_no_wrap(text.to_owned(), font, ink);
+    let size = egui::vec2(15.0 + galley.size().x, galley.size().y.max(16.0));
+    let (rect, response) = ui.allocate_exact_size(size, egui::Sense::hover());
+    if let Some(shape) = nodalia_theme::icons::get(name) {
+        let square = egui::Rect::from_min_size(
+            egui::pos2(rect.left(), rect.center().y - 6.0),
+            egui::vec2(12.0, 12.0),
+        );
+        let accent = ui.visuals().selection.stroke.color;
+        nodalia_theme::icons::suite::paint_tool(ui.painter(), square, shape, ink, accent);
+    }
+    let at = egui::pos2(rect.left() + 15.0, rect.center().y - galley.size().y / 2.0);
+    ui.painter().galley(at, galley, ink);
+    response.widget_info(|| egui::WidgetInfo::labeled(egui::accesskit::Role::Label, true, text));
+}

@@ -15,6 +15,7 @@
 )]
 
 mod administration;
+mod agenda;
 mod app;
 mod backstage;
 mod chrome;
@@ -22,6 +23,7 @@ mod dates;
 mod detail;
 mod dialogs;
 mod filters;
+mod home;
 mod i18n;
 mod icon;
 mod insights;
@@ -35,7 +37,9 @@ mod palette;
 mod prefs;
 mod recurring;
 mod settings;
+mod settings_page;
 mod signin;
+mod summary;
 mod templates;
 mod timeline;
 mod two_step;

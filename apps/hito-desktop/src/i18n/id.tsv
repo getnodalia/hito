@@ -15,6 +15,7 @@ About Hito	Tentang Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Aksen, jenis huruf, ikon, dan kontrol jendela berasal dari Nodalia Design Language.
 Account	Akun
 Acme Inc.	Acme Inc.
+Active	Aktif
 Active projects	Proyek aktif
 Activity	Aktivitas
 Add a blocker	Tambahkan hambatan
@@ -26,9 +27,11 @@ Add task	Tambahkan tugas
 Add webhook	Tambahkan webhook
 Address	Alamat
 Admin	Admin
+Agenda	Agenda
 Agree on the first goals	Sepakati tujuan awal
 Agree on the goals and the date	Sepakati tujuan dan tanggalnya
 Agree on what the role needs	Sepakati apa yang dibutuhkan peran ini
+All	Semua
 An empty board.	Papan kosong.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Perangkat anggota lain akan membagikannya begitu daring. Sampai saat itu, tidak ada yang di sini dapat dibaca atau diubah.
 Any assignee	Penerima tugas mana pun
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Tetapkan pemilik untuk setiap tujuan
 Assignee	Penerima tugas
 At least 10 characters.	Minimal 10 karakter.
+At risk	Berisiko
 At {} tasks a week, the {} open ones are done around {}.	Dengan {} tugas per minggu, {} tugas yang masih terbuka selesai sekitar {}.
 Attach files	Lampirkan berkas
 Attachments ({})	Lampiran ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Terputus. Mencoba lagi dalam {} dtk.
 Display name	Nama tampilan
 Does not repeat	Tidak berulang
 Done	Selesai
-Done across projects	Selesai di seluruh proyek
 Done this week	Selesai minggu ini
 Drop what is not working	Buang yang tidak berfungsi
 Due date	Tenggat
 Due soon	Segera jatuh tempo
+Due this week: {}	Jatuh tempo minggu ini: {}
 Edit milestone	Edit tonggak
 Encrypting and uploading…	Mengenkripsi dan mengunggah…
 Encryption failed: {}	Enkripsi gagal: {}
@@ -146,6 +150,7 @@ Every (in {})	Setiap ({} lagi)
 Every day	Setiap hari
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Semua perangkat di sini mendukung enkripsi pascakuantum, tetapi proyek ini masih memakai enkripsi klasik.
 Every month	Setiap bulan
+Every open task has someone.	Setiap tugas terbuka sudah ada penanggung jawabnya.
 Every project	Setiap proyek
 Every week	Setiap minggu
 Every weekday	Setiap hari kerja
@@ -154,6 +159,7 @@ Everything	Semua
 Everything assigned to you, in every project.	Semua yang ditugaskan kepadamu, di setiap proyek.
 Feb	Feb
 File	Berkas
+Filter	Saring
 Filter tasks	Filter tugas
 Filter tasks by title or label	Filter tugas berdasarkan judul atau label
 Final changes	Perubahan akhir
@@ -162,6 +168,7 @@ First month	Bulan pertama
 First week	Minggu pertama
 From the job post to the first day.	Dari posting lowongan hingga hari pertama.
 From the kickoff to the handover.	Dari kickoff hingga serah terima.
+General	Umum
 Go to	Buka
 Goals	Tujuan
 Goals, work and review for three months.	Tujuan, pekerjaan, dan tinjauan untuk tiga bulan.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Adakan wawancara
 Hold the one-month check-in	Adakan check-in satu bulan
 Home	Beranda
+How Hito looks on this computer.	Tampilan Hito di komputer ini.
 How many people may use it	Berapa banyak orang yang boleh menggunakannya
+How other services read and hear about your projects.	Cara layanan lain membaca proyek Anda dan mendapat kabar.
 Idea	Ide
 Idea, production and the weeks it runs.	Ide, produksi, dan minggu-minggu pelaksanaannya.
 In progress	Sedang berjalan
@@ -238,6 +247,7 @@ Milestone changed	Tonggak diubah
 Milestone deleted	Tonggak dihapus
 Milestone reached	Tonggak tercapai
 Milestones	Tonggak
+Milestones and tasks of every project, by date.	Tonggak dan tugas semua proyek, menurut tanggal.
 Milestones mark the points that matter: a delivery, a launch, a review.	Tonggak menandai titik penting: pengiriman, peluncuran, tinjauan.
 Minimize	Perkecil
 Months	Bulan
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Berikutnya: “{}” ada di papan.
 Next: “{}”, due {}.	Berikutnya: “{}”, tenggat {}.
 No date	Tidak ada tanggal
 No milestone	Tidak ada tonggak
+No milestone with a date is waiting.	Tidak ada tonggak bertanggal yang menunggu.
 No projects yet.	Belum ada proyek.
 No projects yet. Create the first one with +.	Belum ada proyek. Buat yang pertama dengan +.
 No projects yet. Start one from a template above.	Belum ada proyek. Mulai dari salah satu templat di atas.
@@ -263,10 +274,12 @@ Nobody	Tidak ada
 Nodalia	Nodalia
 Normal	Normal
 Nothing assigned to you is open. Well done.	Tidak ada tugas yang ditugaskan kepadamu yang masih terbuka. Kerja bagus!
+Nothing has a date yet.	Belum ada yang bertanggal.
 Nothing has happened here yet.	Belum ada yang terjadi di sini.
+Nothing is due in the next two weeks.	Tidak ada yang jatuh tempo dalam dua minggu ke depan.
 Nothing is open.	Tidak ada yang terbuka.
+Nothing is overdue.	Tidak ada yang terlambat.
 Nothing matches.	Tidak ada yang cocok.
-Nothing of yours is due in the next seven days.	Tidak ada tugasmu yang jatuh tempo dalam tujuh hari ke depan.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Tidak ada yang selesai dalam minggu-minggu ini, sehingga tidak ada laju untuk diprediksi.
 Notifications	Notifikasi
 Notifications are not available on this desktop.	Notifikasi tidak tersedia di desktop ini.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Notifikasi tidak pern
 Nov	Nov
 Now	Sekarang
 Oct	Okt
-Of yours, overdue	Milikmu, terlambat
 Offer	Penawaran
+On track	Sesuai rencana
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Aktif. Saat masuk akan diminta kode dari aplikasi autentikator. Kode pemulihan yang tersisa: {}.
 Onboarding	Orientasi
 Only owners and admins can rename the workspace.	Hanya pemilik dan admin yang dapat mengganti nama ruang kerja.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Hanya orang yang memiliki undangan 
 Only the workspace's owners and admins manage webhooks.	Hanya pemilik dan admin ruang kerja yang mengelola webhook.
 Open tasks	Tugas terbuka
 Open tasks for you	Tugas terbuka untukmu
+Open tasks nobody has, in every project.	Tugas terbuka tanpa penanggung jawab, di semua proyek.
+Open tasks past their date, in every project.	Tugas terbuka yang lewat tanggal, di semua proyek.
 Open tasks, last 30 days	Tugas terbuka, 30 hari terakhir
 Open the role	Buka peran
 Order the catering	Pesan katering
 Other devices	Perangkat lain
 Overdue	Terlambat
-Overdue in the workspace	Terlambat di ruang kerja
+Overdue: {}	Terlambat: {}
 Overview	Ikhtisar
 Owner	Pemilik
 Panels and lists change at once, with no animation.	Panel dan daftar berubah sekaligus, tanpa animasi.
@@ -311,6 +326,7 @@ Priority	Prioritas
 Privacy	Privasi
 Product launch	Peluncuran produk
 Production	Produksi
+Profile and security	Profil dan keamanan
 Progress	Kemajuan
 Progress review	Tinjauan kemajuan
 Project	Proyek
@@ -348,11 +364,13 @@ Save	Simpan
 Save file	Simpan berkas
 Save name	Simpan nama
 Save the open task	Simpan tugas yang terbuka
+Saved views	Tampilan tersimpan
 Saved {}.	Tersimpan: {}.
 Saving…	Menyimpan…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Pindai kode ini dengan aplikasi autentikator (aplikasi apa pun yang mendukung TOTP), atau ketik kuncinya. Lalu masukkan enam digit yang ditampilkannya.
 Schedule the posts	Jadwalkan postingan
 Screen the applications	Seleksi lamaran
+See all	Lihat semua
 Send	Kirim
 Send the invitations	Kirim undangan
 Send the invoice	Kirim faktur
@@ -363,12 +381,14 @@ Sep	Sep
 Server	Server
 Set the budget	Atur anggaran
 Set up the room	Siapkan ruangannya
+Settings	Pengaturan
 Share it with the team	Bagikan dengan tim
 Show older activity	Tampilkan aktivitas lama
 Sign in	Masuk
 Sign in to Hito	Masuk ke Hito
 Sign out everywhere else. This device stays signed in.	Keluarkan semua perangkat lain. Perangkat ini tetap masuk.
 Sign out other devices	Keluarkan perangkat lain
+Sign-in	Masuk
 Signed in as @{}.	Masuk sebagai @{}.
 Signed out of your other devices.	Kamu sudah dikeluarkan dari perangkat lain.
 Signed out. Sign in again.	Sudah keluar. Silakan masuk lagi.
@@ -401,6 +421,7 @@ Tasks	Tugas
 Tasks done per week	Tugas selesai per minggu
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Tugas dengan tanggal mulai atau tenggat muncul di sini sebagai batang. Beri tanggal di panel tugas.
 Tasks, milestones and progress for your company, on a server you run yourself.	Tugas, tonggak, dan kemajuan untuk perusahaanmu, di server yang kamu jalankan sendiri.
+Team workload	Beban kerja tim
 Test it on a phone	Coba di ponsel
 Test with five customers	Uji dengan lima pelanggan
 Thank the guests	Ucapkan terima kasih kepada para tamu
@@ -419,6 +440,7 @@ The desktop's own	Milik desktop
 The display name	Nama tampilan
 The label	Label
 The labels	Label-label
+The language of the interface, and how times and dates are written.	Bahasa antarmuka serta cara penulisan waktu dan tanggal.
 The milestone name	Nama tonggak
 The old recovery codes stop working. Enter a code from your authenticator app.	Kode pemulihan lama tidak berfungsi lagi. Masukkan kode dari aplikasi autentikator.
 The password	Kata sandi
@@ -436,11 +458,13 @@ The title	Judul
 The token name	Nama token
 The username	Nama pengguna
 The workspace name	Nama ruang kerja
+The workspace's name and the people in it.	Nama ruang kerja dan orang-orang di dalamnya.
 Theme	Tema
 They join as	Bergabung sebagai
 This account uses two-step verification.	Akun ini menggunakan verifikasi dua langkah.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Alamat ini menggunakan http: kata sandi dan semua yang dilihat server dikirim tanpa enkripsi. Gunakan hanya di komputer atau jaringanmu sendiri.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Tindakan ini tidak dapat dibatalkan. Jika kamu satu-satunya pemilik ruang kerja, serahkan atau hapus dulu.
+This computer	Komputer ini
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Perangkat ini belum memiliki kunci proyek ini. Kunci akan datang saat anggota tim yang memiliki akses membuka Hito.
 This server does not accept new accounts.	Server ini tidak menerima akun baru.
 This server stopped accepting post-quantum keys it accepted before.	Server ini berhenti menerima kunci pascakuantum yang sebelumnya diterimanya.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Ketik nama penggunamu (@{}) untuk konfirmasi
 Type “{}” to confirm	Ketik “{}” untuk konfirmasi
 Unassigned	Tidak ditugaskan
 Unsaved changes	Perubahan belum disimpan
+Upcoming milestones	Tonggak mendatang
 Urgent	Mendesak
 Use a recovery code	Gunakan kode pemulihan
 Use the authenticator app	Gunakan aplikasi autentikator
@@ -480,16 +505,20 @@ Website	Situs web
 Website redesign	Desain ulang situs web
 Website relaunch	Peluncuran ulang situs web
 Weeks	Minggu
+What happened lately in every project.	Yang terjadi baru-baru ini di semua proyek.
 What needs doing	Yang perlu dikerjakan
 What reaching it means (optional)	Arti mencapainya (opsional)
 What this project is for (optional)	Untuk apa proyek ini (opsional)
+What you see when Hito opens.	Yang Anda lihat saat Hito dibuka.
 When a task is assigned to me	Saat tugas ditugaskan kepadaku
 When it is off, the session ends when the app closes.	Saat dimatikan, sesi berakhir saat aplikasi ditutup.
+When this computer tells you about your work.	Kapan komputer ini memberi tahu tentang pekerjaan Anda.
 Where tasks stand	Keadaan tugas
 Window	Jendela
 Window buttons	Tombol jendela
 Without it, anyone with your password can sign in.	Tanpanya, siapa pun yang mengetahui kata sandimu dapat masuk.
 Workload	Beban kerja
+Workspace	Ruang kerja
 Workspace renamed.	Ruang kerja diganti namanya.
 Workspace settings	Pengaturan ruang kerja
 Workspaces	Ruang kerja
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Tulis estimasi sebagai bilangan bulat.
 You are not allowed to do that.	Kamu tidak diizinkan melakukan itu.
 You are the only owner. Make someone else an owner, or delete the workspace.	Kamu adalah satu-satunya pemilik. Jadikan orang lain pemilik, atau hapus ruang kerja.
 You lose access to its projects. Someone has to invite you again.	Kamu kehilangan akses ke proyeknya. Seseorang harus mengundangmu lagi.
+Your account	Akun Anda
 Your account was deleted.	Akunmu telah dihapus.
+Your name, password, second factor and devices.	Nama, kata sandi, faktor kedua, dan perangkat.
 Your session ended. Sign in again.	Sesimu telah berakhir. Silakan masuk lagi.
+Your session on this computer.	Sesi Anda di komputer ini.
 a key package belongs to another device	paket kunci milik perangkat lain
 a key package is too large	paket kunci terlalu besar
 a limit was reached; delete something first	batas telah tercapai; hapus sesuatu terlebih dahulu
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} memindahkan tugas
 {} of {} done	{} dari {} selesai
 {} of {} tasks done	{} dari {} tugas selesai
-{} overdue	{} terlambat
 {} pt	{} pt
 {} reopened a task	{} membuka kembali tugas
 {} · up to {} people · until {}	{} · hingga {} orang · hingga {}

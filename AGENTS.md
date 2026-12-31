@@ -76,8 +76,9 @@ display, run it under `Xvfb` and drive it with `xdotool`. Linux needs `libxkbcom
 Hito belongs to the **Enterprise suite** (`docs/suites/enterprise.md` in nodalia-design), with
 Ágora and the customer, resource and finance apps to come: the window shell, top bar, sidebar,
 workspace switcher, sign-in, integrations, language picker, About line and update window are
-`nodalia_theme::enterprise`, shared with Ágora, never copied here. Home is the only page of
-its own.
+`nodalia_theme::enterprise`, shared with Ágora, never copied here. So are the section rail and
+the full-window Settings layout (`enterprise::shell`). Hito's own pages are Home, Agenda, Activity,
+My tasks and the project.
 `nodalia-theme` comes from getnodalia/nodalia-design, pinned by `rev` with the `egui`, `creator`
 and `enterprise` features. It supplies the palette (`Accent::Hito`), islands, buttons, fields,
 window controls and icons. Never copy NDL into this repository. A missing component goes to

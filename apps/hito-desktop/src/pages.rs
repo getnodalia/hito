@@ -1,13 +1,14 @@
-//! The centre of the window: the Overview, My tasks, and a project with its four views (Board,
-//! List, Milestones, Activity).
+//! The centre of the window: My tasks, and a project with its views (Board, List, Milestones,
+//! Timeline, Insights, Activity). Home is in `home.rs`, the pages across projects in `agenda.rs`.
 
 use egui::{
     pos2, vec2, Align, Color32, CornerRadius, Layout, Margin, Rect, RichText, Sense, Stroke, Ui,
     UiBuilder,
 };
-use hito_core::{Priority, Progress, ProjectId, Status};
-use hito_protocol::{Activity, ActivityKind, Project, Task};
+use hito_core::{Priority, ProjectId, Status};
+use hito_protocol::{Activity, ActivityKind, Task};
 use nodalia_theme::creator::{self as cr, layout, Look};
+use nodalia_theme::enterprise::{self as ent, shell};
 use nodalia_theme::font_size;
 use nodalia_theme::for_egui::color;
 
@@ -17,7 +18,9 @@ use crate::dialogs::Dialog;
 use crate::i18n::{tr, trf};
 use crate::model::{Page, Tab};
 use crate::view::empty_state;
-use crate::widgets::{avatar, chip, icon, icon_button, priority_ink, progress_bar, status_colors};
+use crate::widgets::{
+    avatar, chip, fact, icon, icon_button, priority_ink, progress_bar, status_colors,
+};
 
 pub fn show(ui: &mut Ui, main: &mut Main, look: &Look, _now: f64, actions: &mut Vec<Action>) {
     let mut full = ui.max_rect().shrink2(vec2(20.0, 16.0));
@@ -30,9 +33,16 @@ pub fn show(ui: &mut Ui, main: &mut Main, look: &Look, _now: f64, actions: &mut 
             return;
         }
         match main.page {
-            Page::Overview => overview(ui, main, look, actions),
+            // Home draws islands of its own (`home.rs`).
+            Page::Overview => {}
+            Page::Agenda => crate::agenda::agenda(ui, main, look, actions),
+            Page::Activity => crate::agenda::activity(ui, main, look, actions),
+            Page::Overdue | Page::Unassigned => {
+                crate::agenda::saved(ui, main, look, main.page, actions);
+            }
             Page::MyTasks => my_tasks(ui, main, look, actions),
-            Page::Project(id) => project(ui, main, look, id, actions),
+            // Its own islands too: see `project`.
+            Page::Project(_) => {}
         }
     });
 }
@@ -98,7 +108,7 @@ pub fn matches(main: &Main, task: &Task) -> bool {
     })
 }
 
-fn heading(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn heading(ui: &mut Ui, look: &Look, text: &str) {
     ui.label(
         RichText::new(text)
             .size(font_size::HEADLINE)
@@ -107,7 +117,7 @@ fn heading(ui: &mut Ui, look: &Look, text: &str) {
     );
 }
 
-fn subheading(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn subheading(ui: &mut Ui, look: &Look, text: &str) {
     ui.add_space(14.0);
     ui.label(
         RichText::new(text)
@@ -118,7 +128,7 @@ fn subheading(ui: &mut Ui, look: &Look, text: &str) {
     ui.add_space(6.0);
 }
 
-fn muted(ui: &mut Ui, look: &Look, text: &str) {
+pub(crate) fn muted(ui: &mut Ui, look: &Look, text: &str) {
     ui.label(
         RichText::new(text)
             .size(font_size::SMALL)
@@ -151,240 +161,27 @@ fn no_workspace(ui: &mut Ui, look: &Look, actions: &mut Vec<Action>) {
     });
 }
 
-// --- Overview ------------------------------------------------------------------------------------
+// --- Grouping by date ----------------------------------------------------------------------------
 
-fn overview(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
-    let p = &look.palette;
-    let model = &main.model;
-    let projects: Vec<&Project> = model
-        .current_projects()
-        .iter()
-        .filter(|p| !p.archived)
-        .collect();
-    egui::ScrollArea::vertical()
-        .id_salt("page-overview")
-        .auto_shrink([false, false])
-        .show(ui, |ui| {
-            heading(ui, look, &trf("Hello, {}", &[&model.me.display_name]));
-            muted(
-                ui,
-                look,
-                model.current_workspace().map_or("", |w| w.name.as_str()),
-            );
-            ui.add_space(14.0);
-
-            let mine = model.open_my_tasks();
-            let now = dates::now_ms();
-            let overdue_mine = mine
-                .iter()
-                .filter(|r| hito_core::task::overdue(r.task.status, r.task.due_at, now))
-                .count();
-            let overdue_all: u32 = projects.iter().map(|p| p.overdue).sum();
-            let total = projects.iter().fold(Progress::default(), |acc, p| {
-                let pr = model.progress(p);
-                Progress {
-                    total: acc.total.saturating_add(pr.total),
-                    done: acc.done.saturating_add(pr.done),
-                }
-            });
-            let tiles = [
-                (
-                    "check-square",
-                    mine.len().to_string(),
-                    tr("Open tasks for you"),
-                ),
-                ("warning", overdue_mine.to_string(), tr("Of yours, overdue")),
-                ("folder", projects.len().to_string(), tr("Active projects")),
-                (
-                    "flag",
-                    overdue_all.to_string(),
-                    tr("Overdue in the workspace"),
-                ),
-                (
-                    "chart-bar",
-                    format!("{} %", total.percent()),
-                    tr("Done across projects"),
-                ),
-            ];
-            let gap = 8.0;
-            let width = ui.available_width();
-            let per_row = ((width + gap) / (150.0 + gap)).floor().clamp(1.0, 5.0) as usize;
-            let tile_width = (width - gap * (per_row as f32 - 1.0)) / per_row as f32;
-            for row in tiles.chunks(per_row) {
-                ui.horizontal(|ui| {
-                    ui.spacing_mut().item_spacing.x = gap;
-                    for (glyph, value, label) in row {
-                        tile(ui, look, glyph, value, label, tile_width);
-                    }
-                });
-                ui.add_space(gap);
-            }
-
-            let projects_ui = |ui: &mut Ui, actions: &mut Vec<Action>| {
-                subheading(ui, look, tr("Projects"));
-                if projects.is_empty() {
-                    muted(ui, look, tr("No projects yet."));
-                    if model
-                        .current_workspace()
-                        .is_some_and(|w| w.role.can_create_project())
-                        && cr::primary_button(ui, look, tr("New project"), true).clicked()
-                    {
-                        actions.push(Action::Dialog(Dialog::new_project()));
-                    }
-                }
-                for project in &projects {
-                    let progress = model.progress(project);
-                    let response = cr::island(look)
-                        .fill(color(p.surface_sunken))
-                        .stroke(Stroke::new(1.0, color(p.border_subtle)))
-                        .inner_margin(Margin::symmetric(14, 12))
-                        .show(ui, |ui| {
-                            ui.set_width(ui.available_width());
-                            ui.horizontal(|ui| {
-                                ui.spacing_mut().item_spacing.x = 8.0;
-                                egui::Frame::NONE
-                                    .fill(color(p.accent_subtle))
-                                    .corner_radius(CornerRadius::same(8))
-                                    .inner_margin(Margin::same(6))
-                                    .show(ui, |ui| {
-                                        icon(ui, "folder", 16.0, color(p.accent_text));
-                                    });
-                                ui.vertical(|ui| {
-                                    ui.spacing_mut().item_spacing.y = 0.0;
-                                    ui.label(
-                                        RichText::new(&project.name)
-                                            .strong()
-                                            .size(font_size::LARGE)
-                                            .color(color(p.text_primary)),
-                                    );
-                                    muted(
-                                        ui,
-                                        look,
-                                        &trf(
-                                            "{} of {} done",
-                                            &[
-                                                &progress.done.to_string(),
-                                                &progress.total.to_string(),
-                                            ],
-                                        ),
-                                    );
-                                });
-                                crate::widgets::trailing(ui, |ui| {
-                                    ui.label(
-                                        RichText::new(format!("{} %", progress.percent()))
-                                            .strong()
-                                            .size(font_size::LARGE)
-                                            .color(color(p.text_primary)),
-                                    );
-                                    if project.overdue > 0 {
-                                        let (fg, bg) = (p.status_danger_fg, p.status_danger_bg);
-                                        chip(
-                                            ui,
-                                            &trf("{} overdue", &[&project.overdue.to_string()]),
-                                            color(fg),
-                                            color(bg),
-                                        );
-                                    }
-                                });
-                            });
-                            ui.add_space(4.0);
-                            crate::widgets::bar(ui, look, progress);
-                        })
-                        .response
-                        .interact(Sense::click());
-                    if response.clicked() {
-                        actions.push(Action::ShowPage(Page::Project(project.id)));
-                    }
-                    ui.add_space(6.0);
-                }
-            };
-            let soon_ui = |ui: &mut Ui, actions: &mut Vec<Action>| {
-                subheading(ui, look, tr("Due soon"));
-                let soon: Vec<_> = mine
-                    .iter()
-                    .filter(|r| r.task.due_at.is_some_and(|d| dates::days_until(d) <= 7))
-                    .take(8)
-                    .collect();
-                if soon.is_empty() {
-                    muted(
-                        ui,
-                        look,
-                        tr("Nothing of yours is due in the next seven days."),
-                    );
-                }
-                for r in soon {
-                    task_row(ui, main, look, &r.task, Some(&r.project_name), actions);
-                }
-            };
-            // Wide windows put what is due beside the projects; narrow ones stack them.
-            let width = ui.available_width();
-            if width >= 980.0 {
-                let gap = 24.0;
-                let left = ((width - gap) * 0.6).floor();
-                let right = width - gap - left;
-                ui.horizontal_top(|ui| {
-                    ui.spacing_mut().item_spacing.x = 0.0;
-                    ui.allocate_ui_with_layout(
-                        vec2(left, 0.0),
-                        Layout::top_down(Align::Min),
-                        |ui| {
-                            ui.set_width(left);
-                            projects_ui(ui, actions);
-                        },
-                    );
-                    ui.add_space(gap);
-                    ui.allocate_ui_with_layout(
-                        vec2(right, 0.0),
-                        Layout::top_down(Align::Min),
-                        |ui| {
-                            ui.set_width(right);
-                            soon_ui(ui, actions);
-                        },
-                    );
-                });
-            } else {
-                projects_ui(ui, actions);
-                soon_ui(ui, actions);
-            }
-        });
+pub(crate) fn due_titles() -> [&'static str; 5] {
+    [
+        tr("Overdue"),
+        tr("Today"),
+        tr("This week"),
+        tr("Later"),
+        tr("No date"),
+    ]
 }
 
-fn tile(ui: &mut Ui, look: &Look, glyph: &str, value: &str, label: &str, width: f32) {
-    let p = &look.palette;
-    cr::island(look)
-        .fill(color(p.surface_sunken))
-        .stroke(Stroke::new(1.0, color(p.border_subtle)))
-        .inner_margin(Margin::symmetric(14, 12))
-        .show(ui, |ui| {
-            ui.set_width(width - 30.0);
-            ui.vertical(|ui| {
-                ui.spacing_mut().item_spacing.y = 8.0;
-                ui.horizontal(|ui| {
-                    ui.spacing_mut().item_spacing.x = 10.0;
-                    egui::Frame::NONE
-                        .fill(color(p.accent_subtle))
-                        .corner_radius(CornerRadius::same(10))
-                        .inner_margin(Margin::same(7))
-                        .show(ui, |ui| {
-                            icon(ui, glyph, 18.0, color(p.accent_text));
-                        });
-                    ui.label(
-                        RichText::new(value)
-                            .size(font_size::HEADLINE)
-                            .strong()
-                            .color(color(p.text_primary)),
-                    );
-                });
-                ui.add(
-                    egui::Label::new(
-                        RichText::new(label)
-                            .size(font_size::SMALL)
-                            .color(color(p.text_secondary)),
-                    )
-                    .truncate(),
-                );
-            });
-        });
+/// Which of [`due_titles`] an open thing due at `due` belongs to.
+pub(crate) fn due_group(due: Option<i64>, now: i64) -> usize {
+    match due {
+        Some(d) if d < now => 0,
+        Some(d) if dates::days_until(d) <= 0 => 1,
+        Some(d) if dates::days_until(d) <= 7 => 2,
+        Some(_) => 3,
+        None => 4,
+    }
 }
 
 // --- My tasks ------------------------------------------------------------------------------------
@@ -417,28 +214,16 @@ fn my_tasks(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
         return;
     }
     let now = dates::now_ms();
-    let group = |t: &Task| -> usize {
-        match t.due_at {
-            Some(d) if hito_core::task::overdue(t.status, Some(d), now) => 0,
-            Some(d) if dates::days_until(d) <= 0 => 1,
-            Some(d) if dates::days_until(d) <= 7 => 2,
-            Some(_) => 3,
-            None => 4,
-        }
-    };
-    let titles = [
-        tr("Overdue"),
-        tr("Today"),
-        tr("This week"),
-        tr("Later"),
-        tr("No date"),
-    ];
+    let titles = due_titles();
     egui::ScrollArea::vertical()
         .id_salt("page-my-tasks")
         .auto_shrink([false, false])
         .show(ui, |ui| {
             for (i, title) in titles.iter().enumerate() {
-                let rows: Vec<_> = list.iter().filter(|r| group(&r.task) == i).collect();
+                let rows: Vec<_> = list
+                    .iter()
+                    .filter(|r| due_group(r.task.due_at, now) == i)
+                    .collect();
                 if rows.is_empty() {
                     continue;
                 }
@@ -451,7 +236,7 @@ fn my_tasks(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
 }
 
 /// One task as a row: a done checkbox, the title, its project, the due date and the assignee.
-fn task_row(
+pub(crate) fn task_row(
     ui: &mut Ui,
     main: &Main,
     look: &Look,
@@ -615,64 +400,135 @@ fn due_chip(ui: &mut Ui, look: &Look, task: &Task) {
 
 // --- A project -------------------------------------------------------------------------------------
 
-fn project(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions: &mut Vec<Action>) {
+/// A project in the middle: its header on an island, then the board's columns on islands of their
+/// own, or the chosen view on one.
+pub fn project(
+    ui: &mut Ui,
+    main: &mut Main,
+    look: &Look,
+    rect: Rect,
+    id: ProjectId,
+    actions: &mut Vec<Action>,
+) {
+    let builder = UiBuilder::new()
+        .max_rect(rect)
+        .id_salt("project")
+        .layout(Layout::top_down(Align::Min));
+    ui.scope_builder(builder, |ui| {
+        ui.spacing_mut().item_spacing.y = ent::layout::GAP;
+        cr::island(look)
+            .inner_margin(Margin::symmetric(16, 12))
+            .show(ui, |ui| {
+                ui.set_width(ui.available_width());
+                ui.spacing_mut().item_spacing.y = 8.0;
+                project_header(ui, main, look, id, actions);
+            });
+        let rest = ui.available_rect_before_wrap();
+        let ready = main.model.board(id).is_some();
+        if ready && main.tab == Tab::Board {
+            board_view(ui, main, look, id, actions);
+            return;
+        }
+        ent::island(ui, look, rest, "project-view", |ui| {
+            let mut inner = ui.max_rect().shrink(16.0);
+            inner.max.x -= 8.0;
+            ui.scope_builder(UiBuilder::new().max_rect(inner), |ui| {
+                // The floating scroll bar goes in the margin kept for it, not over the rows.
+                ui.spacing_mut().scroll.bar_outer_margin = -8.0;
+                if !ready {
+                    ui.spinner();
+                    return;
+                }
+                match main.tab {
+                    Tab::Board => {}
+                    Tab::List => list_view(ui, main, look, id, actions),
+                    Tab::Milestones => milestones_view(ui, main, look, id, actions),
+                    Tab::Timeline => crate::timeline::show(ui, main, look, id, actions),
+                    Tab::Insights => crate::insights::show(ui, main, look, id, actions),
+                    Tab::Activity => activity_view(ui, main, look, id, actions),
+                }
+            });
+        });
+    });
+}
+
+fn project_header(
+    ui: &mut Ui,
+    main: &mut Main,
+    look: &Look,
+    id: ProjectId,
+    actions: &mut Vec<Action>,
+) {
     let p = &look.palette;
     let Some(project) = main.model.project(id).cloned() else {
         ui.spinner();
         return;
     };
     let progress = main.model.progress(&project);
-    ui.horizontal(|ui| {
-        heading(ui, look, &project.name);
-        if project.archived {
-            chip(
-                ui,
-                tr("Archived"),
-                color(p.text_secondary),
-                color(p.control_bg_hover),
-            );
+    let manages = main
+        .role_in(id)
+        .is_some_and(|r| r != hito_core::Role::Guest);
+    let description = main
+        .model
+        .description_text
+        .get(&id)
+        .cloned()
+        .unwrap_or_default();
+    let row = vec2(ui.available_width(), 32.0);
+    ui.allocate_ui_with_layout(row, Layout::right_to_left(Align::Center), |ui| {
+        if manages && icon_button(ui, look, "settings", tr("Project settings"), false).clicked() {
+            actions.push(Action::Dialog(Dialog::ProjectSettings {
+                id,
+                name: project.name.clone(),
+                description: description.clone(),
+                archived: project.archived,
+            }));
         }
-        crate::widgets::trailing(ui, |ui| {
-            if main
-                .role_in(id)
-                .is_some_and(|r| r != hito_core::Role::Guest)
-                && icon_button(ui, look, "settings", tr("Project settings"), false).clicked()
-            {
-                let description = main
-                    .model
-                    .description_text
-                    .get(&id)
-                    .cloned()
-                    .unwrap_or_default();
-                actions.push(Action::Dialog(Dialog::ProjectSettings {
-                    id,
-                    name: project.name.clone(),
-                    description,
-                    archived: project.archived,
-                }));
+        ui.add_space(4.0);
+        ui.label(
+            RichText::new(format!("{} %", progress.percent()))
+                .size(font_size::SMALL)
+                .strong(),
+        );
+        let bar = (ui.available_width() * 0.2).clamp(48.0, 140.0);
+        ui.scope(|ui| progress_bar(ui, look, progress, bar, false))
+            .response
+            .on_hover_text(trf(
+                "{} of {} tasks done",
+                &[&progress.done.to_string(), &progress.total.to_string()],
+            ));
+        ui.add_space(8.0);
+        ui.with_layout(Layout::left_to_right(Align::Center), |ui| {
+            icon(ui, "folder", 20.0, color(p.accent_text));
+            let name = RichText::new(&project.name)
+                .font(egui::FontId::new(
+                    font_size::TITLE + 4.0,
+                    look.strong.clone(),
+                ))
+                .color(color(p.text_primary));
+            ui.add(egui::Label::new(name).truncate());
+            if project.archived {
+                chip(
+                    ui,
+                    tr("Archived"),
+                    color(p.text_secondary),
+                    color(p.control_bg_hover),
+                );
+            }
+            if !description.is_empty() && ui.available_width() > 120.0 {
+                ui.add_space(8.0);
+                ui.add(
+                    egui::Label::new(
+                        RichText::new(&description)
+                            .size(font_size::SMALL)
+                            .color(color(p.text_tertiary)),
+                    )
+                    .truncate(),
+                );
             }
         });
     });
-    if let Some(text) = main.model.description_text.get(&id) {
-        if !text.is_empty() {
-            ui.add(egui::Label::new(RichText::new(text).color(color(p.text_secondary))).truncate());
-        }
-    }
-    ui.add_space(6.0);
-    ui.horizontal(|ui| {
-        progress_bar(ui, look, progress, 260.0, true);
-        ui.add_space(8.0);
-        muted(
-            ui,
-            look,
-            &trf(
-                "{} of {} tasks done",
-                &[&progress.done.to_string(), &progress.total.to_string()],
-            ),
-        );
-    });
     if main.model.waiting_for_keys(id) {
-        ui.add_space(6.0);
         egui::Frame::NONE
             .fill(color(p.status_warning_bg))
             .corner_radius(CornerRadius::same(layout::CONTROL_RADIUS))
@@ -687,37 +543,61 @@ fn project(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions: &m
                 });
             });
     }
-    ui.add_space(8.0);
-    ui.horizontal(|ui| {
-        for (tab, label) in [
-            (Tab::Board, tr("Board")),
-            (Tab::List, tr("List")),
-            (Tab::Milestones, tr("Milestones")),
-            (Tab::Timeline, tr("Timeline")),
-            (Tab::Insights, tr("Insights")),
-            (Tab::Activity, tr("Activity")),
-        ] {
-            if cr::tab(ui, look, label, main.tab == tab).clicked() {
-                actions.push(Action::ShowTab(tab));
+    let filterable = matches!(main.tab, Tab::Board | Tab::Timeline);
+    let tabs = [
+        (Tab::Board, tr("Board")),
+        (Tab::List, tr("List")),
+        (Tab::Milestones, tr("Milestones")),
+        (Tab::Timeline, tr("Timeline")),
+        (Tab::Insights, tr("Insights")),
+        (Tab::Activity, tr("Activity")),
+    ];
+    let button = if filterable { 96.0 } else { 0.0 };
+    let width = (ui.available_width() - button).min(600.0);
+    // Equal segments while their names fit; in a narrow page each tab takes its own width.
+    let segmented = width >= 500.0;
+    let row = |ui: &mut Ui| {
+        if segmented {
+            let selected = tabs.iter().position(|(t, _)| *t == main.tab).unwrap_or(0);
+            let names: Vec<&str> = tabs.iter().map(|(_, n)| *n).collect();
+            let picked = ui
+                .allocate_ui(vec2(width, 34.0), |ui| {
+                    shell::tabs(ui, look, &names, selected)
+                })
+                .inner;
+            if let Some((tab, _)) = picked.and_then(|i| tabs.get(i)) {
+                actions.push(Action::ShowTab(*tab));
+            }
+        } else {
+            for (tab, label) in tabs {
+                if cr::tab(ui, look, label, main.tab == tab).clicked() {
+                    actions.push(Action::ShowTab(tab));
+                }
             }
         }
-    });
-    ui.add_space(8.0);
-    if main.model.board(id).is_none() {
-        ui.spinner();
-        return;
+        if filterable {
+            let mut filter = |ui: &mut Ui| {
+                if cr::secondary_button(ui, look, tr("Filter"), true).clicked() {
+                    main.filters_open = !main.filters_open;
+                }
+            };
+            if segmented {
+                crate::widgets::trailing(ui, filter);
+            } else {
+                filter(ui);
+            }
+        }
+    };
+    if segmented {
+        ui.horizontal(row);
+    } else {
+        ui.horizontal_wrapped(row);
     }
-    if matches!(main.tab, Tab::Board | Tab::List | Tab::Timeline) {
+    // The list groups and sorts with the same bar, so it keeps it in sight.
+    let show_bar =
+        main.tab == Tab::List || (filterable && (main.filters_open || main.filters.active()));
+    if show_bar && main.model.board(id).is_some() {
         crate::filters::bar(ui, main, look, id, main.tab == Tab::List);
-        ui.add_space(8.0);
-    }
-    match main.tab {
-        Tab::Board => board_view(ui, main, look, id, actions),
-        Tab::List => list_view(ui, main, look, id, actions),
-        Tab::Milestones => milestones_view(ui, main, look, id, actions),
-        Tab::Timeline => crate::timeline::show(ui, main, look, id, actions),
-        Tab::Insights => crate::insights::show(ui, main, look, id, actions),
-        Tab::Activity => activity_view(ui, main, look, id, actions),
     }
 }
 
@@ -727,8 +607,8 @@ fn board_view(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions:
     let p = &look.palette;
     let editable = main.can_edit(id);
     let area = ui.available_rect_before_wrap();
-    let gap = 10.0;
-    let width = ((area.width() - 1.0 - gap * 3.0) / 4.0).max(200.0);
+    let gap = ent::layout::GAP;
+    let width = ((area.width() - 1.0 - gap * 3.0) / 4.0).max(176.0);
     let pointer = ui.ctx().pointer_interact_pos();
     let released = ui.input(|i| i.pointer.any_released());
     let mut drop_target: Option<Status> = None;
@@ -750,7 +630,7 @@ fn board_view(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions:
                     let fill = if hovered {
                         color(p.accent_subtle)
                     } else {
-                        color(p.surface_window)
+                        color(p.surface_sunken)
                     };
                     let builder = UiBuilder::new()
                         .max_rect(column_rect)
@@ -758,8 +638,9 @@ fn board_view(ui: &mut Ui, main: &mut Main, look: &Look, id: ProjectId, actions:
                     ui.scope_builder(builder, |ui| {
                         egui::Frame::NONE
                             .fill(fill)
-                            .corner_radius(CornerRadius::same(12))
-                            .inner_margin(Margin::same(8))
+                            .corner_radius(CornerRadius::same(layout::ISLAND_RADIUS))
+                            .stroke(Stroke::new(1.0, color(p.border_subtle)))
+                            .inner_margin(Margin::same(7))
                             .show(ui, |ui| {
                                 ui.set_min_size(column_rect.size() - vec2(16.0, 16.0));
                                 ui.set_max_width(width - 16.0);
@@ -825,19 +706,32 @@ fn column(
         .filter(|t| matches(main, t))
         .cloned()
         .collect();
+    let key = (id, status);
+    let field = egui::Id::unique(("hito-quick-add", id.0, status.as_str()));
     ui.horizontal(|ui| {
-        let (fg, bg) = status_colors(look, status);
-        chip(ui, status_name(status), fg, bg);
+        ui.set_min_height(28.0);
+        let (ink, _) = status_colors(look, status);
+        let (dot, _) = ui.allocate_exact_size(vec2(10.0, 10.0), Sense::hover());
+        ui.painter().circle_filled(dot.center(), 4.0, ink);
+        ui.label(RichText::new(status_name(status)).strong());
         muted(ui, look, &tasks.len().to_string());
+        if editable {
+            crate::widgets::trailing(ui, |ui| {
+                if icon_button(ui, look, "plus", tr("Add a task"), false).clicked() {
+                    main.quick_add.entry(key).or_default();
+                    ui.memory_mut(|m| m.request_focus(field));
+                }
+            });
+        }
     });
-    ui.add_space(6.0);
-    if editable {
-        let text = main.quick_add.entry((id, status)).or_default();
+    ui.add_space(2.0);
+    if let Some(text) = main.quick_add.get_mut(&key).filter(|_| editable) {
         let response = cr::field_frame(look)
             .inner_margin(Margin::symmetric(8, 0))
             .show(ui, |ui| {
                 ui.add(
                     egui::TextEdit::singleline(text)
+                        .id(field)
                         .frame(egui::Frame::NONE)
                         .align(egui::Align2::LEFT_CENTER)
                         .hint_text(tr("Add a task"))
@@ -845,9 +739,13 @@ fn column(
                 )
             })
             .inner;
-        if response.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
-            actions.push(Action::QuickAdd(id, status));
-            response.request_focus();
+        if response.lost_focus() {
+            if ui.input(|i| i.key_pressed(egui::Key::Enter)) && !text.trim().is_empty() {
+                actions.push(Action::QuickAdd(id, status));
+                response.request_focus();
+            } else if text.trim().is_empty() {
+                main.quick_add.remove(&key);
+            }
         }
         ui.add_space(6.0);
     }
@@ -904,49 +802,34 @@ fn card(
             .wrap()
             .selectable(false),
         );
-        if let Some(c) = content {
-            if !c.labels.is_empty() {
-                ui.add_space(4.0);
-                ui.horizontal_wrapped(|ui| {
-                    for l in &c.labels {
-                        chip(ui, l, color(p.accent_text), color(p.accent_subtle));
-                    }
-                });
-            }
+        let important = matches!(task.priority, Priority::High | Priority::Urgent);
+        let labels = content.map_or(&[][..], |c| c.labels.as_slice());
+        if important || !labels.is_empty() {
+            ui.add_space(4.0);
+            ui.horizontal_wrapped(|ui| {
+                for l in labels {
+                    chip(ui, l, color(p.accent_text), color(p.accent_subtle));
+                }
+                if important {
+                    chip(
+                        ui,
+                        priority_name(task.priority),
+                        priority_ink(look, task.priority),
+                        color(p.control_bg_hover),
+                    );
+                }
+            });
         }
         ui.add_space(4.0);
-        ui.horizontal_wrapped(|ui| {
-            if matches!(task.priority, Priority::High | Priority::Urgent) {
-                chip(
-                    ui,
-                    priority_name(task.priority),
-                    priority_ink(look, task.priority),
-                    color(p.control_bg_hover),
-                );
-            }
-            due_chip(ui, look, task);
-            plan_chips(ui, main, look, task);
-            if let Some(c) = content {
-                if !c.checklist.is_empty() {
-                    let done = c.checklist.iter().filter(|i| i.done).count();
-                    icon(ui, "check", 12.0, color(p.text_secondary));
-                    muted(ui, look, &format!("{done}/{}", c.checklist.len()));
-                }
-            }
-            if let Some(c) = content {
-                if c.recurrence.is_some() {
-                    icon(ui, "repeat", 12.0, color(p.text_secondary));
-                }
-                if !c.attachments.is_empty() {
-                    icon(ui, "attach", 12.0, color(p.text_secondary));
-                    muted(ui, look, &c.attachments.len().to_string());
-                }
-            }
-            if task.comment_count > 0 {
-                icon(ui, "comment", 12.0, color(p.text_secondary));
-                muted(ui, look, &task.comment_count.to_string());
-            }
-            if let Some(user) = task.assignee_id {
+        ui.horizontal_top(|ui| {
+            let assignee = task.assignee_id;
+            let kept = if assignee.is_some() { 26.0 } else { 0.0 };
+            let width = (ui.available_width() - kept).max(0.0);
+            ui.vertical(|ui| {
+                ui.set_width(width);
+                ui.horizontal_wrapped(|ui| card_facts(ui, main, look, task));
+            });
+            if let Some(user) = assignee {
                 let name = main.model.name_of(user).unwrap_or("?");
                 avatar(ui, look, user.0, name, 20.0, None);
             }
@@ -970,6 +853,39 @@ fn card(
     }
     if response.hovered() && main.drag.is_none() {
         ui.ctx().set_cursor_icon(egui::CursorIcon::PointingHand);
+    }
+}
+
+/// The last row of a card: its dates and counts.
+fn card_facts(ui: &mut Ui, main: &Main, look: &Look, task: &Task) {
+    let p = &look.palette;
+    due_chip(ui, look, task);
+    if main.model.is_blocked(task.id) {
+        chip(
+            ui,
+            tr("Blocked"),
+            color(p.status_warning_fg),
+            color(p.status_warning_bg),
+        );
+    }
+    let content = main.model.task_text.get(&task.id);
+    if let Some(points) = content.and_then(|c| c.estimate) {
+        muted(ui, look, &trf("{} pt", &[&points.to_string()]));
+    }
+    if let Some(c) = content {
+        if !c.checklist.is_empty() {
+            let done = c.checklist.iter().filter(|i| i.done).count();
+            fact(ui, look, "check", &format!("{done}/{}", c.checklist.len()));
+        }
+        if c.recurrence.is_some() {
+            icon(ui, "repeat", 12.0, color(p.text_secondary));
+        }
+        if !c.attachments.is_empty() {
+            fact(ui, look, "attach", &c.attachments.len().to_string());
+        }
+    }
+    if task.comment_count > 0 {
+        fact(ui, look, "comment", &task.comment_count.to_string());
     }
 }
 
@@ -1240,7 +1156,13 @@ fn activity_view(ui: &mut Ui, main: &Main, look: &Look, id: ProjectId, actions: 
         });
 }
 
-fn activity_row(ui: &mut Ui, main: &Main, look: &Look, a: &Activity, actions: &mut Vec<Action>) {
+pub(crate) fn activity_row(
+    ui: &mut Ui,
+    main: &Main,
+    look: &Look,
+    a: &Activity,
+    actions: &mut Vec<Action>,
+) {
     let p = &look.palette;
     ui.horizontal(|ui| {
         let who = a

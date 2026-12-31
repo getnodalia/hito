@@ -52,7 +52,8 @@ separate security mode, never a hidden one; it has not been designed.
 | Board with drag and drop | Linear, Trello | 3 | `tests/mvp.rs` (move), desktop | No WIP limits, no swimlanes | WIP limits |
 | List with grouping, sorting, filters | Linear | 3 | desktop | Filters not saved or shared | Saved and shared views |
 | Timeline (Gantt) with dependency arrows | MS Project, Jira | 2 | desktop timeline | No critical path, baselines, resources or leveling; dates are not working-day aware | Planning engine with a proven critical path (P2) |
-| Calendar, workload, roadmap, portfolio, executive dashboards | ClickUp | 0 | none | | |
+| Cross-project overview: project health, due soon, upcoming milestones, open tasks per person; agenda by date | Asana, ClickUp | 2 | desktop `summary.rs` tests | Computed on this device from the first 40 active projects; nothing to configure or share | Saved dashboards |
+| Calendar grid, roadmap, portfolio, executive dashboards | ClickUp | 0 | none | | |
 | Insights: open, overdue, blocked, burndown (30 days), throughput with forecast, workload | Jira | 2 | `hito_core::progress`, desktop | No velocity, cumulative flow, lead or cycle time | Flow metrics (no per-person activity ranking, by design) |
 | Command palette, keyboard use | Linear | 2 | desktop (Ctrl+K) | Not every action is reachable | |
 
@@ -110,5 +111,6 @@ are not watched on real desktops). Web, Android, iOS: level 0.
 
 ## Revision history
 
+- Revision 3 (2026-12-31): Home and Agenda across projects.
 - Revision 2 (2026-12-09): TOTP two-step verification landed; account deletion now removes the second factor.
 - Revision 1 (2026-12-09): first audit.

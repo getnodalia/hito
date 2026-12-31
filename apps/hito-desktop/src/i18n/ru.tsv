@@ -15,6 +15,7 @@ About Hito	О Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Акцент, шрифты, значки и кнопки окна берутся из языка дизайна Nodalia.
 Account	Учетная запись
 Acme Inc.	Acme Inc.
+Active	Активные
 Active projects	Активные проекты
 Activity	Активность
 Add a blocker	Добавить блокировку
@@ -26,9 +27,11 @@ Add task	Добавить задачу
 Add webhook	Добавить вебхук
 Address	Адрес
 Admin	Администратор
+Agenda	Повестка
 Agree on the first goals	Согласуйте первые цели
 Agree on the goals and the date	Согласуйте цели и срок
 Agree on what the role needs	Согласуйте, что нужно роли
+All	Все
 An empty board.	Пустая доска.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Устройство другого участника откроет их, как только будет в сети. До этого здесь ничего нельзя прочитать или изменить.
 Any assignee	Любой исполнитель
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Назначьте владельца каждой цели
 Assignee	Исполнитель
 At least 10 characters.	Не менее 10 символов.
+At risk	Под угрозой
 At {} tasks a week, the {} open ones are done around {}.	При {} задачах в неделю открытые {} будут закрыты примерно к {}.
 Attach files	Прикрепить файлы
 Attachments ({})	Вложения ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Соединение потеряно. Повт�
 Display name	Отображаемое имя
 Does not repeat	Не повторяется
 Done	Готово
-Done across projects	Готово во всех проектах
 Done this week	Готово на этой неделе
 Drop what is not working	Уберите то, что не работает
 Due date	Срок
 Due soon	Скоро срок
+Due this week: {}	Срок на этой неделе: {}
 Edit milestone	Изменить веху
 Encrypting and uploading…	Шифрование и загрузка…
 Encryption failed: {}	Ошибка шифрования: {}
@@ -146,6 +150,7 @@ Every (in {})	Каждые (через {})
 Every day	Каждый день
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Все устройства здесь поддерживают постквантовое шифрование, но этот проект всё ещё использует классическое.
 Every month	Каждый месяц
+Every open task has someone.	У каждой открытой задачи есть исполнитель.
 Every project	Все проекты
 Every week	Каждую неделю
 Every weekday	Каждый рабочий день
@@ -154,6 +159,7 @@ Everything	Всё
 Everything assigned to you, in every project.	Всё, назначенное вам, во всех проектах.
 Feb	февр.
 File	Файл
+Filter	Фильтр
 Filter tasks	Фильтровать задачи
 Filter tasks by title or label	Фильтровать задачи по названию или метке
 Final changes	Финальные правки
@@ -162,6 +168,7 @@ First month	Первый месяц
 First week	Первая неделя
 From the job post to the first day.	От описания вакансии до первого дня.
 From the kickoff to the handover.	От старта до передачи.
+General	Общие
 Go to	Перейти к
 Goals	Цели
 Goals, work and review for three months.	Цели, работа и проверка на три месяца.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Провести собеседования
 Hold the one-month check-in	Провести проверку через месяц
 Home	Главная
+How Hito looks on this computer.	Как выглядит Hito на этом компьютере.
 How many people may use it	Сколько человек может пользоваться
+How other services read and hear about your projects.	Как другие сервисы читают ваши проекты и получают уведомления.
 Idea	Идея
 Idea, production and the weeks it runs.	Идея, производство и недели работы над ней.
 In progress	В работе
@@ -238,6 +247,7 @@ Milestone changed	Веха изменена
 Milestone deleted	Веха удалена
 Milestone reached	Веха достигнута
 Milestones	Вехи
+Milestones and tasks of every project, by date.	Вехи и задачи всех проектов по датам.
 Milestones mark the points that matter: a delivery, a launch, a review.	Вехи отмечают важные точки: поставку, запуск, проверку.
 Minimize	Свернуть
 Months	Месяцы
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Далее: «{}» на доске.
 Next: “{}”, due {}.	Далее: «{}», срок {}.
 No date	Без даты
 No milestone	Нет вехи
+No milestone with a date is waiting.	Нет вех с датой в ожидании.
 No projects yet.	Проектов пока нет.
 No projects yet. Create the first one with +.	Проектов пока нет. Создайте первый кнопкой +.
 No projects yet. Start one from a template above.	Проектов пока нет. Начните с шаблона выше.
@@ -263,10 +274,12 @@ Nobody	Никого
 Nodalia	Nodalia
 Normal	Обычный
 Nothing assigned to you is open. Well done.	Ничего из назначенного вам не открыто. Отлично.
+Nothing has a date yet.	Пока ни у чего нет даты.
 Nothing has happened here yet.	Здесь пока ничего не происходило.
+Nothing is due in the next two weeks.	В ближайшие две недели ничего не истекает.
 Nothing is open.	Ничего не открыто.
+Nothing is overdue.	Ничего не просрочено.
 Nothing matches.	Ничего не подходит.
-Nothing of yours is due in the next seven days.	В ближайшие семь дней ничего из ваших дел не просрочивается.
 Nothing was finished in these weeks, so there is no pace to forecast from.	За эти недели ничего не завершено, поэтому темп не из чего прогнозировать.
 Notifications	Уведомления
 Notifications are not available on this desktop.	Уведомления недоступны на этом компьютере.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Уведомлени�
 Nov	нояб.
 Now	Сейчас
 Oct	окт.
-Of yours, overdue	Ваши, просроченные
 Offer	Предложение
+On track	По плану
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Включено. Вход требует код из приложения-аутентификатора. Осталось кодов восстановления: {}.
 Onboarding	Знакомство
 Only owners and admins can rename the workspace.	Переименовать рабочее пространство могут только владельцы и администраторы.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Регистрироваться м
 Only the workspace's owners and admins manage webhooks.	Вебхуками управляют только владельцы и администраторы рабочего пространства.
 Open tasks	Открытые задачи
 Open tasks for you	Ваши открытые задачи
+Open tasks nobody has, in every project.	Открытые задачи без исполнителя во всех проектах.
+Open tasks past their date, in every project.	Открытые задачи с истёкшим сроком во всех проектах.
 Open tasks, last 30 days	Открытые задачи за последние 30 дней
 Open the role	Открыть роль
 Order the catering	Заказать кейтеринг
 Other devices	Другие устройства
 Overdue	Просрочено
-Overdue in the workspace	Просрочено в рабочем пространстве
+Overdue: {}	Просрочено: {}
 Overview	Обзор
 Owner	Владелец
 Panels and lists change at once, with no animation.	Панели и списки меняются сразу, без анимации.
@@ -311,6 +326,7 @@ Priority	Приоритет
 Privacy	Конфиденциальность
 Product launch	Запуск продукта
 Production	Продакшн
+Profile and security	Профиль и безопасность
 Progress	Прогресс
 Progress review	Проверка прогресса
 Project	Проект
@@ -348,11 +364,13 @@ Save	Сохранить
 Save file	Сохранить файл
 Save name	Сохранить название
 Save the open task	Сохранить открытую задачу
+Saved views	Сохранённые виды
 Saved {}.	Сохранено: {}.
 Saving…	Сохранение…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Отсканируйте этот код приложением-аутентификатором (любым, поддерживающим TOTP) или введите ключ. Затем введите шесть цифр, которые он покажет.
 Schedule the posts	Запланировать публикации
 Screen the applications	Отобрать заявки
+See all	Смотреть всё
 Send	Отправить
 Send the invitations	Разослать приглашения
 Send the invoice	Отправить счёт
@@ -363,12 +381,14 @@ Sep	сент.
 Server	Сервер
 Set the budget	Задать бюджет
 Set up the room	Подготовьте комнату
+Settings	Настройки
 Share it with the team	Поделитесь с командой
 Show older activity	Показать более раннюю активность
 Sign in	Войти
 Sign in to Hito	Войти в Hito
 Sign out everywhere else. This device stays signed in.	Выйти везде, кроме этого устройства. Это устройство останется в системе.
 Sign out other devices	Выйти на других устройствах
+Sign-in	Вход
 Signed in as @{}.	Вход выполнен как @{}.
 Signed out of your other devices.	Вы вышли на других устройствах.
 Signed out. Sign in again.	Вы вышли из системы. Войдите снова.
@@ -401,6 +421,7 @@ Tasks	Задачи
 Tasks done per week	Выполненные задачи за неделю
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Задачи с датой начала или срока отображаются здесь полосками. Укажите даты в панели задачи.
 Tasks, milestones and progress for your company, on a server you run yourself.	Задачи, вехи и прогресс вашей компании на сервере, которым вы управляете сами.
+Team workload	Загрузка команды
 Test it on a phone	Проверьте на телефоне
 Test with five customers	Проверьте на пяти клиентах
 Thank the guests	Поблагодарите гостей
@@ -419,6 +440,7 @@ The desktop's own	Системный
 The display name	Отображаемое имя
 The label	Метка
 The labels	Метки
+The language of the interface, and how times and dates are written.	Язык интерфейса и запись времени и дат.
 The milestone name	Название вехи
 The old recovery codes stop working. Enter a code from your authenticator app.	Старые коды восстановления перестанут работать. Введите код из приложения-аутентификатора.
 The password	Пароль
@@ -436,11 +458,13 @@ The title	Заголовок
 The token name	Название токена
 The username	Имя пользователя
 The workspace name	Название рабочего пространства
+The workspace's name and the people in it.	Название рабочего пространства и его участники.
 Theme	Тема
 They join as	Присоединяются как
 This account uses two-step verification.	У этой учетной записи включена двухэтапная проверка.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Этот адрес использует http: пароли и всё, что видит сервер, передаются без шифрования. Используйте его только на своём компьютере или в своей сети.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Это нельзя отменить. Если вы единственный владелец рабочего пространства, сначала передайте его или удалите.
+This computer	Этот компьютер
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	У этого устройства пока нет ключей этого проекта. Они придут, когда коллега с доступом откроет Hito.
 This server does not accept new accounts.	Этот сервер не принимает новые учетные записи.
 This server stopped accepting post-quantum keys it accepted before.	Этот сервер перестал принимать постквантовые ключи, которые принимал раньше.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Введите имя пользовател
 Type “{}” to confirm	Введите «{}» для подтверждения
 Unassigned	Не назначено
 Unsaved changes	Несохранённые изменения
+Upcoming milestones	Ближайшие вехи
 Urgent	Срочно
 Use a recovery code	Использовать код восстановления
 Use the authenticator app	Использовать приложение-аутентификатор
@@ -480,16 +505,20 @@ Website	Сайт
 Website redesign	Новый дизайн сайта
 Website relaunch	Повторный запуск сайта
 Weeks	Недели
+What happened lately in every project.	Что недавно происходило во всех проектах.
 What needs doing	Что нужно сделать
 What reaching it means (optional)	Что значит достижение (необязательно)
 What this project is for (optional)	Для чего этот проект (необязательно)
+What you see when Hito opens.	Что вы видите при открытии Hito.
 When a task is assigned to me	Когда задача назначена мне
 When it is off, the session ends when the app closes.	Если выключено, сеанс завершится при закрытии приложения.
+When this computer tells you about your work.	Когда этот компьютер сообщает о вашей работе.
 Where tasks stand	Где стоят задачи
 Window	Окно
 Window buttons	Кнопки окна
 Without it, anyone with your password can sign in.	Без него любой, кто знает ваш пароль, сможет войти.
 Workload	Нагрузка
+Workspace	Рабочее пространство
 Workspace renamed.	Рабочее пространство переименовано.
 Workspace settings	Настройки рабочего пространства
 Workspaces	Рабочие пространства
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Укажите оценку целым ч�
 You are not allowed to do that.	Вам нельзя этого делать.
 You are the only owner. Make someone else an owner, or delete the workspace.	Вы единственный владелец. Назначьте другого владельца или удалите рабочее пространство.
 You lose access to its projects. Someone has to invite you again.	Вы потеряете доступ к его проектам. Кому-то придётся пригласить вас снова.
+Your account	Ваша учётная запись
 Your account was deleted.	Ваша учетная запись удалена.
+Your name, password, second factor and devices.	Имя, пароль, второй фактор и устройства.
 Your session ended. Sign in again.	Ваш сеанс завершился. Войдите снова.
+Your session on this computer.	Ваш сеанс на этом компьютере.
 a key package belongs to another device	пакет ключей принадлежит другому устройству
 a key package is too large	пакет ключей слишком большой
 a limit was reached; delete something first	достигнут предел; сначала что-нибудь удалите
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} переместил(а) задачу
 {} of {} done	{} из {} готово
 {} of {} tasks done	{} из {} задач выполнено
-{} overdue	{} просрочено
 {} pt	{} пт
 {} reopened a task	{} снова открыл(а) задачу
 {} · up to {} people · until {}	{} · до {} человек · до {}

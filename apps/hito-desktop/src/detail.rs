@@ -15,12 +15,19 @@ use crate::app::{Action, Main};
 use crate::dates;
 use crate::dialogs::{area, assignees, field, label, milestones, pick, priorities, statuses};
 use crate::i18n::{tr, trf};
-use crate::pages::sealed_title;
-use crate::widgets::{avatar, icon, icon_button, progress_bar};
+use crate::pages::{sealed_title, status_name};
+use crate::widgets::{avatar, chip, icon, icon_button, progress_bar, status_colors};
+
+/// The height kept at the foot of the panel for saving what has been changed.
+const FOOT: f32 = 52.0;
 
 pub fn show(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>) {
-    let inner = ui.max_rect().shrink2(egui::vec2(16.0, 12.0));
+    let mut inner = ui.max_rect().shrink2(egui::vec2(16.0, 12.0));
+    // Room for the floating scroll bar beside the fields.
+    inner.max.x -= 8.0;
     ui.scope_builder(egui::UiBuilder::new().max_rect(inner), |ui| {
+        // The floating scroll bar goes in that room, not over the comments.
+        ui.spacing_mut().scroll.bar_outer_margin = -8.0;
         panel(ui, main, look, actions)
     });
 }
@@ -39,13 +46,22 @@ fn panel(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>) {
         .as_ref()
         .is_some_and(|e| e.readable && main.can_edit(e.project));
 
+    let status = main.editor.as_ref().map(|e| e.status);
     ui.horizontal(|ui| {
-        ui.label(
-            RichText::new(tr("Task"))
-                .size(font_size::SMALL)
-                .strong()
-                .color(color(p.text_secondary)),
-        );
+        match status {
+            Some(status) if editable => {
+                let (ink, fill) = status_colors(look, status);
+                chip(ui, status_name(status), ink, fill);
+            }
+            _ => {
+                ui.label(
+                    RichText::new(tr("Task"))
+                        .size(font_size::SMALL)
+                        .strong()
+                        .color(color(p.text_secondary)),
+                );
+            }
+        }
         crate::widgets::trailing(ui, |ui| {
             if icon_button(ui, look, "close", tr("Close"), false).clicked() {
                 actions.push(Action::CloseTask);
@@ -57,14 +73,49 @@ fn panel(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>) {
     });
     ui.add_space(4.0);
 
+    let unsaved = editable && main.editor.as_ref().is_some_and(|e| e.dirty || e.saving);
+    let height = (ui.available_height() - if unsaved { FOOT } else { 0.0 }).max(0.0);
     egui::ScrollArea::vertical()
         .id_salt("task-detail")
         .auto_shrink([false, false])
+        .max_height(height)
         .show(ui, |ui| {
             fields(ui, main, look, editable, actions);
             ui.add_space(16.0);
             comments(ui, main, look, actions);
         });
+    if unsaved {
+        save_row(ui, main, look, actions);
+    }
+    if editable && ui.input(|i| i.modifiers.command && i.key_pressed(egui::Key::S)) {
+        actions.push(Action::SaveTask);
+    }
+}
+
+/// Save what was changed; it stays at the foot of the panel while there is something to save.
+fn save_row(ui: &mut Ui, main: &Main, look: &Look, actions: &mut Vec<Action>) {
+    let Some(editor) = main.editor.as_ref() else {
+        return;
+    };
+    ui.separator();
+    ui.horizontal(|ui| {
+        let ok = editor.dirty && !editor.saving && !editor.title.trim().is_empty();
+        let text = if editor.saving {
+            tr("Saving…")
+        } else {
+            tr("Save")
+        };
+        if cr::primary_button(ui, look, text, ok).clicked() {
+            actions.push(Action::SaveTask);
+        }
+        if !editor.saving {
+            ui.label(
+                RichText::new(tr("Unsaved changes"))
+                    .size(font_size::SMALL)
+                    .color(color(look.palette.text_secondary)),
+            );
+        }
+    });
 }
 
 fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &mut Vec<Action>) {
@@ -101,54 +152,44 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
     let before = editor.clone();
 
     ui.add_enabled_ui(editable, |ui| {
-        cr::field_frame(look)
-            .inner_margin(egui::Margin::symmetric(8, 6))
-            .show(ui, |ui| {
-                ui.add(
-                    egui::TextEdit::multiline(&mut editor.title)
-                        .frame(egui::Frame::NONE)
-                        .font(egui::FontId::proportional(font_size::TITLE))
-                        .desired_rows(1)
-                        .desired_width(ui.available_width()),
+        ui.add(
+            egui::TextEdit::multiline(&mut editor.title)
+                .frame(egui::Frame::NONE)
+                .font(egui::FontId::new(font_size::TITLE, look.strong.clone()))
+                .desired_rows(1)
+                .desired_width(ui.available_width()),
+        );
+        ui.separator();
+        ui.scope(|ui| {
+            ui.spacing_mut().item_spacing.y = 6.0;
+            prop(ui, look, tr("Status"), |ui| {
+                pick(ui, "task-status", &mut editor.status, &statuses());
+            });
+            prop(ui, look, tr("Priority"), |ui| {
+                pick(ui, "task-priority", &mut editor.priority, &priorities());
+            });
+            prop(ui, look, tr("Assignee"), |ui| {
+                pick(ui, "task-assignee", &mut editor.assignee, &assignee_options);
+            });
+            prop(ui, look, tr("Milestone"), |ui| {
+                pick(
+                    ui,
+                    "task-milestone",
+                    &mut editor.milestone,
+                    &milestone_options,
                 );
             });
-
-        ui.add_space(8.0);
-        egui::Frame::NONE
-            .fill(color(p.surface_sunken))
-            .stroke(egui::Stroke::new(1.0, color(p.border_subtle)))
-            .corner_radius(egui::CornerRadius::same(12))
-            .inner_margin(egui::Margin::symmetric(12, 8))
-            .show(ui, |ui| {
-                ui.set_width(ui.available_width());
-                ui.spacing_mut().item_spacing.y = 6.0;
-                prop(ui, look, tr("Status"), |ui| {
-                    pick(ui, "task-status", &mut editor.status, &statuses());
-                });
-                prop(ui, look, tr("Priority"), |ui| {
-                    pick(ui, "task-priority", &mut editor.priority, &priorities());
-                });
-                prop(ui, look, tr("Assignee"), |ui| {
-                    pick(ui, "task-assignee", &mut editor.assignee, &assignee_options);
-                });
-                prop(ui, look, tr("Milestone"), |ui| {
-                    pick(
-                        ui,
-                        "task-milestone",
-                        &mut editor.milestone,
-                        &milestone_options,
-                    );
-                });
-                prop(ui, look, tr("Start date"), |ui| {
-                    field(ui, look, &mut editor.start, "YYYY-MM-DD", false);
-                });
-                prop(ui, look, tr("Due date"), |ui| {
-                    field(ui, look, &mut editor.due, "YYYY-MM-DD", false);
-                });
-                prop(ui, look, tr("Estimate (points)"), |ui| {
-                    field(ui, look, &mut editor.estimate, "0", false);
-                });
+            prop(ui, look, tr("Start date"), |ui| {
+                field(ui, look, &mut editor.start, "YYYY-MM-DD", false);
             });
+            prop(ui, look, tr("Due date"), |ui| {
+                field(ui, look, &mut editor.due, "YYYY-MM-DD", false);
+            });
+            prop(ui, look, tr("Estimate (points)"), |ui| {
+                field(ui, look, &mut editor.estimate, "0", false);
+            });
+        });
+        ui.separator();
         if dates::parse_date(&editor.due).is_none() || dates::parse_start(&editor.start).is_none() {
             ui.label(
                 RichText::new(tr("Write the date as YYYY-MM-DD."))
@@ -196,15 +237,17 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         for (i, item) in editor.checklist.iter_mut().enumerate() {
             ui.horizontal(|ui| {
                 ui.checkbox(&mut item.done, "");
-                let width = ui.available_width() - 32.0;
-                ui.add(
-                    egui::TextEdit::singleline(&mut item.text)
-                        .frame(egui::Frame::NONE)
-                        .desired_width(width.max(40.0)),
-                );
-                if icon_button(ui, look, "close", tr("Remove"), false).clicked() {
-                    remove = Some(i);
-                }
+                crate::widgets::trailing(ui, |ui| {
+                    if icon_button(ui, look, "close", tr("Remove"), false).clicked() {
+                        remove = Some(i);
+                    }
+                    ui.add(
+                        egui::TextEdit::singleline(&mut item.text)
+                            .frame(egui::Frame::NONE)
+                            .align(egui::Align2::LEFT_CENTER)
+                            .desired_width(ui.available_width()),
+                    );
+                });
             });
         }
         if let Some(i) = remove {
@@ -241,30 +284,6 @@ fn fields(ui: &mut Ui, main: &mut Main, look: &Look, editable: bool, actions: &m
         || editor.attachments != before.attachments;
     if changed {
         editor.dirty = true;
-    }
-    if editable {
-        ui.add_space(12.0);
-        ui.horizontal(|ui| {
-            let ok = editor.dirty && !editor.saving && !editor.title.trim().is_empty();
-            let text = if editor.saving {
-                tr("Saving…")
-            } else {
-                tr("Save")
-            };
-            if cr::primary_button(ui, look, text, ok).clicked() {
-                actions.push(Action::SaveTask);
-            }
-            if editor.dirty && !editor.saving {
-                ui.label(
-                    RichText::new(tr("Unsaved changes"))
-                        .size(font_size::SMALL)
-                        .color(color(p.text_secondary)),
-                );
-            }
-        });
-        if ui.input(|i| i.modifiers.command && i.key_pressed(egui::Key::S)) {
-            actions.push(Action::SaveTask);
-        }
     }
 }
 
@@ -401,37 +420,49 @@ fn comments(ui: &mut Ui, main: &mut Main, look: &Look, actions: &mut Vec<Action>
     let role = main.role_in(project);
     let me = main.model.me.id;
     for c in &list {
-        ui.horizontal(|ui| {
+        ui.horizontal_top(|ui| {
             avatar(ui, look, c.author.id.0, &c.author.display_name, 24.0, None);
-            ui.label(
-                RichText::new(&c.author.display_name)
-                    .strong()
-                    .color(color(p.text_primary)),
-            );
-            ui.label(
-                RichText::new(dates::when(c.created_at))
-                    .size(font_size::SMALL)
-                    .color(color(p.text_secondary)),
-            );
-            if role.is_some_and(|r| can_delete_comment(me, c.author.id, r)) {
-                crate::widgets::trailing(ui, |ui| {
-                    if icon_button(ui, look, "delete", tr("Delete comment"), false).clicked() {
-                        actions.push(Action::DeleteComment(c.id));
-                    }
+            egui::Frame::NONE
+                .fill(color(p.surface_sunken))
+                .corner_radius(egui::CornerRadius::same(10))
+                .inner_margin(egui::Margin::symmetric(10, 6))
+                .show(ui, |ui| {
+                    ui.vertical(|ui| {
+                        ui.set_width(ui.available_width());
+                        ui.horizontal(|ui| {
+                            ui.label(
+                                RichText::new(&c.author.display_name)
+                                    .strong()
+                                    .color(color(p.text_primary)),
+                            );
+                            ui.label(
+                                RichText::new(dates::when(c.created_at))
+                                    .size(font_size::SMALL)
+                                    .color(color(p.text_secondary)),
+                            );
+                            if role.is_some_and(|r| can_delete_comment(me, c.author.id, r)) {
+                                crate::widgets::trailing(ui, |ui| {
+                                    let label = tr("Delete comment");
+                                    if icon_button(ui, look, "delete", label, false).clicked() {
+                                        actions.push(Action::DeleteComment(c.id));
+                                    }
+                                });
+                            }
+                        });
+                        let text = main.model.comment_text.get(&c.id);
+                        let ink = if text.is_some() {
+                            p.text_primary
+                        } else {
+                            p.text_tertiary
+                        };
+                        ui.label(
+                            RichText::new(text.map(String::as_str).unwrap_or(sealed_title()))
+                                .color(color(ink)),
+                        );
+                    });
                 });
-            }
         });
-        let text = main.model.comment_text.get(&c.id);
-        ui.label(
-            RichText::new(text.map(String::as_str).unwrap_or(sealed_title())).color(color(
-                if text.is_some() {
-                    p.text_primary
-                } else {
-                    p.text_tertiary
-                },
-            )),
-        );
-        ui.add_space(8.0);
+        ui.add_space(4.0);
     }
     let archived = main.model.project(project).is_some_and(|p| p.archived);
     let guest_added = main
