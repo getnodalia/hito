@@ -15,6 +15,7 @@ About Hito	Hito 정보
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	강조색, 서체, 아이콘, 창 컨트롤은 Nodalia Design Language에서 가져왔어요.
 Account	계정
 Acme Inc.	Acme Inc.
+Active	활성
 Active projects	진행 중인 프로젝트
 Activity	활동
 Add a blocker	차단 요인 추가
@@ -26,9 +27,11 @@ Add task	작업 추가
 Add webhook	웹훅 추가
 Address	주소
 Admin	관리자
+Agenda	일정
 Agree on the first goals	첫 목표에 합의하기
 Agree on the goals and the date	목표와 날짜에 합의하기
 Agree on what the role needs	이 역할에 필요한 것에 합의하기
+All	전체
 An empty board.	빈 보드예요.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	다른 멤버의 기기가 온라인이 되면 바로 공유돼요. 그전까지는 여기 있는 내용을 읽거나 바꿀 수 없어요.
 Any assignee	모든 담당자
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	각 목표에 소유자 지정하기
 Assignee	담당자
 At least 10 characters.	10자 이상이어야 해요.
+At risk	위험
 At {} tasks a week, the {} open ones are done around {}.	주당 작업 {}개를 처리하면, 열려 있는 {}개는 {} 무렵 끝나요.
 Attach files	파일 첨부
 Attachments ({})	첨부 파일 ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	연결이 끊겼어요. {}초 후 다시 시도�
 Display name	표시 이름
 Does not repeat	반복 안 함
 Done	완료
-Done across projects	프로젝트 전체에서 완료
 Done this week	이번 주 완료
 Drop what is not working	효과 없는 것은 그만두기
 Due date	마감일
 Due soon	곧 마감
+Due this week: {}	이번 주 마감: {}
 Edit milestone	마일스톤 편집
 Encrypting and uploading…	암호화하여 업로드하는 중…
 Encryption failed: {}	암호화 실패: {}
@@ -146,6 +150,7 @@ Every (in {})	매 ({} 단위)
 Every day	매일
 Every device here supports post-quantum encryption, but this project still uses the classical one.	여기 있는 모든 기기는 양자내성 암호를 지원하지만, 이 프로젝트는 여전히 기존 방식을 사용해요.
 Every month	매월
+Every open task has someone.	모든 미완료 작업에 담당자가 있습니다.
 Every project	모든 프로젝트
 Every week	매주
 Every weekday	주중 매일
@@ -154,6 +159,7 @@ Everything	전체
 Everything assigned to you, in every project.	모든 프로젝트에서 나에게 할당된 항목.
 Feb	2월
 File	파일
+Filter	필터
 Filter tasks	작업 필터
 Filter tasks by title or label	제목 또는 라벨로 작업 필터링
 Final changes	최종 수정
@@ -162,6 +168,7 @@ First month	첫 달
 First week	첫 주
 From the job post to the first day.	채용 공고부터 첫날까지.
 From the kickoff to the handover.	킥오프부터 인계까지.
+General	일반
 Go to	이동
 Goals	목표
 Goals, work and review for three months.	3개월 동안의 목표, 작업, 검토.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	면접 진행하기
 Hold the one-month check-in	한 달 체크인 진행하기
 Home	홈
+How Hito looks on this computer.	이 컴퓨터에서 Hito가 보이는 방식.
 How many people may use it	사용할 수 있는 사람 수
+How other services read and hear about your projects.	다른 서비스가 프로젝트를 읽고 알림을 받는 방식.
 Idea	아이디어
 Idea, production and the weeks it runs.	아이디어, 제작, 진행 기간(주).
 In progress	진행 중
@@ -238,6 +247,7 @@ Milestone changed	마일스톤 변경됨
 Milestone deleted	마일스톤 삭제됨
 Milestone reached	마일스톤 도달
 Milestones	마일스톤
+Milestones and tasks of every project, by date.	모든 프로젝트의 마일스톤과 작업, 날짜순.
 Milestones mark the points that matter: a delivery, a launch, a review.	마일스톤은 전달, 출시, 검토처럼 중요한 지점을 표시해요.
 Minimize	최소화
 Months	개월
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	다음: “{}”이(가) 보드에 있어요.
 Next: “{}”, due {}.	다음: “{}”, 마감 {}.
 No date	날짜 없음
 No milestone	마일스톤 없음
+No milestone with a date is waiting.	날짜가 있는 대기 중인 마일스톤이 없습니다.
 No projects yet.	아직 프로젝트가 없어요.
 No projects yet. Create the first one with +.	아직 프로젝트가 없어요. +로 첫 프로젝트를 만드세요.
 No projects yet. Start one from a template above.	아직 프로젝트가 없어요. 위의 템플릿으로 시작하세요.
@@ -263,10 +274,12 @@ Nobody	없음
 Nodalia	Nodalia
 Normal	보통
 Nothing assigned to you is open. Well done.	나에게 할당된 열린 항목이 없어요. 잘하셨어요.
+Nothing has a date yet.	아직 날짜가 있는 항목이 없습니다.
 Nothing has happened here yet.	아직 여기서 일어난 일이 없어요.
+Nothing is due in the next two weeks.	앞으로 2주 안에 마감되는 항목이 없습니다.
 Nothing is open.	열린 항목이 없어요.
+Nothing is overdue.	기한이 지난 항목이 없습니다.
 Nothing matches.	일치하는 항목이 없어요.
-Nothing of yours is due in the next seven days.	앞으로 7일 안에 마감되는 항목이 없어요.
 Nothing was finished in these weeks, so there is no pace to forecast from.	이 기간에 완료된 항목이 없어서 예측할 진행 속도가 없어요.
 Notifications	알림
 Notifications are not available on this desktop.	이 데스크톱에서는 알림을 사용할 수 없어요.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	알림에는 작업 �
 Nov	11월
 Now	지금
 Oct	10월
-Of yours, overdue	내 기한 지난 항목
 Offer	제안
+On track	순조로움
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	켜짐. 로그인할 때 인증 앱의 코드를 요구해요. 남은 복구 코드: {}.
 Onboarding	온보딩
 Only owners and admins can rename the workspace.	워크스페이스 이름은 소유자와 관리자만 변경할 수 있어요.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	초대받은 사람만 가입할 �
 Only the workspace's owners and admins manage webhooks.	웹훅은 워크스페이스 소유자와 관리자만 관리해요.
 Open tasks	열린 작업
 Open tasks for you	나의 열린 작업
+Open tasks nobody has, in every project.	모든 프로젝트에서 담당자가 없는 미완료 작업.
+Open tasks past their date, in every project.	모든 프로젝트에서 기한이 지난 미완료 작업.
 Open tasks, last 30 days	열린 작업, 최근 30일
 Open the role	역할 열기
 Order the catering	케이터링 주문하기
 Other devices	다른 기기
 Overdue	기한 지남
-Overdue in the workspace	워크스페이스의 기한 지남
+Overdue: {}	기한 초과: {}
 Overview	개요
 Owner	소유자
 Panels and lists change at once, with no animation.	패널과 목록은 애니메이션 없이 바로 바뀌어요.
@@ -311,6 +326,7 @@ Priority	우선순위
 Privacy	개인정보 보호
 Product launch	제품 출시
 Production	프로덕션
+Profile and security	프로필 및 보안
 Progress	진행률
 Progress review	진행 검토
 Project	프로젝트
@@ -348,11 +364,13 @@ Save	저장
 Save file	파일 저장
 Save name	이름 저장
 Save the open task	열린 작업 저장하기
+Saved views	저장한 보기
 Saved {}.	{} 저장됨.
 Saving…	저장 중…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	인증 앱(TOTP를 지원하는 앱이면 무엇이든)으로 이 코드를 스캔하거나 키를 입력하세요. 그런 다음 표시된 6자리 숫자를 입력하세요.
 Schedule the posts	게시물 예약하기
 Screen the applications	지원서 심사하기
+See all	모두 보기
 Send	보내기
 Send the invitations	초대장 보내기
 Send the invoice	청구서 보내기
@@ -363,12 +381,14 @@ Sep	9월
 Server	서버
 Set the budget	예산 설정하기
 Set up the room	공간 준비하기
+Settings	설정
 Share it with the team	팀과 공유하기
 Show older activity	이전 활동 보기
 Sign in	로그인
 Sign in to Hito	Hito에 로그인
 Sign out everywhere else. This device stays signed in.	다른 모든 곳에서 로그아웃해요. 이 기기는 로그인 상태를 유지해요.
 Sign out other devices	다른 기기에서 로그아웃
+Sign-in	로그인
 Signed in as @{}.	@{}(으)로 로그인됨.
 Signed out of your other devices.	다른 기기에서 로그아웃했어요.
 Signed out. Sign in again.	로그아웃했어요. 다시 로그인하세요.
@@ -401,6 +421,7 @@ Tasks	작업
 Tasks done per week	주당 완료된 작업
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	시작일이나 마감일이 있는 작업은 여기에 막대로 표시돼요. 작업 패널에서 날짜를 지정하세요.
 Tasks, milestones and progress for your company, on a server you run yourself.	직접 운영하는 서버에 있는 회사의 작업, 마일스톤, 진행률.
+Team workload	팀 업무량
 Test it on a phone	휴대폰에서 테스트하기
 Test with five customers	고객 5명과 테스트하기
 Thank the guests	게스트에게 감사 인사하기
@@ -419,6 +440,7 @@ The desktop's own	데스크톱 기본 설정
 The display name	표시 이름
 The label	라벨
 The labels	라벨
+The language of the interface, and how times and dates are written.	인터페이스 언어와 시간·날짜 표기 방식.
 The milestone name	마일스톤 이름
 The old recovery codes stop working. Enter a code from your authenticator app.	이전 복구 코드는 더 이상 사용할 수 없어요. 인증 앱의 코드를 입력하세요.
 The password	비밀번호
@@ -436,11 +458,13 @@ The title	제목
 The token name	토큰 이름
 The username	사용자 이름
 The workspace name	워크스페이스 이름
+The workspace's name and the people in it.	작업 공간의 이름과 구성원.
 Theme	테마
 They join as	참여 역할
 This account uses two-step verification.	이 계정은 2단계 인증을 사용해요.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	이 주소는 http를 사용하므로 비밀번호와 서버가 받는 모든 내용이 암호화되지 않은 채 전송돼요. 내 컴퓨터나 내 네트워크에서만 사용하세요.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	이 작업은 되돌릴 수 없어요. 워크스페이스의 유일한 소유자라면 먼저 소유권을 넘기거나 삭제하세요.
+This computer	이 컴퓨터
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	이 기기에는 아직 이 프로젝트의 키가 없어요. 접근 권한이 있는 팀원이 Hito를 열면 키가 전달돼요.
 This server does not accept new accounts.	이 서버는 새 계정을 받지 않아요.
 This server stopped accepting post-quantum keys it accepted before.	이 서버는 이전에 받던 양자내성 키를 더 이상 받지 않아요.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	확인하려면 사용자 이름(@{})을 입
 Type “{}” to confirm	확인하려면 “{}”을(를) 입력하세요
 Unassigned	담당자 없음
 Unsaved changes	저장되지 않은 변경 사항
+Upcoming milestones	다가오는 마일스톤
 Urgent	긴급
 Use a recovery code	복구 코드 사용
 Use the authenticator app	인증 앱 사용
@@ -480,16 +505,20 @@ Website	웹사이트
 Website redesign	웹사이트 리디자인
 Website relaunch	웹사이트 재출시
 Weeks	주
+What happened lately in every project.	모든 프로젝트의 최근 소식.
 What needs doing	해야 할 일
 What reaching it means (optional)	도달했다는 의미(선택)
 What this project is for (optional)	이 프로젝트의 목적(선택)
+What you see when Hito opens.	Hito를 열 때 보이는 화면.
 When a task is assigned to me	작업이 나에게 할당되면
 When it is off, the session ends when the app closes.	끄면 앱을 닫을 때 세션이 끝나요.
+When this computer tells you about your work.	이 컴퓨터가 업무를 알려 주는 때.
 Where tasks stand	작업 진행 상황
 Window	창
 Window buttons	창 버튼
 Without it, anyone with your password can sign in.	없으면 비밀번호를 아는 누구나 로그인할 수 있어요.
 Workload	업무량
+Workspace	작업 공간
 Workspace renamed.	워크스페이스 이름을 변경했어요.
 Workspace settings	워크스페이스 설정
 Workspaces	워크스페이스
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	예상 작업량을 정수로 입력하세
 You are not allowed to do that.	그 작업은 허용되지 않아요.
 You are the only owner. Make someone else an owner, or delete the workspace.	유일한 소유자예요. 다른 사람을 소유자로 지정하거나 워크스페이스를 삭제하세요.
 You lose access to its projects. Someone has to invite you again.	그 프로젝트에 대한 접근 권한을 잃어요. 누군가 다시 초대해야 해요.
+Your account	내 계정
 Your account was deleted.	계정이 삭제되었어요.
+Your name, password, second factor and devices.	이름, 비밀번호, 2단계 인증 및 기기.
 Your session ended. Sign in again.	세션이 종료되었어요. 다시 로그인하세요.
+Your session on this computer.	이 컴퓨터의 세션.
 a key package belongs to another device	키 패키지가 다른 기기의 것이에요
 a key package is too large	키 패키지가 너무 커요
 a limit was reached; delete something first	한도에 도달했어요. 먼저 무언가를 삭제하세요
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{}님이 작업을 이동했어요
 {} of {} done	{}/{} 완료
 {} of {} tasks done	{}/{} 작업 완료
-{} overdue	기한 지남 {}개
 {} pt	{} pt
 {} reopened a task	{}님이 작업을 다시 열었어요
 {} · up to {} people · until {}	{} · 최대 {}명 · {}까지

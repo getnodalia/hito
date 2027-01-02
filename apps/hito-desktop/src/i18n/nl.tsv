@@ -15,6 +15,7 @@ About Hito	Over Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accent, lettertypen, pictogrammen en vensterbediening komen uit de Nodalia Design Language.
 Account	Account
 Acme Inc.	Acme Inc.
+Active	Actief
 Active projects	Actieve projecten
 Activity	Activiteit
 Add a blocker	Een blokkade toevoegen
@@ -26,9 +27,11 @@ Add task	Taak toevoegen
 Add webhook	Webhook toevoegen
 Address	Adres
 Admin	Beheerder
+Agenda	Agenda
 Agree on the first goals	Afspreken wat de eerste doelen zijn
 Agree on the goals and the date	Afspreken welke doelen en welke datum gelden
 Agree on what the role needs	Afspreken wat de rol nodig heeft
+All	Alle
 An empty board.	Een leeg bord.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Het apparaat van een ander lid deelt ze zodra het online is. Tot die tijd kan hier niets worden gelezen of gewijzigd.
 Any assignee	Elke toegewezene
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Wijs aan elk doel een eigenaar toe
 Assignee	Toegewezene
 At least 10 characters.	Minstens 10 tekens.
+At risk	Risico
 At {} tasks a week, the {} open ones are done around {}.	Bij {} taken per week zijn de {} open taken rond {} af.
 Attach files	Bestanden bijvoegen
 Attachments ({})	Bijlagen ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Verbroken. Nieuwe poging over {} s.
 Display name	Weergavenaam
 Does not repeat	Herhaalt zich niet
 Done	Klaar
-Done across projects	Klaar in alle projecten
 Done this week	Deze week klaar
 Drop what is not working	Laat los wat niet werkt
 Due date	Vervaldatum
 Due soon	Binnenkort verlopen
+Due this week: {}	Deze week te doen: {}
 Edit milestone	Mijlpaal bewerken
 Encrypting and uploading…	Versleutelen en uploaden…
 Encryption failed: {}	Versleutelen mislukt: {}
@@ -146,6 +150,7 @@ Every (in {})	Elke (in {})
 Every day	Elke dag
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Elk apparaat hier ondersteunt post-quantumversleuteling, maar dit project gebruikt nog de klassieke versleuteling.
 Every month	Elke maand
+Every open task has someone.	Elke open taak heeft iemand.
 Every project	Elk project
 Every week	Elke week
 Every weekday	Elke weekdag
@@ -154,6 +159,7 @@ Everything	Alles
 Everything assigned to you, in every project.	Alles wat aan jou is toegewezen, in elk project.
 Feb	feb
 File	Bestand
+Filter	Filteren
 Filter tasks	Taken filteren
 Filter tasks by title or label	Taken filteren op titel of label
 Final changes	Laatste wijzigingen
@@ -162,6 +168,7 @@ First month	Eerste maand
 First week	Eerste week
 From the job post to the first day.	Van de vacaturetekst tot de eerste dag.
 From the kickoff to the handover.	Van de aftrap tot de overdracht.
+General	Algemeen
 Go to	Ga naar
 Goals	Doelen
 Goals, work and review for three months.	Doelen, werk en evaluatie voor drie maanden.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	De gesprekken voeren
 Hold the one-month check-in	De check-in na één maand houden
 Home	Start
+How Hito looks on this computer.	Hoe Hito eruitziet op deze computer.
 How many people may use it	Hoeveel mensen het mogen gebruiken
+How other services read and hear about your projects.	Hoe andere diensten je projecten lezen en er meldingen van krijgen.
 Idea	Idee
 Idea, production and the weeks it runs.	Idee, productie en de weken waarin het loopt.
 In progress	Bezig
@@ -238,6 +247,7 @@ Milestone changed	Mijlpaal gewijzigd
 Milestone deleted	Mijlpaal verwijderd
 Milestone reached	Mijlpaal bereikt
 Milestones	Mijlpalen
+Milestones and tasks of every project, by date.	Mijlpalen en taken van alle projecten, op datum.
 Milestones mark the points that matter: a delivery, a launch, a review.	Mijlpalen markeren de belangrijke punten: een oplevering, een lancering, een evaluatie.
 Minimize	Minimaliseren
 Months	Maanden
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Volgende: “{}” staat op het bord.
 Next: “{}”, due {}.	Volgende: “{}”, vervalt op {}.
 No date	Geen datum
 No milestone	Geen mijlpaal
+No milestone with a date is waiting.	Er staat geen mijlpaal met datum open.
 No projects yet.	Nog geen projecten.
 No projects yet. Create the first one with +.	Nog geen projecten. Maak het eerste met +.
 No projects yet. Start one from a template above.	Nog geen projecten. Begin er een vanuit een sjabloon hierboven.
@@ -263,10 +274,12 @@ Nobody	Niemand
 Nodalia	Nodalia
 Normal	Normaal
 Nothing assigned to you is open. Well done.	Niets wat aan jou is toegewezen staat open. Goed gedaan.
+Nothing has a date yet.	Nog niets heeft een datum.
 Nothing has happened here yet.	Hier is nog niets gebeurd.
+Nothing is due in the next two weeks.	In de komende twee weken verloopt er niets.
 Nothing is open.	Er staat niets open.
+Nothing is overdue.	Niets is te laat.
 Nothing matches.	Niets komt overeen.
-Nothing of yours is due in the next seven days.	Niets van jou vervalt in de komende zeven dagen.
 Nothing was finished in these weeks, so there is no pace to forecast from.	In deze weken is niets afgerond, dus er is geen tempo om op te voorspellen.
 Notifications	Meldingen
 Notifications are not available on this desktop.	Meldingen zijn niet beschikbaar op dit bureaublad.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Meldingen bevatten no
 Nov	nov
 Now	Nu
 Oct	okt
-Of yours, overdue	Van jou, te laat
 Offer	Aanbieding
+On track	Op schema
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Aan. Inloggen vraagt om een code uit je authenticatie-app. Resterende herstelcodes: {}.
 Onboarding	Inwerken
 Only owners and admins can rename the workspace.	Alleen eigenaren en beheerders kunnen de werkruimte hernoemen.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Alleen mensen met een uitnodiging k
 Only the workspace's owners and admins manage webhooks.	Alleen eigenaren en beheerders van de werkruimte beheren webhooks.
 Open tasks	Open taken
 Open tasks for you	Open taken voor jou
+Open tasks nobody has, in every project.	Open taken zonder verantwoordelijke, in alle projecten.
+Open tasks past their date, in every project.	Open taken na hun datum, in alle projecten.
 Open tasks, last 30 days	Open taken, laatste 30 dagen
 Open the role	Open de rol
 Order the catering	Het catering bestellen
 Other devices	Andere apparaten
 Overdue	Te laat
-Overdue in the workspace	Te laat in de werkruimte
+Overdue: {}	Te laat: {}
 Overview	Overzicht
 Owner	Eigenaar
 Panels and lists change at once, with no animation.	Panelen en lijsten veranderen meteen, zonder animatie.
@@ -311,6 +326,7 @@ Priority	Prioriteit
 Privacy	Privacy
 Product launch	Productlancering
 Production	Productie
+Profile and security	Profiel en beveiliging
 Progress	Voortgang
 Progress review	Voortgangsbeoordeling
 Project	Project
@@ -348,11 +364,13 @@ Save	Opslaan
 Save file	Bestand opslaan
 Save name	Naam opslaan
 Save the open task	De open taak opslaan
+Saved views	Opgeslagen weergaven
 Saved {}.	{} opgeslagen.
 Saving…	Opslaan…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Scan deze code met een authenticatie-app (elke app die TOTP ondersteunt), of typ de sleutel. Voer daarna de zes cijfers in die worden getoond.
 Schedule the posts	De berichten inplannen
 Screen the applications	De sollicitaties screenen
+See all	Alles bekijken
 Send	Verzenden
 Send the invitations	De uitnodigingen versturen
 Send the invoice	De factuur versturen
@@ -363,12 +381,14 @@ Sep	sep
 Server	Server
 Set the budget	Het budget instellen
 Set up the room	De ruimte inrichten
+Settings	Instellingen
 Share it with the team	Deel het met het team
 Show older activity	Oudere activiteit tonen
 Sign in	Inloggen
 Sign in to Hito	Inloggen bij Hito
 Sign out everywhere else. This device stays signed in.	Overal anders uitloggen. Dit apparaat blijft ingelogd.
 Sign out other devices	Andere apparaten uitloggen
+Sign-in	Aanmelden
 Signed in as @{}.	Ingelogd als @{}.
 Signed out of your other devices.	Uitgelogd op je andere apparaten.
 Signed out. Sign in again.	Uitgelogd. Log opnieuw in.
@@ -401,6 +421,7 @@ Tasks	Taken
 Tasks done per week	Afgeronde taken per week
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Taken met een start- of vervaldatum verschijnen hier als balken. Geef ze data in het taakpaneel.
 Tasks, milestones and progress for your company, on a server you run yourself.	Taken, mijlpalen en voortgang voor je bedrijf, op een server die je zelf beheert.
+Team workload	Werklast van het team
 Test it on a phone	Test het op een telefoon
 Test with five customers	Test met vijf klanten
 Thank the guests	Bedank de gasten
@@ -419,6 +440,7 @@ The desktop's own	Die van het bureaublad zelf
 The display name	De weergavenaam
 The label	Het label
 The labels	De labels
+The language of the interface, and how times and dates are written.	De taal van de interface en hoe tijden en datums worden geschreven.
 The milestone name	De naam van de mijlpaal
 The old recovery codes stop working. Enter a code from your authenticator app.	De oude herstelcodes werken niet meer. Voer een code uit je authenticatie-app in.
 The password	Het wachtwoord
@@ -436,11 +458,13 @@ The title	De titel
 The token name	De naam van het token
 The username	De gebruikersnaam
 The workspace name	De naam van de werkruimte
+The workspace's name and the people in it.	De naam van de werkruimte en de mensen erin.
 Theme	Thema
 They join as	Ze sluiten zich aan als
 This account uses two-step verification.	Dit account gebruikt tweestapsverificatie.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Dit adres gebruikt http: wachtwoorden en alles wat de server ziet gaan onversleuteld. Gebruik het alleen op je eigen computer of netwerk.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Dit kan niet ongedaan worden gemaakt. Als je de enige eigenaar van een werkruimte bent, draag hem dan eerst over of verwijder hem.
+This computer	Deze computer
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Dit apparaat heeft de sleutels van dit project nog niet. Die komen binnen zodra een teamgenoot met toegang Hito opent.
 This server does not accept new accounts.	Deze server accepteert geen nieuwe accounts.
 This server stopped accepting post-quantum keys it accepted before.	Deze server accepteert niet langer post-quantumsleutels die hij eerder wel accepteerde.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Typ je gebruikersnaam (@{}) ter bevestiging
 Type “{}” to confirm	Typ “{}” ter bevestiging
 Unassigned	Niet toegewezen
 Unsaved changes	Niet-opgeslagen wijzigingen
+Upcoming milestones	Komende mijlpalen
 Urgent	Urgent
 Use a recovery code	Een herstelcode gebruiken
 Use the authenticator app	De authenticatie-app gebruiken
@@ -480,16 +505,20 @@ Website	Website
 Website redesign	Herontwerp van de website
 Website relaunch	Heropening van de website
 Weeks	Weken
+What happened lately in every project.	Wat er onlangs in alle projecten is gebeurd.
 What needs doing	Wat moet er gebeuren
 What reaching it means (optional)	Wat bereiken betekent (optioneel)
 What this project is for (optional)	Waar dit project voor is (optioneel)
+What you see when Hito opens.	Wat je ziet als Hito opent.
 When a task is assigned to me	Wanneer een taak aan mij wordt toegewezen
 When it is off, the session ends when the app closes.	Als dit uit staat, eindigt de sessie wanneer de app wordt gesloten.
+When this computer tells you about your work.	Wanneer deze computer je over je werk informeert.
 Where tasks stand	Hoe het met de taken staat
 Window	Venster
 Window buttons	Vensterknoppen
 Without it, anyone with your password can sign in.	Zonder dit kan iedereen met je wachtwoord inloggen.
 Workload	Werklast
+Workspace	Werkruimte
 Workspace renamed.	Werkruimte hernoemd.
 Workspace settings	Instellingen van de werkruimte
 Workspaces	Werkruimten
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Schrijf de schatting als een geheel getal.
 You are not allowed to do that.	Je mag dat niet doen.
 You are the only owner. Make someone else an owner, or delete the workspace.	Je bent de enige eigenaar. Maak iemand anders eigenaar of verwijder de werkruimte.
 You lose access to its projects. Someone has to invite you again.	Je verliest de toegang tot de projecten. Iemand moet je opnieuw uitnodigen.
+Your account	Je account
 Your account was deleted.	Je account is verwijderd.
+Your name, password, second factor and devices.	Je naam, wachtwoord, tweede factor en apparaten.
 Your session ended. Sign in again.	Je sessie is beëindigd. Log opnieuw in.
+Your session on this computer.	Je sessie op deze computer.
 a key package belongs to another device	een key package hoort bij een ander apparaat
 a key package is too large	een key package is te groot
 a limit was reached; delete something first	een limiet is bereikt; verwijder eerst iets
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} heeft een taak verplaatst
 {} of {} done	{} van {} klaar
 {} of {} tasks done	{} van {} taken klaar
-{} overdue	{} te laat
 {} pt	{} pt
 {} reopened a task	{} heeft een taak heropend
 {} · up to {} people · until {}	{} · tot {} mensen · tot {}

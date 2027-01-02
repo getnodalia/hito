@@ -206,31 +206,39 @@ pub fn bar(
             f.clear();
         }
         if grouping {
-            ui.add_space(12.0);
-            ui.label(
-                RichText::new(tr("Group by"))
-                    .size(font_size::SMALL)
-                    .color(color(p.text_secondary)),
-            );
-            let groups = [
-                (Group::Status, tr("Status").to_string()),
-                (Group::Assignee, tr("Assignee").to_string()),
-                (Group::Priority, tr("Priority").to_string()),
-                (Group::Milestone, tr("Milestone").to_string()),
-            ];
-            combo(ui, "list-group", &mut f.group, &groups, 100.0);
-            ui.label(
-                RichText::new(tr("Sort"))
-                    .size(font_size::SMALL)
-                    .color(color(p.text_secondary)),
-            );
-            let sorts = [
-                (Sort::Manual, tr("Board order").to_string()),
-                (Sort::Priority, tr("Priority").to_string()),
-                (Sort::Due, tr("Due date").to_string()),
-                (Sort::Estimate, tr("Estimate").to_string()),
-            ];
-            combo(ui, "list-sort", &mut f.sort, &sorts, 100.0);
+            // Grouping and sorting start a line of their own rather than split a label from its
+            // list.
+            if ui.available_size_before_wrap().x < 420.0 {
+                ui.end_row();
+            } else {
+                ui.add_space(12.0);
+            }
+            ui.horizontal(|ui| {
+                ui.label(
+                    RichText::new(tr("Group by"))
+                        .size(font_size::SMALL)
+                        .color(color(p.text_secondary)),
+                );
+                let groups = [
+                    (Group::Status, tr("Status").to_string()),
+                    (Group::Assignee, tr("Assignee").to_string()),
+                    (Group::Priority, tr("Priority").to_string()),
+                    (Group::Milestone, tr("Milestone").to_string()),
+                ];
+                combo(ui, "list-group", &mut f.group, &groups, 100.0);
+                ui.label(
+                    RichText::new(tr("Sort"))
+                        .size(font_size::SMALL)
+                        .color(color(p.text_secondary)),
+                );
+                let sorts = [
+                    (Sort::Manual, tr("Board order").to_string()),
+                    (Sort::Priority, tr("Priority").to_string()),
+                    (Sort::Due, tr("Due date").to_string()),
+                    (Sort::Estimate, tr("Estimate").to_string()),
+                ];
+                combo(ui, "list-sort", &mut f.sort, &sorts, 100.0);
+            });
         }
     });
 }

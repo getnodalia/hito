@@ -15,6 +15,7 @@ About Hito	Hito について
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	アクセント、書体、アイコン、ウィンドウ操作ボタンは Nodalia Design Language によるものです。
 Account	アカウント
 Acme Inc.	Acme Inc.
+Active	進行中
 Active projects	進行中のプロジェクト
 Activity	アクティビティ
 Add a blocker	阻害要因を追加
@@ -26,9 +27,11 @@ Add task	タスクを追加
 Add webhook	Webhook を追加
 Address	アドレス
 Admin	管理者
+Agenda	予定表
 Agree on the first goals	最初の目標について合意する
 Agree on the goals and the date	目標と日付について合意する
 Agree on what the role needs	このロールに必要なことについて合意する
+All	すべて
 An empty board.	空のボードです。
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	別のメンバーのデバイスがオンラインになると共有されます。それまでは、ここの内容は読むことも変更することもできません。
 Any assignee	すべての担当者
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	各目標に責任者を割り当てる
 Assignee	担当者
 At least 10 characters.	10 文字以上。
+At risk	要注意
 At {} tasks a week, the {} open ones are done around {}.	週 {} 件のタスクでは、未完了の {} 件は {} 頃に完了します。
 Attach files	ファイルを添付
 Attachments ({})	添付ファイル（{}）
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	切断されました。{} 秒後に再試行し
 Display name	表示名
 Does not repeat	繰り返さない
 Done	完了
-Done across projects	プロジェクト横断で完了
 Done this week	今週完了
 Drop what is not working	うまくいっていないことをやめる
 Due date	期限
 Due soon	まもなく期限
+Due this week: {}	今週が期限: {}
 Edit milestone	マイルストーンを編集
 Encrypting and uploading…	暗号化してアップロード中…
 Encryption failed: {}	暗号化に失敗しました：{}
@@ -146,6 +150,7 @@ Every (in {})	毎（{} 単位）
 Every day	毎日
 Every device here supports post-quantum encryption, but this project still uses the classical one.	ここのすべてのデバイスは耐量子暗号に対応していますが、このプロジェクトは従来の暗号をまだ使用しています。
 Every month	毎月
+Every open task has someone.	未完了のタスクにはすべて担当者がいます。
 Every project	すべてのプロジェクト
 Every week	毎週
 Every weekday	毎平日
@@ -154,6 +159,7 @@ Everything	すべて
 Everything assigned to you, in every project.	すべてのプロジェクトで自分に割り当てられた項目。
 Feb	2月
 File	ファイル
+Filter	絞り込み
 Filter tasks	タスクを絞り込む
 Filter tasks by title or label	タイトルまたはラベルでタスクを絞り込む
 Final changes	最終調整
@@ -162,6 +168,7 @@ First month	最初の 1 か月
 First week	最初の 1 週間
 From the job post to the first day.	求人の掲載から初日まで。
 From the kickoff to the handover.	キックオフから引き継ぎまで。
+General	一般
 Go to	移動
 Goals	目標
 Goals, work and review for three months.	3 か月分の目標、作業、レビュー。
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	面接を実施する
 Hold the one-month check-in	1 か月のチェックインを行う
 Home	ホーム
+How Hito looks on this computer.	このコンピューターでの Hito の表示。
 How many people may use it	利用できる人数
+How other services read and hear about your projects.	他のサービスがプロジェクトを読み取り、通知を受け取る方法。
 Idea	アイデア
 Idea, production and the weeks it runs.	アイデア、制作、実施期間の週。
 In progress	進行中
@@ -238,6 +247,7 @@ Milestone changed	マイルストーンを変更しました
 Milestone deleted	マイルストーンを削除しました
 Milestone reached	マイルストーンに到達
 Milestones	マイルストーン
+Milestones and tasks of every project, by date.	すべてのプロジェクトのマイルストーンとタスク（日付順）。
 Milestones mark the points that matter: a delivery, a launch, a review.	マイルストーンは、納品、リリース、レビューなど重要な節目を示します。
 Minimize	最小化
 Months	か月
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	次：「{}」がボードにあります。
 Next: “{}”, due {}.	次：「{}」、期限 {}。
 No date	日付なし
 No milestone	マイルストーンなし
+No milestone with a date is waiting.	期日のある未達成のマイルストーンはありません。
 No projects yet.	まだプロジェクトはありません。
 No projects yet. Create the first one with +.	まだプロジェクトはありません。+ で最初のプロジェクトを作成してください。
 No projects yet. Start one from a template above.	まだプロジェクトはありません。上のテンプレートから始めてください。
@@ -263,10 +274,12 @@ Nobody	誰もいません
 Nodalia	Nodalia
 Normal	標準
 Nothing assigned to you is open. Well done.	自分に割り当てられた未完了の項目はありません。お疲れさまでした。
+Nothing has a date yet.	日付のあるものはまだありません。
 Nothing has happened here yet.	ここではまだ何も起きていません。
+Nothing is due in the next two weeks.	今後2週間に期限を迎えるものはありません。
 Nothing is open.	未完了の項目はありません。
+Nothing is overdue.	期限切れはありません。
 Nothing matches.	一致する項目はありません。
-Nothing of yours is due in the next seven days.	今後 7 日以内に期限が来る項目はありません。
 Nothing was finished in these weeks, so there is no pace to forecast from.	この数週間で完了した項目がないため、予測の基準となるペースがありません。
 Notifications	通知
 Notifications are not available on this desktop.	このデスクトップでは通知を利用できません。
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	通知にタスクの
 Nov	11月
 Now	今
 Oct	10月
-Of yours, overdue	あなたの期限切れ
 Offer	オファー
+On track	順調
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	オン。サインイン時に認証アプリのコードを求めます。残りのリカバリーコード：{}。
 Onboarding	オンボーディング
 Only owners and admins can rename the workspace.	ワークスペース名を変更できるのはオーナーと管理者のみです。
@@ -283,12 +296,14 @@ Only people with an invitation can register.	招待された人のみ登録で�
 Only the workspace's owners and admins manage webhooks.	Webhook を管理できるのはワークスペースのオーナーと管理者のみです。
 Open tasks	未完了のタスク
 Open tasks for you	あなたの未完了のタスク
+Open tasks nobody has, in every project.	すべてのプロジェクトの担当者がいない未完了タスク。
+Open tasks past their date, in every project.	すべてのプロジェクトの期限を過ぎた未完了タスク。
 Open tasks, last 30 days	未完了のタスク（過去 30 日）
 Open the role	ロールを開く
 Order the catering	ケータリングを手配する
 Other devices	他のデバイス
 Overdue	期限切れ
-Overdue in the workspace	ワークスペース内の期限切れ
+Overdue: {}	期限切れ: {}
 Overview	概要
 Owner	オーナー
 Panels and lists change at once, with no animation.	パネルとリストはアニメーションなしで即座に切り替わります。
@@ -311,6 +326,7 @@ Priority	優先度
 Privacy	プライバシー
 Product launch	製品リリース
 Production	本番
+Profile and security	プロフィールとセキュリティ
 Progress	進捗
 Progress review	進捗レビュー
 Project	プロジェクト
@@ -348,11 +364,13 @@ Save	保存
 Save file	ファイルを保存
 Save name	名前を保存
 Save the open task	未完了のタスクを保存
+Saved views	保存したビュー
 Saved {}.	{} を保存しました。
 Saving…	保存中…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	認証アプリ（TOTP に対応したアプリなら何でも可）でこのコードを読み取るか、キーを入力してください。次に、表示された 6 桁の数字を入力してください。
 Schedule the posts	投稿を予約する
 Screen the applications	応募者を選考する
+See all	すべて表示
 Send	送信
 Send the invitations	招待を送信する
 Send the invoice	請求書を送付する
@@ -363,12 +381,14 @@ Sep	9月
 Server	サーバー
 Set the budget	予算を設定する
 Set up the room	部屋を準備する
+Settings	設定
 Share it with the team	チームと共有する
 Show older activity	古いアクティビティを表示
 Sign in	サインイン
 Sign in to Hito	Hito にサインイン
 Sign out everywhere else. This device stays signed in.	他のすべての場所からサインアウトします。このデバイスはサインインしたままです。
 Sign out other devices	他のデバイスからサインアウト
+Sign-in	サインイン
 Signed in as @{}.	@{} としてサインイン済み。
 Signed out of your other devices.	他のデバイスからサインアウトしました。
 Signed out. Sign in again.	サインアウトしました。もう一度サインインしてください。
@@ -401,6 +421,7 @@ Tasks	タスク
 Tasks done per week	週ごとの完了タスク数
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	開始日または期限のあるタスクはバーとしてここに表示されます。タスクパネルで日付を設定してください。
 Tasks, milestones and progress for your company, on a server you run yourself.	自分で運用するサーバー上の、会社のタスク、マイルストーン、進捗。
+Team workload	チームの負荷
 Test it on a phone	スマートフォンでテストする
 Test with five customers	5 人の顧客でテストする
 Thank the guests	ゲストにお礼をする
@@ -419,6 +440,7 @@ The desktop's own	デスクトップの標準
 The display name	表示名
 The label	ラベル
 The labels	ラベル
+The language of the interface, and how times and dates are written.	画面の言語と、時刻と日付の表記。
 The milestone name	マイルストーン名
 The old recovery codes stop working. Enter a code from your authenticator app.	古いリカバリーコードは使えなくなります。認証アプリのコードを入力してください。
 The password	パスワード
@@ -436,11 +458,13 @@ The title	タイトル
 The token name	トークン名
 The username	ユーザー名
 The workspace name	ワークスペース名
+The workspace's name and the people in it.	ワークスペースの名前とメンバー。
 Theme	テーマ
 They join as	参加時のロール
 This account uses two-step verification.	このアカウントは 2 段階認証を使用しています。
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	このアドレスは http を使用しているため、パスワードとサーバーが受け取るすべての内容は暗号化されずに送信されます。自分のコンピューターまたはネットワーク内でのみ使用してください。
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	この操作は元に戻せません。ワークスペースの唯一のオーナーの場合は、先に引き継ぐか削除してください。
+This computer	このコンピューター
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	このデバイスにはまだこのプロジェクトの鍵がありません。アクセス権のあるチームメンバーが Hito を開くと届きます。
 This server does not accept new accounts.	このサーバーは新しいアカウントを受け付けていません。
 This server stopped accepting post-quantum keys it accepted before.	このサーバーは、以前受け付けていた耐量子鍵の受け付けを停止しました。
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	確認のため、ユーザー名（@{}）�
 Type “{}” to confirm	確認のため「{}」と入力
 Unassigned	未割り当て
 Unsaved changes	未保存の変更
+Upcoming milestones	今後のマイルストーン
 Urgent	緊急
 Use a recovery code	リカバリーコードを使用
 Use the authenticator app	認証アプリを使用
@@ -480,16 +505,20 @@ Website	ウェブサイト
 Website redesign	ウェブサイトのリデザイン
 Website relaunch	ウェブサイトの再リリース
 Weeks	週
+What happened lately in every project.	すべてのプロジェクトの最近の動き。
 What needs doing	やるべきこと
 What reaching it means (optional)	到達が意味すること（任意）
 What this project is for (optional)	このプロジェクトの目的（任意）
+What you see when Hito opens.	Hito を開いたときに表示される内容。
 When a task is assigned to me	タスクが自分に割り当てられたとき
 When it is off, the session ends when the app closes.	オフの場合、アプリを閉じるとセッションが終了します。
+When this computer tells you about your work.	このコンピューターが作業について知らせるタイミング。
 Where tasks stand	タスクの進行状況
 Window	ウィンドウ
 Window buttons	ウィンドウボタン
 Without it, anyone with your password can sign in.	これがないと、パスワードを知っている人は誰でもサインインできます。
 Workload	作業量
+Workspace	ワークスペース
 Workspace renamed.	ワークスペース名を変更しました。
 Workspace settings	ワークスペースの設定
 Workspaces	ワークスペース
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	見積もりは整数で入力してくだ
 You are not allowed to do that.	その操作は許可されていません。
 You are the only owner. Make someone else an owner, or delete the workspace.	あなたは唯一のオーナーです。ほかの人をオーナーに設定するか、ワークスペースを削除してください。
 You lose access to its projects. Someone has to invite you again.	そのプロジェクトへのアクセス権を失います。再度招待してもらう必要があります。
+Your account	アカウント
 Your account was deleted.	アカウントが削除されました。
+Your name, password, second factor and devices.	名前、パスワード、二要素目とデバイス。
 Your session ended. Sign in again.	セッションが終了しました。もう一度サインインしてください。
+Your session on this computer.	このコンピューターでのセッション。
 a key package belongs to another device	キーパッケージは別のデバイスのものです
 a key package is too large	キーパッケージが大きすぎます
 a limit was reached; delete something first	上限に達しました。先に何かを削除してください
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} がタスクを移動しました
 {} of {} done	{} / {} 完了
 {} of {} tasks done	{} / {} 件のタスクが完了
-{} overdue	期限切れ {} 件
 {} pt	{} pt
 {} reopened a task	{} がタスクを再開しました
 {} · up to {} people · until {}	{} · 最大 {} 人 · {} まで

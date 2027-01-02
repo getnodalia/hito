@@ -15,6 +15,7 @@ About Hito	A Hito névjegye
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	A kiemelőszínt, a betűtípusokat, az ikonokat és az ablakvezérlőket a Nodalia Design Language adja.
 Account	Fiók
 Acme Inc.	Acme Inc.
+Active	Aktív
 Active projects	Aktív projektek
 Activity	Tevékenység
 Add a blocker	Akadály hozzáadása
@@ -26,9 +27,11 @@ Add task	Feladat hozzáadása
 Add webhook	Webhook hozzáadása
 Address	Cím
 Admin	Adminisztrátor
+Agenda	Napirend
 Agree on the first goals	Állapodjatok meg az első célokban
 Agree on the goals and the date	Állapodjatok meg a célokban és a dátumban
 Agree on what the role needs	Állapodjatok meg abban, mit igényel a szerep
+All	Mind
 An empty board.	Üres tábla.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Egy másik tag eszköze megosztja őket, amint az online lesz. Addig itt semmi nem olvasható vagy módosítható.
 Any assignee	Bármely felelős
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Rendelj tulajdonost minden célhoz
 Assignee	Felelős
 At least 10 characters.	Legalább 10 karakter.
+At risk	Veszélyben
 At {} tasks a week, the {} open ones are done around {}.	Heti {} feladatnál a {} nyitott feladat körülbelül {} alatt készül el.
 Attach files	Fájlok csatolása
 Attachments ({})	Csatolmányok ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Kapcsolat megszakadt. Újrapróbálkozás {} mp 
 Display name	Megjelenített név
 Does not repeat	Nem ismétlődik
 Done	Kész
-Done across projects	Kész az összes projektben
 Done this week	Ezen a héten kész
 Drop what is not working	Hagyd el, ami nem működik
 Due date	Határidő
 Due soon	Hamarosan esedékes
+Due this week: {}	Ezen a héten esedékes: {}
 Edit milestone	Mérföldkő szerkesztése
 Encrypting and uploading…	Titkosítás és feltöltés…
 Encryption failed: {}	A titkosítás nem sikerült: {}
@@ -146,6 +150,7 @@ Every (in {})	Minden ({} múlva)
 Every day	Minden nap
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Az itt használt összes eszköz támogatja a kvantumbiztos titkosítást, de ez a projekt még a klasszikust használja.
 Every month	Minden hónapban
+Every open task has someone.	Minden nyitott feladatnak van felelőse.
 Every project	Minden projekt
 Every week	Minden héten
 Every weekday	Minden hétköznap
@@ -154,6 +159,7 @@ Everything	Minden
 Everything assigned to you, in every project.	Minden, ami hozzád van rendelve, minden projektben.
 Feb	febr.
 File	Fájl
+Filter	Szűrés
 Filter tasks	Feladatok szűrése
 Filter tasks by title or label	Feladatok szűrése cím vagy címke alapján
 Final changes	Végső módosítások
@@ -162,6 +168,7 @@ First month	Első hónap
 First week	Első hét
 From the job post to the first day.	Az álláshirdetéstől az első napig.
 From the kickoff to the handover.	A kezdéstől az átadásig.
+General	Általános
 Go to	Ugrás ide
 Goals	Célok
 Goals, work and review for three months.	Célok, munka és átnézés három hónapra.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Állásinterjúk lebonyolítása
 Hold the one-month check-in	Az egyhónapos egyeztetés megtartása
 Home	Kezdőlap
+How Hito looks on this computer.	Hogyan néz ki a Hito ezen a számítógépen.
 How many people may use it	Hány személy használhatja
+How other services read and hear about your projects.	Hogyan olvassák más szolgáltatások a projektjeit és kapnak róluk értesítést.
 Idea	Ötlet
 Idea, production and the weeks it runs.	Ötlet, gyártás és a futás hetei.
 In progress	Folyamatban
@@ -238,6 +247,7 @@ Milestone changed	Mérföldkő módosítva
 Milestone deleted	Mérföldkő törölve
 Milestone reached	Mérföldkő elérve
 Milestones	Mérföldkövek
+Milestones and tasks of every project, by date.	Minden projekt mérföldkövei és feladatai dátum szerint.
 Milestones mark the points that matter: a delivery, a launch, a review.	A mérföldkövek a fontos pontokat jelölik: egy szállítást, egy indítást, egy átnézést.
 Minimize	Kis méret
 Months	Hónapok
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Következő: „{}” a táblán van.
 Next: “{}”, due {}.	Következő: „{}”, határidő: {}.
 No date	Nincs dátum
 No milestone	Nincs mérföldkő
+No milestone with a date is waiting.	Nincs várakozó, dátummal ellátott mérföldkő.
 No projects yet.	Még nincs projekt.
 No projects yet. Create the first one with +.	Még nincs projekt. Hozd létre az elsőt a + gombbal.
 No projects yet. Start one from a template above.	Még nincs projekt. Kezdj egyet a fenti sablonok egyikéből.
@@ -263,10 +274,12 @@ Nobody	Senki
 Nodalia	Nodalia
 Normal	Normál
 Nothing assigned to you is open. Well done.	Semmi nincs nyitva, ami hozzád van rendelve. Szép munka!
+Nothing has a date yet.	Még semminek nincs dátuma.
 Nothing has happened here yet.	Itt még semmi sem történt.
+Nothing is due in the next two weeks.	A következő két hétben semmi sem esedékes.
 Nothing is open.	Semmi sincs nyitva.
+Nothing is overdue.	Semmi sem késik.
 Nothing matches.	Nincs egyezés.
-Nothing of yours is due in the next seven days.	A következő hét napban semmi sem esedékes tőled.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Ezekben a hetekben nem fejeződött be semmi, így nincs alapja a tempó előrejelzésének.
 Notifications	Értesítések
 Notifications are not available on this desktop.	Az értesítések nem érhetők el ezen az asztalon.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Az értesítések soh
 Nov	nov.
 Now	Most
 Oct	okt.
-Of yours, overdue	Lejárt, ami hozzád tartozik
 Offer	Ajánlat
+On track	Ütemterv szerint
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Bekapcsolva. A bejelentkezés kódot kér a hitelesítő alkalmazásodból. Hátralévő helyreállítási kódok: {}.
 Onboarding	Bevezetés
 Only owners and admins can rename the workspace.	A munkaterület átnevezésére csak a tulajdonosok és az adminisztrátorok képesek.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Csak meghívóval rendelkező szem�
 Only the workspace's owners and admins manage webhooks.	A webhookokat csak a munkaterület tulajdonosai és adminisztrátorai kezelhetik.
 Open tasks	Nyitott feladatok
 Open tasks for you	Nyitott feladatok neked
+Open tasks nobody has, in every project.	Felelős nélküli nyitott feladatok minden projektben.
+Open tasks past their date, in every project.	Lejárt határidejű nyitott feladatok minden projektben.
 Open tasks, last 30 days	Nyitott feladatok, az elmúlt 30 nap
 Open the role	Szerep megnyitása
 Order the catering	Catering rendelése
 Other devices	Más eszközök
 Overdue	Lejárt
-Overdue in the workspace	Lejárt a munkaterületen
+Overdue: {}	Lejárt: {}
 Overview	Áttekintés
 Owner	Tulajdonos
 Panels and lists change at once, with no animation.	A panelek és listák azonnal változnak, animáció nélkül.
@@ -311,6 +326,7 @@ Priority	Prioritás
 Privacy	Adatvédelem
 Product launch	Termékindítás
 Production	Éles
+Profile and security	Profil és biztonság
 Progress	Haladás
 Progress review	Haladási átnézés
 Project	Projekt
@@ -348,11 +364,13 @@ Save	Mentés
 Save file	Fájl mentése
 Save name	Név mentése
 Save the open task	Nyitott feladat mentése
+Saved views	Mentett nézetek
 Saved {}.	Mentve: {}.
 Saving…	Mentés…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Olvasd be ezt a kódot egy hitelesítő alkalmazással (bármely TOTP-t támogató alkalmazással), vagy írd be a kulcsot. Ezután add meg a megjelenő hat számjegyet.
 Schedule the posts	Bejegyzések ütemezése
 Screen the applications	Jelentkezések átnézése
+See all	Összes megtekintése
 Send	Küldés
 Send the invitations	Meghívók küldése
 Send the invoice	Számla küldése
@@ -363,12 +381,14 @@ Sep	szept.
 Server	Szerver
 Set the budget	Költségvetés beállítása
 Set up the room	A szoba beállítása
+Settings	Beállítások
 Share it with the team	Oszd meg a csapattal
 Show older activity	Régebbi tevékenységek mutatása
 Sign in	Bejelentkezés
 Sign in to Hito	Bejelentkezés a Hitóba
 Sign out everywhere else. This device stays signed in.	Kijelentkezés minden más helyen. Ez az eszköz bejelentkezve marad.
 Sign out other devices	Kijelentkezés a többi eszközről
+Sign-in	Bejelentkezés
 Signed in as @{}.	Bejelentkezve mint @{}.
 Signed out of your other devices.	Kijelentkeztél a többi eszközödről.
 Signed out. Sign in again.	Kijelentkeztél. Jelentkezz be újra.
@@ -401,6 +421,7 @@ Tasks	Feladatok
 Tasks done per week	Befejezett feladatok hetente
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	A kezdő vagy határidős dátummal rendelkező feladatok sávként jelennek meg itt. Adj nekik dátumot a feladatpanelen.
 Tasks, milestones and progress for your company, on a server you run yourself.	A cég feladatai, mérföldkövei és haladása, egy saját szerveren futtatva.
+Team workload	A csapat terhelése
 Test it on a phone	Próbáld ki telefonon
 Test with five customers	Próbáld ki öt ügyféllel
 Thank the guests	Köszönd meg a vendégeknek
@@ -419,6 +440,7 @@ The desktop's own	Az asztal saját
 The display name	A megjelenített név
 The label	A címke
 The labels	A címkék
+The language of the interface, and how times and dates are written.	A felület nyelve, valamint az időpontok és dátumok írásmódja.
 The milestone name	A mérföldkő neve
 The old recovery codes stop working. Enter a code from your authenticator app.	A régi helyreállítási kódok már nem működnek. Adj meg egy kódot a hitelesítő alkalmazásodból.
 The password	A jelszó
@@ -436,11 +458,13 @@ The title	A cím
 The token name	A token neve
 The username	A felhasználónév
 The workspace name	A munkaterület neve
+The workspace's name and the people in it.	A munkaterület neve és tagjai.
 Theme	Téma
 They join as	Ilyen névvel csatlakoznak
 This account uses two-step verification.	Ennél a fióknál kétlépcsős azonosítás van bekapcsolva.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Ez a cím http-t használ: a jelszavak és a szerver által látott minden adat titkosítatlanul utazik. Csak a saját számítógépeden vagy hálózatodon használd.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Ez nem vonható vissza. Ha egy munkaterület egyedüli tulajdonosa vagy, előbb add át vagy töröld.
+This computer	Ez a számítógép
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Ennek az eszköznek még nincsenek meg a projekt kulcsai. Akkor érkeznek meg, amikor egy hozzáféréssel rendelkező csapattárs megnyitja a Hitót.
 This server does not accept new accounts.	Ez a szerver nem fogad el új fiókokat.
 This server stopped accepting post-quantum keys it accepted before.	Ez a szerver már nem fogadja el a korábban elfogadott kvantumbiztos kulcsokat.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Írd be a felhasználóneved (@{}) a megerő
 Type “{}” to confirm	A megerősítéshez írd be: „{}”
 Unassigned	Nincs hozzárendelve
 Unsaved changes	Mentetlen módosítások
+Upcoming milestones	Közelgő mérföldkövek
 Urgent	Sürgős
 Use a recovery code	Helyreállítási kód használata
 Use the authenticator app	Hitelesítő alkalmazás használata
@@ -480,16 +505,20 @@ Website	Weboldal
 Website redesign	Weboldal újratervezése
 Website relaunch	Weboldal újraindítása
 Weeks	Hetek
+What happened lately in every project.	Mi történt mostanában a projektekben.
 What needs doing	Ami elvégzendő
 What reaching it means (optional)	Mit jelent az elérése (nem kötelező)
 What this project is for (optional)	Mire való ez a projekt (nem kötelező)
+What you see when Hito opens.	Amit a Hito megnyitásakor lát.
 When a task is assigned to me	Amikor nekem rendelnek feladatot
 When it is off, the session ends when the app closes.	Ha ki van kapcsolva, a munkamenet az alkalmazás bezárásakor véget ér.
+When this computer tells you about your work.	Mikor szól ez a számítógép a munkájáról.
 Where tasks stand	Hol tartanak a feladatok
 Window	Ablak
 Window buttons	Ablakgombok
 Without it, anyone with your password can sign in.	Ez nélkül bárki, aki ismeri a jelszavadat, be tud jelentkezni.
 Workload	Munkaterhelés
+Workspace	Munkaterület
 Workspace renamed.	A munkaterület átnevezve.
 Workspace settings	Munkaterület beállításai
 Workspaces	Munkaterületek
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Írd be a becslést egész számként.
 You are not allowed to do that.	Ezt nem teheted meg.
 You are the only owner. Make someone else an owner, or delete the workspace.	Te vagy az egyedüli tulajdonos. Tegyél meg valaki mást tulajdonossá, vagy töröld a munkaterületet.
 You lose access to its projects. Someone has to invite you again.	Elveszíted a hozzáférést a projektjeihez. Valakinek újra meg kell hívnia.
+Your account	Az Ön fiókja
 Your account was deleted.	A fiókod törölve lett.
+Your name, password, second factor and devices.	Név, jelszó, második tényező és eszközök.
 Your session ended. Sign in again.	A munkameneted véget ért. Jelentkezz be újra.
+Your session on this computer.	Munkamenete ezen a számítógépen.
 a key package belongs to another device	egy kulcscsomag másik eszközhöz tartozik
 a key package is too large	a kulcscsomag túl nagy
 a limit was reached; delete something first	elértük a korlátot; előbb törölj valamit
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} áthelyezett egy feladatot
 {} of {} done	{} / {} kész
 {} of {} tasks done	{} / {} feladat kész
-{} overdue	{} lejárt
 {} pt	{} pt
 {} reopened a task	{} újra megnyitott egy feladatot
 {} · up to {} people · until {}	{} · legfeljebb {} személy · eddig: {}

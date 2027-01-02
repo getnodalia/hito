@@ -15,6 +15,7 @@ About Hito	حول Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	يأتي اللون المميز والخطوط والأيقونات وعناصر النافذة من لغة تصميم Nodalia.
 Account	الحساب
 Acme Inc.	Acme Inc.
+Active	النشطة
 Active projects	المشاريع النشطة
 Activity	النشاط
 Add a blocker	إضافة عائق
@@ -26,9 +27,11 @@ Add task	إضافة مهمة
 Add webhook	إضافة webhook
 Address	العنوان
 Admin	مسؤول
+Agenda	جدول المواعيد
 Agree on the first goals	الاتفاق على الأهداف الأولى
 Agree on the goals and the date	الاتفاق على الأهداف والموعد
 Agree on what the role needs	الاتفاق على ما يحتاجه الدور
+All	الكل
 An empty board.	لوحة فارغة.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	يشاركها جهاز عضو آخر بمجرد أن يتصل. لا يمكن قراءة شيء هنا أو تغييره حتى ذلك الحين.
 Any assignee	أي مكلّف
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	عيّن مالكًا لكل هدف
 Assignee	المكلّف
 At least 10 characters.	10 أحرف على الأقل.
+At risk	في خطر
 At {} tasks a week, the {} open ones are done around {}.	بمعدل {} مهام أسبوعيًا، تُنجَز المهام المفتوحة البالغ عددها {} حوالي {}.
 Attach files	إرفاق ملفات
 Attachments ({})	المرفقات ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	انقطع الاتصال. إعادة المحا
 Display name	الاسم المعروض
 Does not repeat	لا يتكرر
 Done	تم
-Done across projects	مكتمل عبر المشاريع
 Done this week	مكتمل هذا الأسبوع
 Drop what is not working	أفلت ما لا يعمل
 Due date	تاريخ الاستحقاق
 Due soon	يُستحق قريبًا
+Due this week: {}	مستحقة هذا الأسبوع: {}
 Edit milestone	تعديل المعلم الرئيسي
 Encrypting and uploading…	جارٍ التشفير والرفع…
 Encryption failed: {}	فشل التشفير: {}
@@ -146,6 +150,7 @@ Every (in {})	كل (في {})
 Every day	كل يوم
 Every device here supports post-quantum encryption, but this project still uses the classical one.	كل جهاز هنا يدعم التشفير ما بعد الكمّي، لكن هذا المشروع ما زال يستخدم التشفير الكلاسيكي.
 Every month	كل شهر
+Every open task has someone.	لكل مهمة مفتوحة مسؤول.
 Every project	كل مشروع
 Every week	كل أسبوع
 Every weekday	كل يوم عمل
@@ -154,6 +159,7 @@ Everything	الكل
 Everything assigned to you, in every project.	كل ما هو مكلَّف به لك، في كل مشروع.
 Feb	فبراير
 File	ملف
+Filter	تصفية
 Filter tasks	تصفية المهام
 Filter tasks by title or label	صفِّ المهام حسب العنوان أو التسمية
 Final changes	التعديلات النهائية
@@ -162,6 +168,7 @@ First month	الشهر الأول
 First week	الأسبوع الأول
 From the job post to the first day.	من إعلان الوظيفة إلى اليوم الأول.
 From the kickoff to the handover.	من الانطلاقة حتى التسليم.
+General	عام
 Go to	انتقل إلى
 Goals	الأهداف
 Goals, work and review for three months.	الأهداف والعمل والمراجعة لثلاثة أشهر.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	أجرِ المقابلات
 Hold the one-month check-in	أجرِ مراجعة الشهر الأول
 Home	الرئيسية
+How Hito looks on this computer.	مظهر Hito على هذا الحاسوب.
 How many people may use it	كم شخصًا يمكنه استخدامه
+How other services read and hear about your projects.	كيف تقرأ الخدمات الأخرى مشاريعك وتتلقى التنبيهات.
 Idea	الفكرة
 Idea, production and the weeks it runs.	الفكرة والإنتاج والأسابيع التي يستغرقها.
 In progress	قيد التنفيذ
@@ -238,6 +247,7 @@ Milestone changed	تم تغيير المعلم الرئيسي
 Milestone deleted	تم حذف المعلم الرئيسي
 Milestone reached	تم الوصول إلى المعلم الرئيسي
 Milestones	المعالم الرئيسية
+Milestones and tasks of every project, by date.	معالم ومهام كل المشاريع حسب التاريخ.
 Milestones mark the points that matter: a delivery, a launch, a review.	تُبرز المعالم الرئيسية النقاط المهمة: تسليم، أو إطلاق، أو مراجعة.
 Minimize	تصغير
 Months	أشهر
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	التالي: “{}” موجودة على ال�
 Next: “{}”, due {}.	التالي: “{}”، تاريخ الاستحقاق {}.
 No date	بلا تاريخ
 No milestone	بلا معلم رئيسي
+No milestone with a date is waiting.	لا يوجد معلم مؤرخ في الانتظار.
 No projects yet.	لا توجد مشاريع بعد.
 No projects yet. Create the first one with +.	لا توجد مشاريع بعد. أنشئ الأول بالرمز +.
 No projects yet. Start one from a template above.	لا توجد مشاريع بعد. ابدأ واحدًا من قالب أعلاه.
@@ -263,10 +274,12 @@ Nobody	لا أحد
 Nodalia	Nodalia
 Normal	عادي
 Nothing assigned to you is open. Well done.	لا شيء مكلّف به لك مفتوح. أحسنت.
+Nothing has a date yet.	لا شيء له تاريخ بعد.
 Nothing has happened here yet.	لم يحدث شيء هنا بعد.
+Nothing is due in the next two weeks.	لا شيء يستحق خلال الأسبوعين القادمين.
 Nothing is open.	لا شيء مفتوح.
+Nothing is overdue.	لا شيء متأخر.
 Nothing matches.	لا يطابق شيء.
-Nothing of yours is due in the next seven days.	لا شيء من مهامك مستحق خلال الأيام السبعة القادمة.
 Nothing was finished in these weeks, so there is no pace to forecast from.	لم يُنجَز شيء في هذه الأسابيع، فلا يوجد إيقاع للتنبؤ منه.
 Notifications	الإشعارات
 Notifications are not available on this desktop.	الإشعارات غير متاحة على سطح المكتب هذا.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	لا تتضمن ال�
 Nov	نوف
 Now	الآن
 Oct	أكت
-Of yours, overdue	المتأخرة الخاصة بك
 Offer	عرض
+On track	على المسار
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	مفعّلة. يتطلب تسجيل الدخول رمزًا من تطبيق المصادقة. رموز الاستعادة المتبقية: {}.
 Onboarding	الإعداد الأولي
 Only owners and admins can rename the workspace.	يمكن للمالكين والمسؤولين فقط إعادة تسمية مساحة العمل.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	لا يمكن التسجيل إلا
 Only the workspace's owners and admins manage webhooks.	يدير المالكون والمسؤولون في مساحة العمل الـWebhooks فقط.
 Open tasks	المهام المفتوحة
 Open tasks for you	المهام المفتوحة لك
+Open tasks nobody has, in every project.	المهام المفتوحة بلا مسؤول في كل المشاريع.
+Open tasks past their date, in every project.	المهام المفتوحة التي فات موعدها في كل المشاريع.
 Open tasks, last 30 days	المهام المفتوحة، آخر 30 يومًا
 Open the role	افتح الدور
 Order the catering	اطلب الضيافة
 Other devices	أجهزة أخرى
 Overdue	متأخر
-Overdue in the workspace	متأخر في مساحة العمل
+Overdue: {}	متأخرة: {}
 Overview	نظرة عامة
 Owner	المالك
 Panels and lists change at once, with no animation.	تتغير اللوحات والقوائم فورًا، دون رسوم متحركة.
@@ -311,6 +326,7 @@ Priority	الأولوية
 Privacy	الخصوصية
 Product launch	إطلاق المنتج
 Production	الإنتاج
+Profile and security	الملف الشخصي والأمان
 Progress	التقدم
 Progress review	مراجعة التقدم
 Project	المشروع
@@ -348,11 +364,13 @@ Save	حفظ
 Save file	حفظ الملف
 Save name	حفظ الاسم
 Save the open task	حفظ المهمة المفتوحة
+Saved views	العروض المحفوظة
 Saved {}.	تم حفظ {}.
 Saving…	جارٍ الحفظ…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	امسح هذا الرمز بتطبيق المصادقة (أي تطبيق يدعم TOTP)، أو اكتب المفتاح. ثم أدخل الأرقام الستة التي يعرضها.
 Schedule the posts	جدولة المنشورات
 Screen the applications	فحص الطلبات
+See all	عرض الكل
 Send	إرسال
 Send the invitations	أرسل الدعوات
 Send the invoice	أرسل الفاتورة
@@ -363,12 +381,14 @@ Sep	سبتمبر
 Server	الخادم
 Set the budget	ضع الميزانية
 Set up the room	جهّز الغرفة
+Settings	الإعدادات
 Share it with the team	شاركها مع الفريق
 Show older activity	أظهر النشاط الأقدم
 Sign in	تسجيل الدخول
 Sign in to Hito	تسجيل الدخول إلى Hito
 Sign out everywhere else. This device stays signed in.	سجّل الخروج من كل مكان آخر. يبقى هذا الجهاز مسجّل الدخول.
 Sign out other devices	تسجيل خروج الأجهزة الأخرى
+Sign-in	تسجيل الدخول
 Signed in as @{}.	مسجّل الدخول باسم @{}.
 Signed out of your other devices.	تم تسجيل خروجك من أجهزتك الأخرى.
 Signed out. Sign in again.	تم تسجيل الخروج. سجّل الدخول مجددًا.
@@ -401,6 +421,7 @@ Tasks	المهام
 Tasks done per week	المهام المنجزة في الأسبوع
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	تظهر المهام التي لها تاريخ بدء أو استحقاق هنا كأشرطة. امنحها تواريخ من لوحة المهمة.
 Tasks, milestones and progress for your company, on a server you run yourself.	المهام والمعالم الرئيسية والتقدم لشركتك، على خادم تشغّله بنفسك.
+Team workload	عبء عمل الفريق
 Test it on a phone	جرّبه على هاتف
 Test with five customers	اختبر مع خمسة عملاء
 Thank the guests	اشكر الضيوف
@@ -419,6 +440,7 @@ The desktop's own	الإعداد الخاص بسطح المكتب
 The display name	اسم العرض
 The label	التسمية
 The labels	التسميات
+The language of the interface, and how times and dates are written.	لغة الواجهة وطريقة كتابة الأوقات والتواريخ.
 The milestone name	اسم المعلم الرئيسي
 The old recovery codes stop working. Enter a code from your authenticator app.	رموز الاستعادة القديمة لم تعد تعمل. أدخل رمزًا من تطبيق المصادقة.
 The password	كلمة المرور
@@ -436,11 +458,13 @@ The title	العنوان
 The token name	اسم الرمز
 The username	اسم المستخدم
 The workspace name	اسم مساحة العمل
+The workspace's name and the people in it.	اسم مساحة العمل وأعضاؤها.
 Theme	السمة
 They join as	ينضمون بصفة
 This account uses two-step verification.	يستخدم هذا الحساب التحقق بخطوتين.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	يستخدم هذا العنوان http: فكلمات المرور وكل ما يراه الخادم تنتقل دون تشفير. استخدمه فقط على حاسوبك أو شبكتك الخاصة.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	لا يمكن التراجع عن ذلك. إن كنت المالك الوحيد لمساحة عمل، فسلّمها أو احذفها أولًا.
+This computer	هذا الحاسوب
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	ليس لدى هذا الجهاز مفاتيح هذا المشروع بعد. تصل عند فتح Hito من زميل له صلاحية.
 This server does not accept new accounts.	لا يقبل هذا الخادم حسابات جديدة.
 This server stopped accepting post-quantum keys it accepted before.	توقّف هذا الخادم عن قبول مفاتيح ما بعد الكمّي التي قبلها من قبل.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	اكتب اسم المستخدم (@{}) لل�
 Type “{}” to confirm	اكتب “{}” للتأكيد
 Unassigned	غير مُسندة
 Unsaved changes	تغييرات غير محفوظة
+Upcoming milestones	المعالم القادمة
 Urgent	عاجل
 Use a recovery code	استخدم رمز استعادة
 Use the authenticator app	استخدم تطبيق المصادقة
@@ -480,16 +505,20 @@ Website	الموقع
 Website redesign	إعادة تصميم الموقع
 Website relaunch	إعادة إطلاق الموقع
 Weeks	أسابيع
+What happened lately in every project.	ما حدث مؤخرًا في كل المشاريع.
 What needs doing	ما الذي يجب إنجازه
 What reaching it means (optional)	ماذا يعني الوصول إليه (اختياري)
 What this project is for (optional)	الغرض من هذا المشروع (اختياري)
+What you see when Hito opens.	ما تراه عند فتح Hito.
 When a task is assigned to me	عندما تُسند إليّ مهمة
 When it is off, the session ends when the app closes.	عند إيقافه، تنتهي الجلسة عند إغلاق التطبيق.
+When this computer tells you about your work.	متى يخبرك هذا الحاسوب عن عملك.
 Where tasks stand	أين تقف المهام
 Window	النافذة
 Window buttons	أزرار النافذة
 Without it, anyone with your password can sign in.	بدونه، يستطيع أي شخص يعرف كلمة مرورك تسجيل الدخول.
 Workload	عبء العمل
+Workspace	مساحة العمل
 Workspace renamed.	أُعيدت تسمية مساحة العمل.
 Workspace settings	إعدادات مساحة العمل
 Workspaces	مساحات العمل
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	اكتب التقدير كعدد صحيح.
 You are not allowed to do that.	لا يُسمح لك بفعل ذلك.
 You are the only owner. Make someone else an owner, or delete the workspace.	أنت المالك الوحيد. اجعل شخصًا آخر مالكًا، أو احذف مساحة العمل.
 You lose access to its projects. Someone has to invite you again.	تفقد الوصول إلى مشاريعها. يجب أن يُدعى شخص ما إليها مجددًا.
+Your account	حسابك
 Your account was deleted.	تم حذف حسابك.
+Your name, password, second factor and devices.	اسمك وكلمة المرور والعامل الثاني والأجهزة.
 Your session ended. Sign in again.	انتهت جلستك. سجّل الدخول مجددًا.
+Your session on this computer.	جلستك على هذا الحاسوب.
 a key package belongs to another device	حزمة مفاتيح تنتمي إلى جهاز آخر
 a key package is too large	حزمة المفاتيح كبيرة جدًا
 a limit was reached; delete something first	تم بلوغ حد؛ احذف شيئًا أولًا
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} نقل مهمة
 {} of {} done	{} من {} منجز
 {} of {} tasks done	{} من {} مهام منجزة
-{} overdue	{} متأخرة
 {} pt	{} نقطة
 {} reopened a task	أعاد {} فتح مهمة
 {} · up to {} people · until {}	{} · حتى {} أشخاص · حتى {}

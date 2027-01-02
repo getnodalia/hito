@@ -2213,7 +2213,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 
 [[package]]
 name = "hito-client"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "base64 0.22.1",
  "chacha20poly1305",
@@ -2234,7 +2234,7 @@ dependencies = [
 
 [[package]]
 name = "hito-core"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -2242,7 +2242,7 @@ dependencies = [
 
 [[package]]
 name = "hito-desktop"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "chrono",
  "directories",
@@ -2271,7 +2271,7 @@ dependencies = [
 
 [[package]]
 name = "hito-e2e"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "base64 0.22.1",
  "chacha20poly1305",
@@ -2288,7 +2288,7 @@ dependencies = [
 
 [[package]]
 name = "hito-protocol"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "hito-core",
  "serde",
@@ -2297,7 +2297,7 @@ dependencies = [
 
 [[package]]
 name = "hito-server"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "aes",
  "aes-gcm",
@@ -2331,7 +2331,7 @@ dependencies = [
 
 [[package]]
 name = "hito-storage"
-version = "0.16.1"
+version = "0.17.0"
 dependencies = [
  "hito-core",
  "hito-protocol",
@@ -3479,7 +3479,7 @@ dependencies = [
 [[package]]
 name = "nodalia-theme"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=1c522c3b3e2ba539c4cb0862f4303141004a6c69#1c522c3b3e2ba539c4cb0862f4303141004a6c69"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=90f75b1e9d223e01e1070f2cababceed72c8f004#90f75b1e9d223e01e1070f2cababceed72c8f004"
 dependencies = [
  "egui",
 ]

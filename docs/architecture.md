@@ -58,10 +58,11 @@ ids and epochs from the MLS headers and keeps the log; it holds no key.
 - `model.rs` is the signed-in state and a reducer for server events (pure, unit-tested): tasks,
   milestones and comments land once, a project's progress follows its tasks, and the text each
   device opened is kept beside the sealed copy.
-- `view.rs` (shell, sidebar, toasts), `pages.rs` (overview, my tasks, board, list, milestones,
-  activity), `timeline.rs` (the Gantt chart), `insights.rs` (burndown, velocity, workload),
+- `view.rs` (shell, rail, sidebar, toasts), `home.rs` (the Home dashboard), `agenda.rs` (agenda,
+  activity and saved views), `summary.rs` (what they count, unit-tested), `settings_page.rs` (the
+  Settings page), `pages.rs` (my tasks, the project: board, list, milestones, activity), `timeline.rs` (the Gantt chart), `insights.rs` (burndown, velocity, workload),
   `filters.rs` (the filter bar, grouping and sorting), `palette.rs` (the command palette),
-  `detail.rs` (the task panel), `dialogs.rs` (new project and task, Preferences, shortcuts, About), `backstage.rs` (the Home
+  `detail.rs` (the task panel), `dialogs.rs` (new project and task, the forms Settings shows, shortcuts, About), `backstage.rs` (the Home
   page) and `signin.rs` draw with egui and `nodalia_theme`
   and return `Action`s that `app.rs` carries out after the frame.
 - `linux_menu.rs` exports the menu to the desktop's global menu over D-Bus; `menu.rs` holds the

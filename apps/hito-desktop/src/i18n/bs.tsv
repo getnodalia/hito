@@ -15,6 +15,7 @@ About Hito	O aplikaciji Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Akcenat, fontovi, ikone i kontrole prozora dolaze iz Nodalia jezika dizajna.
 Account	Račun
 Acme Inc.	Acme Inc.
+Active	Aktivni
 Active projects	Aktivni projekti
 Activity	Aktivnost
 Add a blocker	Dodaj blokadu
@@ -26,9 +27,11 @@ Add task	Dodaj zadatak
 Add webhook	Dodaj webhook
 Address	Adresa
 Admin	Administrator
+Agenda	Agenda
 Agree on the first goals	Dogovorite prve ciljeve
 Agree on the goals and the date	Dogovorite ciljeve i datum
 Agree on what the role needs	Dogovorite šta uloga treba
+All	Svi
 An empty board.	Prazna tabla.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Uređaj drugog člana ih dijeli čim je na mreži. Dotle se ovdje ništa ne može čitati ili mijenjati.
 Any assignee	Bilo koji izvršilac
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Dodijelite vlasnika svakom cilju
 Assignee	Izvršilac
 At least 10 characters.	Najmanje 10 znakova.
+At risk	U riziku
 At {} tasks a week, the {} open ones are done around {}.	Uz {} zadataka sedmično, otvorenih {} bit će završeno oko {}.
 Attach files	Priloži datoteke
 Attachments ({})	Prilozi ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Veza je prekinuta. Novi pokušaj za {} s.
 Display name	Prikazano ime
 Does not repeat	Ne ponavlja se
 Done	Gotovo
-Done across projects	Gotovo u projektima
 Done this week	Gotovo ove sedmice
 Drop what is not working	Ukinite ono što ne radi
 Due date	Rok
 Due soon	Uskoro rok
+Due this week: {}	Rok ove sedmice: {}
 Edit milestone	Uredi prekretnicu
 Encrypting and uploading…	Šifrovanje i otpremanje…
 Encryption failed: {}	Šifrovanje nije uspjelo: {}
@@ -146,6 +150,7 @@ Every (in {})	Svakih (za {})
 Every day	Svaki dan
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Svi uređaji ovdje podržavaju postkvantno šifrovanje, ali ovaj projekat i dalje koristi klasično.
 Every month	Svaki mjesec
+Every open task has someone.	Svaki otvoren zadatak ima izvršioca.
 Every project	Svi projekti
 Every week	Svake sedmice
 Every weekday	Svakog radnog dana
@@ -154,6 +159,7 @@ Everything	Sve
 Everything assigned to you, in every project.	Sve što je dodijeljeno vama, u svim projektima.
 Feb	feb
 File	Datoteka
+Filter	Filtriraj
 Filter tasks	Filtriraj zadatke
 Filter tasks by title or label	Filtrirajte zadatke po naslovu ili oznaci
 Final changes	Završne izmjene
@@ -162,6 +168,7 @@ First month	Prvi mjesec
 First week	Prva sedmica
 From the job post to the first day.	Od oglasa za posao do prvog dana.
 From the kickoff to the handover.	Od početka do predaje.
+General	Općenito
 Go to	Idi na
 Goals	Ciljevi
 Goals, work and review for three months.	Ciljevi, rad i pregled za tri mjeseca.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Održite intervjue
 Hold the one-month check-in	Održite provjeru nakon mjesec dana
 Home	Početna
+How Hito looks on this computer.	Kako Hito izgleda na ovom računaru.
 How many people may use it	Koliko ljudi ga može koristiti
+How other services read and hear about your projects.	Kako druge usluge čitaju vaše projekte i dobijaju obavještenja.
 Idea	Ideja
 Idea, production and the weeks it runs.	Ideja, proizvodnja i sedmice u kojima se odvija.
 In progress	U toku
@@ -238,6 +247,7 @@ Milestone changed	Prekretnica promijenjena
 Milestone deleted	Prekretnica obrisana
 Milestone reached	Prekretnica dostignuta
 Milestones	Prekretnice
+Milestones and tasks of every project, by date.	Prekretnice i zadaci svih projekata, po datumu.
 Milestones mark the points that matter: a delivery, a launch, a review.	Prekretnice označavaju važne tačke: isporuku, lansiranje, pregled.
 Minimize	Minimiziraj
 Months	Mjeseci
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Sljedeće: „{}“ je na tabli.
 Next: “{}”, due {}.	Sljedeće: „{}“, rok {}.
 No date	Bez datuma
 No milestone	Bez prekretnice
+No milestone with a date is waiting.	Nijedna prekretnica s datumom ne čeka.
 No projects yet.	Još nema projekata.
 No projects yet. Create the first one with +.	Još nema projekata. Napravite prvi pomoću +.
 No projects yet. Start one from a template above.	Još nema projekata. Počnite iz šablona iznad.
@@ -263,10 +274,12 @@ Nobody	Niko
 Nodalia	Nodalia
 Normal	Normalno
 Nothing assigned to you is open. Well done.	Ništa što je dodijeljeno vama nije otvoreno. Odlično.
+Nothing has a date yet.	Još ništa nema datum.
 Nothing has happened here yet.	Ovdje se još ništa nije desilo.
+Nothing is due in the next two weeks.	Ništa ne ističe u naredne dvije sedmice.
 Nothing is open.	Ništa nije otvoreno.
+Nothing is overdue.	Ništa ne kasni.
 Nothing matches.	Ništa ne odgovara.
-Nothing of yours is due in the next seven days.	Ništa vaše nema rok u narednih sedam dana.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Ništa nije završeno ovih sedmica, pa nema tempa iz kojeg bi se prognoziralo.
 Notifications	Obavještenja
 Notifications are not available on this desktop.	Obavještenja nisu dostupna na ovom računaru.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Obavještenja nikada 
 Nov	nov
 Now	Sada
 Oct	okt
-Of yours, overdue	Vaši, zakašnjeli
 Offer	Ponuda
+On track	Po planu
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Uključeno. Prijava traži kod iz aplikacije za autentifikaciju. Preostalo kodova za oporavak: {}.
 Onboarding	Upoznavanje
 Only owners and admins can rename the workspace.	Samo vlasnici i administratori mogu preimenovati radni prostor.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Registrovati se mogu samo ljudi s p
 Only the workspace's owners and admins manage webhooks.	Webhookovima upravljaju samo vlasnici i administratori radnog prostora.
 Open tasks	Otvoreni zadaci
 Open tasks for you	Vaši otvoreni zadaci
+Open tasks nobody has, in every project.	Otvoreni zadaci bez izvršioca, u svim projektima.
+Open tasks past their date, in every project.	Otvoreni zadaci nakon roka, u svim projektima.
 Open tasks, last 30 days	Otvoreni zadaci u posljednjih 30 dana
 Open the role	Otvori ulogu
 Order the catering	Naručite ketering
 Other devices	Ostali uređaji
 Overdue	Zakašnjelo
-Overdue in the workspace	Zakašnjelo u radnom prostoru
+Overdue: {}	Zakašnjelo: {}
 Overview	Pregled
 Owner	Vlasnik
 Panels and lists change at once, with no animation.	Paneli i liste se mijenjaju odmah, bez animacije.
@@ -311,6 +326,7 @@ Priority	Prioritet
 Privacy	Privatnost
 Product launch	Lansiranje proizvoda
 Production	Produkcija
+Profile and security	Profil i sigurnost
 Progress	Napredak
 Progress review	Pregled napretka
 Project	Projekat
@@ -348,11 +364,13 @@ Save	Sačuvaj
 Save file	Sačuvaj datoteku
 Save name	Sačuvaj naziv
 Save the open task	Sačuvaj otvoreni zadatak
+Saved views	Sačuvani prikazi
 Saved {}.	Sačuvano: {}.
 Saving…	Čuvanje…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skenirajte ovaj kod aplikacijom za autentifikaciju (bilo kojom koja podržava TOTP) ili unesite ključ. Zatim unesite šest cifara koje prikaže.
 Schedule the posts	Zakažite objave
 Screen the applications	Pregledajte prijave
+See all	Prikaži sve
 Send	Pošalji
 Send the invitations	Pošalji pozivnice
 Send the invoice	Pošalji fakturu
@@ -363,12 +381,14 @@ Sep	sep
 Server	Server
 Set the budget	Postavi budžet
 Set up the room	Pripremite prostoriju
+Settings	Postavke
 Share it with the team	Podijelite s timom
 Show older activity	Prikaži stariju aktivnost
 Sign in	Prijava
 Sign in to Hito	Prijava u Hito
 Sign out everywhere else. This device stays signed in.	Odjavi se svuda osim ovdje. Ovaj uređaj ostaje prijavljen.
 Sign out other devices	Odjavi ostale uređaje
+Sign-in	Prijava
 Signed in as @{}.	Prijavljeni ste kao @{}.
 Signed out of your other devices.	Odjavljeni ste s ostalih uređaja.
 Signed out. Sign in again.	Odjavljeni ste. Prijavite se ponovo.
@@ -401,6 +421,7 @@ Tasks	Zadaci
 Tasks done per week	Završeni zadaci sedmično
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Zadaci s datumom početka ili roka pojavljuju se ovdje kao trake. Dodijelite im datume u panelu zadatka.
 Tasks, milestones and progress for your company, on a server you run yourself.	Zadaci, prekretnice i napredak za vašu kompaniju, na serveru koji sami vodite.
+Team workload	Opterećenje tima
 Test it on a phone	Probajte na telefonu
 Test with five customers	Testirajte s pet klijenata
 Thank the guests	Zahvalite gostima
@@ -419,6 +440,7 @@ The desktop's own	Sistemski
 The display name	Prikazano ime
 The label	Oznaka
 The labels	Oznake
+The language of the interface, and how times and dates are written.	Jezik interfejsa i način pisanja vremena i datuma.
 The milestone name	Naziv prekretnice
 The old recovery codes stop working. Enter a code from your authenticator app.	Stari kodovi za oporavak prestaju raditi. Unesite kod iz aplikacije za autentifikaciju.
 The password	Lozinka
@@ -436,11 +458,13 @@ The title	Naslov
 The token name	Naziv tokena
 The username	Korisničko ime
 The workspace name	Naziv radnog prostora
+The workspace's name and the people in it.	Naziv radnog prostora i ljudi u njemu.
 Theme	Tema
 They join as	Pridružuju se kao
 This account uses two-step verification.	Ovaj račun koristi dvostepenu verifikaciju.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Ova adresa koristi http: lozinke i sve što server vidi putuju nešifrovano. Koristite je samo na svom računaru ili mreži.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Ovo se ne može poništiti. Ako ste jedini vlasnik radnog prostora, prvo ga predajte ili obrišite.
+This computer	Ovaj računar
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Ovaj uređaj još nema ključeve za ovaj projekat. Stići će kad kolega s pristupom otvori Hito.
 This server does not accept new accounts.	Ovaj server ne prihvata nove račune.
 This server stopped accepting post-quantum keys it accepted before.	Ovaj server je prestao prihvatati postkvantne ključeve koje je prihvatao ranije.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Upišite korisničko ime (@{}) za potvrdu
 Type “{}” to confirm	Upišite „{}“ za potvrdu
 Unassigned	Nedodijeljeno
 Unsaved changes	Nesačuvane izmjene
+Upcoming milestones	Predstojeće prekretnice
 Urgent	Hitno
 Use a recovery code	Koristi kod za oporavak
 Use the authenticator app	Koristi aplikaciju za autentifikaciju
@@ -480,16 +505,20 @@ Website	Web stranica
 Website redesign	Redizajn sajta
 Website relaunch	Ponovno lansiranje sajta
 Weeks	Sedmice
+What happened lately in every project.	Šta se nedavno dešavalo u svim projektima.
 What needs doing	Šta treba uraditi
 What reaching it means (optional)	Šta znači dostizanje (opcionalno)
 What this project is for (optional)	Čemu služi ovaj projekat (opcionalno)
+What you see when Hito opens.	Šta vidite kada se Hito otvori.
 When a task is assigned to me	Kad mi se dodijeli zadatak
 When it is off, the session ends when the app closes.	Kad je isključeno, sesija se završava kad se aplikacija zatvori.
+When this computer tells you about your work.	Kada vas ovaj računar obavještava o poslu.
 Where tasks stand	Stanje zadataka
 Window	Prozor
 Window buttons	Dugmad prozora
 Without it, anyone with your password can sign in.	Bez toga svako ko zna vašu lozinku može se prijaviti.
 Workload	Opterećenje
+Workspace	Radni prostor
 Workspace renamed.	Radni prostor je preimenovan.
 Workspace settings	Postavke radnog prostora
 Workspaces	Radni prostori
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Napišite procjenu kao cijeli broj.
 You are not allowed to do that.	Ne smijete to uraditi.
 You are the only owner. Make someone else an owner, or delete the workspace.	Vi ste jedini vlasnik. Učinite nekog drugog vlasnikom ili obrišite radni prostor.
 You lose access to its projects. Someone has to invite you again.	Gubite pristup njegovim projektima. Neko vas mora ponovo pozvati.
+Your account	Vaš račun
 Your account was deleted.	Vaš račun je obrisan.
+Your name, password, second factor and devices.	Ime, lozinka, drugi faktor i uređaji.
 Your session ended. Sign in again.	Sesija vam je istekla. Prijavite se ponovo.
+Your session on this computer.	Vaša sesija na ovom računaru.
 a key package belongs to another device	paket ključeva pripada drugom uređaju
 a key package is too large	paket ključeva je prevelik
 a limit was reached; delete something first	dostignuto je ograničenje; prvo nešto obrišite
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} je premjestio/la zadatak
 {} of {} done	{} od {} završeno
 {} of {} tasks done	{} od {} zadataka završeno
-{} overdue	{} zakašnjelo
 {} pt	{} pt
 {} reopened a task	{} je ponovo otvorio/la zadatak
 {} · up to {} people · until {}	{} · do {} ljudi · do {}

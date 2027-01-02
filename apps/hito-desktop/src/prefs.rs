@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
-//! Preferences: the suite's shared page of panes ([`office_prefs`]), one pane per subject. Every
-//! row writes to [`Settings`]; the app applies and saves them when something changed.
+//! Preferences: one page of the settings per subject, drawn with the suite's shared rows
+//! ([`office_prefs`]). Every row writes to [`Settings`]; the app applies and saves them when
+//! something changed.
 
-use egui::{Id, Ui};
+use egui::Ui;
 use nodalia_theme::creator;
 use nodalia_theme::for_egui::color;
 use nodalia_theme::office::{self, Look};
-use nodalia_theme::office_prefs::{self as rows, Pane};
+use nodalia_theme::office_prefs as rows;
 
 use crate::app::Action;
 use crate::chrome;
@@ -15,37 +16,34 @@ use crate::settings::{
     DateFormat, ProjectView, Settings, StartPage, Theme, WindowControls, UI_SCALES,
 };
 
-/// How wide the dialog is, and the least height of its body: the window keeps its place when a
-/// shorter pane is picked.
-pub const WIDTH: f32 = 660.0;
-const MIN_HEIGHT: f32 = 360.0;
+/// The pages of the preferences: id, name and icon.
+pub fn panes() -> Vec<(&'static str, &'static str, &'static str)> {
+    vec![
+        ("appearance", tr("Appearance"), "palette"),
+        ("projects", tr("Projects"), "folder"),
+        #[cfg(target_os = "linux")]
+        ("notifications", tr("Notifications"), "bell"),
+        ("language", tr("Language and time"), "globe"),
+        ("account", tr("Sign-in"), "lock"),
+    ]
+}
 
-pub fn show(ui: &mut Ui, settings: &mut Settings, look: &creator::Look, actions: &mut Vec<Action>) {
+pub fn show(
+    ui: &mut Ui,
+    pane: &str,
+    settings: &mut Settings,
+    look: &creator::Look,
+    actions: &mut Vec<Action>,
+) {
     let before = settings.clone();
     let look = Look::new(look.palette);
-    let panes = [
-        Pane::new("appearance", tr("Appearance"), "appearance"),
-        Pane::new("projects", tr("Projects"), "folder"),
-        #[cfg(target_os = "linux")]
-        Pane::new("notifications", tr("Notifications"), "bell"),
-        Pane::new("language", tr("Language and time"), "globe"),
-        Pane::new("account", tr("Account"), "lock"),
-    ];
-    let key = Id::unique("preferences-pane");
-    let selected: String = ui
-        .data(|d| d.get_temp(key))
-        .unwrap_or_else(|| "appearance".to_owned());
-    ui.set_min_height(MIN_HEIGHT);
-    let picked = rows::preferences(ui, &look, &panes, &selected, |ui| match selected.as_str() {
+    match pane {
         "projects" => projects(ui, settings, &look),
         #[cfg(target_os = "linux")]
         "notifications" => notifications(ui, settings, &look),
         "language" => language(ui, settings, &look),
         "account" => account(ui, settings, &look),
         _ => appearance(ui, settings, &look),
-    });
-    if let Some(pane) = picked {
-        ui.data_mut(|d| d.insert_temp(key, pane));
     }
     if *settings != before {
         actions.push(Action::SettingsChanged);
@@ -246,4 +244,41 @@ fn account(ui: &mut Ui, settings: &mut Settings, look: &Look) {
         Some(tr("When it is off, the session ends when the app closes.")),
         &mut settings.remember,
     );
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use nodalia_theme::enterprise::shell::layout::SETTINGS_COLUMN;
+
+    #[test]
+    fn no_pane_widens_the_settings_column() {
+        let look = creator::Look::new(*nodalia_theme::Mode::Light.palette());
+        for (pane, ..) in panes() {
+            let ctx = egui::Context::default();
+            let mut settings = Settings::default();
+            let mut actions = Vec::new();
+            let mut size = egui::Vec2::ZERO;
+            for _ in 0..3 {
+                let input = egui::RawInput {
+                    screen_rect: Some(egui::Rect::from_min_size(
+                        egui::Pos2::ZERO,
+                        egui::vec2(1176.0, 760.0),
+                    )),
+                    ..Default::default()
+                };
+                let mut output = ctx.run_ui(input, |ui| {
+                    ui.scope(|ui| {
+                        ui.set_width(SETTINGS_COLUMN);
+                        show(ui, pane, &mut settings, &look, &mut actions);
+                        size = ui.min_rect().size();
+                    });
+                });
+                output.textures_delta.clear();
+            }
+            assert!(size.x <= SETTINGS_COLUMN + 1.0, "{pane}: {size:?}");
+            assert!(size.y > 30.0, "{pane} draws nothing: {size:?}");
+            assert!(actions.is_empty(), "{pane} changes settings by itself");
+        }
+    }
 }

@@ -15,6 +15,7 @@ About Hito	Info su Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accento, caratteri, icone e controlli della finestra provengono dal Nodalia Design Language.
 Account	Account
 Acme Inc.	Acme Inc.
+Active	Attivi
 Active projects	Progetti attivi
 Activity	Attività
 Add a blocker	Aggiungi un blocco
@@ -26,9 +27,11 @@ Add task	Aggiungi attività
 Add webhook	Aggiungi webhook
 Address	Indirizzo
 Admin	Amministratore
+Agenda	Agenda
 Agree on the first goals	Concordate i primi obiettivi
 Agree on the goals and the date	Concordate gli obiettivi e la data
 Agree on what the role needs	Concordate di cosa ha bisogno il ruolo
+All	Tutti
 An empty board.	Una bacheca vuota.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Il dispositivo di un altro membro le condivide appena è online. Fino ad allora non si può leggere né modificare nulla qui.
 Any assignee	Qualsiasi assegnatario
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Assegna un responsabile a ogni obiettivo
 Assignee	Assegnatario
 At least 10 characters.	Almeno 10 caratteri.
+At risk	A rischio
 At {} tasks a week, the {} open ones are done around {}.	A {} attività a settimana, le {} aperte sono completate entro {}.
 Attach files	Allega file
 Attachments ({})	Allegati ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Disconnesso. Nuovo tentativo tra {} s.
 Display name	Nome visualizzato
 Does not repeat	Non si ripete
 Done	Fatto
-Done across projects	Fatte in tutti i progetti
 Done this week	Fatte questa settimana
 Drop what is not working	Lascia cadere ciò che non funziona
 Due date	Data di scadenza
 Due soon	In scadenza a breve
+Due this week: {}	In scadenza questa settimana: {}
 Edit milestone	Modifica traguardo
 Encrypting and uploading…	Cifratura e caricamento…
 Encryption failed: {}	Cifratura non riuscita: {}
@@ -146,6 +150,7 @@ Every (in {})	Ogni (tra {})
 Every day	Ogni giorno
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Ogni dispositivo qui supporta la cifratura post-quantistica, ma questo progetto usa ancora quella classica.
 Every month	Ogni mese
+Every open task has someone.	Ogni attività aperta ha un responsabile.
 Every project	Ogni progetto
 Every week	Ogni settimana
 Every weekday	Ogni giorno feriale
@@ -154,6 +159,7 @@ Everything	Tutto
 Everything assigned to you, in every project.	Tutto ciò che ti è assegnato, in ogni progetto.
 Feb	feb
 File	File
+Filter	Filtra
 Filter tasks	Filtra attività
 Filter tasks by title or label	Filtra le attività per titolo o etichetta
 Final changes	Modifiche finali
@@ -162,6 +168,7 @@ First month	Primo mese
 First week	Prima settimana
 From the job post to the first day.	Dall'annuncio di lavoro al primo giorno.
 From the kickoff to the handover.	Dall'avvio alla consegna.
+General	Generali
 Go to	Vai a
 Goals	Obiettivi
 Goals, work and review for three months.	Obiettivi, lavoro e revisione per tre mesi.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Svolgi i colloqui
 Hold the one-month check-in	Fai il check-in di un mese
 Home	Home
+How Hito looks on this computer.	L'aspetto di Hito su questo computer.
 How many people may use it	Quante persone possono usarlo
+How other services read and hear about your projects.	Come altri servizi leggono i tuoi progetti e ricevono avvisi.
 Idea	Idea
 Idea, production and the weeks it runs.	Idea, produzione e le settimane in cui si svolge.
 In progress	In corso
@@ -238,6 +247,7 @@ Milestone changed	Traguardo modificato
 Milestone deleted	Traguardo eliminato
 Milestone reached	Traguardo raggiunto
 Milestones	Traguardi
+Milestones and tasks of every project, by date.	Traguardi e attività di tutti i progetti, per data.
 Milestones mark the points that matter: a delivery, a launch, a review.	I traguardi segnano i punti importanti: una consegna, un lancio, una revisione.
 Minimize	Riduci a icona
 Months	Mesi
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Avanti: «{}» è nella bacheca.
 Next: “{}”, due {}.	Avanti: «{}», scadenza {}.
 No date	Nessuna data
 No milestone	Nessun traguardo
+No milestone with a date is waiting.	Nessun traguardo con data è in attesa.
 No projects yet.	Nessun progetto per ora.
 No projects yet. Create the first one with +.	Nessun progetto per ora. Creane uno nuovo con +.
 No projects yet. Start one from a template above.	Nessun progetto per ora. Inizia da un modello qui sopra.
@@ -263,10 +274,12 @@ Nobody	Nessuno
 Nodalia	Nodalia
 Normal	Normale
 Nothing assigned to you is open. Well done.	Niente di ciò che ti è assegnato è aperto. Ben fatto.
+Nothing has a date yet.	Ancora niente ha una data.
 Nothing has happened here yet.	Qui non è ancora successo niente.
+Nothing is due in the next two weeks.	Niente scade nelle prossime due settimane.
 Nothing is open.	Niente è aperto.
+Nothing is overdue.	Niente è in ritardo.
 Nothing matches.	Nessuna corrispondenza.
-Nothing of yours is due in the next seven days.	Nei prossimi sette giorni non c'è nulla di tuo in scadenza.
 Nothing was finished in these weeks, so there is no pace to forecast from.	In queste settimane non è stato completato nulla, quindi non c'è un ritmo da cui prevedere.
 Notifications	Notifiche
 Notifications are not available on this desktop.	Le notifiche non sono disponibili su questo desktop.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Le notifiche non incl
 Nov	nov
 Now	Ora
 Oct	ott
-Of yours, overdue	Tuoi, in ritardo
 Offer	Offerta
+On track	In linea
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Attiva. L'accesso chiede un codice dalla tua app di autenticazione. Codici di recupero rimasti: {}.
 Onboarding	Inserimento
 Only owners and admins can rename the workspace.	Solo i proprietari e gli amministratori possono rinominare lo spazio di lavoro.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Solo chi ha un invito può registra
 Only the workspace's owners and admins manage webhooks.	Solo i proprietari e gli amministratori dello spazio di lavoro gestiscono i webhook.
 Open tasks	Attività aperte
 Open tasks for you	Attività aperte per te
+Open tasks nobody has, in every project.	Attività aperte senza responsabile, in tutti i progetti.
+Open tasks past their date, in every project.	Attività aperte oltre la scadenza, in tutti i progetti.
 Open tasks, last 30 days	Attività aperte, ultimi 30 giorni
 Open the role	Apri il ruolo
 Order the catering	Ordina il catering
 Other devices	Altri dispositivi
 Overdue	In ritardo
-Overdue in the workspace	In ritardo nello spazio di lavoro
+Overdue: {}	In ritardo: {}
 Overview	Panoramica
 Owner	Proprietario
 Panels and lists change at once, with no animation.	Pannelli ed elenchi cambiano subito, senza animazioni.
@@ -311,6 +326,7 @@ Priority	Priorità
 Privacy	Privacy
 Product launch	Lancio del prodotto
 Production	Produzione
+Profile and security	Profilo e sicurezza
 Progress	Avanzamento
 Progress review	Revisione dell'avanzamento
 Project	Progetto
@@ -348,11 +364,13 @@ Save	Salva
 Save file	Salva file
 Save name	Salva nome
 Save the open task	Salva l'attività aperta
+Saved views	Viste salvate
 Saved {}.	{} salvato.
 Saving…	Salvataggio…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Scansiona questo codice con un'app di autenticazione (qualsiasi app che supporti TOTP), oppure digita la chiave. Poi inserisci le sei cifre che mostra.
 Schedule the posts	Programma i post
 Screen the applications	Seleziona le candidature
+See all	Vedi tutto
 Send	Invia
 Send the invitations	Invia gli inviti
 Send the invoice	Invia la fattura
@@ -363,12 +381,14 @@ Sep	set
 Server	Server
 Set the budget	Imposta il budget
 Set up the room	Prepara la sala
+Settings	Impostazioni
 Share it with the team	Condividilo con il team
 Show older activity	Mostra attività precedenti
 Sign in	Accedi
 Sign in to Hito	Accedi a Hito
 Sign out everywhere else. This device stays signed in.	Esci da tutti gli altri posti. Questo dispositivo resta connesso.
 Sign out other devices	Disconnetti gli altri dispositivi
+Sign-in	Accesso
 Signed in as @{}.	Accesso eseguito come @{}.
 Signed out of your other devices.	Disconnesso dagli altri dispositivi.
 Signed out. Sign in again.	Disconnesso. Accedi di nuovo.
@@ -401,6 +421,7 @@ Tasks	Attività
 Tasks done per week	Attività completate a settimana
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Le attività con una data di inizio o di scadenza compaiono qui come barre. Inserisci le date nel pannello dell'attività.
 Tasks, milestones and progress for your company, on a server you run yourself.	Attività, traguardi e avanzamento della tua azienda, su un server che gestisci tu.
+Team workload	Carico del team
 Test it on a phone	Provalo su un telefono
 Test with five customers	Prova con cinque clienti
 Thank the guests	Ringrazia gli ospiti
@@ -419,6 +440,7 @@ The desktop's own	Quella del desktop
 The display name	Il nome visualizzato
 The label	L'etichetta
 The labels	Le etichette
+The language of the interface, and how times and dates are written.	La lingua dell'interfaccia e il formato di ore e date.
 The milestone name	Il nome del traguardo
 The old recovery codes stop working. Enter a code from your authenticator app.	I vecchi codici di recupero smetteranno di funzionare. Inserisci un codice dalla tua app di autenticazione.
 The password	La password
@@ -436,11 +458,13 @@ The title	Il titolo
 The token name	Il nome del token
 The username	Il nome utente
 The workspace name	Il nome dello spazio di lavoro
+The workspace's name and the people in it.	Il nome dello spazio di lavoro e le persone che ne fanno parte.
 Theme	Tema
 They join as	Si uniscono come
 This account uses two-step verification.	Questo account usa la verifica in due passaggi.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Questo indirizzo usa http: le password e tutto ciò che il server vede viaggiano senza cifratura. Usalo solo sul tuo computer o sulla tua rete.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Non si può annullare. Se sei l'unico proprietario di uno spazio di lavoro, cedilo o eliminalo prima.
+This computer	Questo computer
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Questo dispositivo non ha ancora le chiavi di questo progetto. Arrivano quando un collega che vi ha accesso apre Hito.
 This server does not accept new accounts.	Questo server non accetta nuovi account.
 This server stopped accepting post-quantum keys it accepted before.	Questo server ha smesso di accettare chiavi post-quantistiche che accettava prima.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Digita il tuo nome utente (@{}) per conferma
 Type “{}” to confirm	Digita «{}» per confermare
 Unassigned	Non assegnato
 Unsaved changes	Modifiche non salvate
+Upcoming milestones	Prossimi traguardi
 Urgent	Urgente
 Use a recovery code	Usa un codice di recupero
 Use the authenticator app	Usa l'app di autenticazione
@@ -480,16 +505,20 @@ Website	Sito web
 Website redesign	Riprogettazione del sito web
 Website relaunch	Nuovo lancio del sito web
 Weeks	Settimane
+What happened lately in every project.	Cosa è successo di recente in tutti i progetti.
 What needs doing	Cosa va fatto
 What reaching it means (optional)	Cosa significa raggiungerlo (facoltativo)
 What this project is for (optional)	A cosa serve questo progetto (facoltativo)
+What you see when Hito opens.	Cosa vedi all'apertura di Hito.
 When a task is assigned to me	Quando un'attività mi viene assegnata
 When it is off, the session ends when the app closes.	Quando è disattivata, la sessione termina alla chiusura dell'app.
+When this computer tells you about your work.	Quando questo computer ti avvisa sul tuo lavoro.
 Where tasks stand	A che punto sono le attività
 Window	Finestra
 Window buttons	Pulsanti della finestra
 Without it, anyone with your password can sign in.	Senza di essa, chiunque conosca la tua password può accedere.
 Workload	Carico di lavoro
+Workspace	Spazio di lavoro
 Workspace renamed.	Spazio di lavoro rinominato.
 Workspace settings	Impostazioni dello spazio di lavoro
 Workspaces	Spazi di lavoro
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Scrivi la stima come numero intero.
 You are not allowed to do that.	Non ti è consentito farlo.
 You are the only owner. Make someone else an owner, or delete the workspace.	Sei l'unico proprietario. Rendi proprietario qualcun altro, oppure elimina lo spazio di lavoro.
 You lose access to its projects. Someone has to invite you again.	Perdi l'accesso ai suoi progetti. Qualcuno dovrà invitarti di nuovo.
+Your account	Il tuo account
 Your account was deleted.	Il tuo account è stato eliminato.
+Your name, password, second factor and devices.	Nome, password, secondo fattore e dispositivi.
 Your session ended. Sign in again.	La tua sessione è terminata. Accedi di nuovo.
+Your session on this computer.	La tua sessione su questo computer.
 a key package belongs to another device	un key package appartiene a un altro dispositivo
 a key package is too large	un key package è troppo grande
 a limit was reached; delete something first	è stato raggiunto un limite; elimina prima qualcosa
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} ha spostato un'attività
 {} of {} done	{} di {} completate
 {} of {} tasks done	{} di {} attività completate
-{} overdue	{} in ritardo
 {} pt	{} pt
 {} reopened a task	{} ha riaperto un'attività
 {} · up to {} people · until {}	{} · fino a {} persone · fino al {}

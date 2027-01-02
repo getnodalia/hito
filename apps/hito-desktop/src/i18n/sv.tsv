@@ -15,6 +15,7 @@ About Hito	Om Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Accent, typsnitt, ikoner och fönsterkontroller kommer från Nodalia Design Language.
 Account	Konto
 Acme Inc.	Acme Inc.
+Active	Aktiva
 Active projects	Aktiva projekt
 Activity	Aktivitet
 Add a blocker	Lägg till ett hinder
@@ -26,9 +27,11 @@ Add task	Lägg till uppgift
 Add webhook	Lägg till webhook
 Address	Adress
 Admin	Administratör
+Agenda	Agenda
 Agree on the first goals	Enas om de första målen
 Agree on the goals and the date	Enas om målen och datumet
 Agree on what the role needs	Enas om vad rollen kräver
+All	Alla
 An empty board.	En tom tavla.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	En annan medlems enhet delar dem så snart den är online. Inget här kan läsas eller ändras förrän dess.
 Any assignee	Valfri ansvarig
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Tilldela en ägare till varje mål
 Assignee	Ansvarig
 At least 10 characters.	Minst 10 tecken.
+At risk	I riskzonen
 At {} tasks a week, the {} open ones are done around {}.	Med {} uppgifter i veckan är de {} öppna klara runt {}.
 Attach files	Bifoga filer
 Attachments ({})	Bilagor ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Frånkopplad. Försöker igen om {} s.
 Display name	Visningsnamn
 Does not repeat	Upprepas inte
 Done	Klar
-Done across projects	Klara i projekt
 Done this week	Klara den här veckan
 Drop what is not working	Släpp det som inte fungerar
 Due date	Förfallodatum
 Due soon	Förfaller snart
+Due this week: {}	Förfaller den här veckan: {}
 Edit milestone	Redigera milstolpe
 Encrypting and uploading…	Krypterar och laddar upp…
 Encryption failed: {}	Krypteringen misslyckades: {}
@@ -146,6 +150,7 @@ Every (in {})	Varje (om {})
 Every day	Varje dag
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Alla enheter här stödjer kvantssäker kryptering, men det här projektet använder fortfarande det klassiska.
 Every month	Varje månad
+Every open task has someone.	Alla öppna uppgifter har en ansvarig.
 Every project	Varje projekt
 Every week	Varje vecka
 Every weekday	Varje vardag
@@ -154,6 +159,7 @@ Everything	Allt
 Everything assigned to you, in every project.	Allt som är tilldelat dig, i alla projekt.
 Feb	feb
 File	Arkiv
+Filter	Filtrera
 Filter tasks	Filtrera uppgifter
 Filter tasks by title or label	Filtrera uppgifter efter titel eller etikett
 Final changes	Slutliga ändringar
@@ -162,6 +168,7 @@ First month	Första månaden
 First week	Första veckan
 From the job post to the first day.	Från jobbannonsen till första dagen.
 From the kickoff to the handover.	Från kickoffen till överlämningen.
+General	Allmänt
 Go to	Gå till
 Goals	Mål
 Goals, work and review for three months.	Mål, arbete och granskning under tre månader.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Håll intervjuerna
 Hold the one-month check-in	Håll uppföljningen efter en månad
 Home	Start
+How Hito looks on this computer.	Så ser Hito ut på den här datorn.
 How many people may use it	Hur många personer som får använda den
+How other services read and hear about your projects.	Så läser andra tjänster dina projekt och får aviseringar.
 Idea	Idé
 Idea, production and the weeks it runs.	Idé, produktion och veckorna den pågår.
 In progress	Pågår
@@ -238,6 +247,7 @@ Milestone changed	Milstolpe ändrad
 Milestone deleted	Milstolpe borttagen
 Milestone reached	Milstolpe nådd
 Milestones	Milstolpar
+Milestones and tasks of every project, by date.	Milstolpar och uppgifter i alla projekt, efter datum.
 Milestones mark the points that matter: a delivery, a launch, a review.	Milstolpar markerar de viktiga punkterna: en leverans, en lansering, en granskning.
 Minimize	Minimera
 Months	Månader
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Nästa: “{}” finns på tavlan.
 Next: “{}”, due {}.	Nästa: “{}”, förfaller {}.
 No date	Inget datum
 No milestone	Ingen milstolpe
+No milestone with a date is waiting.	Ingen milstolpe med datum väntar.
 No projects yet.	Inga projekt än.
 No projects yet. Create the first one with +.	Inga projekt än. Skapa det första med +.
 No projects yet. Start one from a template above.	Inga projekt än. Starta ett från en mall ovan.
@@ -263,10 +274,12 @@ Nobody	Ingen
 Nodalia	Nodalia
 Normal	Normal
 Nothing assigned to you is open. Well done.	Inget som är tilldelat dig är öppet. Bra jobbat.
+Nothing has a date yet.	Inget har något datum än.
 Nothing has happened here yet.	Inget har hänt här än.
+Nothing is due in the next two weeks.	Inget förfaller de närmaste två veckorna.
 Nothing is open.	Inget är öppet.
+Nothing is overdue.	Inget är försenat.
 Nothing matches.	Inget matchar.
-Nothing of yours is due in the next seven days.	Inget av ditt förfaller de kommande sju dagarna.
 Nothing was finished in these weeks, so there is no pace to forecast from.	Inget blev klart under de här veckorna, så det finns ingen takt att prognostisera från.
 Notifications	Aviseringar
 Notifications are not available on this desktop.	Aviseringar är inte tillgängliga på den här datorn.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Aviseringar innehåll
 Nov	nov
 Now	Nu
 Oct	okt
-Of yours, overdue	Dina, försenade
 Offer	Erbjudande
+On track	I fas
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	På. Inloggning kräver en kod från din autentiseringsapp. Återstående återställningskoder: {}.
 Onboarding	Introduktion
 Only owners and admins can rename the workspace.	Endast ägare och administratörer kan byta namn på arbetsytan.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Endast personer med en inbjudan kan
 Only the workspace's owners and admins manage webhooks.	Endast arbetsytans ägare och administratörer hanterar webhooks.
 Open tasks	Öppna uppgifter
 Open tasks for you	Öppna uppgifter för dig
+Open tasks nobody has, in every project.	Öppna uppgifter utan ansvarig, i alla projekt.
+Open tasks past their date, in every project.	Öppna uppgifter efter sitt datum, i alla projekt.
 Open tasks, last 30 days	Öppna uppgifter, senaste 30 dagarna
 Open the role	Öppna rollen
 Order the catering	Beställ catering
 Other devices	Andra enheter
 Overdue	Försenad
-Overdue in the workspace	Försenade i arbetsytan
+Overdue: {}	Försenade: {}
 Overview	Översikt
 Owner	Ägare
 Panels and lists change at once, with no animation.	Paneler och listor ändras direkt, utan animering.
@@ -311,6 +326,7 @@ Priority	Prioritet
 Privacy	Integritet
 Product launch	Produktlansering
 Production	Produktion
+Profile and security	Profil och säkerhet
 Progress	Framsteg
 Progress review	Framstegsgranskning
 Project	Projekt
@@ -348,11 +364,13 @@ Save	Spara
 Save file	Spara fil
 Save name	Spara namn
 Save the open task	Spara den öppna uppgiften
+Saved views	Sparade vyer
 Saved {}.	Sparat {}.
 Saving…	Sparar…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Skanna den här koden med en autentiseringsapp (valfri app som stöder TOTP), eller skriv av nyckeln. Ange sedan de sex siffror den visar.
 Schedule the posts	Schemalägg inläggen
 Screen the applications	Granska ansökningarna
+See all	Visa alla
 Send	Skicka
 Send the invitations	Skicka inbjudningarna
 Send the invoice	Skicka fakturan
@@ -363,12 +381,14 @@ Sep	sep
 Server	Server
 Set the budget	Sätt budgeten
 Set up the room	Ställ i ordning rummet
+Settings	Inställningar
 Share it with the team	Dela det med teamet
 Show older activity	Visa äldre aktivitet
 Sign in	Logga in
 Sign in to Hito	Logga in i Hito
 Sign out everywhere else. This device stays signed in.	Logga ut överallt annars. Den här enheten förblir inloggad.
 Sign out other devices	Logga ut andra enheter
+Sign-in	Inloggning
 Signed in as @{}.	Inloggad som @{}.
 Signed out of your other devices.	Utloggad från dina andra enheter.
 Signed out. Sign in again.	Utloggad. Logga in igen.
@@ -401,6 +421,7 @@ Tasks	Uppgifter
 Tasks done per week	Uppgifter klara per vecka
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Uppgifter med start- eller förfallodatum visas här som staplar. Ange datum i uppgiftspanelen.
 Tasks, milestones and progress for your company, on a server you run yourself.	Uppgifter, milstolpar och framsteg för ditt företag, på en server som du kör själv.
+Team workload	Teamets arbetsbelastning
 Test it on a phone	Testa på en telefon
 Test with five customers	Testa med fem kunder
 Thank the guests	Tacka gästerna
@@ -419,6 +440,7 @@ The desktop's own	Skrivbordets egen
 The display name	Visningsnamnet
 The label	Etiketten
 The labels	Etiketterna
+The language of the interface, and how times and dates are written.	Gränssnittets språk och hur tider och datum skrivs.
 The milestone name	Milstolpens namn
 The old recovery codes stop working. Enter a code from your authenticator app.	De gamla återställningskoderna slutar fungera. Ange en kod från din autentiseringsapp.
 The password	Lösenordet
@@ -436,11 +458,13 @@ The title	Titeln
 The token name	Tokennamnet
 The username	Användarnamnet
 The workspace name	Arbetsytans namn
+The workspace's name and the people in it.	Arbetsytans namn och personerna i den.
 Theme	Tema
 They join as	De går med som
 This account uses two-step verification.	Det här kontot använder tvåstegsverifiering.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Den här adressen använder http: lösenord och allt som servern ser skickas okrypterat. Använd den bara på din egen dator eller ditt eget nätverk.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Det här kan inte ångras. Om du är enda ägare till en arbetsyta, överlåt den eller ta bort den först.
+This computer	Den här datorn
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Den här enheten har inte det här projektets nycklar än. De kommer när en medarbetare med åtkomst öppnar Hito.
 This server does not accept new accounts.	Den här servern tar inte emot nya konton.
 This server stopped accepting post-quantum keys it accepted before.	Den här servern har slutat acceptera kvantsäkra nycklar som den tidigare accepterade.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Skriv ditt användarnamn (@{}) för att bekr
 Type “{}” to confirm	Skriv “{}” för att bekräfta
 Unassigned	Ej tilldelad
 Unsaved changes	Osparade ändringar
+Upcoming milestones	Kommande milstolpar
 Urgent	Brådskande
 Use a recovery code	Använd en återställningskod
 Use the authenticator app	Använd autentiseringsappen
@@ -480,16 +505,20 @@ Website	Webbplats
 Website redesign	Ny design av webbplats
 Website relaunch	Ny lansering av webbplats
 Weeks	Veckor
+What happened lately in every project.	Vad som hänt nyligen i alla projekt.
 What needs doing	Vad som behöver göras
 What reaching it means (optional)	Vad det innebär att nå det (valfritt)
 What this project is for (optional)	Vad det här projektet är till för (valfritt)
+What you see when Hito opens.	Det du ser när Hito öppnas.
 When a task is assigned to me	När en uppgift tilldelas mig
 When it is off, the session ends when the app closes.	När den är av avslutas sessionen när appen stängs.
+When this computer tells you about your work.	När den här datorn berättar om ditt arbete.
 Where tasks stand	Var uppgifterna står
 Window	Fönster
 Window buttons	Fönsterknappar
 Without it, anyone with your password can sign in.	Utan den kan vem som helst med ditt lösenord logga in.
 Workload	Arbetsbelastning
+Workspace	Arbetsyta
 Workspace renamed.	Arbetsytan har bytt namn.
 Workspace settings	Inställningar för arbetsytan
 Workspaces	Arbetsytor
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Skriv uppskattningen som ett heltal.
 You are not allowed to do that.	Du får inte göra det.
 You are the only owner. Make someone else an owner, or delete the workspace.	Du är den enda ägaren. Gör någon annan till ägare, eller ta bort arbetsytan.
 You lose access to its projects. Someone has to invite you again.	Du förlorar åtkomsten till dess projekt. Någon måste bjuda in dig igen.
+Your account	Ditt konto
 Your account was deleted.	Ditt konto togs bort.
+Your name, password, second factor and devices.	Namn, lösenord, andra faktorn och enheter.
 Your session ended. Sign in again.	Din session avslutades. Logga in igen.
+Your session on this computer.	Din session på den här datorn.
 a key package belongs to another device	ett nyckelpaket tillhör en annan enhet
 a key package is too large	ett nyckelpaket är för stort
 a limit was reached; delete something first	en gräns har nåtts; ta bort något först
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} flyttade en uppgift
 {} of {} done	{} av {} klara
 {} of {} tasks done	{} av {} uppgifter klara
-{} overdue	{} förfallen
 {} pt	{} st
 {} reopened a task	{} öppnade en uppgift igen
 {} · up to {} people · until {}	{} · upp till {} personer · till {}

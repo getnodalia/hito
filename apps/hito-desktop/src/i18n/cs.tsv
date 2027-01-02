@@ -15,6 +15,7 @@ About Hito	O aplikaci Hito
 Accent, typefaces, icons and window controls come from the Nodalia Design Language.	Akcenty, písma, ikony a ovládání oken pocházejí z jazyka návrhu Nodalia.
 Account	Účet
 Acme Inc.	Acme Inc.
+Active	Aktivní
 Active projects	Aktivní projekty
 Activity	Aktivita
 Add a blocker	Přidat překážku
@@ -26,9 +27,11 @@ Add task	Přidat úkol
 Add webhook	Přidat webhook
 Address	Adresa
 Admin	Správce
+Agenda	Agenda
 Agree on the first goals	Dohodněte se na prvních cílech
 Agree on the goals and the date	Dohodněte se na cílech a termínu
 Agree on what the role needs	Dohodněte se, co role potřebuje
+All	Všechny
 An empty board.	Prázdná tabule.
 Another member's device shares them as soon as it is online. Nothing here can be read or changed until then.	Zařízení jiného člena je sdílí, jakmile je online. Dokud se tak nestane, nelze zde nic číst ani měnit.
 Any assignee	Kdokoli přiřazený
@@ -43,6 +46,7 @@ Ask for a code from an authenticator app when signing in, as well as the passwor
 Assign an owner to each goal	Ke každému cíli přiřaďte vlastníka
 Assignee	Přiřazeno
 At least 10 characters.	Alespoň 10 znaků.
+At risk	Ohrožené
 At {} tasks a week, the {} open ones are done around {}.	Při {} úkolech týdně se {} otevřených dokončí kolem {}.
 Attach files	Připojit soubory
 Attachments ({})	Přílohy ({})
@@ -131,11 +135,11 @@ Disconnected. Retrying in {} s.	Odpojeno. Nový pokus za {} s.
 Display name	Zobrazované jméno
 Does not repeat	Neopakuje se
 Done	Hotovo
-Done across projects	Hotovo napříč projekty
 Done this week	Hotovo tento týden
 Drop what is not working	Zrušte to, co nefunguje
 Due date	Termín
 Due soon	Brzy splatné
+Due this week: {}	Termín tento týden: {}
 Edit milestone	Upravit milník
 Encrypting and uploading…	Šifrování a nahrávání…
 Encryption failed: {}	Šifrování selhalo: {}
@@ -146,6 +150,7 @@ Every (in {})	Každých (za {})
 Every day	Každý den
 Every device here supports post-quantum encryption, but this project still uses the classical one.	Všechna zařízení zde podporují šifrování odolné vůči kvantovým počítačům, ale tento projekt stále používá klasické.
 Every month	Každý měsíc
+Every open task has someone.	Každý otevřený úkol má řešitele.
 Every project	Každý projekt
 Every week	Každý týden
 Every weekday	Každý pracovní den
@@ -154,6 +159,7 @@ Everything	Vše
 Everything assigned to you, in every project.	Vše přiřazené vám, ve všech projektech.
 Feb	úno
 File	Soubor
+Filter	Filtrovat
 Filter tasks	Filtrovat úkoly
 Filter tasks by title or label	Filtrovat úkoly podle názvu nebo štítku
 Final changes	Závěrečné úpravy
@@ -162,6 +168,7 @@ First month	První měsíc
 First week	První týden
 From the job post to the first day.	Od inzerátu po první den.
 From the kickoff to the handover.	Od zahájení po předání.
+General	Obecné
 Go to	Přejít na
 Goals	Cíle
 Goals, work and review for three months.	Cíle, práce a revize na tři měsíce.
@@ -180,7 +187,9 @@ Hito posts each change to the address, signed with a secret. In Ágora, add an i
 Hold the interviews	Uspořádat pohovory
 Hold the one-month check-in	Uspořádat měsíční kontrolu
 Home	Domů
+How Hito looks on this computer.	Jak Hito vypadá na tomto počítači.
 How many people may use it	Kolik lidí ji může používat
+How other services read and hear about your projects.	Jak ostatní služby čtou vaše projekty a dostávají upozornění.
 Idea	Nápad
 Idea, production and the weeks it runs.	Nápad, výroba a týdny jejího běhu.
 In progress	Probíhá
@@ -238,6 +247,7 @@ Milestone changed	Milník změněn
 Milestone deleted	Milník smazán
 Milestone reached	Milník dosažen
 Milestones	Milníky
+Milestones and tasks of every project, by date.	Milníky a úkoly ze všech projektů podle data.
 Milestones mark the points that matter: a delivery, a launch, a review.	Milníky označují body, na kterých záleží: dodávku, spuštění, revizi.
 Minimize	Minimalizovat
 Months	Měsíce
@@ -253,6 +263,7 @@ Next: “{}” is on the board.	Další: „{}“ je na tabuli.
 Next: “{}”, due {}.	Další: „{}“, termín {}.
 No date	Bez data
 No milestone	Žádný milník
+No milestone with a date is waiting.	Žádný milník s datem nečeká.
 No projects yet.	Zatím žádné projekty.
 No projects yet. Create the first one with +.	Zatím žádné projekty. Vytvořte první tlačítkem +.
 No projects yet. Start one from a template above.	Zatím žádné projekty. Začněte jedním ze šablon výše.
@@ -263,10 +274,12 @@ Nobody	Nikdo
 Nodalia	Nodalia
 Normal	Normální
 Nothing assigned to you is open. Well done.	Nic, co je vám přiřazeno, není otevřené. Výborně.
+Nothing has a date yet.	Zatím nic nemá datum.
 Nothing has happened here yet.	Zatím se tu nic nestalo.
+Nothing is due in the next two weeks.	V příštích dvou týdnech nic nevyprší.
 Nothing is open.	Nic není otevřeno.
+Nothing is overdue.	Nic není po termínu.
 Nothing matches.	Nic neodpovídá.
-Nothing of yours is due in the next seven days.	Během příštích sedmi dnů nemáte nic splatného.
 Nothing was finished in these weeks, so there is no pace to forecast from.	V těchto týdnech nebylo nic dokončeno, takže není z čeho odhadnout tempo.
 Notifications	Oznámení
 Notifications are not available on this desktop.	Oznámení na této ploše nejsou k dispozici.
@@ -274,8 +287,8 @@ Notifications never include a task's title or its project.	Oznámení nikdy neob
 Nov	lis
 Now	Nyní
 Oct	říj
-Of yours, overdue	Z vašich, po termínu
 Offer	Nabídka
+On track	Podle plánu
 On. Signing in asks for a code from your authenticator app. Recovery codes left: {}.	Zapnuto. Přihlášení vyžaduje kód z aplikace pro ověřování. Zbývající obnovovací kódy: {}.
 Onboarding	Uvítání
 Only owners and admins can rename the workspace.	Pracovní prostor mohou přejmenovat jen vlastníci a správci.
@@ -283,12 +296,14 @@ Only people with an invitation can register.	Registrovat se mohou jen lidé s po
 Only the workspace's owners and admins manage webhooks.	Webhooky spravují jen vlastníci a správci pracovního prostoru.
 Open tasks	Otevřené úkoly
 Open tasks for you	Vaše otevřené úkoly
+Open tasks nobody has, in every project.	Otevřené úkoly bez řešitele ve všech projektech.
+Open tasks past their date, in every project.	Otevřené úkoly po termínu ve všech projektech.
 Open tasks, last 30 days	Otevřené úkoly za posledních 30 dní
 Open the role	Otevřete roli
 Order the catering	Objednejte catering
 Other devices	Ostatní zařízení
 Overdue	Po termínu
-Overdue in the workspace	Po termínu v pracovním prostoru
+Overdue: {}	Po termínu: {}
 Overview	Přehled
 Owner	Vlastník
 Panels and lists change at once, with no animation.	Panely a seznamy se mění okamžitě, bez animace.
@@ -311,6 +326,7 @@ Priority	Priorita
 Privacy	Soukromí
 Product launch	Spuštění produktu
 Production	Produkce
+Profile and security	Profil a zabezpečení
 Progress	Pokrok
 Progress review	Revize pokroku
 Project	Projekt
@@ -348,11 +364,13 @@ Save	Uložit
 Save file	Uložit soubor
 Save name	Uložit název
 Save the open task	Uložit otevřený úkol
+Saved views	Uložená zobrazení
 Saved {}.	Uloženo: {}.
 Saving…	Ukládání…
 Scan this code with an authenticator app (any app that supports TOTP), or type the key. Then enter the six digits it shows.	Naskenujte tento kód aplikací pro ověřování (libovolná podporující TOTP), nebo zadejte klíč. Pak zadejte šest číslic, které zobrazí.
 Schedule the posts	Naplánovat příspěvky
 Screen the applications	Prověřit přihlášky
+See all	Zobrazit vše
 Send	Odeslat
 Send the invitations	Odeslat pozvánky
 Send the invoice	Odeslat fakturu
@@ -363,12 +381,14 @@ Sep	zář
 Server	Server
 Set the budget	Nastavit rozpočet
 Set up the room	Připravte místnost
+Settings	Nastavení
 Share it with the team	Sdílejte s týmem
 Show older activity	Zobrazit starší aktivitu
 Sign in	Přihlásit se
 Sign in to Hito	Přihlásit se do Hito
 Sign out everywhere else. This device stays signed in.	Odhlásit všude jinde. Toto zařízení zůstane přihlášeno.
 Sign out other devices	Odhlásit ostatní zařízení
+Sign-in	Přihlášení
 Signed in as @{}.	Přihlášen jako @{}.
 Signed out of your other devices.	Odhlášeno z vašich ostatních zařízení.
 Signed out. Sign in again.	Odhlášeno. Přihlaste se znovu.
@@ -401,6 +421,7 @@ Tasks	Úkoly
 Tasks done per week	Dokončené úkoly za týden
 Tasks with a start or due date appear here as bars. Give them dates in the task panel.	Úkoly s datem zahájení nebo termínem se zde zobrazí jako pruhy. Zadejte jim data v panelu úkolu.
 Tasks, milestones and progress for your company, on a server you run yourself.	Úkoly, milníky a pokrok vaší firmy na serveru, který provozujete sami.
+Team workload	Vytížení týmu
 Test it on a phone	Vyzkoušejte to v telefonu
 Test with five customers	Vyzkoušejte s pěti zákazníky
 Thank the guests	Poděkujte hostům
@@ -419,6 +440,7 @@ The desktop's own	Výchozí pro plochu
 The display name	Zobrazované jméno
 The label	Štítek
 The labels	Štítky
+The language of the interface, and how times and dates are written.	Jazyk rozhraní a zápis časů a dat.
 The milestone name	Název milníku
 The old recovery codes stop working. Enter a code from your authenticator app.	Staré obnovovací kódy přestanou fungovat. Zadejte kód z aplikace pro ověřování.
 The password	Heslo
@@ -436,11 +458,13 @@ The title	Název
 The token name	Název tokenu
 The username	Uživatelské jméno
 The workspace name	Název pracovního prostoru
+The workspace's name and the people in it.	Název pracovního prostoru a lidé v něm.
 Theme	Motiv
 They join as	Připojují se jako
 This account uses two-step verification.	Tento účet používá dvoufázové ověření.
 This address uses http: passwords and everything the server sees travel unencrypted. Use it only on your own computer or network.	Tato adresa používá http: hesla a vše, co server vidí, putuje nešifrovaně. Používejte ji jen na vlastním počítači nebo síti.
 This cannot be undone. If you are the only owner of a workspace, hand it over or delete it first.	Tuto akci nelze vrátit. Pokud jste jediným vlastníkem pracovního prostoru, nejdřív ho předejte nebo smažte.
+This computer	Tento počítač
 This device does not have this project's keys yet. They arrive when a teammate with access opens Hito.	Toto zařízení zatím nemá klíče tohoto projektu. Dorazí, až ho otevře kolega s přístupem.
 This server does not accept new accounts.	Tento server nepřijímá nové účty.
 This server stopped accepting post-quantum keys it accepted before.	Tento server přestal přijímat post-kvantové klíče, které dříve přijímal.
@@ -465,6 +489,7 @@ Type your username (@{}) to confirm	Pro potvrzení napište své uživatelské j
 Type “{}” to confirm	Pro potvrzení napište „{}“
 Unassigned	Nepřiřazeno
 Unsaved changes	Neuložené změny
+Upcoming milestones	Nadcházející milníky
 Urgent	Naléhavé
 Use a recovery code	Použít obnovovací kód
 Use the authenticator app	Použít aplikaci pro ověřování
@@ -480,16 +505,20 @@ Website	Webová stránka
 Website redesign	Redesign webu
 Website relaunch	Znovuspuštění webu
 Weeks	Týdny
+What happened lately in every project.	Co se nedávno stalo ve všech projektech.
 What needs doing	Co je třeba udělat
 What reaching it means (optional)	Co znamená jeho dosažení (nepovinné)
 What this project is for (optional)	K čemu tento projekt slouží (nepovinné)
+What you see when Hito opens.	Co uvidíte po otevření Hito.
 When a task is assigned to me	Když je úkol přiřazen mně
 When it is off, the session ends when the app closes.	Pokud je vypnuto, relace skončí po zavření aplikace.
+When this computer tells you about your work.	Kdy vás tento počítač informuje o práci.
 Where tasks stand	Stav úkolů
 Window	Okno
 Window buttons	Tlačítka okna
 Without it, anyone with your password can sign in.	Bez toho může kdokoli s vaším heslem se přihlásit.
 Workload	Zátěž
+Workspace	Pracovní prostor
 Workspace renamed.	Pracovní prostor přejmenován.
 Workspace settings	Nastavení pracovního prostoru
 Workspaces	Pracovní prostory
@@ -505,8 +534,11 @@ Write the estimate as a whole number.	Napište odhad jako celé číslo.
 You are not allowed to do that.	To nesmíte udělat.
 You are the only owner. Make someone else an owner, or delete the workspace.	Jste jediným vlastníkem. Ustanovte jiného vlastníka, nebo smažte pracovní prostor.
 You lose access to its projects. Someone has to invite you again.	Ztratíte přístup k jeho projektům. Někdo vás musí pozvat znovu.
+Your account	Váš účet
 Your account was deleted.	Váš účet byl smazán.
+Your name, password, second factor and devices.	Jméno, heslo, druhý faktor a zařízení.
 Your session ended. Sign in again.	Vaše relace skončila. Přihlaste se znovu.
+Your session on this computer.	Vaše relace na tomto počítači.
 a key package belongs to another device	klíčový balíček patří jinému zařízení
 a key package is too large	klíčový balíček je příliš velký
 a limit was reached; delete something first	dosažen limit; nejdřív něco smažte
@@ -588,7 +620,6 @@ you own a workspace: make someone else an owner, or delete the workspace, first	
 {} moved a task	{} přesunul(a) úkol
 {} of {} done	{} z {} hotovo
 {} of {} tasks done	{} z {} úkolů hotovo
-{} overdue	{} po termínu
 {} pt	{} pt
 {} reopened a task	{} znovu otevřel(a) úkol
 {} · up to {} people · until {}	{} · až {} lidí · do {}
